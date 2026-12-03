@@ -11,6 +11,8 @@ import { FactsForm } from './facts-form'
 import { ContactForm } from './contact-form'
 import { PhotosPanel } from './photos-panel'
 import { StoryPanel } from './story-panel'
+import { RecruitingForm } from './recruiting-form'
+import { RecruitingStatus } from './recruiting-status'
 import { requireAdmin } from '@/server/auth/auth-server'
 
 export const dynamic = 'force-dynamic'
@@ -52,6 +54,14 @@ export default async function SiteSettingsPage({
           <ContactForm cityKey={key} phone={market.phone} address={market.address} />
         </Panel>
       )}
+
+      <h2 id="recruiting" className="mt-10 mb-1 scroll-mt-6 text-[1.15rem] font-semibold tracking-tight">Recruiting pages</h2>
+      {market.ok ? (
+        <Panel title="Become a Cleaning Provider">
+          <RecruitingStatus cityKey={key} state={market.state} />
+          <RecruitingForm cityKey={key} value={market.ops?.recruiting} />
+        </Panel>
+      ) : null}
 
       {/* About Us: every fact is typed by the operator; the page stays off the site until it has a serving-since year */}
       <h2 id="about" className="mt-10 mb-1 scroll-mt-6 text-[1.15rem] font-semibold tracking-tight">About Us page</h2>

@@ -33,6 +33,8 @@ export type LeadRow = {
   cityName: string
   /** "5 min ago" -- computed on the server, see the file header. */
   submittedLabel: string
+  /** "Dec 2, 2026" / "1:42 AM", Central time, server-rendered. */
+  submitted: { date: string; time: string }
   /** Full timestamp, for the title attribute. Also server-computed. */
   submittedExact: string
 }
@@ -86,7 +88,7 @@ export function LeadsTable({
 
   return (
     <>
-      <div className="overflow-hidden rounded-lg border border-border bg-card">
+      <div className="overflow-hidden rounded-2xl border border-border bg-card">
         {/* Header bar: the controls sit with the table they act on. */}
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border px-6 py-4">
           <div className="flex flex-wrap items-center gap-3">
@@ -149,12 +151,12 @@ export function LeadsTable({
                     <TableHead>Lead</TableHead>
                     <TableHead>Wants</TableHead>
                     <TableHead className="hidden lg:table-cell">City / Form</TableHead>
-                    <TableHead className="hidden lg:table-cell">Submitted</TableHead>
+                    <TableHead className="hidden text-right lg:table-cell">Submitted</TableHead>
                     <TableHead>Status</TableHead>
                   </TableRow>
                 </TableHeader>
                 <TableBody>
-                  {paged.map(({ lead, cityName, submittedLabel, submittedExact }) => (
+                  {paged.map(({ lead, cityName, submittedLabel, submitted }) => (
                     <TableRow
                       key={lead.id}
                       onClick={() => setSelectedId(lead.id)}
@@ -200,11 +202,9 @@ export function LeadsTable({
                           )}
                         </span>
                       </TableCell>
-                      <TableCell
-                        className="hidden text-[0.75rem] whitespace-nowrap text-muted-foreground lg:table-cell"
-                        title={submittedExact}
-                      >
-                        {submittedLabel}
+                      <TableCell className="hidden text-right whitespace-nowrap lg:table-cell" title={submittedLabel}>
+                        <span className="block text-[0.85rem]">{submitted.date}</span>
+                        <span className="block text-[0.75rem] text-muted-foreground">{submitted.time}</span>
                       </TableCell>
                       <TableCell>
                         <LeadStatusChip status={lead.status} />

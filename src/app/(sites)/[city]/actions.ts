@@ -16,6 +16,9 @@ import {
 import { submitLead, type SubmitPorts, type SubmitResult } from '@/server/leads/submit'
 import type { FormType } from '@/server/leads/types'
 import { ADMIN_BASE } from '@/server/auth/admin-routes'
+import { countRecentApplicationsByIpHash, createApplication, markApplicationEmail } from '@/server/recruiting/store'
+import { submitApplication, type ApplicationResult } from '@/server/recruiting/submit'
+import type { ApplicationKind } from '@/server/recruiting/types'
 
 export async function submitLeadAction(
   formType: FormType,
@@ -34,7 +37,7 @@ export async function submitLeadAction(
     countRecentByIpHash,
     createLead,
     markLeadEmail,
-      sendEmail: sendLeadEmail,
+    sendEmail: sendLeadEmail,
     async cityNameFor(cityKey) {
       try {
         return (await getCity(cityKey)).city
@@ -74,6 +77,44 @@ export async function submitLeadAction(
   } catch (cause) {
     // backstop for the genuinely unexpected; submit.ts already handles storage and email failures itself
     console.error('submitLeadAction: submitLead threw', cause)
+    return { ok: false, error: 'storage' }
+  }
+}
+
+// Recruiting forms: same plumbing as leads (Host-derived city, salted IP rate limit), logic in src/server/recruiting/submit.ts
+export async function submitApplicationAction(
+  kind: ApplicationKind,
+  renderedCityKey: string,
+  pageSlug: string,
+  form: FormData,
+): Promise<ApplicationResult> {
+  if (kind !== 'provider' && kind !== 'partner') return { ok: false, error: 'closed' }
+  const list = await headers()
+  const { domains } = await loadRouting()
+  const dashboardOrigin = LEADS_DASHBOARD_ORIGIN
+  try {
+    return await submitApplication(
+      {
+        form,
+        kind,
+        pageSlug: String(pageSlug).slice(0, 100),
+        host: list.get('host') ?? '',
+        renderedCityKey,
+        clientIp: clientIp(list),
+        ipSalt: IP_HASH_SALT,
+        domains,
+      },
+      {
+        countRecentByIpHash: countRecentApplicationsByIpHash,
+        createApplication,
+        markApplicationEmail,
+        getCity,
+        sendEmail: sendLeadEmail,
+        dashboardUrlFor: (id) => (dashboardOrigin ? `${dashboardOrigin}${ADMIN_BASE}/applications/${id}` : null),
+      },
+    )
+  } catch (cause) {
+    console.error('submitApplicationAction: submitApplication threw', cause)
     return { ok: false, error: 'storage' }
   }
 }

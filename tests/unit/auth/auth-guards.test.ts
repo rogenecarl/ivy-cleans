@@ -99,6 +99,8 @@ const removePhotoLogic = vi.fn()
 const savePhotoCaptionsLogic = vi.fn()
 const writeAboutStoryLogic = vi.fn()
 const removeAboutStoryLogic = vi.fn()
+const updateRecruitingLogic = vi.fn()
+const readMarketLogic = vi.fn()
 vi.mock('@/server/pipeline/admin-logic', async () => {
   const actual = await vi.importActual<typeof import('@/server/pipeline/admin-logic')>(
     '@/server/pipeline/admin-logic',
@@ -125,6 +127,8 @@ vi.mock('@/server/pipeline/admin-logic', async () => {
     savePhotoCaptionsLogic,
     writeAboutStoryLogic,
     removeAboutStoryLogic,
+    updateRecruitingLogic,
+    readMarketLogic,
   }
 })
 
@@ -202,13 +206,21 @@ describe('admin-only pipeline actions', () => {
     ['writeAboutStoryAction', SITES, (m) => m.writeAboutStoryAction('miami')],
     ['removeAboutStoryAction', SITES, (m) => m.removeAboutStoryAction('miami')],
     ['saveContactAction', SITES, (m) => m.saveContactAction('miami', new FormData())],
+    ['saveRecruitingAction', SITES, (m) => m.saveRecruitingAction('miami', new FormData())],
   ]
 
   // actions covered by their own describes below, not by the admin-only loop
-  const COVERED_ELSEWHERE = ['saveOpsAction', 'setStatusAction', 'saveNotesAction']
+  const COVERED_ELSEWHERE = ['saveOpsAction', 'setStatusAction', 'saveNotesAction', 'setApplicationStatusAction', 'saveApplicationNotesAction']
 
   it('covers every action every console actions.ts exports', async () => {
-    const modules = [NEW, GENERATE, REVIEW, SITES, () => import('@/app/admin/(console)/leads/actions')]
+    const modules = [
+      NEW,
+      GENERATE,
+      REVIEW,
+      SITES,
+      () => import('@/app/admin/(console)/leads/actions'),
+      () => import('@/app/admin/(console)/applications/actions'),
+    ]
     const exported = (await Promise.all(modules.map((load) => load()))).flatMap((m) => Object.keys(m)).sort()
     const covered = [...cases.map(([name]) => name), ...COVERED_ELSEWHERE].sort()
     expect(covered).toEqual(exported)
@@ -242,6 +254,8 @@ describe('admin-only pipeline actions', () => {
     expect(writeAboutStoryLogic).not.toHaveBeenCalled()
     expect(removeAboutStoryLogic).not.toHaveBeenCalled()
     expect(updateContactLogic).not.toHaveBeenCalled()
+    expect(updateRecruitingLogic).not.toHaveBeenCalled()
+    expect(readMarketLogic).not.toHaveBeenCalled()
   }
 
   for (const [name, load, call] of cases) {
@@ -311,6 +325,49 @@ describe('lead actions', () => {
     await mod.setStatusAction('lead-1', 'booked')
     expect(requireSession).toHaveBeenCalled()
     expect(setLeadStatus).toHaveBeenCalledWith('lead-1', 'booked')
+  })
+})
+
+const setApplicationStatus = vi.fn()
+const setApplicationNotes = vi.fn()
+const listApplications = vi.fn()
+const getApplication = vi.fn()
+vi.mock('@/server/recruiting/store', async () => {
+  const actual = await vi.importActual<typeof import('@/server/recruiting/store')>('@/server/recruiting/store')
+  return { ...actual, setApplicationStatus, setApplicationNotes, listApplications, getApplication }
+})
+
+describe('application actions and pages', () => {
+  const load = () => import('@/app/admin/(console)/applications/actions')
+
+  it('setApplicationStatusAction refuses a signed-out caller and never writes', async () => {
+    signedOut()
+    await expect((await load()).setApplicationStatusAction('app-1', 'approved')).rejects.toThrow(REDIRECTED)
+    expect(setApplicationStatus).not.toHaveBeenCalled()
+  })
+
+  it('saveApplicationNotesAction refuses a signed-out caller and never writes', async () => {
+    signedOut()
+    const form = new FormData()
+    form.set('notes', 'x')
+    await expect((await load()).saveApplicationNotesAction('app-1', form)).rejects.toThrow(REDIRECTED)
+    expect(setApplicationNotes).not.toHaveBeenCalled()
+  })
+
+  it('allows a manager through, like leads', async () => {
+    asManager()
+    await (await load()).setApplicationStatusAction('app-1', 'reviewing')
+    expect(setApplicationStatus).toHaveBeenCalledWith('app-1', 'reviewing')
+  })
+
+  it('applications/page.tsx and [id]/page.tsx read nothing for a signed-out caller', async () => {
+    signedOut()
+    const list = await import('@/app/admin/(console)/applications/page')
+    await expect(list.default({ searchParams: poison('searchParams') })).rejects.toThrow(REDIRECTED)
+    const detail = await import('@/app/admin/(console)/applications/[id]/page')
+    await expect(detail.default({ params: poison('params') })).rejects.toThrow(REDIRECTED)
+    expect(listApplications).not.toHaveBeenCalled()
+    expect(getApplication).not.toHaveBeenCalled()
   })
 })
 

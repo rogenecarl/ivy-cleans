@@ -22,7 +22,7 @@ export type {
   ParseProfilesResult,
   ParseReviewsResult,
 } from './create'
-export { listCities, listSiteSummaries, type SiteSummary, readMarketLogic, readOpsLogic, updateContactLogic, updateOpsLogic } from './sites'
+export { listCities, listSiteSummaries, type SiteSummary, readMarketLogic, readOpsLogic, updateContactLogic, updateOpsLogic, updateRecruitingLogic } from './sites'
 export type { MarketSnapshot } from './sites'
 export {
   addPhotoLogic,

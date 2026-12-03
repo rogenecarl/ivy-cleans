@@ -10,7 +10,7 @@ import { CaretDownIcon } from "@/site/components/Icons";
 // Inner header: template 47, section dbb7784
 // live a.elementor-item: padding 13px 20px, 1.6rem/600, line-height 0.5em; the caret sets the row height
 const linkClass =
-  "relative flex px-[20px] py-[13px] text-[1.6rem] leading-[0.5em] font-semibold";
+  "relative flex xl:whitespace-nowrap px-[20px] py-[13px] text-[1.6rem] leading-[0.5em] font-semibold";
 
 export default function InnerHeader({
   site,
@@ -78,7 +78,7 @@ export default function InnerHeader({
                 <span className="bg-rust absolute right-0 bottom-0 left-0 h-[3px]" />
               ) : null;
               return (
-                <li key={item.href} className="flex">
+                <li key={item.href} className={item.wide ? "hidden xl:flex" : "flex"}>
                   {item.label === "Cleaning Services" ? (
                     <div className="group relative flex">
                       <Link href={item.href} className={cls}>

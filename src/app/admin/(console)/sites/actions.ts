@@ -11,12 +11,15 @@ import {
   savePhotoCaptionsLogic,
   updateContactLogic,
   updateOpsLogic,
+  updateRecruitingLogic,
+  readMarketLogic,
   writeAboutStoryLogic,
   type ActionResult,
 } from '@/server/pipeline/admin-logic'
 import { ADMIN_BASE } from '@/server/auth/admin-routes'
 import { requireAdmin } from '@/server/auth/auth-server'
 import { parseOpsForm } from './logic'
+import { recruitingFromForm } from '@/server/recruiting/settings-form'
 
 // Saves market facts to the sidecar and/or document (works on a live city). REPLACES the whole ops block, so
 // cityKey is checked against listCities() and parseOpsForm refuses an absent field. Reviews are never logged.
@@ -121,4 +124,18 @@ export async function removeAboutStoryAction(cityKey: string): Promise<ActionRes
   const result = await removeAboutStoryLogic(cityKey)
   if (result.ok) revalidateAbout(cityKey)
   return result
+}
+
+// Recruiting settings: replaces ops.recruiting after validation. The menu, footer and area pages read it, so the whole
+// tree is revalidated.
+export async function saveRecruitingAction(cityKey: string, formData: FormData): Promise<void> {
+  await requireAdmin()
+  await requireKnownCity(cityKey)
+  const market = await readMarketLogic(cityKey)
+  const previous = market.ok ? market.ops?.recruiting : undefined
+  const value = recruitingFromForm(formData, previous, new Date().toISOString().slice(0, 10))
+  const result = await updateRecruitingLogic(cityKey, value)
+  if (!result.ok) redirect(`${ADMIN_BASE}/sites/${cityKey}?error=${encodeURIComponent(result.error)}#recruiting`)
+  revalidatePath(`${ADMIN_BASE}/sites/${cityKey}`)
+  revalidatePath('/', 'layout')
 }

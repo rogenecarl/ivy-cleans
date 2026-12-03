@@ -110,6 +110,11 @@ export function validateCityContent(raw: unknown): CityContent {
       errors.push('ops must be an object when present')
     } else {
       const o = ops as Record<string, unknown>
+      // the recruiting block is checked field by field where it is read (recruitingFor ignores an invalid one), so a
+      // bad setting can never take the customer site down
+      if (o.recruiting !== undefined && (o.recruiting === null || typeof o.recruiting !== 'object' || Array.isArray(o.recruiting))) {
+        errors.push('ops.recruiting must be an object when present')
+      }
       if (o.zips !== undefined && !isStringArray(o.zips)) {
         errors.push('ops.zips must be an array of strings when present')
       }

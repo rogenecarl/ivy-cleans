@@ -46,7 +46,7 @@ export function StatusChip({ status }: { status: CityStatus }) {
 
 export function Panel({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <Card className="mb-6 gap-3 py-5">
+    <Card className="mb-6 gap-3 rounded-2xl py-5 shadow-none">
       <CardHeader className="px-5">
         <CardTitle className="text-[1rem]">{title}</CardTitle>
       </CardHeader>
@@ -252,5 +252,43 @@ export function StagePill({ stage }: { stage: SiteStage }) {
     >
       {STAGE[stage].label}
     </span>
+  )
+}
+
+// A status count that is also its filter: clickable stat card with an icon tile (PeakTransport's stat pills).
+// Used by Leads and Applications so both pages read the same.
+export function StatTile({
+  href,
+  label,
+  value,
+  icon: Icon,
+  accent,
+  active,
+}: {
+  href: string
+  label: string
+  value: number
+  icon: LucideIcon
+  /** Tile colours: bg, text and ring classes. */
+  accent: string
+  active: boolean
+}) {
+  return (
+    <Link
+      href={href}
+      aria-current={active ? 'true' : undefined}
+      className={cn(
+        'flex items-center gap-3 rounded-2xl border bg-card p-4 outline-none transition-colors focus-visible:ring-[3px] focus-visible:ring-ring/50',
+        active ? 'border-[var(--brand)] ring-1 ring-[var(--brand)]' : 'border-border hover:border-[#bfe0d3] hover:bg-[#f7fbf9]',
+      )}
+    >
+      <span aria-hidden="true" className={cn('flex size-10 shrink-0 items-center justify-center rounded-xl ring-1', accent)}>
+        <Icon className="size-[18px]" />
+      </span>
+      <span className="min-w-0">
+        <span className="block truncate text-[0.75rem] font-medium text-muted-foreground">{label}</span>
+        <span className="admin-display block text-[1.4rem] leading-tight font-semibold tabular-nums">{value}</span>
+      </span>
+    </Link>
   )
 }

@@ -12,6 +12,7 @@ import type { MarketOps } from '@/server/pipeline/schemas'
 import { STAGE_IDS } from '@/server/pipeline/stages'
 import { type ActionResult, type CityRow, editCity, errorMessage } from './shared'
 import { buildOps, formatOpsFields, type OpsFields } from './create'
+import { parseRecruitingOps } from '@/server/recruiting/config'
 
 // ── Ops editing ──
 
@@ -40,11 +41,16 @@ export async function updateOpsLogic(key: string, fields: OpsFields): Promise<Ac
     const built = buildOps(fields)
     if (!built.ok) return { ok: false, error: built.error }
 
-    // photos survive a save: the form has no photo input and buildOps replaces the whole block
+    // photos and recruiting settings survive a save: the facts form has neither and buildOps replaces the whole block
     const keepPhotos = (previous: MarketOps | undefined): MarketOps | undefined => {
       const photos = previous?.photos
-      if (!photos?.length) return built.ops
-      return { ...(built.ops ?? {}), photos }
+      const recruiting = previous?.recruiting
+      if (!photos?.length && !recruiting) return built.ops
+      return {
+        ...(built.ops ?? {}),
+        ...(photos?.length ? { photos } : {}),
+        ...(recruiting ? { recruiting } : {}),
+      }
     }
 
     return await editCity(key, (current) => ({ ops: keepPhotos(current.ops), sections: current.sections }))
@@ -229,4 +235,20 @@ export async function listSiteSummaries(): Promise<SiteSummary[]> {
       return { ...row, ...view, totalStages: STAGE_IDS.length, costUsd: costUsd(draft?.usage), undecided, hasAddress }
     }),
   )
+}
+
+// ---- Recruiting settings ---------------------------------------------------------------------------------------
+
+/** Replaces ops.recruiting after validating it; the rest of ops is untouched. */
+export async function updateRecruitingLogic(key: string, value: unknown): Promise<ActionResult> {
+  try {
+    const parsed = parseRecruitingOps(value)
+    if (!parsed.ok) return { ok: false, error: parsed.error }
+    return await editCity(key, (current) => ({
+      ops: { ...(current.ops ?? {}), recruiting: parsed.value },
+      sections: current.sections,
+    }))
+  } catch (err) {
+    return { ok: false, error: errorMessage(err) }
+  }
 }

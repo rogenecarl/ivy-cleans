@@ -6,6 +6,7 @@ import Footer from "@/site/components/Footer";
 import { cityFromParams, type CityParams } from "@/site/city-param";
 import { cityHref } from "@/server/content/interpolate";
 import { siteData } from "@/site/data/site";
+import { providerLink } from "@/site/data/recruiting";
 
 export default async function FrontLayout({
   children,
@@ -16,12 +17,14 @@ export default async function FrontLayout({
 }) {
   const c = await cityFromParams(params);
   const { site, innerSite } = siteData(c);
+  const provider = providerLink(c);
   // footer Quick Links, verbatim from post-2342.css, built here so they go through cityHref
   const quickLinks = [
     { label: "Home", href: cityHref(c, "/") },
     { label: "Blog", href: cityHref(c, "/blog") },
     { label: "Contact", href: cityHref(c, "/contact") },
     { label: "FAQ", href: cityHref(c, "/faq") },
+    ...(provider ? [provider] : []),
   ];
   return (
     <>

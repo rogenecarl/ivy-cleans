@@ -6,7 +6,7 @@ import type { SiteData } from "@/site/data/site";
 import { CaretDownIcon } from "./Icons";
 
 const linkClass =
-  "flex items-center py-[1rem] text-[1.8rem] leading-[1.2em] font-bold uppercase text-white hover:opacity-80";
+  "flex items-center xl:whitespace-nowrap py-[1rem] text-[1.8rem] leading-[1.2em] font-bold uppercase text-white hover:opacity-80";
 
 export default function Header({ site }: { site: SiteData["site"] }) {
   const [open, setOpen] = useState(false);
@@ -30,7 +30,7 @@ export default function Header({ site }: { site: SiteData["site"] }) {
         <nav className="hidden md:block">
           <ul className="flex items-center gap-[2.5rem]">
             {topLevel.map((item, i) => (
-              <li key={item.href} className="flex items-center gap-[2.5rem]">
+              <li key={item.href} className={`${item.wide ? "hidden xl:flex" : "flex"} items-center gap-[2.5rem]`}>
                 {i > 0 && <span aria-hidden className="h-[1.8rem] w-[2px] bg-white/60" />}
                 {item.label === "Cleaning Services" ? (
                   <div className="group relative">

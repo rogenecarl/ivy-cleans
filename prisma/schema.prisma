@@ -58,6 +58,45 @@ model SiteSettings {
 
 /// Console operators. Two roles only, and lowercase to match FormType,
 /// LeadStatus and EmailStatus above.
+/// Recruiting: a solo cleaner's application or a cleaning business's partner request. Never mixed with Lead.
+enum ApplicationKind {
+  provider
+  partner
+}
+
+enum ApplicationStatus {
+  new
+  reviewing
+  approved
+  declined
+}
+
+model Application {
+  id          String            @id @default(uuid())
+  cityKey     String
+  kind        ApplicationKind
+  pagePath    String
+  name        String?
+  email       String?
+  phone       String?
+  zip         String?
+  payload     Json
+  utm         Json?
+  status      ApplicationStatus @default(new)
+  notes       String            @default("")
+  emailStatus EmailStatus       @default(pending)
+  emailError  String?
+  isTest      Boolean           @default(false)
+  ipHash      String?
+  submittedAt DateTime          @default(now())
+  updatedAt   DateTime          @updatedAt
+
+  @@index([cityKey, submittedAt(sort: Desc)])
+  @@index([kind, status, submittedAt(sort: Desc)])
+  @@index([submittedAt(sort: Desc)])
+  @@index([ipHash, submittedAt(sort: Desc)])
+}
+
 enum UserRole {
   admin
   manager

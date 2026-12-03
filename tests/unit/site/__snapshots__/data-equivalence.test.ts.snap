@@ -667,6 +667,10 @@ exports[`data module values are unchanged by the content-layer refactor > site 1
         "href": "/privacy-policy",
         "label": "Privacy Policy",
       },
+      {
+        "href": "/cleaning-jobs/minneapolis-mn",
+        "label": "Become a Cleaning Provider",
+      },
     ],
     "phone": "612-424-0391",
     "phoneHref": "tel:6124240391",
@@ -708,6 +712,11 @@ exports[`data module values are unchanged by the content-layer refactor > site 1
       {
         "href": "/faq",
         "label": "FAQ",
+      },
+      {
+        "href": "/cleaning-jobs/minneapolis-mn",
+        "label": "Become a Cleaning Provider",
+        "wide": true,
       },
     ],
     "phone": "612-424-0391",

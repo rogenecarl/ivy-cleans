@@ -63,14 +63,14 @@ describe('canAccess', () => {
 })
 
 describe('navTabsFor', () => {
-  it('gives an admin all three tabs in order', () => {
-    expect(navTabsFor('admin').map((t) => t.label)).toEqual(['Dashboard', 'Leads', 'Sites'])
+  it('gives an admin every tab in order', () => {
+    expect(navTabsFor('admin').map((t) => t.label)).toEqual(['Dashboard', 'Leads', 'Applications', 'Sites'])
   })
 
   it('gives a manager no Sites tab at all', () => {
     // Not disabled, not greyed out — absent. A manager should not be shown a
     // control that would bounce them.
-    expect(navTabsFor('manager').map((t) => t.label)).toEqual(['Dashboard', 'Leads'])
+    expect(navTabsFor('manager').map((t) => t.label)).toEqual(['Dashboard', 'Leads', 'Applications'])
   })
 
   it('only offers tabs the role can actually reach', () => {

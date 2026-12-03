@@ -7,7 +7,7 @@ import { filterHref } from './logic'
 
 // Client component for the Selects; the filters still live in the URL through filterHref. Status moved to the chips
 // above the table. Radix forbids an empty-string value, hence the ALL sentinel.
-const ALL = '__all__'
+export const ALL = '__all__'
 
 export function LeadFilters({
   query,
@@ -51,18 +51,22 @@ export function LeadFilters({
   )
 }
 
-function FilterSelect({
+// shared with the Applications filters so both bars read the same
+export function FilterSelect({
   label,
   value,
   onValueChange,
   options,
   capitalize,
+  width = 'w-[8.5rem]',
 }: {
   label: string
   value: string
   onValueChange: (value: string) => void
   options: { value: string; label: string }[]
   capitalize?: boolean
+  /** Trigger width; a longer option needs a wider box. */
+  width?: string
 }) {
   return (
     <div className="flex items-center gap-1.5">
@@ -71,7 +75,7 @@ function FilterSelect({
         <SelectTrigger
           size="sm"
           aria-label={label}
-          className={`min-h-11 w-[8.5rem] sm:min-h-8 ${capitalize ? 'capitalize' : ''}`}
+          className={`min-h-11 ${width} sm:min-h-8 ${capitalize ? 'capitalize' : ''}`}
         >
           <SelectValue />
         </SelectTrigger>

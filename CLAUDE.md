@@ -56,6 +56,7 @@ src/
 │   ├── content/            # city documents: store, drafts, slots, validate, quality, similarity, links, resolve-rewrite
 │   ├── leads/              # lead capture + CRM core; store.ts is the only Prisma importer here
 │   ├── blog/               # webhook receiver core; store.ts is the only Prisma importer here
+│   ├── recruiting/         # "Become a Cleaning Provider": job/partner pages data, applications, wording + blocked-state rules; store.ts is the only Prisma importer here
 │   ├── auth/               # access.ts (role matrix), auth.ts, auth-server.ts (enforcement), auth-rate-limit, admin-routes
 │   └── infra/              # db.ts (Prisma client), b2.ts (Backblaze)
 ├── components/ui/          # shadcn primitives (components.json points here)
@@ -169,6 +170,7 @@ Flow: `/admin/new` (city, facts, ops, About Us inputs) → `createDraftFromField
 ## Leads, blog, photos, domains
 
 - **Leads** (`src/server/leads/`): `submit.ts` creates the lead BEFORE attempting the email — a failed notification never loses a customer. City attribution from host; honeypot + spam checks; `IP_HASH_SALT` must be non-blank. Five statuses: new / contacted / quoted / booked / lost.
+- **Recruiting** (`src/server/recruiting/`, spec `docs/recruiting/`): job pages per area, one partner page, applications in `/admin/applications`. Cleaners are independent contractors: every recruiting string passes `wording.ts`; no sites in the `BLOCKED_STATES`. Pages publish only when `ops.recruiting` is enabled AND the page's `recruit.<slug>.local` text exists.
 - **Blog** (`src/server/blog/`, `/api/blog/webhook`): blogr.ai posts with bearer `BLOGR_WEBHOOK_TOKEN`; HTML sanitized, city resolved from the delivery's domain, near-duplicates rejected.
 - **Photos** (`src/server/pipeline/photo-*.ts`, `src/server/infra/b2.ts`): uploaded to Backblaze B2 (`B2_*`), served at `/photos/<city>/<file>` with immutable caching. `sharp` must stay on the version Next ships (`^0.34.5` on Next 16.2) and be imported lazily — a second libvips 500s every admin page on Vercel. Vercel refuses bodies over ~4.5 MB, so the drop zone shrinks photos client-side.
 - **Domains** (`src/server/pipeline/provision.ts`): Porkbun (registrar + DNS) → Vercel (host) → Global Config (host → city map). Three seams with stubs; opt-in at publish. Not yet run against live accounts. Read DNS targets from Vercel's API, never hardcode them.

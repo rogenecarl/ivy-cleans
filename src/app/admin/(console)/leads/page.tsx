@@ -9,6 +9,7 @@ import { LeadFilters } from './lead-filters'
 import { LeadsTable, type LeadRow } from './leads-table'
 import { StatusChips } from './lead-status-chips'
 import { requireSession } from '@/server/auth/auth-server'
+import { dateAndTime } from '@/app/admin/_components/when'
 
 // force-dynamic: the list changes with every submission
 export const dynamic = 'force-dynamic'
@@ -73,7 +74,8 @@ export default async function LeadsPage({
     lead,
     cityName: cityDisplayName(cityLookup, lead.cityKey),
     submittedLabel: relative(lead.submittedAt),
-    submittedExact: lead.submittedAt.toLocaleString(),
+    submitted: dateAndTime(lead.submittedAt),
+    submittedExact: Object.values(dateAndTime(lead.submittedAt)).join(", "),
   }))
 
   return (

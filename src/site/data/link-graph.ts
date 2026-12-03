@@ -8,6 +8,8 @@ import { packagesData } from './packages'
 import { suburbData } from './suburb'
 import { breadcrumbs, type BreadcrumbTarget } from './breadcrumbs'
 import { SERVICE_SLUGS, serviceBySlug } from './services/registry'
+import { areaRecruitLine, contactRecruitLine, homeRecruitBand, jobPageData, partnerPageData, recruitingFor } from './recruiting'
+import { jobPath, partnerPath } from '@/server/recruiting/config'
 
 // The internal link graph of one city, built from the same data the pages render. Used by check-links.
 export type LinkGraph = {
@@ -112,6 +114,31 @@ export function linkGraph(c: CityContent): LinkGraph {
       for (const l of [...data.hero.links, ...data.houseCleaning.links, ...data.benefits.links]) link(page, l.href)
       for (const l of data.nearby.links) link(page, l.href)
       for (const l of data.otherServices.links) link(page, l.href)
+    }
+  }
+
+  // recruiting pages: one job page and one partner page per site
+  const recruiting = recruitingFor(c)
+  if (recruiting) {
+    const band = homeRecruitBand(c)
+    if (band) link('/', band.link.href)
+    const contactLine = contactRecruitLine(c)
+    if (contactLine) link('/contact', contactLine.link.href)
+    if (recruiting.jobs) {
+      const page = jobPath(recruiting.slug)
+      crumb(page, { kind: 'page', label: 'Cleaning Jobs', path: page })
+      for (const l of jobPageData(c, recruiting).related) link(page, l.href)
+      if (c.hasSuburbPages) {
+        for (const area of c.research.suburbs) {
+          const line = areaRecruitLine(c, area)
+          if (line) link(`/${area.slug}`, line.link.href)
+        }
+      }
+    }
+    if (recruiting.partner) {
+      const page = partnerPath(recruiting.slug)
+      crumb(page, { kind: 'page', label: 'Subcontract Work', path: page })
+      for (const l of partnerPageData(c, recruiting).related) link(page, l.href)
     }
   }
 

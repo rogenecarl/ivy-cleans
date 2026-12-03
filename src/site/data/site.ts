@@ -3,6 +3,7 @@ import type { CityContent } from '@/server/content/types'
 import { cityHref } from '@/server/content/interpolate'
 import { aboutReady } from '@/server/pipeline/about'
 import { allServices } from './services/registry'
+import { providerLink } from './recruiting'
 
 export type SiteData = {
   site: {
@@ -10,7 +11,8 @@ export type SiteData = {
     phoneHref: string;
     email: string;
     bookingUrl: string;
-    nav: { label: string; href: string }[];
+    /** `wide`: shown in the desktop bar only from xl up, where it fits; always in the phone menu. */
+    nav: { label: string; href: string; wide?: boolean }[];
     serviceNav: { label: string; href: string }[];
     socials: { label: string; href: string; icon: string }[];
   };
@@ -27,6 +29,8 @@ export type SiteData = {
 };
 
 export function siteData(c: CityContent): SiteData {
+  // last in the menu and the footer, a plain link: "Book Now" stays the only button
+  const provider = providerLink(c)
   return {
     site: {
       phone: c.phone,
@@ -42,6 +46,7 @@ export function siteData(c: CityContent): SiteData {
         { label: "Blog", href: cityHref(c, "/blog") },
         { label: "Contact", href: cityHref(c, "/contact") },
         { label: "FAQ", href: cityHref(c, "/faq") },
+        ...(provider ? [{ ...provider, wide: true }] : []),
       ],
       // built from the registry so the menu can't drift from the pages
       serviceNav: allServices().map((s) => ({
@@ -80,6 +85,7 @@ export function siteData(c: CityContent): SiteData {
         { label: "Contact", href: cityHref(c, "/contact") },
         { label: "FAQ", href: cityHref(c, "/faq") },
         { label: "Privacy Policy", href: cityHref(c, "/privacy-policy") },
+        ...(provider ? [provider] : []),
       ],
     },
   };

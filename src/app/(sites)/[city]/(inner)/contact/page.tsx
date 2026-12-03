@@ -8,6 +8,8 @@ import { contactData } from "@/site/data/contact";
 import ContactHeader from "@/site/components/contact/ContactHeader";
 import ContactFormDisplay from "@/site/components/contact/ContactFormDisplay";
 import ContactMap from "@/site/components/contact/ContactMap";
+import Link from "next/link";
+import { contactRecruitLine } from "@/site/data/recruiting";
 import ContactInfo from "@/site/components/contact/ContactInfo";
 
 // the city is resolved per request, never at module scope
@@ -38,6 +40,7 @@ export default async function ContactPage({ params }: { params: CityParams }) {
     contactInfo,
     contactResult,
   } = contactData(c);
+  const recruit = contactRecruitLine(c);
   return (
     <>
       <Breadcrumbs trail={breadcrumbs(c, { kind: "page", label: "Contact", path: "/contact" })} />
@@ -53,6 +56,14 @@ export default async function ContactPage({ params }: { params: CityParams }) {
                 contactSubmitLabel={contactSubmitLabel}
                 contactResult={contactResult}
               />
+              {recruit && (
+                <p className="mt-[2rem] border-t border-[#E5E7EB] pt-[1.6rem] text-[1.5rem] leading-[1.5em] text-[#374151]">
+                  {recruit.lead}{" "}
+                  <Link href={recruit.link.href} className="text-rust font-semibold underline-offset-4 hover:underline">
+                    {recruit.link.label} &rarr;
+                  </Link>
+                </p>
+              )}
             </div>
             <div className="w-full border-y border-r border-[#E5E7EB] bg-[#ECF9F9] p-[2rem] md:w-1/2 lg:p-[2.4rem]">
               <ContactMap contactMap={contactMap} />

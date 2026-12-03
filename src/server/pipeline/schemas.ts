@@ -1,6 +1,7 @@
 // zod v4 structured-output schemas, .strict() everywhere. NO min/max/length: the API rejects them; put counts in the prompt.
 
 import { z } from 'zod'
+import { RecruitingOpsSchema } from '@/server/recruiting/config'
 import { SERVICE_SLUGS } from '@/site/data/services/registry'
 
 // A local fact and what it means for cleaning. copySafe false = operator judgement only, never printed.
@@ -39,6 +40,8 @@ export const MarketOpsSchema = z
     insurance: z.string().optional(),
     /** Public profiles for THIS branch (Google Business Profile, Yelp, Facebook page). */
     profiles: z.array(z.object({ label: z.string(), url: z.string() }).strict()).optional(),
+    /** Recruiting pages settings (operator input, never model output). */
+    recruiting: RecruitingOpsSchema.optional(),
   })
   .strict()
 export type MarketOps = z.infer<typeof MarketOpsSchema>

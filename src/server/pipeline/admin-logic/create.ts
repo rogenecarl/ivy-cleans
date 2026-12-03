@@ -1,5 +1,6 @@
 import { createDraft } from '@/server/content/drafts'
-import { deriveFacts, phoneDigitsFrom } from '@/server/pipeline/facts'
+import { deriveFacts, phoneDigitsFrom, resolveStateCode } from '@/server/pipeline/facts'
+import { blockedStateMessage, isBlockedState } from '@/server/recruiting/states'
 import type { MarketOps } from '@/server/pipeline/schemas'
 import type { MarketProfile } from '@/server/content/types'
 import { type CreateResult, errorMessage } from './shared'
@@ -196,6 +197,10 @@ export async function createDraftFromFields(fields: NewCityFields): Promise<Crea
   try {
     const digits = phoneDigitsFrom(fields.phone) ?? fields.phone.replace(/\D/g, '')
     const address = fields.address?.trim()
+
+    // owner rule: no sites in the blocked states, refused before anything is stored or any model is called
+    const stateCode = resolveStateCode(fields.state)
+    if (stateCode !== null && isBlockedState(stateCode)) return { ok: false, error: blockedStateMessage(stateCode) }
 
     const built = buildOps(fields)
     if (!built.ok) return { ok: false, error: built.error }

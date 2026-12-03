@@ -24,6 +24,8 @@ import { siteData } from "@/site/data/site";
 import { servicesData } from "@/site/data/services";
 import { metaDescription } from "@/site/data/meta";
 import { packagesData } from "@/site/data/packages";
+import RecruitBand from "@/site/components/recruiting/RecruitBand";
+import { homeRecruitBand } from "@/site/data/recruiting";
 import { areasData } from "@/site/data/areas";
 
 // title verbatim from ivycleans.html (page 2035). Lives here, not on the root layout, so /book-now doesn't inherit it.
@@ -51,6 +53,7 @@ export default async function Home({ params }: { params: CityParams }) {
   const { heroParagraphs, serviceIntro, services } = servicesData(c);
   const { packagesIntro, packages } = packagesData(c);
   const { areas } = areasData(c);
+  const recruit = homeRecruitBand(c);
   return (
     <main>
       <Hero site={site} heroParagraphs={heroParagraphs} bits={bits} />
@@ -74,6 +77,7 @@ export default async function Home({ params }: { params: CityParams }) {
       <Faq />
       <CtaBand site={site} bits={bits} />
       <BlogPreview c={c} posts={posts} />
+      {recruit && <RecruitBand band={recruit} />}
       <JsonLd data={localBusinessJsonLd(c)} />
     </main>
   );
