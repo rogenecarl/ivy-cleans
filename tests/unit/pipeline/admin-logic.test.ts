@@ -191,6 +191,15 @@ describe('createDraftFromFields', () => {
     expect(draft.sections).toEqual({})
   })
 
+  it('refuses a site in a blocked state and stores nothing', async () => {
+    for (const state of ['California', 'ma', 'NJ', 'Connecticut', 'vt']) {
+      const result = await createDraftFromFields({ city: 'Ztest Adminville', state, phone: '(612) 555-0142' })
+      expect(result.ok, state).toBe(false)
+      if (!result.ok) expect(result.error).toMatch(/^Ivy Cleans does not build sites or recruiting pages in /)
+    }
+    expect((await cityKeyStatusLogic('Ztest Adminville')).free).toBe(true)
+  })
+
   it('strips whatever formatting the operator typed around the ten digits', async () => {
     const result = await createDraftFromFields({
       city: 'Ztest Adminville',

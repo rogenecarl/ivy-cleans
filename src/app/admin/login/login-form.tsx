@@ -1,6 +1,7 @@
 'use client'
 
-import { useActionState, useEffect, useRef } from 'react'
+import { useActionState, useEffect, useRef, useState } from 'react'
+import { Eye, EyeOff } from 'lucide-react'
 import { toast } from 'sonner'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
@@ -49,37 +50,53 @@ export function LoginForm({ next, signedOut }: { next: string; signedOut?: boole
     window.history.replaceState(null, '', url.toString())
   }, [signedOut])
 
+  const [showPassword, setShowPassword] = useState(false)
+  const inputClass =
+    'h-12 rounded-lg border-input bg-white px-4 text-[0.95rem] shadow-none focus-visible:border-[var(--brand)] focus-visible:ring-[var(--brand)]/15'
+
   return (
-    <form action={formAction} className="space-y-5">
+    <form action={formAction} className="space-y-6">
       <input type="hidden" name="next" value={next} />
 
-      <div className="space-y-2">
-        <Label htmlFor="email" className="text-[0.85rem]">
+      <div className="space-y-2.5">
+        <Label htmlFor="email" className="text-[0.875rem] font-medium text-foreground/80">
           Email
         </Label>
-        <Input id="email" name="email" type="email" autoComplete="username" required autoFocus />
+        <Input id="email" name="email" type="email" autoComplete="username" placeholder="you@ivycleans.com" required autoFocus className={inputClass} />
       </div>
 
-      <div className="space-y-2">
-        <Label htmlFor="password" className="text-[0.85rem]">
+      <div className="space-y-2.5">
+        <Label htmlFor="password" className="text-[0.875rem] font-medium text-foreground/80">
           Password
         </Label>
-        <Input
-          id="password"
-          name="password"
-          type="password"
-          autoComplete="current-password"
-          required
-        />
+        <div className="relative">
+          <Input
+            id="password"
+            name="password"
+            type={showPassword ? 'text' : 'password'}
+            autoComplete="current-password"
+            required
+            className={`${inputClass} pr-12`}
+          />
+          <button
+            type="button"
+            onClick={() => setShowPassword((v) => !v)}
+            aria-label={showPassword ? 'Hide password' : 'Show password'}
+            aria-pressed={showPassword}
+            className="absolute inset-y-0 right-0 flex w-12 cursor-pointer items-center justify-center rounded-r-lg text-muted-foreground transition-colors outline-none hover:text-foreground focus-visible:text-foreground"
+          >
+            {showPassword ? <EyeOff className="size-[18px]" aria-hidden="true" /> : <Eye className="size-[18px]" aria-hidden="true" />}
+          </button>
+        </div>
       </div>
 
       {state?.error && (
-        <p role="alert" className="text-[0.8rem] text-destructive">
+        <p role="alert" className="text-[0.85rem] text-destructive">
           {state.error}
         </p>
       )}
 
-      <SubmitButton pendingLabel="Signing in" className="w-full">
+      <SubmitButton pendingLabel="Signing in" className="mt-2 h-12 w-full rounded-lg text-[0.95rem] font-semibold">
         Sign in
       </SubmitButton>
     </form>

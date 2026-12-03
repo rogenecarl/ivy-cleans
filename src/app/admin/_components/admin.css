@@ -4,11 +4,37 @@
   font-size: 100%;
 }
 
-/* system font, set on the shell so nothing leaks */
+/* system font for body text, set on the shell so nothing leaks */
 [data-admin-root] {
   font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial,
     sans-serif;
   line-height: 1.5;
+}
+
+/* Ivy Cleans brand for the console (layout follows the PeakTransport admin): the site's green and rust, Poppins for
+   headings and figures. Scoped to the shell so the public site's tokens are untouched. */
+[data-admin-root] {
+  --background: #f5f8f6;
+  --card: #ffffff;
+  --popover: #ffffff;
+  --primary: #37745f;
+  --primary-foreground: #ffffff;
+  --secondary: #eef7f4;
+  --secondary-foreground: #1e5a45;
+  --muted: #eef3f1;
+  --muted-foreground: #5d6b66;
+  --accent: #eef7f4;
+  --accent-foreground: #1e5a45;
+  --border: #e1e9e5;
+  --input: #d6e1dc;
+  --ring: #37745f;
+  --brand: #37745f;
+  --brand-dark: #1e4a3c;
+  --brand-tint: #eef7f4;
+  --rust: #bf360c;
+}
+[data-admin-root] :is(h1, h2, h3, .admin-display) {
+  font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
 }
 
 /* shadcn's @layer base resets, scoped to the admin shell instead of global */

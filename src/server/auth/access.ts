@@ -1,7 +1,7 @@
 // src/server/auth/access.ts
 // The whole role policy as pure functions. Three consumers must not drift: proxy.ts (UX redirect),
 // (console) layout/page guards, nav.tsx. None of this enforces on its own — auth-server.ts does.
-import { ADMIN_BASE, ADMIN_DASHBOARD, ADMIN_LEADS, ADMIN_LOGIN, ADMIN_SITES } from './admin-routes'
+import { ADMIN_BASE, ADMIN_DASHBOARD, ADMIN_LEADS, ADMIN_LOGIN, ADMIN_SITES, ADMIN_APPLICATIONS } from './admin-routes'
 
 export type Role = 'admin' | 'manager'
 
@@ -18,6 +18,7 @@ export type NavTab = { href: string; label: string }
 const SECTIONS: readonly { href: string; label: string; roles: readonly Role[] }[] = [
   { href: ADMIN_DASHBOARD, label: 'Dashboard', roles: ['admin', 'manager'] },
   { href: ADMIN_LEADS, label: 'Leads', roles: ['admin', 'manager'] },
+  { href: ADMIN_APPLICATIONS, label: 'Applications', roles: ['admin', 'manager'] },
   { href: ADMIN_SITES, label: 'Sites', roles: ['admin'] },
   // pipeline screens: not tabs, but real paths a manager must not reach. Empty label keeps them out of the nav.
   { href: `${ADMIN_BASE}/new`, label: '', roles: ['admin'] },

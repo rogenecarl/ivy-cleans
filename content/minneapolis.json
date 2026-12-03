@@ -690,7 +690,9 @@
     "suburb.cleaning-services-inver-grove.local": "In Scenic Hills and Peltier Reserve, homes are still going up nearby, and construction dust drifts in and settles on window sills, door tracks, vents and baseboards. A newly finished home needs a deep first clean to lift the leftover drywall dust, and we give it one. At Arbor Pointe, grass clippings and damp turf from the golf course come in on shoes and golf bags. We keep the entry floors and the closet or garage door where the gear gets dropped clean on every visit.",
     "suburb.cleaning-services-shakopee.intro": "We clean homes throughout Shakopee, from the two-story homes of Southbridge to the newer homes of Amberglen. Homes here are among the newest in the metro, with big garages, busy entries and plenty of time spent outdoors, and our visits are planned around all three. Contact us today to book your quote, and let us handle the cleaning.",
     "suburb.cleaning-services-shakopee.homes": "Most Shakopee homes are fairly new, with only a small share more than a few decades old. Southbridge, in the northeast of the city, is mostly two-story and modified two-story homes, with some multi-level splits. Amberglen is a newer neighborhood of four- and five-bedroom homes with three-car garages, including raised ranch plans. The oldest homes sit near Downtown Shakopee along the river. Bigger, newer homes mean more bedrooms, more bathrooms and more floor to cover. Call us and we’ll plan a visit that covers all of it.",
-    "suburb.cleaning-services-shakopee.local": "Southbridge has a walking trail leading to a playground and an off-leash dog park, so dog walks and park trips bring paw prints, grass and dirt in through the entry. We give the floors by the door and the rugs attention on every visit and take care of the pet hair on the furniture. In homes with three-car garages, a lot of grit comes in through the garage entry too. We clean that doorway as carefully as the front one and keep the mudroom floor clear."
+    "suburb.cleaning-services-shakopee.local": "Southbridge has a walking trail leading to a playground and an off-leash dog park, so dog walks and park trips bring paw prints, grass and dirt in through the entry. We give the floors by the door and the rugs attention on every visit and take care of the pet hair on the furniture. In homes with three-car garages, a lot of grit comes in through the garage entry too. We clean that doorway as carefully as the front one and keep the mudroom floor clear.",
+    "recruit.jobs.local": "Homes around Minneapolis and St. Paul change a lot from one suburb to the next, so no two weeks of jobs feel quite the same. In Apple Valley, Burnsville and Bloomington you will clean a lot of split-entry and split-level houses, where the front landing and the short stair runs collect most of the grit. Lakeville, Shakopee, Woodbury and Maple Grove lean newer, with open main floors, big kitchen islands and planned neighborhoods. Closer in, St. Paul, Richfield and St. Louis Park bring older homes with hardwood floors, plaster walls and original woodwork that need a gentler touch.\n\nWinter shapes the work here more than anything else. From late fall into spring, sand and salt ride in on boots, so entries, mudrooms and the first few steps take real time on every visit. Spring brings pollen and dust on sills and screens, and summer humidity shows up in bathrooms and basements. If you already know Minnesota homes, you will settle in fast, and if you are newer to the area, the homes teach you quickly.",
+    "recruit.partner.local": "The jobs we hand off are spread across the Twin Cities, from St. Paul and the inner suburbs like Richfield, St. Louis Park and Roseville out to Lakeville, Shakopee, Maple Grove and Woodbury. Most partners pick a side of the metro and stick to it. A crew based in the south suburbs can stay busy between Apple Valley, Burnsville, Eagan and Rosemount, while a west metro crew might cover Eden Prairie, Hopkins, Plymouth and Wayzata without long drives between homes.\n\nThe homes change a lot from one part of the metro to the next. You will see split-entry and split-level houses with short stair runs, newer two-story builds in planned neighborhoods, townhomes, and older city homes with hardwood floors and plaster walls. Winter matters here too: sand and salt come in on boots for months, so entries, mudrooms and the first few steps take real attention from late fall into spring. Crews that already know Minnesota homes tend to fit in quickly."
   },
   "ops": {
     "photos": [
@@ -745,7 +747,32 @@
     ],
     "crewLead": "Bailey",
     "crewSize": 4,
-    "homesCleaned": 300
+    "homesCleaned": 300,
+    "recruiting": {
+      "enabled": true,
+      "payModel": "per_job",
+      "payPerJobLow": 90,
+      "payPerJobHigh": 140,
+      "jobsPerWeek": 30,
+      "jobTypes": [
+        "Standard cleaning",
+        "Deep cleaning",
+        "Move-out cleaning"
+      ],
+      "openingStatus": "open",
+      "openingValidThrough": "2027-03-31",
+      "openingPostedOn": "2026-12-03",
+      "cleanerRequirements": [
+        "A smartphone to receive job offers",
+        "Reliable transportation"
+      ],
+      "partnerVolumePerWeek": 20,
+      "partnerRequirements": [
+        "General liability insurance",
+        "A registered business",
+        "A crew of at least two cleaners"
+      ]
+    }
   },
   "links": {
     "suburb.cleaning-services-edina.local": [

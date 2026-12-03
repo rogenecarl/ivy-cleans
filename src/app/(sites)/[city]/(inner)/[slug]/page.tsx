@@ -18,6 +18,8 @@ import NearbyAreas from "@/site/components/area/NearbyAreas";
 import WorkInAction from "@/site/components/area/WorkInAction";
 import SuburbClosing from "@/site/components/area/Closing";
 import JsonLd from "@/site/components/JsonLd";
+import AreaRecruitLine from "@/site/components/recruiting/AreaRecruitLine";
+import { areaRecruitLine } from "@/site/data/recruiting";
 import { localBusinessJsonLd } from "@/site/data/structured-data";
 
 // Root-level slugs: stored suburb slugs render here; /deep-cleaning-<city> and /<city>-move-out-cleaning-services
@@ -86,6 +88,7 @@ function SuburbPage({ c, suburb }: { c: CityContent; suburb: SuburbRef }) {
     suburb,
   );
   const { innerSite } = siteData(c);
+  const recruit = areaRecruitLine(c, suburb);
   return (
     <>
       <Breadcrumbs trail={breadcrumbs(c, { kind: "area", name: suburb.name, slug: suburb.slug })} />
@@ -96,6 +99,7 @@ function SuburbPage({ c, suburb }: { c: CityContent; suburb: SuburbRef }) {
       <OtherServices otherServices={otherServices} />
       <WorkInAction workInAction={workInAction} />
       <SuburbClosing closing={closing} bookHref={innerSite.bookUrl} />
+      {recruit && <AreaRecruitLine line={recruit} />}
       <JsonLd data={localBusinessJsonLd(c)} />
     </>
   );

@@ -17,3 +17,6 @@ export const ADMIN_NEW = `${ADMIN_BASE}/new`
 /** The login screen. The one path under ADMIN_BASE that is NOT session-gated,
  * which is why it sits outside the (console) route group. */
 export const ADMIN_LOGIN = `${ADMIN_BASE}/login`
+
+/** Recruiting applications (cleaning providers and partner businesses). */
+export const ADMIN_APPLICATIONS = `${ADMIN_BASE}/applications`

@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ArrowRight, CheckCircle2, ExternalLink, Inbox, TriangleAlert } from 'lucide-react'
+import { ArrowRight, CalendarCheck, CheckCircle2, ExternalLink, Globe, Inbox, TrendingUp, TriangleAlert, UserPlus, type LucideIcon } from 'lucide-react'
 import { listCities, listSiteSummaries, type SiteSummary } from '@/server/pipeline/admin-logic'
 import { leadDashboardStats, leadsPerWeek, listLeads } from '@/server/leads/store'
 import type { LeadDashboardStats, LeadRecord } from '@/server/leads/types'
@@ -7,7 +7,10 @@ import { loadRouting } from '@/server/content/resolve-rewrite'
 import { siteLink } from '@/server/leads/readiness'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Button } from '@/components/ui/button'
-import { ADMIN_LEADS, ADMIN_SITES } from '@/server/auth/admin-routes'
+import { ADMIN_APPLICATIONS, ADMIN_LEADS, ADMIN_SITES } from '@/server/auth/admin-routes'
+import { listApplications, newApplicationCount } from '@/server/recruiting/store'
+import { KIND_LABEL, type ApplicationRecord } from '@/server/recruiting/types'
+import { ApplicationStatusChip } from '@/app/admin/(console)/applications/status-chip'
 import { EmptyState, LeadStatusChip, StagePill, initials } from '@/app/admin/_components/ui'
 import { buildCityLookup, cityDisplayName } from '@/app/admin/(console)/leads/logic'
 import {
@@ -32,11 +35,11 @@ const WEEKS = 8
 const EMPTY_QUERY = { city: null, status: null, formType: null } as const
 
 const SECTION_TITLE = 'text-[0.7rem] font-medium tracking-widest text-muted-foreground uppercase'
-const CARD = 'rounded-lg border border-border bg-card'
+const CARD = 'rounded-2xl border border-border bg-card'
 
 export default async function AdminDashboard() {
   // own guard: layouts don't re-render on soft navigation; React.cache makes it free
-  const { role } = await requireSession()
+  const { role, name } = await requireSession()
   const isAdmin = role === 'admin'
   const now = new Date()
 
@@ -61,6 +64,18 @@ export default async function AdminDashboard() {
     console.error('AdminDashboard: lead data unavailable:', err)
   }
 
+  // applications are their own enhancement: a failure here leaves the lead figures standing
+  let applications: ApplicationRecord[] = []
+  let newApplications: number | null = null
+  try {
+    ;[applications, newApplications] = await Promise.all([
+      listApplications({ kind: null, status: null, city: null, q: '' }, RECENT_LIMIT),
+      newApplicationCount(),
+    ])
+  } catch (err) {
+    console.error('AdminDashboard: application data unavailable:', err)
+  }
+
   const alarms = stats
     ? activeAlarms({ waiting: stats.waiting, oldestWaitingAt: stats.oldestWaitingAt, emailFailed: stats.emailFailed }, now)
     : []
@@ -70,11 +85,16 @@ export default async function AdminDashboard() {
 
   return (
     <>
-      <div className="mb-6">
-        <h1 className="text-[1.5rem] font-semibold tracking-tight">Dashboard</h1>
-        <p className="mt-1 text-[0.95rem] text-muted-foreground" data-role="headline">
-          {dashboardHeadline(stats ? stats.waiting : null)}
-        </p>
+      {/* welcome banner, after the PeakTransport admin */}
+      <div className="relative mb-6 overflow-hidden rounded-2xl border border-border bg-card p-6 sm:p-8">
+        <div aria-hidden="true" className="absolute top-0 right-0 -mt-12 -mr-12 size-72 rounded-bl-full bg-gradient-to-bl from-[#dff1ea] via-[#f1f8f5] to-transparent" />
+        <div className="relative">
+          <p className="mb-2 text-[0.7rem] font-semibold tracking-widest text-[var(--rust)] uppercase">Dashboard</p>
+          <h1 className="text-[1.6rem] font-semibold tracking-tight sm:text-[1.9rem]">Welcome back, {name?.split(' ')[0] || 'there'}</h1>
+          <p className="mt-1 max-w-xl text-[0.95rem] text-muted-foreground" data-role="headline">
+            {dashboardHeadline(stats ? stats.waiting : null)}
+          </p>
+        </div>
       </div>
 
       {leadsUnavailable && (
@@ -122,14 +142,17 @@ export default async function AdminDashboard() {
       </section>
 
       {stats && (
-        <section className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4" aria-label="Key figures" data-role="figures">
-          <Stat value={stats.waiting} label="New leads to answer" href={`${ADMIN_LEADS}?status=new`} alert={stats.waiting > 0} />
-          <Stat value={stats.newThisWeek} label="Leads this week" note={describeTrend(stats.newThisWeek, stats.newLastWeek)} />
-          <Stat value={stats.bookedLast30} label="Booked, last 30 days" note={`${stats.booked} booked in total`} />
+        <section className="mb-6 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5" aria-label="Key figures" data-role="figures">
+          <Stat icon={Inbox} accent="rust" value={stats.waiting} label="New leads to answer" href={`${ADMIN_LEADS}?status=new`} alert={stats.waiting > 0} />
+          <Stat icon={TrendingUp} accent="teal" value={stats.newThisWeek} label="Leads this week" note={describeTrend(stats.newThisWeek, stats.newLastWeek)} />
+          <Stat icon={CalendarCheck} accent="green" value={stats.bookedLast30} label="Booked, last 30 days" note={`${stats.booked} booked in total`} />
+          {newApplications !== null && (
+            <Stat icon={UserPlus} accent="amber" value={newApplications} label="New applications" href={`${ADMIN_APPLICATIONS}?status=new`} />
+          )}
           {isAdmin ? (
-            <Stat value={live} label={live === 1 ? 'Live site' : 'Live sites'} href={ADMIN_SITES} />
+            <Stat icon={Globe} accent="slate" value={live} label={live === 1 ? 'Live site' : 'Live sites'} href={ADMIN_SITES} />
           ) : (
-            <Stat value={totalLeads} label={`Leads, last ${WEEKS} weeks`} />
+            <Stat icon={TrendingUp} accent="slate" value={totalLeads} label={`Leads, last ${WEEKS} weeks`} />
           )}
         </section>
       )}
@@ -156,7 +179,7 @@ export default async function AdminDashboard() {
                     >
                       <span
                         aria-hidden="true"
-                        className="flex size-9 shrink-0 items-center justify-center rounded-full bg-muted text-[0.7rem] font-semibold text-muted-foreground"
+                        className="flex size-9 shrink-0 items-center justify-center rounded-full bg-[var(--brand-tint)] text-[0.7rem] font-semibold text-[var(--brand-dark)]"
                       >
                         {initials(lead.name)}
                       </span>
@@ -225,6 +248,42 @@ export default async function AdminDashboard() {
         )}
       </div>
 
+      {newApplications !== null && (
+        <section className={cn(CARD, 'mb-6 overflow-hidden')} aria-labelledby="applications-title" data-role="applications">
+          <SectionHeader id="applications-title" title="Recent applications" href={ADMIN_APPLICATIONS} link="View all" />
+          {applications.length === 0 ? (
+            <p className="px-5 py-6 text-[0.85rem] text-muted-foreground">
+              No applications yet. When someone uses &ldquo;Become a Cleaning Provider&rdquo;, they show up here.
+            </p>
+          ) : (
+            <ul className="divide-y divide-border">
+              {applications.map((a) => {
+                const who = a.kind === 'partner' ? (a.payload['Business name'] ?? a.name) : a.name
+                return (
+                  <li key={a.id}>
+                    <Link
+                      href={`${ADMIN_APPLICATIONS}/${a.id}`}
+                      className="flex items-center gap-3 px-5 py-3 outline-none hover:bg-muted/50 focus-visible:ring-[3px] focus-visible:ring-ring/50"
+                    >
+                      <span aria-hidden="true" className="flex size-9 shrink-0 items-center justify-center rounded-full bg-amber-50 text-[0.7rem] font-semibold text-amber-800">
+                        {initials(who)}
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block truncate text-[0.9rem] font-medium">{who ?? 'No name given'}</span>
+                        <span className="block truncate text-[0.75rem] text-muted-foreground">
+                          {KIND_LABEL[a.kind]} · {cityDisplayName(cityLookup, a.cityKey)} · {describeAge(a.submittedAt, now)} ago
+                        </span>
+                      </span>
+                      <ApplicationStatusChip status={a.status} />
+                    </Link>
+                  </li>
+                )
+              })}
+            </ul>
+          )}
+        </section>
+      )}
+
       {stats && <WeeklyChart weeks={weeks} labels={weekStartLabels(now, WEEKS)} />}
     </>
   )
@@ -247,13 +306,26 @@ function SectionHeader({ id, title, href, link }: { id: string; title: string; h
   )
 }
 
+const ACCENT = {
+  rust: 'bg-[#fcefe9] text-[#bf360c] ring-[#f5d2c4]',
+  teal: 'bg-sky-50 text-sky-700 ring-sky-100',
+  green: 'bg-[#eef7f4] text-[#37745f] ring-[#cfe7dd]',
+  amber: 'bg-amber-50 text-amber-700 ring-amber-100',
+  slate: 'bg-muted text-muted-foreground ring-border',
+} as const
+
+// one figure with an icon tile, after the PeakTransport stat cards. `alert` turns it red only when non-zero.
 function Stat({
+  icon: Icon,
+  accent,
   value,
   label,
   note,
   href,
   alert = false,
 }: {
+  icon: LucideIcon
+  accent: keyof typeof ACCENT
   value: number
   label: string
   note?: string
@@ -262,19 +334,21 @@ function Stat({
 }) {
   const body = (
     <>
-      <strong className={cn('block text-[1.9rem] leading-none font-semibold tabular-nums', alert && 'text-red-700')}>
-        {value}
-      </strong>
-      <span className="mt-2 block text-[0.8rem] font-medium">{label}</span>
-      {note && <span className="mt-0.5 block text-[0.75rem] text-muted-foreground">{note}</span>}
+      <span aria-hidden="true" className={cn('flex size-11 shrink-0 items-center justify-center rounded-xl ring-1', alert ? 'bg-red-50 text-red-700 ring-red-100' : ACCENT[accent])}>
+        <Icon className="size-5" />
+      </span>
+      <span className="min-w-0">
+        <span className="block truncate text-[0.75rem] font-medium text-muted-foreground">{label}</span>
+        <strong className={cn('admin-display block text-[1.6rem] leading-tight font-semibold tabular-nums', alert && 'text-red-700')}>
+          {value}
+        </strong>
+        {note && <span className="block truncate text-[0.7rem] text-muted-foreground">{note}</span>}
+      </span>
     </>
   )
-  const box = cn(CARD, 'block p-4')
+  const box = cn(CARD, 'flex items-center gap-3.5 p-4 sm:p-5')
   return href ? (
-    <Link
-      href={href}
-      className={cn(box, 'outline-none hover:bg-muted/40 focus-visible:ring-[3px] focus-visible:ring-ring/50')}
-    >
+    <Link href={href} className={cn(box, 'outline-none transition-colors hover:border-[#bfe0d3] hover:bg-[#f7fbf9] focus-visible:ring-[3px] focus-visible:ring-ring/50')}>
       {body}
     </Link>
   ) : (

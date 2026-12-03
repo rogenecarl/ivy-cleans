@@ -4,6 +4,8 @@
     "www.ivycleans.com": "minneapolis",
     "ivycleans.com": "minneapolis",
     "www.ivycleansorlando.com": "orlando",
-    "ivycleansorlando.com": "orlando"
+    "ivycleansorlando.com": "orlando",
+    "ztest-admin.example": "ztest-adminville",
+    "ztest-partial.example": "ztest-editville"
   }
 }

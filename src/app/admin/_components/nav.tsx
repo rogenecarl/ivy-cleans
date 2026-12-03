@@ -25,7 +25,7 @@ export function AdminNav({ role }: { role: Role }) {
             className={cn(
               'relative flex min-h-11 cursor-pointer items-center rounded-lg px-3 text-[0.85rem] font-medium outline-none transition-colors focus-visible:ring-[3px] focus-visible:ring-ring/50 sm:min-h-9 sm:px-4',
               active
-                ? 'bg-muted text-foreground'
+                ? 'bg-[var(--brand-tint)] text-[var(--brand-dark)]'
                 : 'text-muted-foreground hover:bg-muted/60 hover:text-foreground',
             )}
           >
@@ -33,7 +33,7 @@ export function AdminNav({ role }: { role: Role }) {
             {active && (
               <span
                 aria-hidden="true"
-                className="absolute bottom-0 left-1/2 h-0.5 w-6 -translate-x-1/2 rounded-full bg-amber-500"
+                className="absolute bottom-0 left-1/2 h-0.5 w-6 -translate-x-1/2 rounded-full bg-[var(--brand)]"
               />
             )}
           </Link>

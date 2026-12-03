@@ -1,3 +1,4 @@
+import type { RecruitingOps } from '@/server/recruiting/config'
 import type { ResearchClaim } from '@/server/pipeline/claims'
 import type { ResearchSource } from '@/server/pipeline/sources'
 export type Condition = { condition: string; implication: string; copySafe: boolean }
@@ -39,6 +40,8 @@ export type MarketOps = {
   /** The owner's own line on insurance and bonding, rendered verbatim. */
   insurance?: string
   profiles?: MarketProfile[]
+  /** Recruiting pages settings, owner-entered (src/server/recruiting/config.ts validates them). */
+  recruiting?: RecruitingOps
 }
 
 export type CityContent = {

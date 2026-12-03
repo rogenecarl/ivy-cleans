@@ -21,7 +21,7 @@ export function IdentityChip({ user }: { user: AdminUser }) {
       <DropdownMenuTrigger className="ml-auto flex shrink-0 cursor-pointer items-center gap-2.5 rounded-lg px-1 py-1 outline-none hover:bg-muted/60 focus-visible:ring-[3px] focus-visible:ring-ring/50">
         <span
           aria-hidden="true"
-          className="flex size-8 items-center justify-center rounded-full bg-muted text-[0.7rem] font-semibold text-muted-foreground ring-2 ring-border"
+          className="flex size-8 items-center justify-center rounded-full bg-[var(--brand-tint)] text-[0.7rem] font-semibold text-[var(--brand-dark)] ring-2 ring-[#bfe0d3]"
         >
           {initials(user.name, '?')}
         </span>
