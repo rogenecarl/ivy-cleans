@@ -747,7 +747,9 @@
     "service.apartment-cleaning.local": "Condo bathrooms here often sit in the middle of the floor plan with no window at all, so the only thing pulling moisture out is a ceiling vent. Mildew film shows up first on the grout above the tub, the caulk line and the shower door track, and it comes back in January as readily as in July, so we treat those surfaces instead of wiping past them. The other steady one is air. Your AC runs close to year-round, and in a smaller unit the supply vents, return grille and fan blades hold pollen and dust right where you breathe. We take those down on every visit, whether it’s a one-bedroom in Downtown Orlando or a stacked rental out near Lake Nona.",
     "service.airbnb-cleaning.local": "Same-day turnovers are where the humidity shows up. A shower that sat closed for five days between guests in a Kissimmee pool home grows a gray film along the grout and the door track, and guests photograph it. We treat grout and silicone on every turnover instead of wiping the tile and calling it done, and we leave bathroom doors and vanity drawers open so the room dries before the next check-in. Afternoon storms are the other one. Guests come back from a day out soaked, and the entry tile, the mat, and the slider track collect sand and mud daily, so we mop the transitions and baseboards too, not just the open middle of the floor.",
     "service.post-construction-cleaning.local": "Most of the renovation work we clean out here happens over tile or LVP on a concrete slab, and that changes the order we work in. Drywall dust doesn’t sit on top of a hard floor the way it does on carpet — it drops into every grout line and floor transition, and one pass with a damp mop turns it into a gray paste that dries back in. We dry-vacuum the grout first, then wet-clean it, then go over it again once the walls and trim are done. Humidity is the other factor: with the AC running through a build, fine dust settles onto vent grilles, fan blades and window tracks, so those come last, after we’ve stopped raising dust. New builds around Lake Nona get the same sequence.",
-    "service.pre-listing-cleaning.local": "Buyers in Orlando look down. Tile and LVP run through most of the houses we clean here, and grout lines yellow and shadow along baseboards and door transitions long before the floor itself looks dirty — that’s the humidity, not neglect. So before photos, we spend real time on grout, transitions and baseboard edges rather than just running a mop over 1,800 square feet of tile. In a Waterford Lakes house with tile through the whole first floor, that’s the difference between listing photos that look bright and ones that look tired. Bathrooms get the same treatment. Mildew film on shower ceilings, caulk lines and the wall behind the toilet builds year-round here, and it’s the first thing a careful buyer notices at a showing."
+    "service.pre-listing-cleaning.local": "Buyers in Orlando look down. Tile and LVP run through most of the houses we clean here, and grout lines yellow and shadow along baseboards and door transitions long before the floor itself looks dirty — that’s the humidity, not neglect. So before photos, we spend real time on grout, transitions and baseboard edges rather than just running a mop over 1,800 square feet of tile. In a Waterford Lakes house with tile through the whole first floor, that’s the difference between listing photos that look bright and ones that look tired. Bathrooms get the same treatment. Mildew film on shower ceilings, caulk lines and the wall behind the toilet builds year-round here, and it’s the first thing a careful buyer notices at a showing.",
+    "recruit.jobs.local": "Orlando-area jobs cover a wide mix of homes, and the week rarely repeats itself. Around Winter Park, College Park and Thornton Park you will clean older homes: craftsman bungalows, Florida cottages and historic houses with wood floors and original tile that need a gentler touch. Avalon Park, Waterford Lakes and Lake Nona lean newer, with open kitchens, big islands and planned neighborhoods. Kissimmee, Union Park and Meadow Woods are mostly single-story stucco and block homes with tile running through the main rooms, and downtown brings condos in high-rise towers.\n\nCentral Florida weather sets the pace of most visits. Humidity sits in bathrooms most of the year, so grout, caulk and shower glass take real attention, and hard water leaves a film on fixtures. Oak and pine pollen settles on sills and screens in spring, and sandy soil comes in on shoes all year. Cleaners who have worked in Florida homes before find the routine familiar, and anyone new picks up the local habits within a few visits.",
+    "recruit.partner.local": "Handed-off work covers the Orlando area, reaching from Winter Park, Maitland and Altamonte Springs in the north to Kissimmee, Meadow Woods and Lake Nona in the south. Partner crews usually settle into one part of town. An east side crew can stay busy between Avalon Park, Waterford Lakes and Union Park, while a west side crew might cover Dr. Phillips, College Park and downtown and keep drive times short.\n\nExpect a broad range of homes from job to job: historic bungalows and cottages near the lakes, mid-century ranch homes, newer two-story builds in master-planned communities, stucco and block homes with tile floors, and downtown condos. High-rise condo jobs downtown usually mean building access and elevator time, so those visits run a little longer. Humidity, hard water and sandy floors are part of nearly every job here, so bathrooms, glass and entries take steady attention all year. Crews that already know Central Florida homes tend to fit in quickly."
   },
   "links": {
     "suburb.winter-park.intro": [
@@ -1020,5 +1022,32 @@
         "href": "/lake-nona"
       }
     ]
+  },
+  "ops": {
+    "recruiting": {
+      "enabled": true,
+      "jobTypes": [
+        "Standard cleaning",
+        "Deep cleaning",
+        "Move-out cleaning"
+      ],
+      "payModel": "per_job",
+      "jobsPerWeek": 30,
+      "payPerJobLow": 90,
+      "openingStatus": "open",
+      "payPerJobHigh": 140,
+      "openingPostedOn": "2026-12-03",
+      "cleanerRequirements": [
+        "A smartphone to receive job offers",
+        "Reliable transportation"
+      ],
+      "openingValidThrough": "2027-03-31",
+      "partnerRequirements": [
+        "General liability insurance",
+        "A registered business",
+        "A crew of at least two cleaners"
+      ],
+      "partnerVolumePerWeek": 20
+    }
   }
 }

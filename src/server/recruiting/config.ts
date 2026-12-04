@@ -5,6 +5,7 @@ import type { CityContent } from '@/server/content/types'
 import { citySlug } from '@/server/content/interpolate'
 import { isBlockedState, stateTier, type StateTier } from './states'
 import { blockedTerms } from './wording'
+import { researchJobsText, researchPartnerText } from './research-text'
 
 const money = z.number().int().positive().max(100_000)
 const list = z.array(z.string().trim().min(1).max(200)).max(20)
@@ -112,8 +113,9 @@ export function recruitingFor(c: CityContent, now: Date = new Date()): Recruitin
     settings.openingValidThrough !== undefined &&
     settings.openingValidThrough >= today(now)
 
-  const jobsLocal = text(c, JOBS_LOCAL_SLOT)
-  const partnerLocal = text(c, PARTNER_LOCAL_SLOT)
+  // hand-written text wins; otherwise the paragraph is assembled from the city's research
+  const jobsLocal = text(c, JOBS_LOCAL_SLOT) ?? researchJobsText(c)
+  const partnerLocal = text(c, PARTNER_LOCAL_SLOT) ?? researchPartnerText(c)
   const jobs = soloAllowed && settings.cleanerRequirements.length > 0 && jobsLocal ? { local: jobsLocal } : null
   const partner = settings.partnerRequirements.length > 0 && partnerLocal ? { local: partnerLocal } : null
 
