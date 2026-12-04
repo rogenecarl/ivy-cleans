@@ -6,6 +6,9 @@ import type { MarketProfile } from '@/server/content/types'
 import { type CreateResult, errorMessage } from './shared'
 import { draftKeyFor, findDraft } from '@/server/content/drafts'
 import { readEntry } from '@/server/content/entries'
+import { readCityDoc } from '@/server/content/store'
+import { parseRecruitingOps, type RecruitingOps } from '@/server/recruiting/config'
+import domainsJson from '@content/_domains.json'
 
 // ── Create ──
 
@@ -205,12 +208,16 @@ export async function createDraftFromFields(fields: NewCityFields): Promise<Crea
     const built = buildOps(fields)
     if (!built.ok) return { ok: false, error: built.error }
 
+    // every new site starts with the main site's recruiting settings (pay, opening, requirements); editable per city
+    const recruiting = await mainSiteRecruiting()
+    const ops = recruiting ? { ...(built.ops ?? {}), recruiting } : built.ops
+
     const facts = deriveFacts({
       city: fields.city,
       state: fields.state.trim(),
       phoneDigits: digits,
       ...(address ? { address } : {}),
-      ...(built.ops ? { ops: built.ops } : {}),
+      ...(ops ? { ops } : {}),
     })
     const key = await createDraft(facts)
     return { ok: true, key }
@@ -229,4 +236,15 @@ export async function cityKeyStatusLogic(city: string): Promise<{ key: string; f
     return { key, free: false, reason: 'a published city already exists at this address' }
   }
   return { key, free: true }
+}
+
+/** The main site's recruiting settings, valid ones only; null when it has none or cannot be read (creation goes on). */
+export async function mainSiteRecruiting(): Promise<RecruitingOps | null> {
+  try {
+    const main = await readCityDoc(domainsJson.default)
+    const parsed = parseRecruitingOps(main?.ops?.recruiting)
+    return parsed.ok ? parsed.value : null
+  } catch {
+    return null
+  }
 }

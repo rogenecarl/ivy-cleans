@@ -76,3 +76,9 @@ Placement (owner approved Dec 3, 2026):
 Total roughly 3 to 4 weeks. The pilot (step 5) is reviewable after about 2 weeks, before spending on research automation.
 
 Before building: a written design (`docs/superpowers/specs/`) and a plan, per the project's usual process.
+
+## New sites (Dec 4, 2026)
+
+- Every new site starts with the main site's recruiting settings (pay, opening, requirements), copied at creation.
+- The job page and partner page local paragraphs are assembled from the city's research when no hand-written text exists (no model call). Hand-written text, as on Minneapolis and Orlando, wins.
+- A model-written version is a later option (needs a prompt eval run).

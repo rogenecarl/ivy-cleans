@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 // tests/unit/pipeline/admin-logic.test.ts
 /*
  * The admin's behaviour, tested where it actually lives.
@@ -79,6 +80,14 @@ async function wipe(key: string): Promise<void> {
   await rm(cityPath(key), { force: true })
   await rm(progressPath(key), { force: true })
   revalidateCity(key)
+}
+
+// new sites start with the main site's recruiting settings (covered by its own test); these compare the operator's own fields
+function opsOf<T extends { recruiting?: unknown }>(ops: T | undefined): Omit<T, 'recruiting'> | undefined {
+  if (!ops) return undefined
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  const { recruiting, ...rest } = ops
+  return Object.keys(rest).length ? rest : undefined
 }
 
 /** Fresh draft for `key`, with the same well-formed form input every time. */
@@ -189,6 +198,14 @@ describe('createDraftFromFields', () => {
       })
     expect(draft.done).toEqual([])
     expect(draft.sections).toEqual({})
+  })
+
+  it('starts every new site with the main site recruiting settings', async () => {
+    const main = JSON.parse(readFileSync(path.join(process.cwd(), 'content', 'minneapolis.json'), 'utf8'))
+    const result = await createDraftFromFields({ city: 'Ztest Adminville', state: 'mn', phone: '(612) 555-0142' })
+    expect(result).toEqual({ ok: true, key: KEY })
+    const draft = await loadDraft(KEY)
+    expect(draft.facts.ops?.recruiting).toEqual(main.ops.recruiting)
   })
 
   it('refuses a site in a blocked state and stores nothing', async () => {
@@ -707,7 +724,7 @@ describe('the ops block through the form', () => {
     if (!r.ok) return
 
     const draft = await loadDraft(r.key)
-    expect(draft.facts.ops).toEqual({
+    expect(opsOf(draft.facts.ops)).toEqual({
       zips: ['55401', '55402'],
       servingSince: '2024-03',
       crewLead: 'Maria',
@@ -726,7 +743,7 @@ describe('the ops block through the form', () => {
     })
     expect(r.ok).toBe(true)
     if (!r.ok) return
-    expect((await loadDraft(r.key)).facts.ops).toBeUndefined()
+    expect(opsOf((await loadDraft(r.key)).facts.ops)).toBeUndefined()
     await wipe(r.key)
   })
 
@@ -748,7 +765,7 @@ describe('the ops block through the form', () => {
     })
     expect(r.ok).toBe(true)
     if (!r.ok) return
-    expect((await loadDraft(r.key)).facts.ops).toEqual({ crewLead: 'Maria' })
+    expect(opsOf((await loadDraft(r.key)).facts.ops)).toEqual({ crewLead: 'Maria' })
     await wipe(r.key)
   })
 })
@@ -1097,7 +1114,7 @@ describe('ops survive publish', () => {
     expect(await finalizeLogic(KEY)).toEqual({ ok: true })
 
     const finalized = validateCityContent(JSON.parse(await readFile(cityPath(KEY), 'utf-8')))
-    expect(finalized.ops).toEqual({
+    expect(opsOf(finalized.ops)).toEqual({
       servingSince: '2024-03',
       zips: ['55401', '55402'],
       reviews: [{ quote: 'Spotless, every time.', firstName: 'Dan', area: 'Edina' }],
@@ -1129,7 +1146,7 @@ describe('ops survive publish', () => {
     expect(await finalizeLogic(KEY)).toEqual({ ok: true })
 
     const doc = JSON.parse(await readFile(cityPath(KEY), 'utf-8')) as Record<string, unknown>
-    expect('ops' in doc).toBe(false)
+    expect(opsOf(doc.ops as { recruiting?: unknown } | undefined)).toBeUndefined()
     await wipe(KEY)
   })
 })
@@ -1178,7 +1195,7 @@ describe('editing the ops block after creation', () => {
   it('writes the facts onto a draft that has not been published yet', async () => {
     await draftOnly()
     expect(await updateOpsLogic(KEY, FILLED)).toEqual({ ok: true })
-    expect((await loadDraft(KEY)).facts.ops).toEqual(EXPECTED)
+    expect(opsOf((await loadDraft(KEY)).facts.ops)).toEqual(EXPECTED)
     await wipe(KEY)
   })
 
@@ -1187,7 +1204,7 @@ describe('editing the ops block after creation', () => {
     // hire a crew lead after launch and there was nowhere to record it.
     await liveOnly()
     expect(await updateOpsLogic(KEY, FILLED)).toEqual({ ok: true })
-    expect((await getCity(KEY)).ops).toEqual(EXPECTED)
+    expect(opsOf((await getCity(KEY)).ops)).toEqual(EXPECTED)
     await wipe(KEY)
   })
 
@@ -1201,8 +1218,8 @@ describe('editing the ops block after creation', () => {
     expect(await finalizeLogic(KEY)).toEqual({ ok: true })
 
     expect(await updateOpsLogic(KEY, FILLED)).toEqual({ ok: true })
-    expect((await loadDraft(KEY)).facts.ops).toEqual(EXPECTED)
-    expect((await getCity(KEY)).ops).toEqual(EXPECTED)
+    expect(opsOf((await loadDraft(KEY)).facts.ops)).toEqual(EXPECTED)
+    expect(opsOf((await getCity(KEY)).ops)).toEqual(EXPECTED)
     await wipe(KEY)
   })
 
@@ -1210,7 +1227,7 @@ describe('editing the ops block after creation', () => {
     await draftOnly()
     expect(await updateOpsLogic(KEY, FILLED)).toEqual({ ok: true })
     expect(await updateOpsLogic(KEY, {})).toEqual({ ok: true })
-    expect((await loadDraft(KEY)).facts.ops).toBeUndefined()
+    expect(opsOf((await loadDraft(KEY)).facts.ops)).toBeUndefined()
     await wipe(KEY)
   })
 
@@ -1230,11 +1247,11 @@ describe('editing the ops block after creation', () => {
     await saveDraft(KEY, draft)
 
     expect(await updateOpsLogic(KEY, FILLED)).toEqual({ ok: true })
-    expect((await loadDraft(KEY)).facts.ops).toEqual({ ...EXPECTED, photos })
+    expect(opsOf((await loadDraft(KEY)).facts.ops)).toEqual({ ...EXPECTED, photos })
 
     // and they outlive a save that clears every field the form does send
     expect(await updateOpsLogic(KEY, {})).toEqual({ ok: true })
-    expect((await loadDraft(KEY)).facts.ops).toEqual({ photos })
+    expect(opsOf((await loadDraft(KEY)).facts.ops)).toEqual({ photos })
     await wipe(KEY)
   })
 
@@ -1246,7 +1263,7 @@ describe('editing the ops block after creation', () => {
     expect(bad.ok).toBe(false)
     if (bad.ok) return
     expect(bad.error).toContain('line 1')
-    expect((await loadDraft(KEY)).facts.ops).toEqual(EXPECTED)
+    expect(opsOf((await loadDraft(KEY)).facts.ops)).toEqual(EXPECTED)
     await wipe(KEY)
   })
 
@@ -1267,7 +1284,7 @@ describe('editing the ops block after creation', () => {
     if (!read.ok) return
     // Round-trips: what comes out, put back in, stores the same facts.
     expect(await updateOpsLogic(KEY, read.fields)).toEqual({ ok: true })
-    expect((await loadDraft(KEY)).facts.ops).toEqual(EXPECTED)
+    expect(opsOf((await loadDraft(KEY)).facts.ops)).toEqual(EXPECTED)
 
     expect(read.fields.crewLead).toBe('Maria')
     expect(read.fields.zips).toBe('55401, 55402')
