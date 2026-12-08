@@ -54,6 +54,20 @@ export default function RecruitPage({
                     {text}
                   </p>
                 ))}
+                {s.links && s.links.length > 0 && (
+                  <ul className="mt-[0.8rem] flex flex-wrap gap-[0.8rem]">
+                    {s.links.map((l) => (
+                      <li key={l.href}>
+                        <Link
+                          href={l.href}
+                          className="text-herogreen hover:border-rust hover:text-rust inline-flex min-h-[40px] items-center rounded-[6px] border border-[#86C6B0] bg-white px-[1.4rem] py-[0.6rem] text-[1.5rem] font-semibold"
+                        >
+                          {l.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 {s.items && s.items.length > 0 && (
                   <ul className="mt-[0.4rem] list-disc pl-[2.4rem] text-[1.6rem] leading-[1.6em] text-[#374151] md:text-[1.7rem]">
                     {s.items.map((item) => (

@@ -59,7 +59,9 @@ export async function submitApplication(args: ApplicationArgs, ports: Applicatio
   // the page the form claims to be on must be one this site currently publishes
   const recruiting = recruitingFor(city)
   const published = args.kind === 'provider' ? recruiting?.jobs : recruiting?.partner
-  if (!recruiting || !published || recruiting.slug !== args.pageSlug) return { ok: false, error: 'closed' }
+  // the provider form also sits on every area job page
+  const areaPage = args.kind === 'provider' ? recruiting?.areaPages.find((p) => p.slug === args.pageSlug) : undefined
+  if (!recruiting || !published || (recruiting.slug !== args.pageSlug && !areaPage)) return { ok: false, error: 'closed' }
 
   const parsed = parseApplication(args.form, args.kind, city.state)
   if (!parsed.ok) return { ok: false, error: 'validation', fieldErrors: parsed.fieldErrors }
@@ -67,7 +69,7 @@ export async function submitApplication(args: ApplicationArgs, ports: Applicatio
   const input: ApplicationInput = {
     cityKey,
     kind: args.kind,
-    pagePath: args.kind === 'provider' ? jobPath(recruiting.slug) : partnerPath(recruiting.slug),
+    pagePath: args.kind === 'provider' ? jobPath(areaPage ? areaPage.slug : recruiting.slug) : partnerPath(recruiting.slug),
     name: parsed.fields.name,
     email: parsed.fields.email,
     phone: parsed.fields.phone,
@@ -86,7 +88,7 @@ export async function submitApplication(args: ApplicationArgs, ports: Applicatio
   }
 
   // from here on nothing may change the applicant's result; the application is durable
-  const place = `${city.city}, ${city.state}`
+  const place = areaPage ? `${areaPage.area.name}, ${city.state}` : `${city.city}, ${city.state}`
   await notify(saved, input, city.city, place, ports)
   return { ok: true }
 }

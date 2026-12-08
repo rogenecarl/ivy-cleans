@@ -4,14 +4,14 @@
 // here passes src/server/recruiting/wording.ts (pinned by a test).
 import type { CityContent, Suburb } from '@/server/content/types'
 import { cityHref } from '@/server/content/interpolate'
-import { jobPath, partnerPath, payLine, recruitingFor, type Recruiting } from '@/server/recruiting/config'
+import { jobPath, partnerPath, payLine, recruitingFor, type AreaJobPage, type Recruiting } from '@/server/recruiting/config'
 import { applicationFields, fieldLimits, type FieldLimits } from '@/server/recruiting/schema'
 import type { ApplicationKind } from '@/server/recruiting/types'
 
 export const PROVIDER_LINK_LABEL = 'Become a Cleaning Provider'
 
 export type Faq = { q: string; a: string }
-export type ListSection = { heading: string; paragraphs: string[]; items?: string[] }
+export type ListSection = { heading: string; paragraphs: string[]; items?: string[]; links?: { label: string; href: string }[] }
 type Link = { label: string; href: string }
 
 /** Where "Become a Cleaning Provider" leads: the job page, else the partner page; null while neither publishes. */
@@ -27,11 +27,12 @@ export function providerLink(c: CityContent): Link | null {
   return href ? { label: PROVIDER_LINK_LABEL, href } : null
 }
 
-/** The line at the bottom of an area page; it points to the site's one job page. */
-export function areaRecruitLine(c: CityContent, area: Pick<Suburb, 'name'>): { lead: string; link: Link } | null {
+/** The line at the bottom of an area page; it points to that area's own job page, else the site's. */
+export function areaRecruitLine(c: CityContent, area: Pick<Suburb, 'name' | 'slug'>): { lead: string; link: Link } | null {
   const r = recruitingFor(c)
   if (!r?.jobs) return null
-  return { lead: `Looking for cleaning work in ${area.name}?`, link: { label: PROVIDER_LINK_LABEL, href: cityHref(c, jobPath(r.slug)) } }
+  const page = r.areaPages.find((p) => p.area.slug === area.slug)
+  return { lead: `Looking for cleaning work in ${area.name}?`, link: { label: PROVIDER_LINK_LABEL, href: cityHref(c, jobPath(page ? page.slug : r.slug)) } }
 }
 
 /** One line under the contact form: people looking for work often try Contact first. */
@@ -55,7 +56,11 @@ export function homeRecruitBand(c: CityContent): { heading: string; text: string
 export function recruitingPaths(c: CityContent): string[] {
   const r = recruitingFor(c)
   if (!r) return []
-  return [...(r.jobs ? [jobPath(r.slug)] : []), ...(r.partner ? [partnerPath(r.slug)] : [])]
+  return [
+    ...(r.jobs ? [jobPath(r.slug)] : []),
+    ...r.areaPages.map((p) => jobPath(p.slug)),
+    ...(r.partner ? [partnerPath(r.slug)] : []),
+  ]
 }
 
 const statusLine = (r: Recruiting) => (r.open ? 'Now accepting cleaners.' : 'Join our contractor list.')
@@ -72,11 +77,39 @@ export type JobPageData = {
   formHeading: string
 }
 
-export function jobPageData(c: CityContent, r: Recruiting): JobPageData {
+const NEARBY_LINKS = 6
+
+// an area page links to its neighbours first, then to the other areas, PeakTransport's "nearby" block
+function nearbyPages(r: Recruiting, page: AreaJobPage): AreaJobPage[] {
+  const others = r.areaPages.filter((p) => p.slug !== page.slug)
+  const neighbours = new Set(page.area.neighbors ?? [])
+  return [...others.filter((p) => neighbours.has(p.area.slug)), ...others.filter((p) => !neighbours.has(p.area.slug))].slice(0, NEARBY_LINKS)
+}
+
+/** The site's main job page, or one area's job page when `page` is given. Same pay, form and wording on both. */
+export function jobPageData(c: CityContent, r: Recruiting, page?: AreaJobPage): JobPageData {
   const s = r.settings
-  const place = `${c.city}, ${c.state}`
+  const name = page ? page.area.name : c.city
+  const place = `${name}, ${c.state}`
   const pay = payLine(s)
-  const areas = c.research.suburbs.map((a) => a.name)
+
+  const subs = page ? page.area.subdivisions.slice(0, 5) : []
+  const where: ListSection = page
+    ? {
+        heading: 'Where the jobs are',
+        paragraphs: [
+          `Jobs on this page are in ${name}${subs.length > 0 ? `, including ${subs.length > 1 ? `${subs.slice(0, -1).join(', ')} and ${subs.at(-1)}` : subs[0]}` : ''}.`,
+        ],
+        links: [
+          ...nearbyPages(r, page).map((p) => ({ label: `Cleaning jobs in ${p.area.name}`, href: cityHref(c, jobPath(p.slug)) })),
+          { label: `All cleaning jobs in the ${c.city} area`, href: cityHref(c, jobPath(r.slug)) },
+        ],
+      }
+    : {
+        heading: 'Where the jobs are',
+        paragraphs: [r.areaPages.length > 0 ? `Jobs are in ${c.city} and nearby. Pick your area to see its page:` : `Jobs are in ${c.city} and nearby.`],
+        links: r.areaPages.map((p) => ({ label: p.area.name, href: cityHref(c, jobPath(p.slug)) })),
+      }
 
   const sections: ListSection[] = [
     {
@@ -107,9 +140,7 @@ export function jobPageData(c: CityContent, r: Recruiting): JobPageData {
         'We set clear standards for the finished result: every room tidy, surfaces wiped, kitchens and bathrooms clean, floors done. How you get there is up to you.',
       ],
     },
-    ...(areas.length > 0
-      ? [{ heading: 'Where the jobs are', paragraphs: [`Jobs are in ${c.city} and nearby, including ${areas.slice(0, -1).join(', ')} and ${areas.at(-1)}.`] }]
-      : []),
+    where,
   ]
 
   const faqs: Faq[] = [
@@ -120,7 +151,7 @@ export function jobPageData(c: CityContent, r: Recruiting): JobPageData {
     { q: 'How am I paid?', a: `You earn ${pay} you complete.` },
     { q: 'Do I need my own supplies?', a: 'Yes. You bring your own supplies and equipment to every job.' },
     { q: 'Can I work for other companies too?', a: 'Yes. You are free to work for other companies and to keep your own clients.' },
-    { q: 'What happens after I apply?', a: `We review your details and contact you by phone or email about jobs near you.` },
+    { q: 'What happens after I apply?', a: `We review your details and contact you by phone or email about jobs in ${name}.` },
   ]
 
   return {
@@ -129,13 +160,13 @@ export function jobPageData(c: CityContent, r: Recruiting): JobPageData {
       description: `Independent contractor house cleaning jobs in ${place}. Earn ${pay}, choose your jobs and set your own availability.`.slice(0, 160),
     },
     h1: `House Cleaning Jobs in ${place} for Independent Contractors`,
-    opening: `Ivy Cleans works with independent contractors who clean homes in ${c.city} and nearby. ${statusLine(r)}`,
+    opening: `Ivy Cleans works with independent contractors who clean homes in ${name}${page ? ` and across the ${c.city} area` : ' and nearby'}. ${statusLine(r)}`,
     sections,
-    local: r.jobs?.local ?? '',
+    local: page ? page.local : (r.jobs?.local ?? ''),
     faqs,
     open: r.open,
     related: r.partner ? [{ label: 'Run a cleaning business? See subcontract work', href: cityHref(c, partnerPath(r.slug)) }] : [],
-    formHeading: r.open ? `Apply for cleaning jobs in ${c.city}` : `Join our contractor list for ${c.city}`,
+    formHeading: r.open ? `Apply for cleaning jobs in ${name}` : `Join our contractor list for ${name}`,
   }
 }
 
@@ -202,7 +233,7 @@ export function partnerPageData(c: CityContent, r: Recruiting): PartnerPageData 
 }
 
 /** JobPosting markup, only while the opening is live; null otherwise (spec: never on a list-only or partner page). */
-export function jobPostingJsonLd(c: CityContent, r: Recruiting, pageUrl: string | null): Record<string, unknown> | null {
+export function jobPostingJsonLd(c: CityContent, r: Recruiting, pageUrl: string | null, page?: AreaJobPage): Record<string, unknown> | null {
   const s = r.settings
   if (!r.jobs || !r.open || !s.openingValidThrough || !s.openingPostedOn) return null
   const pay = payLine(s)
@@ -210,7 +241,7 @@ export function jobPostingJsonLd(c: CityContent, r: Recruiting, pageUrl: string 
     '@context': 'https://schema.org',
     '@type': 'JobPosting',
     title: 'House Cleaner (Independent Contractor)',
-    description: `<p>Independent contractor house cleaning jobs in ${c.city}, ${c.state}. You earn ${pay} you complete, choose which jobs to accept and set your own availability. You bring your own supplies and equipment and are free to work for other companies.</p>`,
+    description: `<p>Independent contractor house cleaning jobs in ${page ? page.area.name : c.city}, ${c.state}. You earn ${pay} you complete, choose which jobs to accept and set your own availability. You bring your own supplies and equipment and are free to work for other companies.</p>`,
     datePosted: s.openingPostedOn,
     validThrough: `${s.openingValidThrough}T23:59:59`,
     employmentType: 'CONTRACTOR',
@@ -222,7 +253,7 @@ export function jobPostingJsonLd(c: CityContent, r: Recruiting, pageUrl: string 
     },
     jobLocation: {
       '@type': 'Place',
-      address: { '@type': 'PostalAddress', addressLocality: c.city, addressRegion: c.state, addressCountry: 'US' },
+      address: { '@type': 'PostalAddress', addressLocality: page ? page.area.name : c.city, addressRegion: c.state, addressCountry: 'US' },
     },
     ...(pageUrl ? { url: pageUrl } : {}),
   }

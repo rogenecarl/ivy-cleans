@@ -83,18 +83,63 @@ describe('links and routes', () => {
     expect(contactRecruitLine(recruitingCity({ enabled: false }))).toBeNull()
   })
 
-  it('links every area page to the site city job page', () => {
+  it('links each area page to its own job page', () => {
     const [a, b] = c.research.suburbs
     expect(areaRecruitLine(c, a)).toEqual({
       lead: 'Looking for cleaning work in Apple Valley?',
-      link: { label: 'Become a Cleaning Provider', href: '/cleaning-jobs/minneapolis-mn' },
+      link: { label: 'Become a Cleaning Provider', href: '/cleaning-jobs/apple-valley-mn' },
     })
-    expect(areaRecruitLine(c, b)?.link.href).toBe('/cleaning-jobs/minneapolis-mn')
+    expect(areaRecruitLine(c, b)?.link.href).toBe('/cleaning-jobs/farmington-mn')
   })
 
   it('serves and links every recruiting page with no broken internal link', () => {
-    expect(recruitingPaths(c)).toEqual(['/cleaning-jobs/minneapolis-mn', '/cleaning-subcontract-work/minneapolis-mn'])
+    const paths = recruitingPaths(c)
+    expect(paths[0]).toBe('/cleaning-jobs/minneapolis-mn')
+    expect(paths).toContain('/cleaning-jobs/edina-mn')
+    expect(paths).toContain('/cleaning-jobs/st-louis-park-mn')
+    expect(paths.at(-1)).toBe('/cleaning-subcontract-work/minneapolis-mn')
+    expect(paths.length).toBe(2 + c.research.suburbs.length)
     for (const p of recruitingPaths(c)) expect(sitePaths(c)).toContain(p)
     expect(linkGraph(c).problems).toEqual([])
+  })
+})
+
+describe('area job pages (programmatic, one per area)', () => {
+  const c = recruitingCity()
+  const r = recruitingFor(c)!
+
+  it('makes one page per area, named after the area, never the site city', () => {
+    expect(r.areaPages.map((p) => p.slug)).toEqual(c.research.suburbs.map((s) => `${s.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}-mn`))
+    expect(r.areaPages.map((p) => p.slug)).not.toContain('minneapolis-mn')
+  })
+
+  it('every area page passes the wording check, carries every required statement, and names its area', () => {
+    for (const page of r.areaPages) {
+      const data = jobPageData(c, r, page)
+      const body = [data.h1, data.opening, text(data.sections), data.local, ...data.faqs.flatMap((f) => [f.q, f.a]), data.formHeading, data.meta.title, data.meta.description].join('\n')
+      expect(data.h1, page.slug).toBe(`House Cleaning Jobs in ${page.area.name}, MN for Independent Contractors`)
+      expect(blockedTerms(body), page.slug).toEqual([])
+      expect(missingStatements({ title: data.h1, opening: data.opening, body }), page.slug).toEqual([])
+    }
+  })
+
+  it('links each area page to nearby area pages and back to the city page', () => {
+    const data = jobPageData(c, r, r.areaPages[0])
+    const links = data.sections.flatMap((s) => s.links ?? []).map((l) => l.href)
+    expect(links).toContain('/cleaning-jobs/minneapolis-mn')
+    expect(links.filter((h) => h !== '/cleaning-jobs/minneapolis-mn').length).toBeGreaterThan(0)
+    const main = jobPageData(c, r)
+    expect(main.sections.flatMap((s) => s.links ?? []).length).toBe(r.areaPages.length)
+  })
+
+  it('gives each area page its own JobPosting location', () => {
+    const page = r.areaPages.find((p) => p.area.name === 'Edina')!
+    const ld = jobPostingJsonLd(c, r, null, page)!
+    expect((ld.jobLocation as { address: { addressLocality: string } }).address.addressLocality).toBe('Edina')
+  })
+
+  it('keeps every area page text distinct', () => {
+    const texts = r.areaPages.map((p) => p.local)
+    expect(new Set(texts).size).toBe(texts.length)
   })
 })
