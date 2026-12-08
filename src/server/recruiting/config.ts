@@ -1,11 +1,11 @@
 // src/server/recruiting/config.ts
 // A city's recruiting settings (ops.recruiting, owner-entered) and the derived view every recruiting page reads.
 import { z } from 'zod'
-import type { CityContent } from '@/server/content/types'
+import type { CityContent, Suburb } from '@/server/content/types'
 import { citySlug } from '@/server/content/interpolate'
 import { isBlockedState, stateTier, type StateTier } from './states'
 import { blockedTerms } from './wording'
-import { researchJobsText, researchPartnerText } from './research-text'
+import { researchAreaText, researchJobsText, researchPartnerText } from './research-text'
 
 const money = z.number().int().positive().max(100_000)
 const list = z.array(z.string().trim().min(1).max(200)).max(20)
@@ -86,6 +86,18 @@ export type Recruiting = {
   jobs: { local: string } | null
   /** The partner page, when its local text exists. */
   partner: { local: string } | null
+  /** One job page per area the site serves (programmatic, like PeakTransport's city pages); empty without `jobs`. */
+  areaPages: AreaJobPage[]
+}
+
+export type AreaJobPage = { area: Suburb; slug: string; local: string }
+
+/** Where an area's hand-written job-page text lives; without it the paragraph comes from research. */
+export const areaJobSlot = (areaSlug: string) => `recruit.${areaSlug}.local`
+
+/** "edina-mn": named from the area, since stored area slugs carry old WordPress prefixes. */
+export function areaJobSlugFor(area: Pick<Suburb, 'name'>, state: string): string {
+  return `${citySlug(area.name)}-${state.toLowerCase()}`
 }
 
 function today(now: Date): string {
@@ -120,7 +132,22 @@ export function recruitingFor(c: CityContent, now: Date = new Date()): Recruitin
   const partner = settings.partnerRequirements.length > 0 && partnerLocal ? { local: partnerLocal } : null
 
   if (jobs === null && partner === null) return null
-  return { settings, tier, open, soloAllowed, slug: siteSlugFor(c), jobs, partner }
+  const slug = siteSlugFor(c)
+
+  const areaPages: AreaJobPage[] = []
+  if (jobs) {
+    const taken = new Set([slug])
+    for (const area of c.research.suburbs) {
+      const areaSlug = areaJobSlugFor(area, c.state)
+      if (taken.has(areaSlug)) continue
+      const local = text(c, areaJobSlot(area.slug)) ?? researchAreaText(c, area)
+      if (!local) continue
+      taken.add(areaSlug)
+      areaPages.push({ area, slug: areaSlug, local })
+    }
+  }
+
+  return { settings, tier, open, soloAllowed, slug, jobs, partner, areaPages }
 }
 
 export function payLine(s: RecruitingOps): string {

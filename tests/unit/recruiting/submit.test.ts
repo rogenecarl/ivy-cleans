@@ -170,6 +170,14 @@ describe('submitApplication', () => {
     expect(marks).toEqual([['app-1', 'failed', 'resend down']])
   })
 
+  it('takes an application from an area job page and records that page', async () => {
+    const { p, saved, sent } = ports(city)
+    const r = await submitApplication({ ...base, form: providerForm(), kind: 'provider', pageSlug: 'edina-mn' }, p)
+    expect(r).toEqual({ ok: true })
+    expect(saved[0].pagePath).toBe('/cleaning-jobs/edina-mn')
+    expect((sent[0] as { email: { subject: string } }).email.subject).toContain('Minneapolis')
+  })
+
   it('refuses a page the city does not publish', async () => {
     const { p, saved } = ports(city)
     const r = await submitApplication({ ...base, form: providerForm(), kind: 'provider', pageSlug: 'orlando-fl' }, p)

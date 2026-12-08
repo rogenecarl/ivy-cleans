@@ -127,7 +127,15 @@ export function linkGraph(c: CityContent): LinkGraph {
     if (recruiting.jobs) {
       const page = jobPath(recruiting.slug)
       crumb(page, { kind: 'page', label: 'Cleaning Jobs', path: page })
-      for (const l of jobPageData(c, recruiting).related) link(page, l.href)
+      const main = jobPageData(c, recruiting)
+      for (const l of [...main.related, ...main.sections.flatMap((s) => s.links ?? [])]) link(page, l.href)
+      for (const areaPage of recruiting.areaPages) {
+        const path = jobPath(areaPage.slug)
+        crumb(path, { kind: 'page', label: 'Cleaning Jobs', path: page })
+        link(path, `${prefix}${page}`)
+        const data = jobPageData(c, recruiting, areaPage)
+        for (const l of [...data.related, ...data.sections.flatMap((s) => s.links ?? [])]) link(path, l.href)
+      }
       if (c.hasSuburbPages) {
         for (const area of c.research.suburbs) {
           const line = areaRecruitLine(c, area)
