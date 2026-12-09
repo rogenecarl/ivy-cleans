@@ -49,6 +49,7 @@ export default async function PartnerPage({ params }: { params: Params }) {
         faqs={data.faqs}
         related={data.related}
         formHeading="Send a partner request"
+        applyLabel="Send a partner request"
         form={
           <RecruitForm
             kind="partner"

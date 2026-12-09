@@ -87,7 +87,7 @@ describe('links and routes', () => {
     const [a, b] = c.research.suburbs
     expect(areaRecruitLine(c, a)).toEqual({
       lead: 'Looking for cleaning work in Apple Valley?',
-      link: { label: 'Become a Cleaning Provider', href: '/cleaning-jobs/apple-valley-mn' },
+      link: { label: 'See cleaning jobs in Apple Valley', href: '/cleaning-jobs/apple-valley-mn' },
     })
     expect(areaRecruitLine(c, b)?.link.href).toBe('/cleaning-jobs/farmington-mn')
   })
