@@ -7,7 +7,11 @@ import { blockedTerms } from './wording'
 
 const AREAS_DESCRIBED = 3
 const CONDITIONS_USED = 2
-const MAX_CLAUSE = 190
+const MAX_CLAUSE = 165
+
+// research prose sometimes carries marketing words; plain ones replace them (lower case only: "Tapestry" is a place)
+const SLOP_SWAP: Record<string, string> = { tapestry: 'mix', 'world-class': '', vibrant: 'busy', robust: 'steady', pivotal: 'key', crucial: 'important', seamless: 'smooth', bustling: 'busy' }
+const SLOP_WORDS = new RegExp(`\\b(${Object.keys(SLOP_SWAP).join('|')})\\b`, 'g')
 
 // research notes read as clauses; these leading verbs mean the sentence has no subject of its own
 const SUBJECTLESS = /^(increases|means|makes|requires|adds|leads|keeps|creates|brings|raises|needs|calls)\b/i
@@ -30,6 +34,8 @@ function clause(text: string): string | null {
     .replace(/\s*[\u2013\u2014]\s*/g, ', ')
     .replace(/\be\.g\.\s*/gi, 'for example ')
     .replace(/\btarget homes\b/gi, 'homes')
+    .replace(SLOP_WORDS, (w) => SLOP_SWAP[w.toLowerCase()] ?? w)
+    .replace(/\s{2,}/g, ' ')
     .trim()
   s = firstSentenceOf(s)
   s = s.split(';')[0].trim().replace(/[.!?]+$/, '')
@@ -97,19 +103,43 @@ export function researchPartnerText(c: CityContent): string | null {
   ].join('\n\n')
 }
 
-/** One area job page's local text: that area's housing, its subdivisions and its own copy-safe conditions. */
+// every sentence of a research note, abbreviation-aware ("St. Paul"), each tidied by clause()
+function sentencesOf(text: string, max: number): string[] {
+  const out: string[] = []
+  let rest = text.trim()
+  while (rest && out.length < max) {
+    const first = firstSentenceOf(rest)
+    rest = rest.slice(first.length).trim()
+    const c = clause(first)
+    if (c) out.push(c)
+  }
+  return out
+}
+
+const AREA_HOUSING_SENTENCES = 3
+const AREA_CONDITIONS = 4
+
+/** One area job page's local text: that area's housing, its neighbourhoods and every copy-safe condition it has. */
 export function researchAreaText(c: CityContent, area: Suburb): string | null {
-  const housing = clause(area.housingCharacter)
-  const places = area.subdivisions.slice(0, 5)
+  const housing = sentencesOf(area.housingCharacter, AREA_HOUSING_SENTENCES)
+  const places = area.subdivisions.slice(0, 6)
   const near = places.length > 0 ? `Jobs here include homes around ${places.length > 1 ? `${places.slice(0, -1).join(', ')} and ${places.at(-1)}` : places[0]}.` : ''
-  if (!housing && !near) return null
+  if (housing.length === 0 && !near) return null
+
   const conditions: string[] = []
   for (const cond of area.conditions ?? []) {
     if (!cond.copySafe) continue
     const line = clause(cond.implication)
     if (line) conditions.push(`${upperFirst(line)}.`)
-    if (conditions.length === 2) break
+    if (conditions.length === AREA_CONDITIONS) break
   }
-  const first = [housing ? (housing.startsWith(area.name) ? `${housing}.` : `Homes in ${area.name}: ${lowerFirst(housing)}.`) : `Cleaning jobs in ${area.name} cover homes across the area.`, near].filter(Boolean).join(' ')
+
+  const [lead, ...more] = housing
+  const opening = lead
+    ? lead.startsWith(area.name)
+      ? `${lead}.`
+      : `Homes in ${area.name}: ${lowerFirst(lead)}.`
+    : `Cleaning jobs in ${area.name} cover homes across the area.`
+  const first = [opening, ...more.map((m) => `${upperFirst(m)}.`), near].filter(Boolean).join(' ')
   return conditions.length > 0 ? `${first}\n\n${[`A few things shape the work in ${area.name}.`, ...conditions].join(' ')}` : first
 }

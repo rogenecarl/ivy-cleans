@@ -32,7 +32,9 @@ export function areaRecruitLine(c: CityContent, area: Pick<Suburb, 'name' | 'slu
   const r = recruitingFor(c)
   if (!r?.jobs) return null
   const page = r.areaPages.find((p) => p.area.slug === area.slug)
-  return { lead: `Looking for cleaning work in ${area.name}?`, link: { label: PROVIDER_LINK_LABEL, href: cityHref(c, jobPath(page ? page.slug : r.slug)) } }
+  // a descriptive anchor per area; 38 identical "Become a Cleaning Provider" anchors give Google one narrow signal
+  const label = page ? `See cleaning jobs in ${area.name}` : PROVIDER_LINK_LABEL
+  return { lead: `Looking for cleaning work in ${area.name}?`, link: { label, href: cityHref(c, jobPath(page ? page.slug : r.slug)) } }
 }
 
 /** One line under the contact form: people looking for work often try Contact first. */
@@ -63,6 +65,16 @@ export function recruitingPaths(c: CityContent): string[] {
   ]
 }
 
+const TITLE_MAX = 60
+
+// the pay is what a job seeker compares in the results, so it leads the title when it fits; else the brand does
+function jobTitle(place: string, s: Recruiting['settings']): string {
+  const base = `House Cleaning Jobs in ${place}`
+  const pay = s.payModel === 'per_job' ? `$${s.payPerJobLow}-$${s.payPerJobHigh} per Job` : `${s.payPercent}% of Each Job`
+  const withPay = `${base}: ${pay}`
+  return withPay.length <= TITLE_MAX ? withPay : `${base} | Ivy Cleans`
+}
+
 const statusLine = (r: Recruiting) => (r.open ? 'Now accepting cleaners.' : 'Join our contractor list.')
 
 export type JobPageData = {
@@ -79,11 +91,37 @@ export type JobPageData = {
 
 const NEARBY_LINKS = 6
 
+// anchors vary by page and position so no exact anchor repeats sitewide more than a few times
+const NEARBY_ANCHORS = [
+  (n: string) => `Cleaning jobs in ${n}`,
+  (n: string) => `House cleaning jobs in ${n}`,
+  (n: string) => `${n} cleaning jobs`,
+  (n: string) => `Clean homes in ${n}`,
+  (n: string) => `Contractor cleaning work in ${n}`,
+  (n: string) => `Jobs near ${n}`,
+  (n: string) => `Cleaning work in ${n}`,
+  (n: string) => `Open cleaning jobs in ${n}`,
+]
+const nearbyAnchor = (name: string, i: number) => NEARBY_ANCHORS[i % NEARBY_ANCHORS.length](name)
+const HUB_ANCHORS = [
+  (city: string) => `All cleaning jobs in the ${city} area`,
+  (city: string) => `Every ${city} area cleaning job`,
+  (city: string) => `${city} house cleaning jobs`,
+  (city: string) => `Cleaning work across ${city}`,
+  (city: string) => `Back to ${city} cleaning jobs`,
+  (city: string) => `See all ${city} jobs`,
+  (city: string) => `More cleaning jobs around ${city}`,
+  (city: string) => `Independent cleaning work in ${city}`,
+]
+const hubAnchor = (city: string, i: number) => HUB_ANCHORS[i % HUB_ANCHORS.length](city)
+
 // an area page links to its neighbours first, then to the other areas, PeakTransport's "nearby" block
+// neighbours first, then the areas after this one in the list (wrapping), so every page links to a different set
 function nearbyPages(r: Recruiting, page: AreaJobPage): AreaJobPage[] {
-  const others = r.areaPages.filter((p) => p.slug !== page.slug)
+  const i = r.areaPages.findIndex((p) => p.slug === page.slug)
+  const rotated = [...r.areaPages.slice(i + 1), ...r.areaPages.slice(0, Math.max(0, i))]
   const neighbours = new Set(page.area.neighbors ?? [])
-  return [...others.filter((p) => neighbours.has(p.area.slug)), ...others.filter((p) => !neighbours.has(p.area.slug))].slice(0, NEARBY_LINKS)
+  return [...rotated.filter((p) => neighbours.has(p.area.slug)), ...rotated.filter((p) => !neighbours.has(p.area.slug))].slice(0, NEARBY_LINKS)
 }
 
 /** The site's main job page, or one area's job page when `page` is given. Same pay, form and wording on both. */
@@ -96,24 +134,24 @@ export function jobPageData(c: CityContent, r: Recruiting, page?: AreaJobPage): 
   const subs = page ? page.area.subdivisions.slice(0, 5) : []
   const where: ListSection = page
     ? {
-        heading: 'Where the jobs are',
+        heading: `Where are the cleaning jobs in ${name}?`,
         paragraphs: [
           `Jobs on this page are in ${name}${subs.length > 0 ? `, including ${subs.length > 1 ? `${subs.slice(0, -1).join(', ')} and ${subs.at(-1)}` : subs[0]}` : ''}.`,
         ],
         links: [
-          ...nearbyPages(r, page).map((p) => ({ label: `Cleaning jobs in ${p.area.name}`, href: cityHref(c, jobPath(p.slug)) })),
-          { label: `All cleaning jobs in the ${c.city} area`, href: cityHref(c, jobPath(r.slug)) },
+          ...nearbyPages(r, page).map((p, i) => ({ label: nearbyAnchor(p.area.name, i + 2 * r.areaPages.indexOf(page)), href: cityHref(c, jobPath(p.slug)) })),
+          { label: hubAnchor(c.city, r.areaPages.indexOf(page)), href: cityHref(c, jobPath(r.slug)) },
         ],
       }
     : {
-        heading: 'Where the jobs are',
+        heading: `Where are the cleaning jobs in the ${c.city} area?`,
         paragraphs: [r.areaPages.length > 0 ? `Jobs are in ${c.city} and nearby. Pick your area to see its page:` : `Jobs are in ${c.city} and nearby.`],
         links: r.areaPages.map((p) => ({ label: p.area.name, href: cityHref(c, jobPath(p.slug)) })),
       }
 
   const sections: ListSection[] = [
     {
-      heading: 'What you earn',
+      heading: `How much do cleaning jobs in ${name} pay?`,
       paragraphs: [
         s.payModel === 'per_job'
           ? `You earn ${pay} you complete. Pay is set per job, so you know what a job pays before you accept it.`
@@ -143,24 +181,41 @@ export function jobPageData(c: CityContent, r: Recruiting, page?: AreaJobPage): 
     where,
   ]
 
-  const faqs: Faq[] = [
-    {
-      q: 'How does working with Ivy Cleans work?',
-      a: 'You work as an independent contractor. Ivy Cleans offers you cleaning jobs, and you decide which ones to take.',
-    },
-    { q: 'How am I paid?', a: `You earn ${pay} you complete.` },
-    { q: 'Do I need my own supplies?', a: 'Yes. You bring your own supplies and equipment to every job.' },
-    { q: 'Can I work for other companies too?', a: 'Yes. You are free to work for other companies and to keep your own clients.' },
-    { q: 'What happens after I apply?', a: `We review your details and contact you by phone or email about jobs in ${name}.` },
-  ]
+  const nearbyNames = page ? nearbyPages(r, page).map((p) => p.area.name) : []
+  // area pages answer from their own data: a Q&A copied word for word onto every page reads as a duplicate to Google
+  const faqs: Faq[] = page
+    ? [
+        {
+          q: `How does house cleaning work in ${name} with Ivy Cleans?`,
+          a: `You work as an independent contractor. Ivy Cleans offers you cleaning jobs in ${name}, and you decide which ones to take.`,
+        },
+        ...(subs.length > 0
+          ? [{ q: `Which parts of ${name} have cleaning jobs?`, a: `Jobs come in from homes across ${name}, including ${subs.length > 1 ? `${subs.slice(0, -1).join(', ')} and ${subs.at(-1)}` : subs[0]}.` }]
+          : []),
+        ...(nearbyNames.length > 0
+          ? [{ q: `Are there cleaning jobs near ${name}?`, a: `Yes. There are also jobs in ${nearbyNames.slice(0, 3).join(', ')} and other parts of the ${c.city} area, and you can take jobs in more than one.` }]
+          : []),
+        { q: `What happens after I apply for jobs in ${name}?`, a: `We review your details and contact you by phone or email about jobs in ${name}.` },
+      ]
+    : [
+        {
+          q: 'How does working with Ivy Cleans work?',
+          a: 'You work as an independent contractor. Ivy Cleans offers you cleaning jobs, and you decide which ones to take.',
+        },
+        { q: 'How am I paid?', a: `You earn ${pay} you complete.` },
+        { q: 'Do I need my own supplies?', a: 'Yes. You bring your own supplies and equipment to every job.' },
+        { q: 'Can I work for other companies too?', a: 'Yes. You are free to work for other companies and to keep your own clients.' },
+        { q: 'What happens after I apply?', a: `We review your details and contact you by phone or email about jobs near you.` },
+      ]
 
   return {
     meta: {
-      title: `House Cleaning Jobs in ${place} | Ivy Cleans`,
+      title: jobTitle(place, s),
       description: `Independent contractor house cleaning jobs in ${place}. Earn ${pay}, choose your jobs and set your own availability.`.slice(0, 160),
     },
     h1: `House Cleaning Jobs in ${place} for Independent Contractors`,
-    opening: `Ivy Cleans works with independent contractors who clean homes in ${name}${page ? ` and across the ${c.city} area` : ' and nearby'}. ${statusLine(r)}`,
+    // the direct answer first: who, where, the pay and the deal, inside the first 40 words
+    opening: `Ivy Cleans works with independent contractors who clean homes in ${name}${page ? ` and across the ${c.city} area` : ' and nearby'}. Earn ${pay}, choose the jobs you want and set your own availability. ${statusLine(r)}`,
     sections,
     local: page ? page.local : (r.jobs?.local ?? ''),
     faqs,

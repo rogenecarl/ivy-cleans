@@ -15,6 +15,7 @@ export default function RecruitPage({
   related,
   formHeading,
   form,
+  applyLabel = 'Apply now',
 }: {
   overline: string;
   h1: string;
@@ -27,6 +28,8 @@ export default function RecruitPage({
   related: { label: string; href: string }[];
   formHeading: string;
   form: React.ReactNode;
+  /** The mobile jump-to-form button. */
+  applyLabel?: string;
 }) {
   const h2 = "text-herogreen mb-[1.2rem] text-[2.2rem] leading-[1.25em] font-semibold md:text-[2.6rem]";
   const p = "mb-[1.2rem] text-[1.6rem] leading-[1.6em] text-[#374151] md:text-[1.7rem]";
@@ -40,6 +43,13 @@ export default function RecruitPage({
           {badge && (
             <p className="mt-[1.6rem] inline-block rounded-full bg-[#37745F] px-[1.6rem] py-[0.6rem] text-[1.4rem] font-semibold text-white">{badge}</p>
           )}
+          {/* below lg the form sits under all the content; this jumps straight to it */}
+          <a
+            href="#apply"
+            className="bg-rust border-rust hover:text-rust mt-[2rem] flex min-h-[44px] w-full items-center justify-center rounded-[5px] border px-[2.4rem] py-[1rem] text-[1.6rem] font-bold text-white uppercase transition-colors hover:bg-white sm:w-auto sm:inline-flex lg:hidden"
+          >
+            {applyLabel} &darr;
+          </a>
         </div>
       </section>
 
@@ -112,7 +122,7 @@ export default function RecruitPage({
             )}
           </div>
 
-          <div id="apply" className="rounded-[8px] bg-[#40907A] p-[2rem] md:p-[3.2rem] lg:sticky lg:top-[10rem]">
+          <div id="apply" className="scroll-mt-[10rem] rounded-[8px] bg-[#40907A] p-[2rem] md:p-[3.2rem] lg:sticky lg:top-[10rem]">
             <h2 className="mb-[2rem] text-[2.2rem] leading-[1.25em] font-semibold text-white md:text-[2.4rem]">{formHeading}</h2>
             {form}
           </div>
