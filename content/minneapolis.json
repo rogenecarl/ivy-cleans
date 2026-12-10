@@ -751,8 +751,8 @@
     "recruiting": {
       "enabled": true,
       "payModel": "per_job",
-      "payPerJobLow": 90,
-      "payPerJobHigh": 140,
+      "payPerJobLow": 50,
+      "payPerJobHigh": 125,
       "jobsPerWeek": 30,
       "jobTypes": [
         "Standard cleaning",
