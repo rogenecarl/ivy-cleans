@@ -1033,9 +1033,9 @@
       ],
       "payModel": "per_job",
       "jobsPerWeek": 30,
-      "payPerJobLow": 90,
+      "payPerJobLow": 50,
       "openingStatus": "open",
-      "payPerJobHigh": 140,
+      "payPerJobHigh": 125,
       "openingPostedOn": "2026-12-03",
       "cleanerRequirements": [
         "A smartphone to receive job offers",
