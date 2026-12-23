@@ -16,7 +16,7 @@ export default function Values({ bits }: { bits: TokenSource }) {
         </h2>
         <Image
           src="/images/guarantee-icon-1.png"
-          alt=""
+          alt="100% satisfaction guarantee seal"
           width={299}
           height={298}
           className="mx-auto mb-[2rem] h-auto w-[185px] md:w-[299px]"

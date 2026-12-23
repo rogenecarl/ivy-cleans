@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import { cityFromParams, type CityParams } from "@/site/city-param";
 import { citySlug, t } from "@/server/content/interpolate";
 import { bookData } from "@/site/data/book";
@@ -13,11 +13,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const c = await cityFromParams(params);
   const { bookNowMeta } = bookData(c);
-  return {
-    title: bookNowMeta.title,
-    description: bookNowMeta.description,
-    ...canonicalFor(c, "/book-now"),
-  };
+  return pageMetadata(c, "/book-now", bookNowMeta);
 }
 
 // book-now.html uses the front templates (2338/2342), hence the (front) group; the old /book 308s here

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { canonicalFor, cityRobots } from '@/site/data/seo'
+import { canonicalFor, cityRobots, pageMetadata } from '@/site/data/seo'
 import { isPreviewHost } from '@/server/content/resolve-rewrite'
 import { getCity } from '@/server/content/store'
 import { csMeta } from '@/site/data/cleaning-services'
@@ -7,6 +7,7 @@ import { contactData } from '@/site/data/contact'
 import { faqPageMeta } from '@/site/data/faq-page'
 import { bookData } from '@/site/data/book'
 import { blogMeta } from '@/site/data/blog'
+import { siteData } from '@/site/data/site'
 
 const noindex = { robots: { index: false, follow: false } }
 
@@ -51,6 +52,44 @@ describe('canonicalFor', () => {
   })
 })
 
+describe('pageMetadata', () => {
+  const live = { status: 'live', domain: 'www.ivycleansorlando.com' } as const
+
+  it('emits Open Graph and Twitter tags with absolute tenant URLs', () => {
+    const meta = pageMetadata(live, '/faq', {
+      title: 'House Cleaning FAQ | Ivy Cleans Orlando, FL',
+      description: 'Answers about booking.',
+    })
+    expect(meta.alternates).toEqual({ canonical: 'https://www.ivycleansorlando.com/faq' })
+    expect(meta.openGraph).toMatchObject({
+      title: 'House Cleaning FAQ | Ivy Cleans Orlando, FL',
+      description: 'Answers about booking.',
+      url: 'https://www.ivycleansorlando.com/faq',
+      type: 'website',
+      siteName: 'Ivy Cleans',
+    })
+    expect(meta.openGraph?.images).toEqual([{ url: 'https://www.ivycleansorlando.com/images/Logo.png', alt: 'Ivy Cleans' }])
+    expect(meta.twitter).toMatchObject({
+      card: 'summary',
+      title: 'House Cleaning FAQ | Ivy Cleans Orlando, FL',
+      images: ['https://www.ivycleansorlando.com/images/Logo.png'],
+    })
+  })
+
+  it('uses the front-page origin with no trailing path', () => {
+    expect(pageMetadata(live, '/', { title: 'Home' }).openGraph).toMatchObject({
+      url: 'https://www.ivycleansorlando.com',
+    })
+  })
+
+  it('omits social tags when the city has no canonical domain', () => {
+    const meta = pageMetadata({ status: 'draft', domain: 'www.ivycleansorlando.com' }, '/faq', { title: 'FAQ' })
+    expect(meta.openGraph).toBeUndefined()
+    expect(meta.twitter).toBeUndefined()
+    expect(meta.alternates).toBeUndefined()
+  })
+})
+
 describe('isPreviewHost', () => {
   it('is true for the vercel.app host and preview deployments', () => {
     expect(isPreviewHost('ivycleans.vercel.app')).toBe(true)
@@ -87,5 +126,15 @@ describe('inner page titles name the city', () => {
   it('gives every page a different title', () => {
     const titles = Object.values(metas).map((m) => m.title)
     expect(new Set(titles).size).toBe(titles.length)
+  })
+})
+
+describe('internal Home links', () => {
+  it('points header and footer Home at the city root, never /home', () => {
+    const { site, innerSite } = siteData(c)
+    expect(site.nav.find((item) => item.label === 'Home')?.href).toBe('/')
+    expect(innerSite.footerLinks.find((item) => item.label === 'Home')?.href).toBe('/')
+    const hrefs = [...site.nav, ...innerSite.footerLinks, ...innerSite.companyLinks].map((item) => item.href)
+    expect(hrefs.some((href) => href === '/home' || href.endsWith('/home'))).toBe(false)
   })
 })

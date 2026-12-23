@@ -17,12 +17,12 @@ export default function BeforeAfter({ site }: { site: SiteData["site"] }) {
         {/* 8dcc8eb container: max-width 1130px */}
         <div className="mx-auto flex max-w-[1130px] flex-wrap md:mt-0 md:mb-[2rem] md:pt-[1rem] lg:mb-[6rem]">
           {[
-            { src: "/images/before.jpg", label: "before" },
-            { src: "/images/after.jpg", label: "after" },
+            { src: "/images/before.jpg", label: "before", alt: "Basement room before cleaning, with trash, boxes, and debris on the floor" },
+            { src: "/images/after.jpg", label: "after", alt: "Same basement room after cleaning, with a clear floor and a small table" },
           ].map((item) => (
             /* live: elementor's inner columns add their own 10px widget-wrap padding */
             <figure key={item.label} className="w-full px-[10px] py-[10px] md:w-1/2">
-              <Image src={item.src} alt="" width={555} height={417} className="mb-[2rem] h-auto w-full" />
+              <Image src={item.src} alt={item.alt} width={555} height={417} className="mb-[2rem] h-auto w-full" />
               {/* caption: #000, 1.5rem padding, margin-top -2rem cancels the image spacing */}
               <figcaption className="mt-[-2rem] bg-black p-[1.5rem]">
                 <h3 className="text-center text-[1.8rem] leading-[1.2em] font-medium text-white uppercase md:text-[2rem] lg:text-[2.6rem]">

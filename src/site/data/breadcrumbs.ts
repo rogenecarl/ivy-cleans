@@ -47,8 +47,14 @@ export function breadcrumbs(
   }
 }
 
-/** BreadcrumbList for a trail. `item` is relative: a live city's host isn't knowable at prerender. */
-export function breadcrumbListJsonLd(trail: Crumb[]): Record<string, unknown> {
+/** BreadcrumbList for a trail. Live cities emit absolute items; drafts keep the preview path. */
+export function breadcrumbListJsonLd(trail: Crumb[], origin?: string): Record<string, unknown> {
+  const itemUrl = (href: string) => {
+    if (!origin) return href
+    if (/^https?:\/\//i.test(href)) return href
+    if (href === '/') return origin
+    return `${origin}${href.startsWith('/') ? href : `/${href}`}`
+  }
   return {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -56,7 +62,7 @@ export function breadcrumbListJsonLd(trail: Crumb[]): Record<string, unknown> {
       '@type': 'ListItem',
       position: i + 1,
       name: crumb.label,
-      item: crumb.href,
+      item: itemUrl(crumb.href),
     })),
   }
 }

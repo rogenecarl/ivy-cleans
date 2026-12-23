@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import Link from "next/link";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
@@ -13,7 +13,7 @@ import { cityHref } from "@/server/content/interpolate";
 
 export async function generateMetadata({ params }: { params: CityParams }): Promise<Metadata> {
   const c = await cityFromParams(params);
-  return { ...faqPageMeta(c), ...canonicalFor(c, "/faq") };
+  return pageMetadata(c, "/faq", faqPageMeta(c));
 }
 
 // post-36.css: accordion answers are Source Serif Pro on live; Source Serif 4 is its successor on next/font. Page-scoped.
@@ -28,7 +28,7 @@ export default async function FaqPage({ params }: { params: CityParams }) {
   const c = await cityFromParams(params);
   return (
     <>
-      <Breadcrumbs trail={breadcrumbs(c, { kind: "page", label: "FAQ", path: "/faq" })} />
+      <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "page", label: "FAQ", path: "/faq" })} />
       <section className="bg-[#EEF7F4] pt-[2rem] pb-[1rem] md:pt-[3rem] md:pb-[2rem] lg:pt-[8.6rem] lg:pb-[3.8rem]">
         <div className="ec">
           <h3 className="text-rust mb-[1.5rem] text-[1.6rem] leading-[1.2em] font-semibold uppercase">

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { cityFromParams, type CityParams } from "@/site/city-param";
@@ -14,7 +14,7 @@ export const dynamicParams = true;
 export async function generateMetadata({ params }: { params: CityParams }): Promise<Metadata> {
   const c = await cityFromParams(params);
   if (!areasHubReady(c)) return {};
-  return { ...areasWeServeData(c).meta, ...canonicalFor(c, AREAS_HUB_PATH) };
+  return pageMetadata(c, AREAS_HUB_PATH, areasWeServeData(c).meta);
 }
 
 export default async function AreasWeServePage({ params }: { params: CityParams }) {
@@ -24,7 +24,7 @@ export default async function AreasWeServePage({ params }: { params: CityParams 
   const guide = cityGuide(c);
   return (
     <>
-      <Breadcrumbs trail={breadcrumbs(c, { kind: "page", label: "Areas We Serve", path: AREAS_HUB_PATH })} />
+      <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "page", label: "Areas We Serve", path: AREAS_HUB_PATH })} />
       <section className="bg-[#EEF7F4] pt-[2rem] pb-[1rem] md:pt-[3rem] md:pb-[2rem] lg:pt-[8.6rem] lg:pb-[3.8rem]">
         <div className="ec">
           <h3 className="text-rust mb-[1.5rem] text-[1.6rem] leading-[1.2em] font-semibold uppercase">

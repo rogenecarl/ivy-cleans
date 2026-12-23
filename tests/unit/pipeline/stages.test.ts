@@ -615,6 +615,7 @@ describe('pipeline stages', () => {
           'cleaning-services',
           'cleaning-tips',
           'contact',
+          'contact-us',
           'faq',
           'home',
           'privacy-policy',

@@ -37,7 +37,7 @@ export default function Packages({
                   <div className="w-[35%] shrink-0 md:mr-[2rem] md:w-auto md:shrink md:basis-[40%]">
                     <Image
                       src={p.icon}
-                      alt=""
+                      alt={p.title}
                       width={156}
                       height={156}
                       className="mx-auto h-auto w-full max-w-[156px]"

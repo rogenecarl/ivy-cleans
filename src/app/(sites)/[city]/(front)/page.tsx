@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import Hero from "@/site/components/Hero";
 import FeaturedIn from "@/site/components/FeaturedIn";
 import Intro from "@/site/components/Intro";
@@ -35,10 +35,8 @@ export async function generateMetadata({
   params: CityParams;
 }): Promise<Metadata> {
   const c = await cityFromParams(params);
-  return {
-    ...frontPageMeta(c),
-    ...canonicalFor(c, "/"),
-  };
+  const meta = frontPageMeta(c);
+  return pageMetadata(c, "/", meta);
 }
 
 export default async function Home({ params }: { params: CityParams }) {

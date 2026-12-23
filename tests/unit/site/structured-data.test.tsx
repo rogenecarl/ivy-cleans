@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { renderToStaticMarkup } from 'react-dom/server'
 import JsonLd from '@/site/components/JsonLd'
 import { mapSrc } from '@/site/data/maps'
-import { BUSINESS_ID, faqPageJsonLd, localBusinessJsonLd, serviceJsonLd } from '@/site/data/structured-data'
+import { BUSINESS_ID, blogPostingJsonLd, faqPageJsonLd, localBusinessJsonLd, postalAddress, serviceJsonLd } from '@/site/data/structured-data'
 import { faqs } from '@/site/data/faqs'
 import { faqPageItems } from '@/site/data/faq-page'
 import { serviceBySlug } from '@/site/data/services/registry'
@@ -39,11 +39,13 @@ describe('localBusinessJsonLd', () => {
     expect(node['@id']).toBe(BUSINESS_ID)
     expect(node.name).toBe('Ivy Cleans')
     expect(node.telephone).toBe(orlando.phoneHref.replace(/^tel:\s*/, ''))
+    expect(node.email).toBe('Support@ivycleans.com')
     expect(node.address).toEqual({
       '@type': 'PostalAddress',
-      streetAddress: '123 Orange Ave, Orlando, FL 32801',
+      streetAddress: '123 Orange Ave',
       addressLocality: 'Orlando',
       addressRegion: 'FL',
+      postalCode: '32801',
       addressCountry: 'US',
     })
     expect((node.areaServed as { name: string }[]).map((a) => a.name)).toEqual(orlando.research.suburbs.map((s) => s.name))
@@ -53,14 +55,30 @@ describe('localBusinessJsonLd', () => {
   })
   it('adds url and geo for Minneapolis from the stored domain and map embed', () => {
     const node = localBusinessJsonLd(minneapolis)!
+    expect(node['@id']).toBe('https://www.ivycleans.com/#business')
     expect(node.url).toBe('https://www.ivycleans.com')
     expect(node.geo).toEqual({
       '@type': 'GeoCoordinates',
       latitude: 44.9648053,
       longitude: -93.3546582,
     })
-    expect(node.areaServed).toEqual(minneapolis.research.suburbs.map((s) => ({ '@type': 'Place', name: s.name })))
-    expect(node.sameAs).toBeUndefined()
+    expect(node.address).toEqual({
+      '@type': 'PostalAddress',
+      streetAddress: '5821 Cedar Lake Road, West Unit 208',
+      addressLocality: 'Minneapolis',
+      addressRegion: 'MN',
+      postalCode: '55416',
+      addressCountry: 'US',
+    })
+    expect(node.areaServed).toEqual(
+      minneapolis.research.suburbs.map((s) => ({
+        '@type': 'Place',
+        name: s.name,
+        url: `https://www.ivycleans.com/${s.slug}`,
+      })),
+    )
+    expect(node.logo).toBe('https://www.ivycleans.com/images/Logo.png')
+    expect(node.image).toEqual(minneapolis.ops!.photos!.map((p) => `https://www.ivycleans.com${p.path}`))
   })
   it('adds reviews, photos and founding date only when the ops block has them', () => {
     const node = localBusinessJsonLd({
@@ -94,6 +112,47 @@ describe('serviceJsonLd', () => {
       name: 'Ivy Cleans',
       telephone: orlando.phoneHref.replace(/^tel:\s*/, ''),
     })
+  })
+})
+
+describe('postalAddress', () => {
+  it('keeps the street line and lifts city, state and ZIP out of streetAddress', () => {
+    expect(postalAddress({ city: 'Orlando', state: 'FL' }, '120 W Robinson St, Orlando, FL 32801')).toEqual({
+      '@type': 'PostalAddress',
+      streetAddress: '120 W Robinson St',
+      addressLocality: 'Orlando',
+      addressRegion: 'FL',
+      postalCode: '32801',
+      addressCountry: 'US',
+    })
+  })
+})
+
+describe('blogPostingJsonLd', () => {
+  it('uses the post fields and an absolute URL on a live city', () => {
+    const node = blogPostingJsonLd(minneapolis, {
+      id: '1',
+      cityKey: 'minneapolis',
+      externalId: 'x',
+      slug: 'how-to-clean-bathroom-walls',
+      title: 'How to clean bathroom walls',
+      html: '<p>Hi</p>',
+      text: 'Hi',
+      excerpt: 'A short excerpt.',
+      metaTitle: null,
+      metaDescription: null,
+      imageUrl: 'https://cdn.example/hero.png',
+      imageAlt: 'A bathroom wall',
+      categories: [],
+      tags: [],
+      publishedAt: new Date('2026-12-17T00:52:11.000Z'),
+      updatedAt: new Date('2026-12-18T00:00:00.000Z'),
+    })
+    expect(node['@type']).toBe('BlogPosting')
+    expect(node.headline).toBe('How to clean bathroom walls')
+    expect(node.url).toBe('https://www.ivycleans.com/blog/how-to-clean-bathroom-walls')
+    expect(node.image).toBe('https://cdn.example/hero.png')
+    expect(node.datePublished).toBe('2026-12-17T00:52:11.000Z')
   })
 })
 

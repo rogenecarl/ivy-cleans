@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -18,7 +18,7 @@ export const dynamicParams = true;
 export async function generateMetadata({ params }: { params: CityParams }): Promise<Metadata> {
   const c = await cityFromParams(params);
   if (!aboutReady(c.ops)) return {};
-  return { ...aboutData(c).meta, ...canonicalFor(c, "/about") };
+  return pageMetadata(c, "/about", aboutData(c).meta);
 }
 
 const SECTION = "mb-[5rem] last:mb-0";
@@ -39,7 +39,7 @@ export default async function AboutPage({ params }: { params: CityParams }) {
 
   return (
     <>
-      <Breadcrumbs trail={breadcrumbs(c, { kind: "page", label: "About Us", path: "/about" })} />
+      <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "page", label: "About Us", path: "/about" })} />
       <section className="bg-[#EEF7F4] pt-[2rem] pb-[1rem] md:pt-[3rem] md:pb-[2rem] lg:pt-[8.6rem] lg:pb-[3.8rem]">
         <div className="ec">
           <h3 className="text-rust mb-[1.5rem] text-[1.6rem] leading-[1.2em] font-semibold uppercase">About Us</h3>
