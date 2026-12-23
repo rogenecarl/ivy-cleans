@@ -5,6 +5,7 @@ import { redirect } from 'next/navigation'
 import { revalidatePath } from 'next/cache'
 import {
   addPhotoLogic,
+  deleteSiteLogic,
   listCities,
   removeAboutStoryLogic,
   removePhotoLogic,
@@ -16,7 +17,7 @@ import {
   writeAboutStoryLogic,
   type ActionResult,
 } from '@/server/pipeline/admin-logic'
-import { ADMIN_BASE } from '@/server/auth/admin-routes'
+import { ADMIN_BASE, ADMIN_SITES } from '@/server/auth/admin-routes'
 import { requireAdmin } from '@/server/auth/auth-server'
 import { parseOpsForm } from './logic'
 import { recruitingFromForm } from '@/server/recruiting/settings-form'
@@ -138,4 +139,12 @@ export async function saveRecruitingAction(cityKey: string, formData: FormData):
   if (!result.ok) redirect(`${ADMIN_BASE}/sites/${cityKey}?error=${encodeURIComponent(result.error)}#recruiting`)
   revalidatePath(`${ADMIN_BASE}/sites/${cityKey}`)
   revalidatePath('/', 'layout')
+}
+
+// a site that is not live; the logic refuses a live one, so a stale button can't take a city down
+export async function deleteSiteAction(cityKey: string): Promise<ActionResult> {
+  await requireAdmin()
+  const result = await deleteSiteLogic(cityKey)
+  if (result.ok) revalidatePath(ADMIN_SITES)
+  return result
 }

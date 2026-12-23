@@ -26,6 +26,11 @@ export async function deleteRow(kind: string, key: string): Promise<void> {
   })
 }
 
+// the row itself goes; use only when no committed file would answer in its place
+export async function removeRow(kind: string, key: string): Promise<void> {
+  await prisma.contentEntry.deleteMany({ where: { kind, key } })
+}
+
 export async function listRows(kind: string): Promise<{ key: string; deleted: boolean }[]> {
   return prisma.contentEntry.findMany({ where: { kind }, select: { key: true, deleted: true } })
 }

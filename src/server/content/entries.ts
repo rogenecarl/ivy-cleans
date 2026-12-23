@@ -62,6 +62,17 @@ export async function deleteEntry(kind: EntryKind, key: string): Promise<void> {
 }
 
 /** Keys of the committed city or draft files. */
+/** Gone for good: the database row is removed, unless a committed file would then answer, which only a tombstone hides. */
+export async function purgeEntry(kind: EntryKind, key: string): Promise<void> {
+  if (usesDatabase()) {
+    const { deleteRow, removeRow } = await import('./db-store')
+    if ((await readFileEntry(kind, key)) !== null) await deleteRow(kind, key)
+    else await removeRow(kind, key)
+    return
+  }
+  await rm(filePath(kind, key), { force: true })
+}
+
 export async function listFileKeys(kind: 'city' | 'draft'): Promise<string[]> {
   let entries
   try {

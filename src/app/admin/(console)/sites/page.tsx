@@ -14,6 +14,7 @@ import { EmptyState, StagePill } from '@/app/admin/_components/ui'
 import { filterSites, paginate, parseSiteQuery, siteFilterHref, siteStatusCounts, sortProblemsFirst } from './list-logic'
 import { SiteStatusChips } from './site-status-chips'
 import { SiteSearch } from './site-search'
+import { DeleteSiteButton } from './delete-site-button'
 import { requireAdmin } from '@/server/auth/auth-server'
 import { cn } from '@/lib/utils'
 
@@ -287,6 +288,7 @@ function Actions({ site }: { site: View }) {
       <IconLink href={`${ADMIN_BASE}/sites/${site.key}`} label={`Settings for ${site.city}`} tip="Settings">
         <Settings className="size-4" aria-hidden="true" />
       </IconLink>
+      {!live && <DeleteSiteButton cityKey={site.key} city={site.city} />}
     </div>
   )
 }
