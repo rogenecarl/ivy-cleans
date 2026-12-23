@@ -9,6 +9,8 @@ import { listPosts } from "@/server/blog/store";
 import { postCards } from "@/server/blog/cards";
 import BlogCardGrid from "@/site/components/blog/BlogCardGrid";
 import Pagination from "@/site/components/blog/Pagination";
+import { cityGuide } from "@/site/data/cleaning-tips";
+import Link from "next/link";
 
 type BlogSearchParams = Promise<{ page?: string | string[] }>;
 
@@ -43,6 +45,7 @@ export default async function BlogPage({
   const { c, posts, pages, page } = await blogListing(params, searchParams);
   const cards = postCards(posts.slice((page - 1) * BLOG_PAGE_SIZE, page * BLOG_PAGE_SIZE), c);
   const base = cityHref(c, "/blog");
+  const guide = cityGuide(c);
   return (
     <>
       <Breadcrumbs trail={breadcrumbs(c, { kind: "page", label: "Blog", path: "/blog" })} />
@@ -59,6 +62,14 @@ export default async function BlogPage({
       </section>
       <section className="mt-0 mb-0 bg-white pt-[1rem] pb-[1rem] md:mt-[95px] md:mb-[95px] md:pt-0 md:pb-[3rem] lg:pb-[8.6rem]">
         <div className="ec">
+          {guide && page === 1 && (
+            <p className="mb-[3rem] text-center text-[1.8rem] leading-[1.5] text-[#333]">
+              Local guide:{" "}
+              <Link href={cityHref(c, guide.path)} className="text-rust underline">
+                {guide.h1}
+              </Link>
+            </p>
+          )}
           {cards.length > 0 ? (
             <BlogCardGrid cards={cards} />
           ) : (

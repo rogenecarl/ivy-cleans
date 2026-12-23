@@ -4,6 +4,8 @@ import { cityHref } from '@/server/content/interpolate'
 import { aboutReady } from '@/server/pipeline/about'
 import { allServices } from './services/registry'
 import { providerLink } from './recruiting'
+import { AREAS_HUB_PATH, areasHubReady } from './areas-we-serve'
+import { cityGuide } from './cleaning-tips'
 
 export type SiteData = {
   site: {
@@ -31,6 +33,7 @@ export type SiteData = {
 export function siteData(c: CityContent): SiteData {
   // last in the menu and the footer, a plain link: "Book Now" stays the only button
   const provider = providerLink(c)
+  const guide = cityGuide(c)
   return {
     site: {
       phone: c.phone,
@@ -42,6 +45,7 @@ export function siteData(c: CityContent): SiteData {
       nav: [
         { label: "Home", href: cityHref(c, "/") },
         { label: "Cleaning Services", href: cityHref(c, "/cleaning-services") },
+        ...(areasHubReady(c) ? [{ label: "Areas We Serve", href: cityHref(c, AREAS_HUB_PATH) }] : []),
         ...(aboutReady(c.ops) ? [{ label: "About Us", href: cityHref(c, "/about") }] : []),
         { label: "Blog", href: cityHref(c, "/blog") },
         { label: "Contact", href: cityHref(c, "/contact") },
@@ -80,8 +84,10 @@ export function siteData(c: CityContent): SiteData {
       ],
       footerLinks: [
         { label: "Home", href: cityHref(c, "/") },
+        ...(areasHubReady(c) ? [{ label: "Areas We Serve", href: cityHref(c, AREAS_HUB_PATH) }] : []),
         ...(aboutReady(c.ops) ? [{ label: "About Us", href: cityHref(c, "/about") }] : []),
         { label: "Blog", href: cityHref(c, "/blog") },
+        ...(guide ? [{ label: guide.navLabel, href: cityHref(c, guide.path) }] : []),
         { label: "Contact", href: cityHref(c, "/contact") },
         { label: "FAQ", href: cityHref(c, "/faq") },
         { label: "Privacy Policy", href: cityHref(c, "/privacy-policy") },

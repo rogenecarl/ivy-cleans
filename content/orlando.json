@@ -316,7 +316,8 @@
         ],
         "housingCharacter": "A master-planned community that began in 1985 (renamed Waterford Lakes in 1991) with more than 3,100 homes across 25 sub-communities, ranging 1,500-3,700 square feet and mostly built through the 1990s and early 2000s, including single-family homes, townhomes, and condos.",
         "neighbors": [
-          "avalon-park"
+          "avalon-park",
+          "oviedo"
         ],
         "conditions": [
           {
@@ -350,7 +351,9 @@
           "Cheney Heights"
         ],
         "housingCharacter": "Housing built mostly between 1970-1999 (some 1940-1969), primarily modest ranch-style single-family homes with attached garages plus apartment complexes, with a real split between gated/HOA townhome communities and older streets with no HOA.",
-        "neighbors": [],
+        "neighbors": [
+          "oviedo"
+        ],
         "conditions": [
           {
             "condition": "Mature oak tree canopy over tightly packed streets",
@@ -526,7 +529,9 @@
           "Ruby Lake"
         ],
         "housingCharacter": "Most homes were built between the 1970s and 1990s in a master-planned layout, mixing Minimal Traditional and Spanish eclectic ranch-style homes from the 1970s-80s with contemporary Spanish Revivals from the 1990s and early 2000s; sizes range from about 1,200 to over 9,000 square feet, and nearly all homes fall within an HOA except a few non-gated, no-HOA enclaves.",
-        "neighbors": [],
+        "neighbors": [
+          "winter-garden"
+        ],
         "conditions": [
           {
             "condition": "Mature oak-lined canopy streets throughout much of the area",
@@ -633,6 +638,90 @@
             "copySafe": true
           }
         ]
+      },
+      {
+        "name": "Winter Garden",
+        "slug": "winter-garden",
+        "subdivisions": [
+          "Historic Downtown",
+          "East Winter Garden",
+          "Stoneybrook West",
+          "Lake Cove Pointe",
+          "Winter Garden Shores",
+          "Tildenville",
+          "Crown Point",
+          "Beulah",
+          "Fowler Groves",
+          "Johns Lake"
+        ],
+        "housingCharacter": "Housing splits between the historic downtown around Plant Street, where 1920s-1950s bungalows and cottages sit on brick streets under mature oaks, established 1990s-2000s subdivisions north and west of downtown such as Lake Cove Pointe and Winter Garden Shores, the guard-gated golf community of Stoneybrook West, and newer townhomes and single-family houses clustered near Fowler Groves and the SR 429 corridor.",
+        "neighbors": [
+          "dr-phillips"
+        ],
+        "conditions": [
+          {
+            "condition": "Historic downtown bungalows and cottages on brick streets around Plant Street",
+            "implication": "Older wood floors, plaster or aged trim, and original bath tile need a gentler hand than modern surfaces, and brick paving tracks grit indoors.",
+            "copySafe": true
+          },
+          {
+            "condition": "Lake Apopka shoreline north of downtown, plus Johns Lake and Lake Beulah on the south and west edges",
+            "implication": "Near-lake homes pick up humidity-driven residue on glass and screens, and dock or shoreline grit tracks onto lanai tile.",
+            "copySafe": true
+          },
+          {
+            "condition": "Guard-gated Stoneybrook West and other HOA subdivisions west of downtown",
+            "implication": "Crews need a gate code, guard check-in, or a spot on the visitor list before a first visit.",
+            "copySafe": true
+          },
+          {
+            "condition": "Newer townhomes and houses near Winter Garden Village at Fowler Groves and the SR 429 corridor",
+            "implication": "Recently finished homes can still hold construction dust in vents, window tracks, and closet shelves.",
+            "copySafe": true
+          }
+        ]
+      },
+      {
+        "name": "Oviedo",
+        "slug": "oviedo",
+        "subdivisions": [
+          "Alafaya Woods",
+          "Twin Rivers",
+          "Riverside at Twin Rivers",
+          "Live Oak Reserve",
+          "Kingsbridge",
+          "Carillon",
+          "Little Creek",
+          "Black Hammock",
+          "Oviedo on the Park"
+        ],
+        "housingCharacter": "Most resale homes went up from the late 1980s through the 2000s: Alafaya Woods is a large 1985-1996 subdivision off Alafaya Trail, Twin Rivers is a golf community along Lockwood Boulevard, Live Oak Reserve is a 2001-2014 master-planned neighborhood on CR 419, and Black Hammock holds rural acreage on the south shore of Lake Jesup, many of those parcels in unincorporated Seminole County.",
+        "neighbors": [
+          "waterford-lakes",
+          "union-park"
+        ],
+        "conditions": [
+          {
+            "condition": "Large 1980s-1990s subdivisions such as Alafaya Woods and Twin Rivers",
+            "implication": "Original roofs, grout, and builder-grade baths are common, so a first visit often starts with a deeper pass on tile, vents, and fixtures before regular service.",
+            "copySafe": true
+          },
+          {
+            "condition": "Master-planned communities with HOAs, including Live Oak Reserve, Kingsbridge, and Carillon",
+            "implication": "Crews should plan for gate codes or visitor lists on the gated pockets, and amenity-center traffic can track grit toward nearby homes.",
+            "copySafe": true
+          },
+          {
+            "condition": "Water nearby: Lake Jesup, Lake Charm, the Econlockhatchee River, and neighborhood retention ponds",
+            "implication": "Homes near water hold more humidity on lanais and sliders, with mineral film on screens and extra insects in door tracks.",
+            "copySafe": true
+          },
+          {
+            "condition": "Rural Black Hammock acreage on wells and septic, much of it outside city limits",
+            "implication": "Longer driveways and unpaved approaches bring more soil indoors, and well water can leave heavier mineral spotting on fixtures than city water.",
+            "copySafe": true
+          }
+        ]
       }
     ],
     "zips": [
@@ -644,7 +733,9 @@
       "32819",
       "32824",
       "32828",
-      "32839"
+      "32839",
+      "34787",
+      "32765"
     ],
     "conditions": [
       {
@@ -748,8 +839,14 @@
     "service.airbnb-cleaning.local": "Same-day turnovers are where the humidity shows up. A shower that sat closed for five days between guests in a Kissimmee pool home grows a gray film along the grout and the door track, and guests photograph it. We treat grout and silicone on every turnover instead of wiping the tile and calling it done, and we leave bathroom doors and vanity drawers open so the room dries before the next check-in. Afternoon storms are the other one. Guests come back from a day out soaked, and the entry tile, the mat, and the slider track collect sand and mud daily, so we mop the transitions and baseboards too, not just the open middle of the floor.",
     "service.post-construction-cleaning.local": "Most of the renovation work we clean out here happens over tile or LVP on a concrete slab, and that changes the order we work in. Drywall dust doesn’t sit on top of a hard floor the way it does on carpet — it drops into every grout line and floor transition, and one pass with a damp mop turns it into a gray paste that dries back in. We dry-vacuum the grout first, then wet-clean it, then go over it again once the walls and trim are done. Humidity is the other factor: with the AC running through a build, fine dust settles onto vent grilles, fan blades and window tracks, so those come last, after we’ve stopped raising dust. New builds around Lake Nona get the same sequence.",
     "service.pre-listing-cleaning.local": "Buyers in Orlando look down. Tile and LVP run through most of the houses we clean here, and grout lines yellow and shadow along baseboards and door transitions long before the floor itself looks dirty — that’s the humidity, not neglect. So before photos, we spend real time on grout, transitions and baseboard edges rather than just running a mop over 1,800 square feet of tile. In a Waterford Lakes house with tile through the whole first floor, that’s the difference between listing photos that look bright and ones that look tired. Bathrooms get the same treatment. Mildew film on shower ceilings, caulk lines and the wall behind the toilet builds year-round here, and it’s the first thing a careful buyer notices at a showing.",
-    "recruit.jobs.local": "Orlando-area jobs cover a wide mix of homes, and the week rarely repeats itself. Around Winter Park, College Park and Thornton Park you will clean older homes: craftsman bungalows, Florida cottages and historic houses with wood floors and original tile that need a gentler touch. Avalon Park, Waterford Lakes and Lake Nona lean newer, with open kitchens, big islands and planned neighborhoods. Kissimmee, Union Park and Meadow Woods are mostly single-story stucco and block homes with tile running through the main rooms, and downtown brings condos in high-rise towers.\n\nCentral Florida weather sets the pace of most visits. Humidity sits in bathrooms most of the year, so grout, caulk and shower glass take real attention, and hard water leaves a film on fixtures. Oak and pine pollen settles on sills and screens in spring, and sandy soil comes in on shoes all year. Cleaners who have worked in Florida homes before find the routine familiar, and anyone new picks up the local habits within a few visits.",
-    "recruit.partner.local": "Handed-off work covers the Orlando area, reaching from Winter Park, Maitland and Altamonte Springs in the north to Kissimmee, Meadow Woods and Lake Nona in the south. Partner crews usually settle into one part of town. An east side crew can stay busy between Avalon Park, Waterford Lakes and Union Park, while a west side crew might cover Dr. Phillips, College Park and downtown and keep drive times short.\n\nExpect a broad range of homes from job to job: historic bungalows and cottages near the lakes, mid-century ranch homes, newer two-story builds in master-planned communities, stucco and block homes with tile floors, and downtown condos. High-rise condo jobs downtown usually mean building access and elevator time, so those visits run a little longer. Humidity, hard water and sandy floors are part of nearly every job here, so bathrooms, glass and entries take steady attention all year. Crews that already know Central Florida homes tend to fit in quickly."
+    "recruit.jobs.local": "Orlando-area jobs cover a wide mix of homes, and the week rarely repeats itself. Around Winter Park, Winter Garden, College Park and Thornton Park you will clean older homes: craftsman bungalows, Florida cottages and historic houses with wood floors and original tile that need a gentler touch. Avalon Park, Waterford Lakes, Oviedo and Lake Nona lean newer, with open kitchens, big islands and planned neighborhoods. Kissimmee, Union Park and Meadow Woods are mostly single-story stucco and block homes with tile running through the main rooms, and downtown brings condos in high-rise towers.\n\nCentral Florida weather sets the pace of most visits. Humidity sits in bathrooms most of the year, so grout, caulk and shower glass take real attention, and hard water leaves a film on fixtures. Oak and pine pollen settles on sills and screens in spring, and sandy soil comes in on shoes all year. Cleaners who have worked in Florida homes before find the routine familiar, and anyone new picks up the local habits within a few visits.",
+    "recruit.partner.local": "Handed-off work covers the Orlando area, reaching from Winter Park, Winter Garden, Maitland and Altamonte Springs in the north and west to Kissimmee, Meadow Woods and Lake Nona in the south, with Oviedo on the northeast side. Partner crews usually settle into one part of town. An east side crew can stay busy between Avalon Park, Waterford Lakes, Union Park and Oviedo, while a west side crew might cover Winter Garden, Dr. Phillips, College Park and downtown and keep drive times short.\n\nExpect a broad range of homes from job to job: historic bungalows and cottages near the lakes, mid-century ranch homes, newer two-story builds in master-planned communities, stucco and block homes with tile floors, and downtown condos. High-rise condo jobs downtown usually mean building access and elevator time, so those visits run a little longer. Humidity, hard water and sandy floors are part of nearly every job here, so bathrooms, glass and entries take steady attention all year. Crews that already know Central Florida homes tend to fit in quickly.",
+    "suburb.winter-garden.intro": "Our crews clean homes across Winter Garden, from the brick streets around Plant Street to the gated fairways at Stoneybrook West. Downtown, oak shade keeps porches slow to dry, and grit off the old paving walks straight through the front door. Out toward Lake Apopka and Johns Lake the work shifts to glass, screens, and lanai tile. We plan a regular house cleaning here around those two kinds of streets rather than treating the whole city as one subdivision.",
+    "suburb.winter-garden.homes": "Historic Downtown and East Winter Garden still hold bungalows and cottages from the 1920s through the 1950s, with wood floors, tighter rooms, and bath tile that wants less water than a modern surface. Tildenville and Crown Point sit nearby with a similar older feel. North of downtown, Lake Cove Pointe and Winter Garden Shores are established single-family streets from the 1990s and 2000s, tile or LVP over slab, trees filled in, fittings due for a deeper scrub. Stoneybrook West is guard-gated around its golf course, so we take the gate code or check in before we park. Near Fowler Groves and Beulah the mix includes townhomes and newer houses, some still holding construction dust when we arrive for a first clean.",
+    "suburb.winter-garden.local": "The oaks over Plant Street and the historic blocks drop leaf litter, sap, and pollen onto sills, screens, and entry tile, and the shade keeps that film damp. Homes toward Lake Apopka, Johns Lake, and Lake Beulah pick up humidity on the water-facing glass and grit from the shoreline, so sliders and lanai doors need more than a dry dust. Humidity sits high most of the year, which is why we treat grout, shower corners, and baseboards for mildew rather than waiting for summer. The air conditioning runs nearly year-round and loads fan blades and return vents with pollen. After a storm, sandy rain and mud show up first at the threshold.",
+    "suburb.oviedo.intro": "We clean houses across Oviedo, from Alafaya Woods off Alafaya Trail to Twin Rivers along Lockwood Boulevard and Live Oak Reserve farther east on CR 419. A lot of the week is established 1980s-2000s subdivisions with HOA pools and ponds behind the lots. North toward Black Hammock the streets open into acreage along Lake Jesup, with longer drives and more soil on the shoes. Our regular house cleaning here starts at the entry and the lanai, then works inward to the rooms humidity never quite leaves.",
+    "suburb.oviedo.homes": "Alafaya Woods is the large south-side subdivision built from the mid-1980s into the 1990s: single-family houses with tile through the main rooms, original baths in many of them, and grout that has gone dull along the traffic lanes. Twin Rivers and Riverside at Twin Rivers sit on both sides of Lockwood, golf-course lots on one side and tighter 1990s streets on the other, with roofs and fixtures old enough that a first visit often needs a deeper pass. Live Oak Reserve, Kingsbridge, and Carillon run newer and more master-planned, with amenity centers and HOA rules. Oviedo on the Park holds townhomes and condos closer to downtown. Out in Black Hammock the houses sit on acreage, many on wells, and the approach itself tracks soil indoors.",
+    "suburb.oviedo.local": "Ponds, Lake Charm, the Econlockhatchee, and Lake Jesup keep the air heavy on the water side of a house, so lanai screens, slider tracks, and the tile behind them pick up mineral film and insects. In Alafaya Woods and Twin Rivers the older grout and shower glass show hard-water haze and mildew sooner than a new build would. Oak and pine pollen settles on sills, blinds, and fan blades, and the air conditioning moves it from room to room most of the year. After summer storms, mud from yards and unpaved Black Hammock drives lands on entry floors. We scrub grout lines and wipe vents on every visit rather than mopping over what the weather left."
   },
   "links": {
     "suburb.winter-park.intro": [
@@ -1020,6 +1117,42 @@
       {
         "anchor": "New builds around Lake Nona",
         "href": "/lake-nona"
+      }
+    ],
+    "suburb.winter-garden.intro": [
+      {
+        "anchor": "a regular house cleaning here",
+        "href": "/services/standard-cleaning"
+      }
+    ],
+    "suburb.winter-garden.homes": [
+      {
+        "anchor": "when we arrive for a first clean",
+        "href": "/services/post-construction-cleaning"
+      }
+    ],
+    "suburb.winter-garden.local": [
+      {
+        "anchor": "we treat grout, shower corners, and baseboards",
+        "href": "/services/deep-cleaning"
+      }
+    ],
+    "suburb.oviedo.intro": [
+      {
+        "anchor": "Our regular house cleaning here",
+        "href": "/services/standard-cleaning"
+      }
+    ],
+    "suburb.oviedo.homes": [
+      {
+        "anchor": "a first visit often needs a deeper pass",
+        "href": "/services/deep-cleaning"
+      }
+    ],
+    "suburb.oviedo.local": [
+      {
+        "anchor": "We scrub grout lines and wipe vents",
+        "href": "/services/deep-cleaning"
       }
     ]
   },

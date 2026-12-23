@@ -17,6 +17,10 @@ function sentences(text: string): string[] {
   return out
 }
 
+export function firstSentence(text: string): string {
+  return sentences(text.replace(/\s+/g, ' ').trim())[0] ?? ''
+}
+
 export function frontPageMeta(c: { city: string; state: string }): { title: string; description: string } {
   return {
     title: `House Cleaning in ${c.city}, ${c.state} | Ivy Cleans`,
