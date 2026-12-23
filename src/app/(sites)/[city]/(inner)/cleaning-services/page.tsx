@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { csMeta, rooms } from "@/site/data/cleaning-services";
@@ -12,7 +12,7 @@ import ServiceLinks from "@/site/components/cleaning-services/ServiceLinks";
 
 export async function generateMetadata({ params }: { params: CityParams }): Promise<Metadata> {
   const c = await cityFromParams(params);
-  return { ...csMeta(c), ...canonicalFor(c, "/cleaning-services") };
+  return pageMetadata(c, "/cleaning-services", csMeta(c));
 }
 
 export default async function CleaningServicesPage({ params }: { params: CityParams }) {
@@ -21,6 +21,7 @@ export default async function CleaningServicesPage({ params }: { params: CityPar
   return (
     <>
       <Breadcrumbs
+        city={c}
         trail={breadcrumbs(c, { kind: "page", label: "Cleaning Services", path: "/cleaning-services" })}
       />
       <PlansHeader city={c.city} state={c.state} />

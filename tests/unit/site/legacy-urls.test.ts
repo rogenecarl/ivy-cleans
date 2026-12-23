@@ -23,6 +23,7 @@ describe('legacyTarget', () => {
 
   it('sends the old pages to their replacements', () => {
     expect(legacyTarget('book')).toBe('/book-now')
+    expect(legacyTarget('contact-us')).toBe('/contact')
     expect(legacyTarget('move-in-move-out-cleaning-st-paul-mn')).toBe('/services/move-in-move-out-cleaning')
     expect(isRetiredLegacyPost('book')).toBe(false)
   })

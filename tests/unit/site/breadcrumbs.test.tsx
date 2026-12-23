@@ -70,7 +70,7 @@ describe('<Breadcrumbs>', () => {
   const trail = breadcrumbs(minneapolis, { kind: 'area', name: 'Edina', slug: 'house-cleaning-edina' })
 
   it('links every crumb but the current page, which is text with aria-current', () => {
-    const html = renderToStaticMarkup(<Breadcrumbs trail={trail} />)
+    const html = renderToStaticMarkup(<Breadcrumbs city={minneapolis} trail={trail} />)
     expect(html).toContain('aria-label="Breadcrumb"')
     expect(html.match(/<a /g)?.length).toBe(2)
     expect(html).toContain('href="/"')
@@ -80,23 +80,25 @@ describe('<Breadcrumbs>', () => {
   })
 
   it('emits the BreadcrumbList from the same trail', () => {
-    const html = renderToStaticMarkup(<Breadcrumbs trail={trail} />)
+    const html = renderToStaticMarkup(<Breadcrumbs city={minneapolis} trail={trail} />)
     const m = /<script type="application\/ld\+json">(.*?)<\/script>/.exec(html)
     expect(m).not.toBeNull()
     const ld = JSON.parse(m![1])
-    expect(ld).toEqual(breadcrumbListJsonLd(trail))
+    expect(ld).toEqual(breadcrumbListJsonLd(trail, 'https://www.ivycleans.com'))
+    expect(ld.itemListElement[0].item).toBe('https://www.ivycleans.com')
+    expect(ld.itemListElement[2].item).toBe('https://www.ivycleans.com/house-cleaning-edina')
   })
 
   it('cannot be broken out of by a title containing </script>', () => {
     const hostile = [{ label: 'Home', href: '/' }, { label: 'x</script><b>y', href: '/x' }]
-    const html = renderToStaticMarkup(<Breadcrumbs trail={hostile} />)
+    const html = renderToStaticMarkup(<Breadcrumbs city={minneapolis} trail={hostile} />)
     // exactly one closing script tag: the real one
     expect(html.match(/<\/script>/g)?.length).toBe(1)
     expect(JSON.parse(/<script type="application\/ld\+json">(.*?)<\/script>/.exec(html)![1]).itemListElement[1].name).toBe('x</script><b>y')
   })
 
   it('renders nothing for a trail with no parent', () => {
-    expect(renderToStaticMarkup(<Breadcrumbs trail={[{ label: 'Home', href: '/' }]} />)).toBe('')
+    expect(renderToStaticMarkup(<Breadcrumbs city={minneapolis} trail={[{ label: 'Home', href: '/' }]} />)).toBe('')
   })
 })
 

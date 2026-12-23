@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { cityFromParams } from "@/site/city-param";
@@ -28,7 +28,7 @@ async function resolve(params: Params): Promise<{ c: CityContent; r: Recruiting;
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { c, r, slug } = await resolve(params);
   const { meta } = partnerPageData(c, r);
-  return { title: meta.title, description: meta.description, ...canonicalFor(c, partnerPath(slug)) };
+  return pageMetadata(c, partnerPath(slug), meta);
 }
 
 export default async function PartnerPage({ params }: { params: Params }) {
@@ -37,7 +37,7 @@ export default async function PartnerPage({ params }: { params: Params }) {
   const { site } = siteData(c);
   return (
     <>
-      <Breadcrumbs trail={breadcrumbs(c, { kind: "page", label: "Subcontract Work", path: partnerPath(slug) })} />
+      <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "page", label: "Subcontract Work", path: partnerPath(slug) })} />
       <RecruitPage
         overline="Partner with Ivy Cleans"
         h1={data.h1}

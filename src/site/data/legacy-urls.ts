@@ -99,6 +99,7 @@ export const LEGACY_POST_SLUGS: readonly string[] = [
 // old URLs with a closer match than /blog; vavada-casino (injected spam) is left out on purpose and 404s
 const TARGETS: Record<string, string> = {
   book: '/book-now',
+  'contact-us': '/contact',
   'move-in-move-out-cleaning-st-paul-mn': '/services/move-in-move-out-cleaning',
   'move-in-out-cleaning-checklist': '/services/move-in-move-out-cleaning',
   'is-deep-cleaning-recommended-before-moving-into-a-new-house': '/services/move-in-move-out-cleaning',

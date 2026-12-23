@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { cityFromParams, type CityParams } from "@/site/city-param";
@@ -31,7 +31,7 @@ export async function generateMetadata({
   searchParams: BlogSearchParams;
 }): Promise<Metadata> {
   const { c, page } = await blogListing(params, searchParams);
-  return { ...blogMeta(c), ...canonicalFor(c, blogCanonicalPath(page)) };
+  return pageMetadata(c, blogCanonicalPath(page), blogMeta(c));
 }
 
 // post-32.css: heading band ca03b5d (eyebrow 6a04ca1, h2 aa875ed), posts section aff2ced
@@ -48,7 +48,7 @@ export default async function BlogPage({
   const guide = cityGuide(c);
   return (
     <>
-      <Breadcrumbs trail={breadcrumbs(c, { kind: "page", label: "Blog", path: "/blog" })} />
+      <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "page", label: "Blog", path: "/blog" })} />
       <section className="bg-[#EEF7F4] pt-[2rem] pb-[1rem] md:pt-[3rem] md:pb-[2rem] lg:pt-[8.6rem] lg:pb-[3.8rem]">
         <div className="ec">
           {/* 6a04ca1: margin 5rem 0 -0.5rem — nets to a 1.5rem gap to the h2 */}

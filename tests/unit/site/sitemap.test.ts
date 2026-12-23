@@ -28,7 +28,7 @@ describe('sitemapPaths', () => {
     }
   })
 
-  it('leaves out /home, whose canonical is the front page', () => {
+  it('leaves out /home, which redirects to the front page', () => {
     expect(sitemapPaths(withAreas)).not.toContain('/home')
   })
 

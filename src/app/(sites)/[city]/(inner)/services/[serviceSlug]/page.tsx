@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import { metaDescription } from "@/site/data/meta";
 import { notFound } from "next/navigation";
 import { cityFromParams } from "@/site/city-param";
@@ -61,17 +61,17 @@ export async function generateMetadata({
   const path = `/services/${(await params).serviceSlug}`;
   if (entry.kind === "template") {
     const { meta } = entry.content(c);
-    return { title, description: metaDescription(meta.description), ...canonicalFor(c, path) };
+    return pageMetadata(c, path, { title, description: metaDescription(meta.description) });
   }
   const { moveOutMeta } = moveOutData(c);
-  return { title, description: metaDescription(moveOutMeta.description), ...canonicalFor(c, path) };
+  return pageMetadata(c, path, { title, description: metaDescription(moveOutMeta.description) });
 }
 
 export default async function ServicePage({ params }: { params: ServiceParams }) {
   const { c, entry } = await resolveService(params);
   return (
     <>
-      <Breadcrumbs trail={breadcrumbs(c, { kind: "service", slug: entry.slug })} />
+      <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "service", slug: entry.slug })} />
       {entry.kind === "template" ? (
         <TemplateService c={c} content={entry.content} />
       ) : (

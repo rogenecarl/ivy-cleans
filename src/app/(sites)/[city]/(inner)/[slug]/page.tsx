@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -75,7 +75,7 @@ export const dynamicParams = true;
 export async function generateMetadata({ params }: { params: SlugParams }): Promise<Metadata> {
   const resolved = await resolveSlug(params);
   const { suburbMeta } = suburbData(resolved.c, resolved.suburb);
-  return { title: suburbMeta.title, description: suburbMeta.description, ...canonicalFor(resolved.c, `/${resolved.suburb.slug}`) };
+  return pageMetadata(resolved.c, `/${resolved.suburb.slug}`, suburbMeta);
 }
 
 export default async function InnerSlugPage({ params }: { params: SlugParams }) {
@@ -93,7 +93,7 @@ function SuburbPage({ c, suburb }: { c: CityContent; suburb: SuburbRef }) {
   const recruit = areaRecruitLine(c, suburb);
   return (
     <>
-      <Breadcrumbs trail={breadcrumbs(c, { kind: "area", name: suburb.name, slug: suburb.slug })} />
+      <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "area", name: suburb.name, slug: suburb.slug })} />
       <SuburbHero hero={hero} bookHref={innerSite.bookUrl} />
       <HouseCleaning houseCleaning={houseCleaning} />
       <SuburbBenefits benefits={benefits} bookHref={innerSite.bookUrl} />

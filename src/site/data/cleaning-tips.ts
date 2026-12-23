@@ -1,5 +1,6 @@
 import type { CityContent } from '@/server/content/types'
 import { cityHref, cityKeyOf } from '@/server/content/interpolate'
+import { absoluteHref, cityOrigin } from './seo'
 
 export const CLEANING_TIPS_PATH = '/cleaning-tips'
 
@@ -82,6 +83,7 @@ export function guideFaqJsonLd(guide: CityGuide): Record<string, unknown> {
 }
 
 export function guideArticleJsonLd(c: CityContent, guide: CityGuide): Record<string, unknown> {
+  const url = cityOrigin(c) ? absoluteHref(c, guide.path) : guide.path
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -89,5 +91,7 @@ export function guideArticleJsonLd(c: CityContent, guide: CityGuide): Record<str
     description: guide.meta.description,
     about: { '@type': 'City', name: c.city },
     author: { '@type': 'Organization', name: 'Ivy Cleans' },
+    url,
+    mainEntityOfPage: url,
   }
 }

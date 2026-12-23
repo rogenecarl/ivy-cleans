@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { cityFromParams } from "@/site/city-param";
@@ -34,7 +34,7 @@ async function resolve(params: Params): Promise<{ c: CityContent; r: Recruiting;
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { c, r, page } = await resolve(params);
   const { meta } = jobPageData(c, r, page);
-  return { title: meta.title, description: meta.description, ...canonicalFor(c, jobPath(page ? page.slug : r.slug)) };
+  return pageMetadata(c, jobPath(page ? page.slug : r.slug), meta);
 }
 
 export default async function JobPage({ params }: { params: Params }) {
@@ -48,7 +48,7 @@ export default async function JobPage({ params }: { params: Params }) {
     : breadcrumbs(c, { kind: "page", label: "Cleaning Jobs", path: jobPath(r.slug) });
   return (
     <>
-      <Breadcrumbs trail={trail} />
+      <Breadcrumbs city={c} trail={trail} />
       <RecruitPage
         overline="Become a Cleaning Provider"
         h1={data.h1}
