@@ -62,7 +62,12 @@ export async function researchStep({ client, key, draft, item }: StepArgs): Prom
       void appendProgress(key, { stage: 'research', kind: e.kind, label: e.label }).catch(() => {})
     }
     await appendProgress(key, { stage: 'research', kind: 'search', label })
-    parts[item] = await client.research(prompt, modelKey, onEvent, { maxSearches })
+    const result = await client.research(prompt, modelKey, onEvent, { maxSearches })
+    // a pass with no sources is a failed pass: every fact in it would be dropped as unsourced when the findings are organised
+    if (result.sources.length === 0) {
+      throw new Error(`research for "${label}" came back without a single web source — run this step again`)
+    }
+    parts[item] = result
     await saveDraft(key, draft)
   }
 
@@ -153,6 +158,10 @@ async function structure(client: ModelClient, key: string, draft: DraftDoc): Pro
   // the gate runs here, before anything downstream can see a skipped area
   const { scored } = applyUniquenessGate(acceptedResearch(normalized, draft.claims))
   const r = researchFromClaims(normalized, draft.claims)
+  // a city with no areas would be written and published without a single area page
+  if (r.suburbs.length === 0) {
+    throw new Error(`organising the findings for ${facts.city} left no areas — run research's last step again`)
+  }
   draft.research = r
   const skipped = scored.filter((s) => s.verdict === 'skip')
   // subdivisions, not landmarks, are the count that matters
