@@ -90,6 +90,7 @@ export function linkGraph(c: CityContent): LinkGraph {
   ] as const) {
     crumb(page, { kind: 'page', label, path: page })
   }
+  for (const slug of SERVICE_SLUGS) link('/cleaning-services', `${prefix}/services/${slug}`)
   link('/faq', `${prefix}/contact`)
   if (aboutReady(c.ops)) {
     link('/about', `${prefix}/contact`)

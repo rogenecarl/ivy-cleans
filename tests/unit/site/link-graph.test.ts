@@ -15,6 +15,8 @@ const keys = (await readdir('content', { withFileTypes: true }))
 const cities: CityContent[] = [...(await Promise.all(keys.map((k) => getCity(k)))), await loadCityFixture('miami'), await loadCityFixture('testville')]
 
 const NO_CRUMB = new Set(['/', '/home', '/book-now'])
+// /home stays reachable by URL; its canonical is /, so nav no longer points crawlers at it
+const NO_INBOUND_OK = new Set(['/home'])
 
 describe.each(cities.map((c) => [c.city, c] as const))('%s', (_name, c) => {
   const graph = linkGraph(c)
@@ -34,7 +36,17 @@ describe.each(cities.map((c) => [c.city, c] as const))('%s', (_name, c) => {
   })
 
   it('no page has zero inbound links', () => {
-    for (const page of graph.pages) expect(inboundOf.get(page)!.size, page).toBeGreaterThan(0)
+    for (const page of graph.pages) {
+      if (NO_INBOUND_OK.has(page)) continue
+      expect(inboundOf.get(page)!.size, page).toBeGreaterThan(0)
+    }
+  })
+
+  it('/cleaning-services links in the body to every service page', () => {
+    const outbound = graph.edges.get('/cleaning-services')!
+    for (const slug of ['standard-cleaning', 'deep-cleaning', 'move-in-move-out-cleaning', 'apartment-cleaning', 'airbnb-cleaning', 'post-construction-cleaning', 'pre-listing-cleaning']) {
+      expect(outbound.has(`/services/${slug}`), slug).toBe(true)
+    }
   })
 
   it('every area page is linked from a service page, and from another area when it has neighbours', () => {

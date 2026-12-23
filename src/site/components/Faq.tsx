@@ -25,29 +25,37 @@ export default function Faq() {
             If you need further assistance, please do not hesitate to contact us.
           </p>
           <div>
-            {faqs.map((f, i) => (
-              /* live accordion item: border-radius 10px, 2rem bottom margin */
-              <div key={f.q} className="mb-[2rem] overflow-hidden rounded-[10px]">
-                <button
-                  onClick={() => setOpenIdx(openIdx === i ? null : i)}
-                  aria-expanded={openIdx === i}
-                  className="flex w-full items-center justify-between gap-[2rem] bg-white p-[2rem] text-left"
-                >
-                  <span className="text-brand text-[1.8rem] leading-[1.2em] font-semibold md:text-[2rem]">
-                    {f.q}
-                  </span>
-                  <span className="text-brand shrink-0 text-[1.6rem] leading-none">
-                    {openIdx === i ? "−" : "+"}
-                  </span>
-                </button>
-                {openIdx === i && (
-                  /* .elementor-tab-content: 0/2rem/2rem padding, 5px #40907a bottom border */
-                  <div className="border-brand border-b-[5px] bg-white px-[2rem] pb-[2rem] text-[1.6rem] leading-[1.2em] font-light">
+            {faqs.map((f, i) => {
+              const open = openIdx === i;
+              const panelId = `front-faq-answer-${i}`;
+              return (
+                /* live accordion item: border-radius 10px, 2rem bottom margin */
+                <div key={f.q} className="mb-[2rem] overflow-hidden rounded-[10px]">
+                  <button
+                    type="button"
+                    onClick={() => setOpenIdx(open ? null : i)}
+                    aria-expanded={open}
+                    aria-controls={panelId}
+                    className="flex w-full items-center justify-between gap-[2rem] bg-white p-[2rem] text-left"
+                  >
+                    <span className="text-brand text-[1.8rem] leading-[1.2em] font-semibold md:text-[2rem]">
+                      {f.q}
+                    </span>
+                    <span className="text-brand shrink-0 text-[1.6rem] leading-none">
+                      {open ? "−" : "+"}
+                    </span>
+                  </button>
+                  {/* Keep every answer in the HTML; hide collapsed ones so crawlers still see them. */}
+                  <div
+                    id={panelId}
+                    hidden={!open}
+                    className="border-brand border-b-[5px] bg-white px-[2rem] pb-[2rem] text-[1.6rem] leading-[1.2em] font-light"
+                  >
                     {f.a}
                   </div>
-                )}
-              </div>
-            ))}
+                </div>
+              );
+            })}
           </div>
         </div>
       </div>

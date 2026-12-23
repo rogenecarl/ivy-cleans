@@ -4,18 +4,33 @@ import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { cityFromParams, type CityParams } from "@/site/city-param";
 import { cityHref, cityKeyOf } from "@/server/content/interpolate";
-import { blogMeta } from "@/site/data/blog";
+import { BLOG_PAGE_SIZE, blogCanonicalPath, blogMeta, blogPageCount, blogPageNumber } from "@/site/data/blog";
 import { listPosts } from "@/server/blog/store";
 import { postCards } from "@/server/blog/cards";
 import BlogCardGrid from "@/site/components/blog/BlogCardGrid";
 import Pagination from "@/site/components/blog/Pagination";
 
-export async function generateMetadata({ params }: { params: CityParams }): Promise<Metadata> {
+type BlogSearchParams = Promise<{ page?: string | string[] }>;
+
+async function blogListing(params: CityParams, searchParams: BlogSearchParams) {
   const c = await cityFromParams(params);
-  return { ...blogMeta(c), ...canonicalFor(c, "/blog") };
+  // the store is optional here: a database outage must not take the blog page down
+  const posts = await listPosts(cityKeyOf(c)).catch(() => []);
+  const pages = blogPageCount(posts.length);
+  const page = blogPageNumber((await searchParams).page, pages);
+  return { c, posts, pages, page };
 }
 
-const PAGE_SIZE = 9;
+export async function generateMetadata({
+  params,
+  searchParams,
+}: {
+  params: CityParams;
+  searchParams: BlogSearchParams;
+}): Promise<Metadata> {
+  const { c, page } = await blogListing(params, searchParams);
+  return { ...blogMeta(c), ...canonicalFor(c, blogCanonicalPath(page)) };
+}
 
 // post-32.css: heading band ca03b5d (eyebrow 6a04ca1, h2 aa875ed), posts section aff2ced
 export default async function BlogPage({
@@ -23,15 +38,10 @@ export default async function BlogPage({
   searchParams,
 }: {
   params: Promise<{ city: string }>;
-  searchParams: Promise<{ page?: string }>;
+  searchParams: BlogSearchParams;
 }) {
-  const c = await cityFromParams(params);
-  // the store is optional here: a database outage must not take the blog page down
-  const posts = await listPosts(cityKeyOf(c)).catch(() => []);
-  const pages = Math.max(1, Math.ceil(posts.length / PAGE_SIZE));
-  const requested = Number((await searchParams).page ?? "1");
-  const page = Number.isInteger(requested) ? Math.min(Math.max(requested, 1), pages) : 1;
-  const cards = postCards(posts.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE), c);
+  const { c, posts, pages, page } = await blogListing(params, searchParams);
+  const cards = postCards(posts.slice((page - 1) * BLOG_PAGE_SIZE, page * BLOG_PAGE_SIZE), c);
   const base = cityHref(c, "/blog");
   return (
     <>
