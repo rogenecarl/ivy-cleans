@@ -11,8 +11,8 @@ import { requireAdmin } from '@/server/auth/auth-server'
 
 // Progress screen: reads the sidecar so the runner starts from the stages already done. force-dynamic.
 export const dynamic = 'force-dynamic'
-// one model call per request can run for minutes; the platform default kills it first
-export const maxDuration = 300
+// one model call per request can run for minutes (organising a 10-area city ran past 300s); 800s is the Vercel Pro ceiling
+export const maxDuration = 800
 
 export default async function GeneratePage({ params }: { params: Promise<{ key: string }> }) {
   // own guard: admin-only, and layouts don't re-render on soft navigation

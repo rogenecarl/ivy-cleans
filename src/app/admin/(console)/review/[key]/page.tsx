@@ -31,8 +31,8 @@ const SHOW_REGENERATE = false
 const SHOW_ADVISORY_FINDINGS = false
 
 export const dynamic = 'force-dynamic'
-// one model call per request can run for minutes; the platform default kills it first
-export const maxDuration = 300
+// one model call per request can run for minutes (organising a 10-area city ran past 300s); 800s is the Vercel Pro ceiling
+export const maxDuration = 800
 
 const TABS = [
   { id: 'checklist', label: 'Checklist' },
