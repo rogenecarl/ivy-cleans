@@ -207,6 +207,7 @@ describe('admin-only pipeline actions', () => {
     ['removeAboutStoryAction', SITES, (m) => m.removeAboutStoryAction('miami')],
     ['saveContactAction', SITES, (m) => m.saveContactAction('miami', new FormData())],
     ['saveRecruitingAction', SITES, (m) => m.saveRecruitingAction('miami', new FormData())],
+    ['deleteSiteAction', SITES, (m) => m.deleteSiteAction('miami')],
   ]
 
   // actions covered by their own describes below, not by the admin-only loop

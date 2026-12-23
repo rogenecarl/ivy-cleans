@@ -1,6 +1,6 @@
-import { readEntry } from '@/server/content/entries'
+import { purgeEntry, readEntry, writeEntry } from '@/server/content/entries'
 import { findDraft, listDrafts, saveDraft } from '@/server/content/drafts'
-import { getCity, readCityDoc, revalidateCity, writeCityDoc } from '@/server/content/store'
+import { KEY_PATTERN, getCity, readCityDoc, revalidateCity, writeCityDoc } from '@/server/content/store'
 import { checkQuality } from '@/server/content/quality'
 import { readProgress } from '@/server/pipeline/progress'
 import { costUsd } from '@/server/pipeline/pricing'
@@ -10,7 +10,7 @@ import { phoneDigitsFrom, phoneFields } from '@/server/pipeline/facts'
 import { ABOUT_STORY_SLOT } from '@/server/pipeline/about'
 import type { MarketOps } from '@/server/pipeline/schemas'
 import { STAGE_IDS } from '@/server/pipeline/stages'
-import { type ActionResult, type CityRow, editCity, errorMessage } from './shared'
+import { type ActionResult, type CityRow, attempt, editCity, errorMessage } from './shared'
 import { buildOps, formatOpsFields, type OpsFields } from './create'
 import { parseRecruitingOps } from '@/server/recruiting/config'
 
@@ -57,6 +57,34 @@ export async function updateOpsLogic(key: string, fields: OpsFields): Promise<Ac
   } catch (err) {
     return { ok: false, error: errorMessage(err) }
   }
+}
+
+// ── Delete ──
+
+type DomainsIndex = { default: string; hosts: Record<string, string> }
+
+// a site that is not live: its document, draft and progress log go, and it leaves both indexes. Leads, applications and
+// photos stay, since they are the business's records, not the site.
+export async function deleteSiteLogic(key: string): Promise<ActionResult> {
+  return attempt(async () => {
+    if (!KEY_PATTERN.test(key)) throw new Error(`"${key}" is not a site`)
+    const doc = (await readEntry('city', key)) as { status?: string; city?: string } | null
+    if (doc?.status === 'live') throw new Error(`${doc.city ?? key} is live. A live site can't be deleted.`)
+    const cities = ((await readEntry('index', 'cities')) ?? []) as string[]
+    const draft = await readEntry('draft', key)
+    if (doc === null && draft === null && !cities.includes(key)) throw new Error(`there is no site "${key}"`)
+
+    await purgeEntry('draft', key)
+    await purgeEntry('progress', key)
+    await purgeEntry('city', key)
+    if (cities.includes(key)) await writeEntry('index', 'cities', cities.filter((k) => k !== key))
+    const domains = (await readEntry('index', 'domains')) as DomainsIndex | null
+    if (domains && Object.values(domains.hosts).includes(key)) {
+      const hosts = Object.fromEntries(Object.entries(domains.hosts).filter(([, city]) => city !== key))
+      await writeEntry('index', 'domains', { ...domains, hosts })
+    }
+    revalidateCity(key)
+  })
 }
 
 // ── Dashboard listing ──
