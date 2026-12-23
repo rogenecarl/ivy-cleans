@@ -1,11 +1,21 @@
 // Research runs one step per request on the live site: Vercel stops a request long before a whole city is researched.
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest'
-import { rm } from 'node:fs/promises'
+import { readFile, rm } from 'node:fs/promises'
 import { loadDraft } from '@/server/content/drafts'
 import { revalidateCity } from '@/server/content/store'
 import { pendingResearchItems, runStage } from '@/server/pipeline/stages'
 import { pendingItemsLogic, regenerateLogic } from '@/server/pipeline/admin-logic'
-import { KEY, cityPath, draftPath, loadFixtures, newClient, progressPath, resetDraft } from './helpers'
+import { RESEARCH_SEARCH_TOOL, StubModelClient } from '@/server/pipeline/model'
+import { CountingClient, FIXTURE_PATH, KEY, cityPath, draftPath, loadFixtures, newClient, progressPath, resetDraft } from './helpers'
+
+type Fixtures = ConstructorParameters<typeof StubModelClient>[0]
+
+// the stub with one change, for the failure cases the live model can produce
+async function alteredClient(change: (f: Fixtures) => void): Promise<CountingClient> {
+  const fixtures = JSON.parse(await readFile(FIXTURE_PATH, 'utf-8')) as Fixtures
+  change(fixtures)
+  return new CountingClient(new StubModelClient(fixtures))
+}
 
 const pending = async () => pendingResearchItems(await loadDraft(KEY)).map((i) => i.slug)
 
@@ -99,5 +109,35 @@ describe('research, one step per request', () => {
     expect(draft.researchParts).toBeUndefined()
     expect(draft.researchAreaNames).toBeUndefined()
     expect(await pending()).toEqual(['metro', 'areas', 'area-list'])
+  })
+
+  it('searches with the web search tool that cites its sources', () => {
+    // the dynamic-filtering versions return research text with no citations, which leaves every fact unsourced
+    expect(RESEARCH_SEARCH_TOOL.type).toBe('web_search_20250305')
+  })
+
+  it('stops a research pass that comes back without a single source, and keeps nothing from it', async () => {
+    const client = await alteredClient((f) => {
+      f.research['research.metro'] = { text: 'Findings with no citations.', sources: [] }
+    })
+    await expect(runStage(client, KEY, 'research', 'metro')).rejects.toThrow(/source/i)
+    expect(await pending()).toEqual(['metro', 'areas', 'area-list'])
+  })
+
+  it('stops when organising the findings leaves no areas, instead of building a site without area pages', async () => {
+    const steps = await pending()
+    expect(steps[0]).toBe('metro')
+    await runStage(newClient(), KEY, 'research', 'metro')
+    await runStage(newClient(), KEY, 'research', 'areas')
+    await runStage(newClient(), KEY, 'research', 'area-list')
+    for (const slug of (await pending()).filter((s) => s.startsWith('area:'))) await runStage(newClient(), KEY, 'research', slug)
+    const client = await alteredClient((f) => {
+      ;(f.generated['research.structure'] as { suburbs: unknown[] }).suburbs = []
+    })
+    await expect(runStage(client, KEY, 'research', 'structure')).rejects.toThrow(/no areas/i)
+    const draft = await loadDraft(KEY)
+    expect(draft.research).toBeUndefined()
+    expect(draft.done).not.toContain('research')
+    expect(await pending()).toEqual(['structure'])
   })
 })

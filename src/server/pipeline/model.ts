@@ -101,6 +101,10 @@ export interface UsageTally {
   byModel: Record<string, { calls: number } & BilledUsage>
 }
 
+// the basic web search on purpose: its answers carry citations, and research keeps only facts tied to a source. The
+// dynamic-filtering versions (web_search_20260209 and later) return the same text with no citations at all.
+export const RESEARCH_SEARCH_TOOL = { type: 'web_search_20250305', name: 'web_search' } as const
+
 const RESEARCH_SYSTEM =
   'You are a local-market researcher for a residential cleaning company. ' +
   'Ground every claim in the web_search results — never invent suburbs, subdivisions, or zip codes.'
@@ -219,7 +223,7 @@ export class AnthropicModelClient implements ModelClient {
       max_tokens: 32000,
       system: RESEARCH_SYSTEM,
       messages: [{ role: 'user', content: prompt }],
-      tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: options.maxSearches }],
+      tools: [{ ...RESEARCH_SEARCH_TOOL, max_uses: options.maxSearches }],
       ...fallbackFor(MODELS.research),
     })
     if (onEvent) {
