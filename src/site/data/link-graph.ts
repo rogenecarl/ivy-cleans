@@ -4,6 +4,8 @@ import { sitePaths } from './routes'
 import { siteData } from './site'
 import { aboutReady } from './about'
 import { areasData } from './areas'
+import { AREAS_HUB_PATH, areasHubReady, areasWeServeData } from './areas-we-serve'
+import { cityGuide } from './cleaning-tips'
 import { packagesData } from './packages'
 import { suburbData } from './suburb'
 import { breadcrumbs, type BreadcrumbTarget } from './breadcrumbs'
@@ -82,6 +84,7 @@ export function linkGraph(c: CityContent): LinkGraph {
   // static inner pages
   for (const [page, label] of [
     ...(aboutReady(c.ops) ? ([['/about', 'About Us']] as const) : []),
+    ...(areasHubReady(c) ? ([[AREAS_HUB_PATH, 'Areas We Serve']] as const) : []),
     ['/blog', 'Blog'],
     ['/contact', 'Contact'],
     ['/faq', 'FAQ'],
@@ -95,6 +98,19 @@ export function linkGraph(c: CityContent): LinkGraph {
   if (aboutReady(c.ops)) {
     link('/about', `${prefix}/contact`)
     link('/about', `${prefix}/book-now`)
+  }
+  if (areasHubReady(c)) {
+    const hub = areasWeServeData(c)
+    for (const area of hub.areas) link(AREAS_HUB_PATH, area.href)
+    link(AREAS_HUB_PATH, hub.servicesHref)
+    link(AREAS_HUB_PATH, hub.bookHref)
+  }
+  const guide = cityGuide(c)
+  if (guide) {
+    crumb(guide.path, { kind: 'page', label: guide.navLabel, path: guide.path })
+    for (const item of guide.links) link(guide.path, item.href)
+    link('/blog', `${prefix}${guide.path}`)
+    if (areasHubReady(c)) link(AREAS_HUB_PATH, `${prefix}${guide.path}`)
   }
 
   // service pages

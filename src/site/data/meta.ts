@@ -17,6 +17,10 @@ function sentences(text: string): string[] {
   return out
 }
 
+export function firstSentence(text: string): string {
+  return sentences(text.replace(/\s+/g, ' ').trim())[0] ?? ''
+}
+
 export function metaDescription(text: string, max = META_DESCRIPTION_MAX): string {
   const clean = text.replace(/\s+/g, ' ').trim()
   if (clean.length <= max) return clean

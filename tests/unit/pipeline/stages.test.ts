@@ -607,10 +607,13 @@ describe('pipeline stages', () => {
       const reserved = reservedSlugs('Ztest Stubville')
       expect(reserved).toEqual(
         new Set([
+          'about',
+          'areas-we-serve',
           'book-now',
           'blog',
           'book',
           'cleaning-services',
+          'cleaning-tips',
           'contact',
           'faq',
           'home',

@@ -35,10 +35,10 @@ describe('breadcrumbs()', () => {
     ])
   })
 
-  it('an area is Home › Service Areas › {name}, with Service Areas pointing at the front-page list', () => {
+  it('an area is Home › Service Areas › {name}, with Service Areas pointing at the areas hub', () => {
     const trail = breadcrumbs(minneapolis, { kind: 'area', name: 'Edina', slug: 'house-cleaning-edina' })
     expect(trail.map((c) => c.label)).toEqual(['Home', 'Service Areas', 'Edina'])
-    expect(trail[1].href).toBe(AREAS_PATH)
+    expect(trail[1].href).toBe('/areas-we-serve')
     expect(trail[2].href).toBe('/house-cleaning-edina')
   })
 
@@ -53,7 +53,7 @@ describe('breadcrumbs()', () => {
     const trail = breadcrumbs(testville, { kind: 'area', name: 'Faketon', slug: 'house-cleaning-faketon' })
     for (const crumb of trail) expect(crumb.href.startsWith('/testville')).toBe(true)
     expect(trail[0].href).toBe('/testville')
-    expect(trail[1].href).toBe('/testville/#areas')
+    expect(trail[1].href).toBe('/testville/areas-we-serve')
   })
 
   it('the JSON-LD is the same list, positioned from 1', () => {
@@ -74,7 +74,7 @@ describe('<Breadcrumbs>', () => {
     expect(html).toContain('aria-label="Breadcrumb"')
     expect(html.match(/<a /g)?.length).toBe(2)
     expect(html).toContain('href="/"')
-    expect(html).toContain(`href="${AREAS_PATH}"`)
+    expect(html).toContain('href="/areas-we-serve"')
     expect(html).toMatch(/<span aria-current="page"[^>]*>Edina<\/span>/)
     expect(labels(html)).toContain('Service Areas')
   })
