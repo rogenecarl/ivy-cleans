@@ -15,7 +15,7 @@ const keys = (await readdir('content', { withFileTypes: true }))
 const cities: CityContent[] = [...(await Promise.all(keys.map((k) => getCity(k)))), await loadCityFixture('miami'), await loadCityFixture('testville')]
 
 const NO_CRUMB = new Set(['/', '/home', '/book-now'])
-// /home stays reachable by URL; its canonical is /, so nav no longer points crawlers at it
+// /home 308s to /; nav never points crawlers at it
 const NO_INBOUND_OK = new Set(['/home'])
 
 describe.each(cities.map((c) => [c.city, c] as const))('%s', (_name, c) => {

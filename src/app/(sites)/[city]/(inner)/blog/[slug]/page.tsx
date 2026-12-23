@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import { cache } from "react";
 import { notFound } from "next/navigation";
 import { headers } from "next/headers";
@@ -13,6 +13,8 @@ import { PostShell } from "@/site/components/blog/PostShell";
 import HtmlBody from "@/site/components/blog/HtmlBody";
 import { cleanArticleHtml, postOwnHosts } from "@/server/blog/html";
 import { postAreaLinks } from "@/site/data/blog";
+import JsonLd from "@/site/components/JsonLd";
+import { blogPostingJsonLd } from "@/site/data/structured-data";
 
 // Blog-tool posts live under /blog/<slug>; the file-based posts keep their root slugs. Rendered on demand: a post
 // published after the last deploy must not 404 until the next one.
@@ -33,11 +35,14 @@ async function resolvePost(params: Params) {
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { c, post } = await resolvePost(params);
-  return {
+  return pageMetadata(c, `/blog/${post.slug}`, {
     title: post.metaTitle ?? `${post.title} - Ivy Cleans`,
     description: post.metaDescription ?? post.excerpt,
-    ...canonicalFor(c, `/blog/${post.slug}`),
-  };
+    type: "article",
+    publishedTime: post.publishedAt.toISOString(),
+    modifiedTime: post.updatedAt.toISOString(),
+    ...(post.imageUrl ? { image: post.imageUrl, imageAlt: post.imageAlt ?? post.title } : {}),
+  });
 }
 
 export default async function ToolPostPage({ params }: { params: Params }) {
@@ -47,7 +52,7 @@ export default async function ToolPostPage({ params }: { params: Params }) {
   const areas = postAreaLinks(c, post.slug);
   return (
     <>
-      <Breadcrumbs trail={breadcrumbs(c, { kind: "post", title: post.title, slug: post.slug })} />
+      <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "post", title: post.title, slug: post.slug })} />
       <PostShell
         h1={post.title}
         heroImage={
@@ -72,6 +77,7 @@ export default async function ToolPostPage({ params }: { params: Params }) {
           </p>
         )}
       </PostShell>
+      <JsonLd data={blogPostingJsonLd(c, post)} />
     </>
   );
 }

@@ -47,6 +47,7 @@ export function reservedSlugs(cityName: string): Set<string> {
     'cleaning-services',
     'cleaning-tips',
     'contact',
+    'contact-us',
     'faq',
     'home',
     'privacy-policy',

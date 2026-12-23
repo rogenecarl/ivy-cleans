@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import JsonLd from "@/site/components/JsonLd";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: CityParams }): Prom
   const c = await cityFromParams(params);
   const guide = cityGuide(c);
   if (!guide) return {};
-  return { ...guide.meta, ...canonicalFor(c, CLEANING_TIPS_PATH) };
+  return pageMetadata(c, CLEANING_TIPS_PATH, guide.meta);
 }
 
 export default async function CleaningTipsPage({ params }: { params: CityParams }) {
@@ -23,7 +23,7 @@ export default async function CleaningTipsPage({ params }: { params: CityParams 
   if (!guide) notFound();
   return (
     <>
-      <Breadcrumbs trail={breadcrumbs(c, { kind: "page", label: guide.navLabel, path: CLEANING_TIPS_PATH })} />
+      <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "page", label: guide.navLabel, path: CLEANING_TIPS_PATH })} />
       <section className="bg-[#EEF7F4] pt-[2rem] pb-[1rem] md:pt-[3rem] md:pb-[2rem] lg:pt-[8.6rem] lg:pb-[3.8rem]">
         <div className="ec">
           <h3 className="text-rust mb-[1.5rem] text-[1.6rem] leading-[1.2em] font-semibold uppercase">

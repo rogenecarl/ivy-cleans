@@ -1,13 +1,21 @@
 import Link from "next/link";
 import { breadcrumbListJsonLd, type Crumb } from "@/site/data/breadcrumbs";
+import { cityOrigin } from "@/site/data/seo";
+import type { CityContent } from "@/server/content/types";
 
 // Visible trail + BreadcrumbList JSON-LD from one array. No live reference: rem ladder sizes, kit colours.
-export default function Breadcrumbs({ trail }: { trail: Crumb[] }) {
+export default function Breadcrumbs({
+  trail,
+  city,
+}: {
+  trail: Crumb[];
+  city: Pick<CityContent, "status" | "domain">;
+}) {
   if (trail.length < 2) return null;
   const last = trail.length - 1;
 
   // escape < so a title can't close the script tag
-  const json = JSON.stringify(breadcrumbListJsonLd(trail)).replace(/</g, "\\u003c");
+  const json = JSON.stringify(breadcrumbListJsonLd(trail, cityOrigin(city))).replace(/</g, "\\u003c");
 
   return (
     <nav aria-label="Breadcrumb" className="bg-white">

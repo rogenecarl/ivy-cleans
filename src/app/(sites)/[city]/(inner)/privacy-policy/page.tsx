@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import { Source_Serif_4 } from "next/font/google";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
@@ -10,11 +10,10 @@ import { t } from "@/server/content/interpolate";
 export async function generateMetadata({ params }: { params: CityParams }): Promise<Metadata> {
   const c = await cityFromParams(params);
   // our SEO title; the live one ("Privacy Policy - Ivy Cleans") named no city
-  return {
+  return pageMetadata(c, "/privacy-policy", {
     title: t("Privacy Policy | Ivy Cleans {city}, {state}", c),
     description: privacyPolicyMeta.description,
-    ...canonicalFor(c, "/privacy-policy"),
-  };
+  });
 }
 
 // post-3.css e217928: Source Serif Pro on live; Source Serif 4 is its successor on next/font
@@ -27,6 +26,7 @@ export default async function PrivacyPolicyPage({ params }: { params: CityParams
   return (
     <>
       <Breadcrumbs
+        city={c}
         trail={breadcrumbs(c, { kind: "page", label: "Privacy Policy", path: "/privacy-policy" })}
       />
       <section className="bg-[#EEF7F4] pt-[2rem] pb-[1rem] md:pt-[3rem] md:pb-[2rem] lg:pt-[8.6rem] lg:pb-[3.8rem]">

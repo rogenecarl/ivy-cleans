@@ -20,14 +20,14 @@ export default function FeaturedIn() {
         {/* asset refreshed 2026-08-11 (1600x45); live keeps width="1824", which upscales it — w-[1824px] mirrors that */}
         <Image
           src="/images/Group-5.png"
-          alt=""
+          alt="As featured in Bloomberg, Better Homes and Gardens, USA Today, Yahoo, The Spruce, Real Homes, Apartment Therapy, Sleepopolis, and Woman's World"
           width={1824}
           height={51}
           className="mx-auto mb-[2rem] hidden h-auto w-[1824px] max-w-full md:block"
         />
         <div className="space-y-[2rem] md:hidden">
-          <Image src="/images/logo-mbl1.png" alt="" width={800} height={51} className="h-auto w-full" />
-          <Image src="/images/logo-mbl2.png" alt="" width={800} height={42} className="h-auto w-full" />
+          <Image src="/images/logo-mbl1.png" alt="As featured in Bloomberg, Better Homes and Gardens, USA Today, and Yahoo" width={800} height={51} className="h-auto w-full" />
+          <Image src="/images/logo-mbl2.png" alt="As featured in The Spruce, Real Homes, Apartment Therapy, Sleepopolis, and Woman's World" width={800} height={42} className="h-auto w-full" />
         </div>
       </div>
     </section>

@@ -83,7 +83,7 @@ export default function Footer({
                   className="flex items-center"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={s.icon} alt="" width={25} height={25} className="h-[25px] w-[25px] invert" />
+                  <img src={s.icon} alt="" width={25} height={25} className="h-[25px] w-[25px] invert" aria-hidden="true" />
                 </a>
               ))}
             </div>

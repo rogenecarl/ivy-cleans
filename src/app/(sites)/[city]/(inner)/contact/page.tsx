@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { canonicalFor } from "@/site/data/seo";
+import { pageMetadata } from "@/site/data/seo";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { cityFromParams, type CityParams } from "@/site/city-param";
@@ -20,11 +20,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const c = await cityFromParams(params);
   const { contactMeta } = contactData(c);
-  return {
-    title: contactMeta.title,
-    description: contactMeta.description,
-    ...canonicalFor(c, "/contact"),
-  };
+  return pageMetadata(c, "/contact", contactMeta);
 }
 
 // post-34.css c5d4ce7: gradient #EEF7F4 15% / white, padding 0 0 9.6rem / 0 1rem 4rem / 0 1rem 3rem; the row is one rounded
@@ -43,7 +39,7 @@ export default async function ContactPage({ params }: { params: CityParams }) {
   const recruit = contactRecruitLine(c);
   return (
     <>
-      <Breadcrumbs trail={breadcrumbs(c, { kind: "page", label: "Contact", path: "/contact" })} />
+      <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "page", label: "Contact", path: "/contact" })} />
       <ContactHeader variant="banner" contactHeader={contactHeader} />
       <section className="bg-[linear-gradient(180deg,#EEF7F4_15%,#FFFFFF_15%)] px-[1rem] pb-[3rem] md:pb-[4rem] lg:px-0 lg:pb-[9.6rem]">
         <div className="mx-auto max-w-[119rem]">
