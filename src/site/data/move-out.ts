@@ -1,7 +1,9 @@
 // Verbatim from move-out-content-dump.txt (lines 32-93) and move-out.html; casing and curly apostrophes kept.
 // {city}/{state} tokens where Minneapolis/MN appeared; no generated slots on this page.
 
-import type { CityContent } from '@/server/content/types'
+import type { CityContent, SlotLink } from '@/server/content/types'
+import { sOpt, serviceSlots } from '@/server/content/slots'
+import { slotLinks } from '@/server/content/links'
 import { t } from '@/server/content/interpolate'
 
 export type MoveOutQuality = {
@@ -18,7 +20,7 @@ export type MoveOutData = {
   moveHero: { h1: string; paragraphs: string[] };
   whyMoveOut: {
     h2: string;
-    row1: { image: string; paragraphs: string[] };
+    row1: { image: string; paragraphs: string[]; local?: string; localLinks?: SlotLink[] };
     row2: { paragraphs: string[]; image: string };
   };
   included: { h2: string; items: string[] };
@@ -36,7 +38,7 @@ export function moveOutData(c: CityContent): MoveOutData {
     moveOutMeta: {
       title: t("{city} Move Out Cleaning Services - Ivy Cleans", c),
       description: t(
-        "Looking for a reliable move-out cleaning service in {city}? Look no further than IVYCleans! We understand that moving out of a house can be a daunting",
+        "Move-out cleaning in {city}, {state} from Ivy Cleans. We clean kitchens, baths, floors, and interiors so the home is ready for the next occupant.",
         c
       ),
     },
@@ -72,6 +74,8 @@ export function moveOutData(c: CityContent): MoveOutData {
           ),
           "Move-out cleaning is also an excellent opportunity to inspect the property for any damages or repairs that need to be done. By identifying these issues early, you can address them before leaving the property and avoid any disputes or legal action in the future.",
         ],
+        local: sOpt(c, serviceSlots('move-in-move-out-cleaning')[0]),
+        localLinks: slotLinks(c, serviceSlots('move-in-move-out-cleaning')[0]),
       },
       row2: {
         paragraphs: [

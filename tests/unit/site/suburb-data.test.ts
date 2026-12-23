@@ -99,7 +99,7 @@ describe('suburbData', () => {
       // The live heading — "We understand that every home in Savage is
       // unique…" — is on the banned list and is gone (item 7).
       expect(data.closing.heading).toBe('Ready to book in Savage?')
-      expect(data.closing.paragraph).toBe('Contact us today to discuss your deep cleaning requirements in Minneapolis.')
+      expect(data.closing.paragraph).toBe('Contact us today to discuss your deep cleaning requirements in Savage.')
       expect(data.closing.ctaLabel).toBe('Set an appointment 👈')
       expect(data.hero.ctaLabel).toBe('Set an appointment 👈')
     })
@@ -258,20 +258,23 @@ describe('suburbData', () => {
       },
     }
 
-    test('suburbMeta.description is cut from the generated homes copy (item 9)', () => {
+    test('suburbMeta.description leads with house and home cleaning in the suburb, not the homes opening', () => {
       const data = suburbData(cityWithSuburbCopy, katy)
-      expect(data.suburbMeta.description).toBe(
-        'House cleaning in Katy, FL from Ivy Cleans. Homes in Katy tend to be newer builds with tile floors and HOAs.',
-      )
+      expect(data.suburbMeta.description.startsWith('House and home cleaning services in Katy, FL.')).toBe(true)
+      expect(data.suburbMeta.description).not.toContain('Homes in Katy tend to be newer builds')
       expect(data.suburbMeta.description).not.toContain('Choose Ivy Cleans for superior house cleaning')
+      expect(data.suburbMeta.description.length).toBeLessThanOrEqual(155)
     })
 
-    test('suburbMeta.description keeps the service lead and shortens a long homes sentence to fit', () => {
-      const long = `${'Katy homes '.repeat(12).trim()} are mostly newer builds.`
-      const data = suburbData({ ...cityWithSuburbCopy, sections: { ...cityWithSuburbCopy.sections, [homesSlot]: long } }, katy)
-      expect(data.suburbMeta.description.startsWith('House cleaning in Katy, FL from Ivy Cleans. Katy homes')).toBe(true)
-      expect(data.suburbMeta.description.endsWith('…')).toBe(true)
-      expect(data.suburbMeta.description.length).toBeLessThanOrEqual(155)
+    test('Minneapolis suburb descriptions name the suburb and stay in the snippet range', () => {
+      for (const suburb of minneapolis.research.suburbs) {
+        const data = suburbData(minneapolis, suburb)
+        expect(data.suburbMeta.description.startsWith(`House and home cleaning services in ${suburb.name}, MN.`)).toBe(true)
+        expect(data.suburbMeta.description.length).toBeGreaterThanOrEqual(140)
+        expect(data.suburbMeta.description.length).toBeLessThanOrEqual(155)
+        expect(data.closing.paragraph).toContain(suburb.name)
+        expect(data.closing.paragraph).not.toContain('Minneapolis')
+      }
     })
 
     test('hero.paragraphs renders the generated intro, not the Savage template', () => {

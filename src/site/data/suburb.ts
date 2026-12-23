@@ -6,7 +6,7 @@ import type { CityContent, MarketPhoto, SlotLink, Suburb } from '@/server/conten
 import { slotLinks } from '@/server/content/links'
 import { cityHref, t } from '@/server/content/interpolate'
 import { sOpt, suburbSlots } from '@/server/content/slots'
-import { META_DESCRIPTION_MAX, metaDescription } from './meta'
+import { metaDescription } from './meta'
 import { pickOtherServices } from './other-services'
 import { serviceBySlug } from './services/registry'
 
@@ -25,10 +25,11 @@ export type SuburbData = {
 
 const CTA_LABEL = 'Set an appointment 👈' // dump lines 21, 34, 42
 
-// the homes copy describes housing, not the service, so the snippet leads with what we sell and where
-function areaDescription(name: string, state: string, homes: string): string {
-  const lead = `House cleaning in ${name}, ${state} from Ivy Cleans.`
-  return `${lead} ${metaDescription(homes, META_DESCRIPTION_MAX - lead.length - 1)}`
+// the homes copy describes housing, not the service, so the snippet sells house and home cleaning in that suburb
+function areaDescription(name: string, state: string): string {
+  return metaDescription(
+    `House and home cleaning services in ${name}, ${state}. Ivy Cleans books recurring, deep, and move-out cleans for local homes. Request a quote today.`,
+  )
 }
 
 export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
@@ -45,8 +46,8 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
       // generated homes copy when present; the template line is only the fallback
       description:
         homes !== undefined
-          ? areaDescription(name, c.state, homes)
-          :`Choose Ivy Cleans for superior house cleaning in ${name} ${c.state}. Best-in-class home cleaning service awaits. Book your cleaning now!`,
+          ? areaDescription(name, c.state)
+          : `Choose Ivy Cleans for superior house cleaning in ${name} ${c.state}. Best-in-class home cleaning service awaits. Book your cleaning now!`,
     },
 
     // dump lines 17-21. `intro` (suburb.<slug>.intro) is Task 16's generated
@@ -128,7 +129,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
     // dump lines 40-42 minus the heading, which was a banned phrase
     closing: {
       heading: `Ready to book in ${name}?`,
-      paragraph: t('Contact us today to discuss your deep cleaning requirements in {city}.', c),
+      paragraph: `Contact us today to discuss your deep cleaning requirements in ${name}.`,
       ctaLabel: CTA_LABEL,
     },
   }
