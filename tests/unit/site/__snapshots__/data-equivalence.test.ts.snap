@@ -161,7 +161,7 @@ exports[`data module values are unchanged by the content-layer refactor > contac
     },
   ],
   "contactHeader": {
-    "h2a": "Contact Us",
+    "h2a": "Contact Ivy Cleans in Minneapolis, MN",
     "h2b": "We would love to hear from you!",
     "intro": "Give us a call, we try to answer all enquiries within 24 hours on business days.",
     "overline": "GET IN TOUCH WITH OUR TEAM",
@@ -185,7 +185,7 @@ exports[`data module values are unchanged by the content-layer refactor > contac
     "title": "ivy cleans",
   },
   "contactMeta": {
-    "description": "Call or message Ivy Cleans in Minneapolis, MN. We try to answer all enquiries within 24 hours on business days.",
+    "description": "Call or message Ivy Cleans in Minneapolis, MN about house cleaning. We try to answer every enquiry within 24 hours on business days. Send a note anytime.",
     "title": "Contact Ivy Cleans | House Cleaning in Minneapolis, MN",
   },
   "contactResult": {
@@ -225,7 +225,7 @@ exports[`data module values are unchanged by the content-layer refactor > deep 1
     ],
   },
   "meta": {
-    "description": "For a deep clean that revitalizes your Minneapolis home, trust Ivy Cleans. Our deep cleaning service ensures a thorough sparkle. Book now!",
+    "description": "Deep house cleaning in Minneapolis, MN from Ivy Cleans. We cover grout, vents, baseboards, and buildup that a regular visit skips. Book now.",
     "title": "Deep Clean Minneapolis",
   },
   "services": {

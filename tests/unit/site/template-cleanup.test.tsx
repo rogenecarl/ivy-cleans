@@ -28,7 +28,7 @@ describe('item 11 · the CTA band is not a heading', () => {
 describe('item 12 · service page titles', () => {
   it('follow "{Service} in {City}, {ST} | Ivy Cleans" from the registry search name', () => {
     expect(serviceTitle(serviceBySlug('deep-cleaning')!, { city: 'Orlando', state: 'FL' })).toBe(
-      'Deep Cleaning in Orlando, FL | Ivy Cleans',
+      'Deep House Cleaning in Orlando, FL | Ivy Cleans',
     )
     expect(serviceTitle(serviceBySlug('move-in-move-out-cleaning')!, minneapolis)).toBe(
       'Move Out Cleaning in Minneapolis, MN | Ivy Cleans',

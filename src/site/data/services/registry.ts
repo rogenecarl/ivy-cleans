@@ -32,7 +32,7 @@ const ENTRIES: ServiceEntry[] = [
   { slug: 'standard-cleaning', name: 'Standard Cleaning', searchName: 'Standard Cleaning', kind: 'template', content: standardCleaningData },
   {
     slug: 'deep-cleaning',
-    name: 'Deep Cleaning', searchName: 'Deep Cleaning',
+    name: 'Deep Cleaning', searchName: 'Deep House Cleaning',
     kind: 'template',
     content: deepCleaningData,
   },
@@ -42,7 +42,7 @@ const ENTRIES: ServiceEntry[] = [
     kind: 'bespoke',
   },
   { slug: 'apartment-cleaning', name: 'Apartment & Condo Cleaning', searchName: 'Apartment & Condo Cleaning', kind: 'template', content: apartmentCleaningData },
-  { slug: 'airbnb-cleaning', name: 'Airbnb & Short-Term Rental Cleaning', searchName: 'Airbnb Cleaning', kind: 'template', content: airbnbCleaningData },
+  { slug: 'airbnb-cleaning', name: 'Airbnb & Short-Term Rental Cleaning', searchName: 'Airbnb & Rental Cleaning', kind: 'template', content: airbnbCleaningData },
   {
     slug: 'post-construction-cleaning',
     name: 'Post-Construction & Renovation Cleaning', searchName: 'Post-Construction Cleaning',
@@ -71,5 +71,13 @@ export function serviceTitle(
   entry: Pick<ServiceEntry, 'searchName'>,
   c: Pick<CityContent, 'city' | 'state'>,
 ): string {
-  return `${entry.searchName} in ${c.city}, ${c.state} | Ivy Cleans`
+  return `${serviceH1(entry, c)} | Ivy Cleans`
+}
+
+/** Visible H1, kept in lockstep with the title's service + city phrase. */
+export function serviceH1(
+  entry: Pick<ServiceEntry, 'searchName'>,
+  c: Pick<CityContent, 'city' | 'state'>,
+): string {
+  return `${entry.searchName} in ${c.city}, ${c.state}`
 }

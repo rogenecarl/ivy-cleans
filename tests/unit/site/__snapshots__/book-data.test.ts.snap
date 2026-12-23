@@ -205,7 +205,7 @@ exports[`bookData(minneapolis) is stable > book 1`] = `
     "phoneHref": "tel:6124240391",
   },
   "bookNowMeta": {
-    "description": "Book a house cleaning with Ivy Cleans in Minneapolis, MN. Fill in the short form and we’ll get back to you with your free quote.",
+    "description": "Book a house cleaning with Ivy Cleans in Minneapolis, MN. Fill in the short form and we’ll send a free quote for the visit your home needs.",
     "title": "Book House Cleaning in Minneapolis, MN | Ivy Cleans",
   },
   "bookSubmitLabel": "Claim",

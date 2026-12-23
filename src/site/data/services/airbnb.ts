@@ -11,7 +11,7 @@ export function airbnbCleaningData(c: CityContent): ServiceContent {
     meta: {
       title: t("Airbnb & Short-Term Rental Cleaning {city}", c),
       description: t(
-        "Airbnb cleaning in {city}, {state} for short-term rentals. Ivy Cleans turns units over between guests so kitchens, baths, and floors are guest-ready.",
+        "Airbnb and rental cleaning in {city}, {state} for short-term stays. Ivy Cleans turns units over so kitchens, baths, and floors are guest-ready.",
         c
       ),
     },

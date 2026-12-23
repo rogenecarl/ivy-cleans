@@ -2,9 +2,8 @@
 
 export const privacyPolicyMeta = {
   title: "Privacy Policy - Ivy Cleans",
-  // the live meta description is cut off mid-sentence; kept as it is
   description:
-    "Your privacy is very important to us. Accordingly, we have developed this Policy in order for you to understand how we collect, use, communicate and disclose",
+    "This policy explains how Ivy Cleans collects, uses, and protects personal information when you visit our site or book a house cleaning.",
 };
 
 export const privacyPolicyHeader = {

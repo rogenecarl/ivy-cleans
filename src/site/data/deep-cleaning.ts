@@ -12,7 +12,7 @@ export function deepCleaningData(c: CityContent): ServiceContent {
     meta: {
       title: t("Deep Clean {city}", c),
       description: t(
-        "For a deep clean that revitalizes your {city} home, trust Ivy Cleans. Our deep cleaning service ensures a thorough sparkle. Book now!",
+        "Deep house cleaning in {city}, {state} from Ivy Cleans. We cover grout, vents, baseboards, and buildup that a regular visit skips. Book now.",
         c
       ),
     },

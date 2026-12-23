@@ -40,7 +40,7 @@ describe('about page data', () => {
 
   it('prints only what the operator typed, plus the researched area list', () => {
     const about = aboutData(withAbout)
-    expect(about.h1).toBe('About Ivy Cleans in Houston')
+    expect(about.h1).toBe('About Ivy Cleans in Houston, TX')
     expect(about.facts).toEqual([
       { label: 'Serving Houston since', value: 'March 2024' },
       { label: 'Crew', value: '4 people' },

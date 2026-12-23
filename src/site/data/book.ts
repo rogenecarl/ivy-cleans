@@ -59,7 +59,7 @@ export function bookData(c: CityContent): BookData {
     bookNowMeta: {
       title: t("Book House Cleaning in {city}, {state} | Ivy Cleans", c),
       description: t(
-        "Book a house cleaning with Ivy Cleans in {city}, {state}. Fill in the short form and we’ll get back to you with your free quote.",
+        "Book a house cleaning with Ivy Cleans in {city}, {state}. Fill in the short form and we’ll send a free quote for the visit your home needs.",
         c,
       ),
     },

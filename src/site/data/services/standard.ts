@@ -11,7 +11,7 @@ export function standardCleaningData(c: CityContent): ServiceContent {
     meta: {
       title: t("Standard Cleaning {city}", c),
       description: t(
-        "For reliable, recurring standard cleaning in {city}, trust Ivy Cleans. Our standard cleaning service keeps your home consistently tidy between visits. Book now!",
+        "Recurring standard cleaning in {city}, {state} from Ivy Cleans. Weekly, biweekly, or monthly visits keep kitchens, baths, and floors consistently tidy.",
         c
       ),
     },

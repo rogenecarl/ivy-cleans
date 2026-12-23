@@ -12,14 +12,16 @@ export default function MoveHero({
   bookHref: string;
 }) {
   const [first, ...rest] = moveHero.paragraphs;
-  // live: `Minneapolis Move Out <br> Cleaning Services`, <br> hidden below 768
-  const h1Words = moveHero.h1.split(" ");
+  // Keep the live line break after the service name: "Move Out Cleaning" / "in City, ST"
+  const breakAt = moveHero.h1.indexOf(" in ");
+  const h1Lead = breakAt === -1 ? moveHero.h1 : moveHero.h1.slice(0, breakAt);
+  const h1Trail = breakAt === -1 ? "" : moveHero.h1.slice(breakAt + 1);
   return (
     <section className="bg-[url(/images/out-bg1.jpg)] bg-top bg-cover bg-no-repeat pt-[2rem] pb-0 md:pt-[3rem] lg:pt-[6rem]">
       <div className="ec">
         <h1 className="text-herogreen mb-0 text-center text-[3rem] leading-[1.2em] font-bold uppercase md:mb-[2rem] md:text-[4rem] lg:text-[7.2rem]">
-          {h1Words.slice(0, 3).join(" ")} <br className="max-md:hidden" />
-          {h1Words.slice(3).join(" ")}
+          {h1Lead} {h1Trail ? <br className="max-md:hidden" /> : null}
+          {h1Trail}
         </h1>
         <div className="mx-auto flow-root max-w-[120rem] text-center md:mb-[-2rem] lg:mb-0">
           <p className="mb-[2rem] text-[1.7rem] leading-[1.5em] font-light md:text-[1.9rem] lg:text-[2rem]">
