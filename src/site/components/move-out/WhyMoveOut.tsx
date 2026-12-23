@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { MoveOutData } from "@/site/data/move-out";
+import Linked from "@/site/components/Linked";
 
 // post-241.css ebf286a: #F9FFFD, padding 6/3/2rem; heading 2977147 mb 1rem / 0 / -1rem.
 // Row 1 d25e9c0: out-img1.jpg (5828e94, 47.674%, bleeds -12rem left above 1280) + text 51cf507/63c8400 52.326%.
@@ -45,6 +46,11 @@ export default function WhyMoveOut({
                     {p}
                   </p>
                 ))}
+                {whyMoveOut.row1.local && (
+                  <p className="mb-[2rem] text-[1.7rem] leading-[1.5em] font-light md:text-[1.9rem] lg:text-[2rem]">
+                    <Linked text={whyMoveOut.row1.local} links={whyMoveOut.row1.localLinks} />
+                  </p>
+                )}
               </div>
             </div>
           </div>

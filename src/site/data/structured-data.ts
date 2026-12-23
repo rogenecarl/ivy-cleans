@@ -11,6 +11,14 @@ function telephone(c: CityContent): string {
   return c.phoneHref.replace(/^tel:\s*/i, '')
 }
 
+// Google embed pb strings store longitude as !2d and latitude as !3d.
+function geoFromMaps(c: CityContent): { latitude: number; longitude: number } | undefined {
+  const src = c.maps.home ?? c.maps.front ?? ''
+  const match = /!2d(-?\d+(?:\.\d+)?)!3d(-?\d+(?:\.\d+)?)/.exec(src)
+  if (!match) return undefined
+  return { longitude: Number(match[1]), latitude: Number(match[2]) }
+}
+
 /** The canonical LocalBusiness node, or null while the city has no real address — a placeholder address is a wrong fact. */
 export function localBusinessJsonLd(c: CityContent): JsonLd | null {
   const address = realAddress(c.address)
@@ -30,6 +38,9 @@ export function localBusinessJsonLd(c: CityContent): JsonLd | null {
     },
     areaServed: c.research.suburbs.map((s) => ({ '@type': 'Place', name: s.name })),
   }
+  if (c.domain) node.url = `https://${c.domain}`
+  const geo = geoFromMaps(c)
+  if (geo) node.geo = { '@type': 'GeoCoordinates', latitude: geo.latitude, longitude: geo.longitude }
   if (c.ops?.servingSince) node.foundingDate = c.ops.servingSince
   if (c.ops?.profiles?.length) node.sameAs = c.ops.profiles.map((p) => p.url)
   if (c.ops?.photos?.length) node.image = c.ops.photos.map((p) => p.path)
@@ -56,5 +67,18 @@ export function serviceJsonLd(c: CityContent, entry: Pick<ServiceEntry, 'name'>)
     provider: hasBusiness
       ? { '@id': BUSINESS_ID }
       : { '@type': 'LocalBusiness', name: 'Ivy Cleans', telephone: telephone(c) },
+  }
+}
+
+/** FAQPage markup for a rendered FAQ list. Answers stay the same strings the accordion shows. */
+export function faqPageJsonLd(items: readonly { q: string; a: string }[]): JsonLd {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
   }
 }

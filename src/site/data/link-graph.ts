@@ -7,9 +7,11 @@ import { areasData } from './areas'
 import { AREAS_HUB_PATH, areasHubReady, areasWeServeData } from './areas-we-serve'
 import { cityGuide } from './cleaning-tips'
 import { packagesData } from './packages'
+import { servicesData } from './services'
 import { suburbData } from './suburb'
 import { breadcrumbs, type BreadcrumbTarget } from './breadcrumbs'
 import { SERVICE_SLUGS, serviceBySlug } from './services/registry'
+import { moveOutData } from './move-out'
 import { areaRecruitLine, contactRecruitLine, homeRecruitBand, jobPageData, partnerPageData, recruitingFor } from './recruiting'
 import { jobPath, partnerPath } from '@/server/recruiting/config'
 
@@ -75,6 +77,8 @@ export function linkGraph(c: CityContent): LinkGraph {
   // front page
   if (c.hasSuburbPages) for (const a of areasData(c).areas) link('/', a.href)
   for (const p of packagesData(c).packages) link('/', p.href)
+  const front = servicesData(c)
+  for (const l of [...front.heroLinks, ...front.serviceIntroLinks]) link('/', l.href)
 
   // /home
   if (c.hasSuburbPages) for (const a of areasData(c).areas) link('/home', a.href)
@@ -120,6 +124,7 @@ export function linkGraph(c: CityContent): LinkGraph {
     if (c.hasSuburbPages) for (const a of areasData(c).areas) link(page, a.href)
     const entry = serviceBySlug(slug)
     if (entry?.kind === 'template') for (const l of entry.content(c).whatIs.localLinks ?? []) link(page, l.href)
+    if (entry?.kind === 'bespoke') for (const l of moveOutData(c).whyMoveOut.row1.localLinks ?? []) link(page, l.href)
   }
 
   // area pages

@@ -2,7 +2,9 @@ import { describe, expect, it } from 'vitest'
 import { renderToStaticMarkup } from 'react-dom/server'
 import JsonLd from '@/site/components/JsonLd'
 import { mapSrc } from '@/site/data/maps'
-import { BUSINESS_ID, localBusinessJsonLd, serviceJsonLd } from '@/site/data/structured-data'
+import { BUSINESS_ID, faqPageJsonLd, localBusinessJsonLd, serviceJsonLd } from '@/site/data/structured-data'
+import { faqs } from '@/site/data/faqs'
+import { faqPageItems } from '@/site/data/faq-page'
 import { serviceBySlug } from '@/site/data/services/registry'
 import { getCity } from '@/server/content/store'
 
@@ -46,6 +48,19 @@ describe('localBusinessJsonLd', () => {
     })
     expect((node.areaServed as { name: string }[]).map((a) => a.name)).toEqual(orlando.research.suburbs.map((s) => s.name))
     expect(node.review).toBeUndefined()
+    expect(node.url).toBeUndefined()
+    expect(node.geo).toBeUndefined()
+  })
+  it('adds url and geo for Minneapolis from the stored domain and map embed', () => {
+    const node = localBusinessJsonLd(minneapolis)!
+    expect(node.url).toBe('https://www.ivycleans.com')
+    expect(node.geo).toEqual({
+      '@type': 'GeoCoordinates',
+      latitude: 44.9648053,
+      longitude: -93.3546582,
+    })
+    expect(node.areaServed).toEqual(minneapolis.research.suburbs.map((s) => ({ '@type': 'Place', name: s.name })))
+    expect(node.sameAs).toBeUndefined()
   })
   it('adds reviews, photos and founding date only when the ops block has them', () => {
     const node = localBusinessJsonLd({
@@ -79,6 +94,16 @@ describe('serviceJsonLd', () => {
       name: 'Ivy Cleans',
       telephone: orlando.phoneHref.replace(/^tel:\s*/, ''),
     })
+  })
+})
+
+describe('faqPageJsonLd', () => {
+  it('mirrors the rendered FAQ questions and answers', () => {
+    const node = faqPageJsonLd(faqPageItems)
+    expect(node['@type']).toBe('FAQPage')
+    expect((node.mainEntity as { name: string }[]).map((q) => q.name)).toEqual(faqPageItems.map((i) => i.q))
+    const front = faqPageJsonLd(faqs)
+    expect((front.mainEntity as { name: string }[]).map((q) => q.name)).toEqual(faqs.map((i) => i.q))
   })
 })
 
