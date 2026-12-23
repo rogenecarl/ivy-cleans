@@ -8,6 +8,7 @@ import { siteData } from "@/site/data/site";
 import PlansHeader from "@/site/components/cleaning-services/PlansHeader";
 import PackagesBar from "@/site/components/cleaning-services/PackagesBar";
 import RoomChecklist from "@/site/components/cleaning-services/RoomChecklist";
+import ServiceLinks from "@/site/components/cleaning-services/ServiceLinks";
 
 export async function generateMetadata({ params }: { params: CityParams }): Promise<Metadata> {
   const c = await cityFromParams(params);
@@ -27,6 +28,7 @@ export default async function CleaningServicesPage({ params }: { params: CityPar
       {rooms.map((r, i) => (
         <RoomChecklist key={r.name} room={r} last={i === rooms.length - 1} />
       ))}
+      <ServiceLinks c={c} />
     </>
   );
 }

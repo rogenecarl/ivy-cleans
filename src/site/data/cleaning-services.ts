@@ -1,5 +1,6 @@
 import type { CityContent } from "@/server/content/types";
-import { t } from "@/server/content/interpolate";
+import { cityHref, t } from "@/server/content/interpolate";
+import { allServices } from "./services/registry";
 
 // our SEO copy, not the live page's: live had a city-less title and a description scraped from the page text
 export const csMeta = (c: CityContent) => ({
@@ -11,6 +12,18 @@ export const csMeta = (c: CityContent) => ({
 });
 
 export const tiers = ["Basic", "Deep", "Moving"] as const;
+
+export const csServicesSection = {
+  heading: "House cleaning services",
+  intro: "Each service has its own page with what that visit covers.",
+};
+
+export function csServiceLinks(c: CityContent): { label: string; href: string }[] {
+  return allServices().map((s) => ({
+    label: s.name,
+    href: cityHref(c, `/services/${s.slug}`),
+  }));
+}
 
 export type ChecklistItem = { label: string; basic: boolean; deep: boolean; moving: boolean };
 export type Room = { name: string; items: ChecklistItem[] };

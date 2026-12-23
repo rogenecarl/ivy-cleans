@@ -40,7 +40,7 @@ export function siteData(c: CityContent): SiteData {
       bookingUrl: cityHref(c, "/book-now"),
       // top-level items only; services hang off Cleaning Services via serviceNav, never sliced from here by index
       nav: [
-        { label: "Home", href: cityHref(c, "/home") },
+        { label: "Home", href: cityHref(c, "/") },
         { label: "Cleaning Services", href: cityHref(c, "/cleaning-services") },
         ...(aboutReady(c.ops) ? [{ label: "About Us", href: cityHref(c, "/about") }] : []),
         { label: "Blog", href: cityHref(c, "/blog") },
@@ -79,7 +79,7 @@ export function siteData(c: CityContent): SiteData {
         { label: "FAQ", href: cityHref(c, "/faq") },
       ],
       footerLinks: [
-        { label: "Home", href: cityHref(c, "/home") },
+        { label: "Home", href: cityHref(c, "/") },
         ...(aboutReady(c.ops) ? [{ label: "About Us", href: cityHref(c, "/about") }] : []),
         { label: "Blog", href: cityHref(c, "/blog") },
         { label: "Contact", href: cityHref(c, "/contact") },
