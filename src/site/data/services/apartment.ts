@@ -11,7 +11,7 @@ export function apartmentCleaningData(c: CityContent): ServiceContent {
     meta: {
       title: t("Apartment & Condo Cleaning {city}", c),
       description: t(
-        "For apartment and condo cleaning built around smaller spaces and building rules in {city}, trust Ivy Cleans. Book now!",
+        "Apartment cleaning in {city}, {state} for condos and rentals, scaled to smaller rooms, building access, and shared hallways. Book Ivy Cleans.",
         c
       ),
     },
@@ -20,7 +20,7 @@ export function apartmentCleaningData(c: CityContent): ServiceContent {
       h1: t("Apartment & Condo Cleaning {city}", c),
       paragraphs: [
         t(
-          "At Ivy Cleans, we specialize in providing apartment and condo cleaning services to renters and owners throughout {city} and the surrounding areas. We understand that apartment and condo living comes with its own layout, building rules, and shared-space considerations, so we tailor every visit to fit your unit.",
+          "At Ivy Cleans, we provide apartment cleaning for renters and owners throughout {city} and the surrounding areas. Apartment and condo living comes with its own layout, building rules, and shared-space considerations, so we tailor every visit to fit your unit.",
           c
         ),
         "Contact us today to book your quote.",

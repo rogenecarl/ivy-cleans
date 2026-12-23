@@ -39,6 +39,12 @@ describe('canonicalFor', () => {
     expect(canonicalFor(live, '/')).toEqual({ alternates: { canonical: 'https://ivycleanshouston.com' } })
   })
 
+  it('keeps a paginated blog path on the canonical host', () => {
+    expect(canonicalFor(live, '/blog?page=2')).toEqual({
+      alternates: { canonical: 'https://ivycleanshouston.com/blog?page=2' },
+    })
+  })
+
   it('claims nothing for a draft or a city with no domain', () => {
     expect(canonicalFor({ status: 'draft', domain: 'ivycleanshouston.com' }, '/contact')).toEqual({})
     expect(canonicalFor({ status: 'live' }, '/contact')).toEqual({})

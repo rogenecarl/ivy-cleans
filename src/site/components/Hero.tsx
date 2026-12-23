@@ -1,7 +1,9 @@
 import type { SiteData } from "@/site/data/site";
+import type { SlotLink } from "@/server/content/types";
 import type { TokenSource } from "@/server/content/interpolate";
 import { t } from "@/server/content/interpolate";
 import CtaButton from "./CtaButton";
+import Linked from "./Linked";
 import { PhoneIcon } from "./Icons";
 
 // live wraps only the first paragraph's mid-sentence "Ivy Cleans" in <strong>; done at render so the data string stays verbatim
@@ -15,10 +17,12 @@ function boldIvyCleans(text: string) {
 export default function Hero({
   site,
   heroParagraphs,
+  heroLinks,
   bits,
 }: {
   site: SiteData["site"];
   heroParagraphs: string[];
+  heroLinks?: readonly SlotLink[];
   bits: TokenSource;
 }) {
   return (
@@ -43,7 +47,7 @@ export default function Hero({
           <div className="text-[1.6rem] leading-[1.5em] font-light md:text-[1.8rem] lg:text-[1.9rem]">
             {heroParagraphs.map((p, i) => (
               <p key={p.slice(0, 40)} className="mb-[2rem] last:font-bold">
-                {i === 0 ? boldIvyCleans(p) : p}
+                {i === 0 && (!heroLinks || heroLinks.length === 0) ? boldIvyCleans(p) : <Linked text={p} links={heroLinks} />}
               </p>
             ))}
           </div>

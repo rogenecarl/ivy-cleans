@@ -248,6 +248,7 @@ exports[`data module values are unchanged by the content-layer refactor > deep 1
   "whatIs": {
     "h2": "What is Deep House Cleaning?",
     "image": "/images/deep-img1.jpg",
+    "local": "A Minneapolis deep clean is the visit for dirt that sits through a long indoor season. We wipe baseboards, door frames, blinds, and reachable window tracks, degrease the range hood, and scrub the tub and shower. Older city houses and newer suburban homes both collect dust on trim and ceiling fans. Book this when a standard clean is not enough, or before guests, photos, or a listing. Interior glass is wiped as part of the deep clean; we do not sell standalone window cleaning.",
     "localLinks": [],
     "text": "A deep clean is the visit that gets to everything a regular clean walks past. We pull out what moves and clean behind it, wipe down baseboards, door frames, switch plates and the tops of cabinets, scrub the grout, degrease the range hood and the inside of the oven, and get the buildup off shower glass and around the taps. Vents and ceiling fans get dusted, and blinds and window tracks get done rather than skipped. It takes longer than a standard visit because it’s doing the work a standard visit isn’t for: the dirt that has settled in over months, not the week’s mess.",
   },
@@ -335,7 +336,7 @@ exports[`data module values are unchanged by the content-layer refactor > home 1
   ],
   "featuresOutro": "Ivy Cleans is committed to providing exceptional cleaning services in Minneapolis throughout homes, apartments and offices. Our services are personalized, eco-friendly, and affordable. Our highly-trained staff takes pride in their work and always goes the extra mile to ensure that your home is thoroughly cleaned and disinfected.",
   "homeMeta": {
-    "description": "That is why we hold fast to the notion that our services are the top most in the Minneapolis area.",
+    "description": "If you need house cleaning in Minneapolis, we cover the rooms you use every day and the buildup a quick tidy leaves behind.",
     "title": "Cleaning Service in Minneapolis, MN | Ivy Cleans",
   },
   "houseCleaning": [
@@ -441,7 +442,7 @@ exports[`data module values are unchanged by the content-layer refactor > moveOu
     ],
   },
   "moveOutMeta": {
-    "description": "Looking for a reliable move-out cleaning service in Minneapolis? Look no further than IVYCleans! We understand that moving out of a house can be a daunting",
+    "description": "Move-out cleaning in Minneapolis, MN from Ivy Cleans. We clean kitchens, baths, floors, and interiors so the home is ready for the next occupant.",
     "title": "Minneapolis Move Out Cleaning Services - Ivy Cleans",
   },
   "whyIvy": {
@@ -495,6 +496,8 @@ exports[`data module values are unchanged by the content-layer refactor > moveOu
     "h2": "Move out cleaning Minneapolis",
     "row1": {
       "image": "/images/out-img1.jpg",
+      "local": "Move-out cleaning in Minneapolis is for the last day in a rental or the day a house changes hands. We clean kitchens, bathrooms, floors, and interiors after the furniture is gone, including spots a regular visit skips. Renters and owners book this when a landlord walkthrough or a closing date is on the calendar. We do not offer standalone carpet cleaning as part of this visit.",
+      "localLinks": [],
       "paragraphs": [
         "Move-out cleaning is an essential task that you should undertake before leaving a rental property in Minneapolis. It’s a responsibility that ensures that the property is left in good condition for the next tenant or the landlord.",
         "Move-out cleaning is also an excellent opportunity to inspect the property for any damages or repairs that need to be done. By identifying these issues early, you can address them before leaving the property and avoid any disputes or legal action in the future.",
@@ -563,26 +566,62 @@ exports[`data module values are unchanged by the content-layer refactor > packag
 
 exports[`data module values are unchanged by the content-layer refactor > services 1`] = `
 {
+  "heroLinks": [
+    {
+      "anchor": "deep cleaning service",
+      "href": "/services/deep-cleaning",
+    },
+    {
+      "anchor": "Apartment cleaning is scaled",
+      "href": "/services/apartment-cleaning",
+    },
+    {
+      "anchor": "house cleaning in Eden Prairie",
+      "href": "/cleaning-services-eden-prairie",
+    },
+    {
+      "anchor": "recurring cleans in Lakeville",
+      "href": "/cleaning-services-lakeville",
+    },
+    {
+      "anchor": "ongoing house cleaning in Woodbury",
+      "href": "/cleaning-service-woodbury",
+    },
+  ],
   "heroParagraphs": [
-    "As a local and insured business, Ivy Cleans is thrilled to be providing cleaning and janitorial services across various areas of Minneapolis. Our experienced team, backed by a life-long dedication to cleanliness, is committed to delivering outstanding house cleaning services that our loyal customers cherish. We are proudly invested in the exceptional results we achieve with every clean. Having established our roots in the industry, we can assertively declare that our business ethos is unmatched. We take care of all cleaning aspects, from all surfaces to the tiniest nooks, and always supersede our client’s expectations, a trait we believe sets us apart.",
-    "That is why we hold fast to the notion that our services are the top most in the Minneapolis area. The cornerstone of our success lies in our diligent effort, our transparent communication, and our spectacular results. No matter what cleaning jobs come our way, we approach each one with the same level of enthusiasm and professionalism. No matter what aspect of our business you scrutinize, it is the epitome of excellence. We have meticulously refined our house cleaning services in Minneapolis, leaving no room for questions.",
-    "Do you have a mess that needs cleaning? Or perhaps you’re after a cleaner household or workplace? Do you have any cleaning project on your radar?",
-    "Whether it’s your home or business, give our professional cleaning company a call today, request your quote, and put our skills to an effective test!",
-    "Call our professional cleaning company Ivy Cleans today, get an estimate of our prices and put us to the test!",
+    "Ivy Cleans is a local, insured house cleaning company in Minneapolis. We clean houses, condos, and apartments across the city, from a one-time deep cleaning to recurring home cleaning on a weekly or biweekly schedule. Bailey leads a crew of 4, and the team has cleaned 300 homes here since 2023.",
+    "If you need house cleaning in Minneapolis, we cover the rooms you use every day and the buildup a quick tidy leaves behind. Book our deep cleaning service for baseboards, blinds, and kitchen grease. Apartment cleaning is scaled to smaller units, building access, and shared hallways.",
+    "We also book house cleaning in Eden Prairie, recurring cleans in Lakeville, and ongoing house cleaning in Woodbury, plus the other suburbs on our service list. Tell us the rooms, the pets, and whether you want a standard visit or a move-out clean.",
+    "Call Ivy Cleans for a quote, or book a visit online. We will confirm the date, the rooms, and the price before the crew arrives.",
+    "Prefer to talk first? Call us, get an estimate, and pick a time that fits your week.",
   ],
   "serviceIntro": [
-    "Ivy Cleans is known to provide an array of professional cleaning services including home cleaning services and maid service in Minneapolis and nearby cities. Whether it’s residential or commercial cleaning, or even office upkeep, our team of professional house cleaners, with their years of experience, are equipped to handle any cleaning job, regardless of its size. We utilize top-notch cleaning products and equipment to ensure the best possible results for our clients. Understanding that people lead busy lives, we offer flexible services tailored to their convenience.",
-    "Whether you live in a quiet suburb or the bustling heart of Minneapolis, one thing is certain – dusting is an unavoidable part of maintaining a clean home. With its varied climate, Minneapolis is prone to dust and allergen accumulation. Our dusting services ensure a breathable, dust-free environment for you and your family.",
-    "Given Minneapolis’ infamous cold winters where indoor living is predominant, maintaining clean floors and carpets is vital. Our professional vacuuming services guarantee a home cleared of grime and dust, providing a sanitized and welcoming living environment.",
-    "Just like the janitorial services we offer for local businesses, our residential cleaning services include comprehensive bathroom cleaning – a necessary yet often dreaded task. Despite Minneapolis’ unpredictable weather, it’s essential to ensure a clean and sanitized bathroom environment. Our bathroom cleaning services aim to eliminate germs and bacteria, providing a safe and healthy space for your family.",
-    "The cold and snow-laden winters of Minneapolis might make window cleaning a daunting task but fret not as Ivy Cleans has got you covered. Our professional window cleaners ensure your windows are sparkling clean, free from dirt and streaks, providing a noticeably brighter living space.",
+    "Ivy Cleans provides house cleaning, home cleaning, and maid service in Minneapolis and nearby cities. Book a standard visit, a deep cleaning, apartment cleaning, Airbnb turnover cleaning, post-construction cleaning, pre-listing cleaning, or a move-in move-out clean. We bring our own equipment and schedule around the hours you are home or at work.",
+    "Recurring cleaning keeps dust, kitchen film, and bathroom buildup from stacking up between visits. Many Minneapolis households book weekly, biweekly, or monthly home cleaning and add a deep clean when the house needs more than the regular list.",
+    "Winters here mean more time indoors, salt and grit at the door, and dry air that leaves dust on floors and furniture. A regular vacuum, mop, and dusting of reachable surfaces is the core of a standard clean.",
+    "Bathrooms and kitchens take the most daily use. We wipe counters, sinks, toilets, tubs, and appliance exteriors on a standard visit, and we go further on a deep clean.",
+    "We do not offer standalone window cleaning or carpet cleaning. During a house clean we wipe reachable interior glass, mirrors, and window tracks. For a full reset before guests, photos, or a move, book a deep clean or a move-out clean.",
+  ],
+  "serviceIntroLinks": [
+    {
+      "anchor": "Book a standard visit",
+      "href": "/services/standard-cleaning",
+    },
+    {
+      "anchor": "move-in move-out clean",
+      "href": "/services/move-in-move-out-cleaning",
+    },
+    {
+      "anchor": "Airbnb turnover cleaning",
+      "href": "/services/airbnb-cleaning",
+    },
   ],
   "services": [
     {
       "alt": "home cleaning services minneapolis mn",
       "height": 275,
       "image": "/images/dusting.jpg",
-      "text": "Dusting is an essential part of keeping a home clean and healthy. Minneapolis area is known for its diverse climate, which can contribute to the buildup of dust and allergens in homes. Our dusting services ensure that your home is free from dust and other airborne particles, providing a healthier living environment for you and your family.",
+      "text": "Minneapolis winters keep people indoors, and dust settles on shelves, trim, and furniture. We dust reachable surfaces on every house cleaning visit so rooms feel less gritty between cleans.",
       "title": "Dusting",
       "width": 401,
     },
@@ -590,7 +629,7 @@ exports[`data module values are unchanged by the content-layer refactor > servic
       "alt": "",
       "height": 275,
       "image": "/images/vacuuming.jpg",
-      "text": "Vacuuming is another crucial cleaning service that is particularly important in Minneapolis. The city’s cold winters mean that people spend more time indoors, leading to a buildup of dirt and debris on floors and carpets. Our professional vacuuming services ensure that your home is free from dirt and dust, providing a more pleasant and hygienic living environment.",
+      "text": "Salt, grit, and dry indoor air leave floors and rugs dirty through a Minneapolis winter. We vacuum carpets and edges, then mop hard floors, as part of a standard home cleaning visit.",
       "title": "Vacuuming",
       "width": 401,
     },
@@ -598,7 +637,7 @@ exports[`data module values are unchanged by the content-layer refactor > servic
       "alt": "bathroom-cleaning minneapolis",
       "height": 275,
       "image": "/images/bathroom-cleaning.jpg",
-      "text": "Bathroom cleaning is a task that many homeowners find daunting, but it is crucial for maintaining a clean and healthy home. In Minneapolis, where the weather can be unpredictable, maintaining a clean and hygienic bathroom is particularly important. Our bathroom cleaning services ensure that your bathroom is free from germs and bacteria, providing a safe and healthy environment for you and your family.",
+      "text": "Bathrooms take daily use, and soap film builds on tubs, sinks, and toilets. We clean and wipe those surfaces on every visit so the room is ready for the next day.",
       "title": "Bathroom Cleaning",
       "width": 401,
     },
@@ -606,7 +645,7 @@ exports[`data module values are unchanged by the content-layer refactor > servic
       "alt": "",
       "height": 275,
       "image": "/images/window.jpg",
-      "text": "Window cleaning is another essential service that is particularly important in Minneapolis. With its cold and snowy winters, it can be challenging to keep windows clean and clear. Our professional window cleaning services ensure that your windows are free from dirt, grime, and streaks, providing a clearer view and a brighter, more inviting living space.",
+      "text": "Interior glass is part of house cleaning, not a separate window-cleaning service. We wipe reachable interior panes, mirrors, and sills. We do not book standalone window cleaning.",
       "title": "Window Cleaning",
       "width": 401,
     },
@@ -614,7 +653,7 @@ exports[`data module values are unchanged by the content-layer refactor > servic
       "alt": "professional cleaning services minneapolis",
       "height": 275,
       "image": "/images/upholstery.jpg",
-      "text": "Upholstery cleaning is a service that is often overlooked but is crucial for maintaining a clean and healthy home. Minneapolis residents spend a lot of time indoors during the winter months, and this can lead to a buildup of dirt and allergens on upholstered furniture. Our upholstery cleaning services ensure that your furniture is free from dust, dirt, and allergens, providing a more comfortable and healthy living environment.",
+      "text": "Sofas and chairs collect dust and crumbs, especially when people spend winter indoors. We vacuum upholstery on request as part of a house clean, rather than as a separate furniture service.",
       "title": "Upholstery Cleaning",
       "width": 401,
     },
@@ -644,7 +683,7 @@ exports[`data module values are unchanged by the content-layer refactor > site 1
     "email": "support@ivycleans.com",
     "footerLinks": [
       {
-        "href": "/home",
+        "href": "/",
         "label": "Home",
       },
       {
@@ -690,7 +729,7 @@ exports[`data module values are unchanged by the content-layer refactor > site 1
     "email": "Support@ivycleans.com",
     "nav": [
       {
-        "href": "/home",
+        "href": "/",
         "label": "Home",
       },
       {

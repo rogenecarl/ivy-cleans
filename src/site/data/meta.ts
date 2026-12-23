@@ -17,6 +17,15 @@ function sentences(text: string): string[] {
   return out
 }
 
+export function frontPageMeta(c: { city: string; state: string }): { title: string; description: string } {
+  return {
+    title: `House Cleaning in ${c.city}, ${c.state} | Ivy Cleans`,
+    description: metaDescription(
+      `Ivy Cleans provides house cleaning, deep cleaning, and recurring home cleaning in ${c.city}, ${c.state}, plus apartment cleaning for condos and rentals.`,
+    ),
+  }
+}
+
 export function metaDescription(text: string, max = META_DESCRIPTION_MAX): string {
   const clean = text.replace(/\s+/g, ' ').trim()
   if (clean.length <= max) return clean

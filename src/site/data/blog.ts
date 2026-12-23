@@ -8,6 +8,24 @@ export const blogMeta = (c: CityContent) => ({
   description: t("Cleaning tips, guides and news from Ivy Cleans, your house cleaning service in {city}, {state}.", c),
 });
 
+export const BLOG_PAGE_SIZE = 9;
+
+export function blogPageCount(postCount: number): number {
+  return Math.max(1, Math.ceil(postCount / BLOG_PAGE_SIZE));
+}
+
+/** Clamp `?page=` to a real page. Missing, non-integer, or out of range becomes page 1 or the last page. */
+export function blogPageNumber(raw: string | string[] | undefined, pages: number): number {
+  const value = Array.isArray(raw) ? raw[0] : raw;
+  const requested = Number(value ?? "1");
+  return Number.isInteger(requested) ? Math.min(Math.max(requested, 1), pages) : 1;
+}
+
+/** Page 1 stays `/blog`; later pages self-canonicalise so older posts remain crawlable. */
+export function blogCanonicalPath(page: number): string {
+  return page >= 2 ? `/blog?page=${page}` : "/blog";
+}
+
 export type BlogCard = {
   title: string;
   href: string;

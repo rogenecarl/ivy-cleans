@@ -16,31 +16,38 @@ export default function FaqAccordion({
 
   return (
     <div>
-      {faqPageItems.map((item, i) => (
-        <div key={item.q} className="border-b border-[#E5E7EB]">
-          <button
-            onClick={() => setOpenIdx(openIdx === i ? null : i)}
-            aria-expanded={openIdx === i}
-            className="flex w-full items-center justify-between gap-[0.5rem] py-[1.2rem] text-left"
-          >
-            <span className="text-herogreen text-[1.8rem] leading-[1.2em] font-semibold">
-              {item.q}
-            </span>
-            <ChevronRightIcon
-              className={`text-herogreen h-[1.5rem] w-[1.5rem] shrink-0 ${
-                openIdx === i ? "-rotate-90" : "rotate-90"
-              }`}
-            />
-          </button>
-          {openIdx === i && (
+      {faqPageItems.map((item, i) => {
+        const open = openIdx === i;
+        const panelId = `faq-answer-${i}`;
+        return (
+          <div key={item.q} className="border-b border-[#E5E7EB]">
+            <button
+              type="button"
+              onClick={() => setOpenIdx(open ? null : i)}
+              aria-expanded={open}
+              aria-controls={panelId}
+              className="flex w-full items-center justify-between gap-[0.5rem] py-[1.2rem] text-left"
+            >
+              <span className="text-herogreen text-[1.8rem] leading-[1.2em] font-semibold">
+                {item.q}
+              </span>
+              <ChevronRightIcon
+                className={`text-herogreen h-[1.5rem] w-[1.5rem] shrink-0 ${
+                  open ? "-rotate-90" : "rotate-90"
+                }`}
+              />
+            </button>
+            {/* Keep every answer in the HTML; hide collapsed ones so crawlers still see them. */}
             <p
+              id={panelId}
+              hidden={!open}
               className={`border-t border-[#E5E7EB] pt-[2rem] pb-[2rem] text-[1.8rem] leading-[1.5em] text-[#000000CC] ${answerClassName}`}
             >
               {item.a}
             </p>
-          )}
-        </div>
-      ))}
+          </div>
+        );
+      })}
     </div>
   );
 }

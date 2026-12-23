@@ -25,7 +25,9 @@ describe('inner pages: the phone is a tap-to-call link', () => {
 
 describe('pages that had no H1 get one', () => {
   it('/cleaning-services', () => {
-    expect(renderToStaticMarkup(<PlansHeader />)).toMatch(/<h1[^>]*>Choose a cleaning package<\/h1>/)
+    expect(renderToStaticMarkup(<PlansHeader city="Minneapolis" state="MN" />)).toMatch(
+      /<h1[^>]*>Cleaning Services in Minneapolis, MN<\/h1>/,
+    )
   })
 
   it('/contact: the banner heading only, not the form one', () => {
