@@ -140,14 +140,6 @@ export function attentionItems(alarms: Alarm[], sites: readonly SiteSummary[], r
   if (role !== 'admin') return items
   for (const site of sites) {
     if (site.stage !== 'needs-review' && site.stage !== 'ready') continue
-    if (site.undecided > 0) {
-      items.push({
-        id: `facts:${site.key}`,
-        tag: 'Site',
-        text: `${site.city}: ${site.undecided === 1 ? '1 fact needs' : `${site.undecided} facts need`} your decision before writing`,
-        action: { label: 'Decide', href: `${ADMIN_BASE}/generate/${site.key}` },
-      })
-    }
     if (!site.hasAddress) {
       items.push({
         id: `address:${site.key}`,

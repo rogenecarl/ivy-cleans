@@ -179,17 +179,16 @@ describe('pipelineBuckets', () => {
 
 describe('attentionItems', () => {
   const site = (over: Partial<SiteSummary>) =>
-    ({ key: 'houston', city: 'Houston', stage: 'needs-review', undecided: 0, hasAddress: true, ...over }) as SiteSummary
+    ({ key: 'houston', city: 'Houston', stage: 'needs-review', hasAddress: true, ...over }) as SiteSummary
   const alarms = [
     { key: 'waiting' as const, label: 'New lead to answer', value: 1, hint: 'oldest 3 d' },
   ]
 
-  it('gives every item one action, including drafts missing an address or waiting on facts', () => {
-    const items = attentionItems(alarms, [site({ hasAddress: false }), site({ key: 'orlando', city: 'Orlando', undecided: 2 })], 'admin')
-    expect(items.map((i) => i.id)).toEqual(['waiting', 'address:houston', 'facts:orlando'])
+  it('gives every item one action, including drafts missing an address', () => {
+    const items = attentionItems(alarms, [site({ hasAddress: false })], 'admin')
+    expect(items.map((i) => i.id)).toEqual(['waiting', 'address:houston'])
     expect(items.every((i) => i.action.href.startsWith('/admin'))).toBe(true)
     expect(items.find((i) => i.id === 'address:houston')?.action.href).toBe('/admin/sites/houston')
-    expect(items.find((i) => i.id === 'facts:orlando')?.action.href).toBe('/admin/generate/orlando')
   })
 
   it('shows a manager only what a manager can act on', () => {
@@ -200,11 +199,6 @@ describe('attentionItems', () => {
   it('does not ask for an address on a live city or a run still generating', () => {
     const items = attentionItems([], [site({ stage: 'live', hasAddress: false }), site({ key: 'x', stage: 'generating', hasAddress: false })], 'admin')
     expect(items).toEqual([])
-  })
-
-  it('asks for decisions on a run that paused for them', () => {
-    const items = attentionItems([], [site({ key: 'orlando', city: 'Orlando', stage: 'needs-review', undecided: 2 })], 'admin')
-    expect(items.map((i) => i.id)).toEqual(['facts:orlando'])
   })
 })
 

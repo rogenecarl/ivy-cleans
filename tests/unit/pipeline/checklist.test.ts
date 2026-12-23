@@ -5,7 +5,7 @@ import type { CityContent } from '@/server/content/types'
 const doc = (over: Partial<CityContent> = {}) =>
   ({ city: 'Houston', phone: '713-555-0118', phoneDisplay: '(713) 555-0118', address: '1 Main St, Houston, TX', ...over }) as CityContent
 
-const clean = { undecided: 0, duplicationFindings: 0, invisibleChars: 0, blockingQuality: 0, aboutMissing: [] as string[] }
+const clean = { unchecked: 0, duplicationFindings: 0, invisibleChars: 0, blockingQuality: 0, aboutMissing: [] as string[] }
 const state = (r: ReturnType<typeof publishChecklist>, id: string) => r.items.find((i) => i.id === id)?.state
 
 describe('publishChecklist', () => {
@@ -27,7 +27,7 @@ describe('publishChecklist', () => {
       key: 'houston',
       doc: doc({ address: 'Houston — address pending' }),
       ...clean,
-      undecided: 2,
+      unchecked: 2,
       duplicationFindings: 1,
       blockingQuality: 3,
     })

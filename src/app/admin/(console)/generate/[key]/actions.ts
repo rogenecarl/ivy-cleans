@@ -11,9 +11,9 @@ import {
   getProgressLogic,
   isItemStage,
   isStageId,
-  decideClaimLogic,
-  listDecisionsLogic,
+  listLeftOutLogic,
   pendingItemsLogic,
+  putBackClaimLogic,
   runStageLogic,
   type ActionResult,
   type PendingItems,
@@ -52,14 +52,13 @@ export async function getProgressAction(key: string): Promise<ProgressSnapshot> 
   return getProgressLogic(key)
 }
 
-/** The facts the fact check could not confirm; writing waits until each is kept or dropped. */
-export async function listDecisionsAction(key: string) {
+/** The facts the check could not confirm, left out of the pages; writing never waits on them. */
+export async function listLeftOutAction(key: string) {
   await requireAdmin()
-  return listDecisionsLogic(key)
+  return listLeftOutLogic(key)
 }
 
-export async function decideClaimAction(key: string, claimId: string, decision: string): Promise<ActionResult> {
+export async function putBackClaimAction(key: string, claimId: string): Promise<ActionResult> {
   await requireAdmin()
-  if (decision !== 'keep' && decision !== 'drop') return { ok: false, error: `unknown decision "${decision}"` }
-  return decideClaimLogic(key, claimId, decision)
+  return putBackClaimLogic(key, claimId)
 }

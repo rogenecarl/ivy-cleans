@@ -121,7 +121,7 @@ export default async function ReviewPage({
   const checklist = publishChecklist({
     key,
     doc,
-    undecided: (draft?.claims ?? doc.claims ?? []).filter((c) => c.status === 'pending' || c.status === 'unconfirmed').length,
+    unchecked: (draft?.claims ?? doc.claims ?? []).filter((c) => c.status === 'pending').length,
     duplicationFindings: duplicationUnavailable ? null : duplication.length,
     invisibleChars: invisible.length,
     blockingQuality: checkQuality(doc).filter((f) => f.blocking).length,

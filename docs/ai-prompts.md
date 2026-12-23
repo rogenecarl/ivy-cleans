@@ -97,7 +97,7 @@ Before anything is written, every area, neighbourhood, housing description, prin
 >
 > Give one verdict per claim id, with a reason of one short sentence a non-technical operator can read.
 
-"Supported" facts are used. "Contradicted" ones are dropped. "Unclear" ones — and places the map puts too far away — are left out of everything the writers see until the owner decides (keep or drop) on the generate screen. Conditions marked never-to-be-printed are not checked at all.
+"Supported" facts are used. "Contradicted" ones are dropped. "Unclear" ones — and places the map puts too far away — are left out of everything the writers see, and writing carries on without them. The generate screen lists what was left out; the owner can put one back while its page is still to be written. Conditions marked never-to-be-printed are not checked at all.
 
 After every page is written, code reads it back: if it names an area, neighbourhood or ZIP code that was dropped or never confirmed, the page is refused before it is saved and has to be written again. Any other capitalised place name the research never found is listed on the review page as worth a look (it doesn't block anything — it may just be a proper noun).
 

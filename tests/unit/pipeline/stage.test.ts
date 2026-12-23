@@ -3,7 +3,7 @@ import { siteStage } from '@/server/pipeline/admin-logic/stage'
 import type { CityRow } from '@/server/pipeline/admin-logic'
 
 const row = (over: Partial<CityRow> = {}): CityRow => ({ key: 'orlando', city: 'Orlando', status: 'draft', hasDraft: true, ...over })
-const base = { lastEventKind: null, hasAddress: true, undecided: 0, blockingQuality: 0 }
+const base = { lastEventKind: null, hasAddress: true, blockingQuality: 0 }
 
 describe('siteStage', () => {
   it('a live city goes to its settings', () => {
@@ -30,12 +30,6 @@ describe('siteStage', () => {
     expect(siteStage({ ...base, row: row({ status: 'draft-unfinalized' }) }).stage).toBe('generating')
   })
 
-  it('a draft waiting on facts goes back to the generate screen to decide them', () => {
-    const s = siteStage({ ...base, undecided: 3, row: row() })
-    expect(s).toMatchObject({ stage: 'needs-review', reason: '3 facts to decide' })
-    expect(s.next.href).toBe('/admin/generate/orlando')
-  })
-
   it('a draft without a street address goes to Settings', () => {
     const s = siteStage({ ...base, hasAddress: false, row: row() })
     expect(s).toMatchObject({ stage: 'needs-review', reason: 'Needs a street address' })
@@ -58,10 +52,5 @@ describe('siteStage', () => {
   it('a document that will not load is shown with its error, sent to Review', () => {
     const s = siteStage({ ...base, row: row({ status: 'error', hasDraft: false, error: 'bad json' }) })
     expect(s).toMatchObject({ stage: 'needs-review', reason: 'bad json' })
-  })
-
-  it('a run paused for fact decisions asks for them, not to be watched', () => {
-    const s = siteStage({ ...base, undecided: 3, row: row({ status: 'generating' }) })
-    expect(s).toMatchObject({ stage: 'needs-review', reason: '3 facts to decide', next: { label: 'Decide', href: '/admin/generate/orlando' } })
   })
 })
