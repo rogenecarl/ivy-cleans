@@ -73,8 +73,8 @@ describe('about page wiring', () => {
     expect(sitePaths(houston)).not.toContain('/about')
 
     const { site, innerSite } = siteData(withAbout)
-    expect(site.nav.map((l) => l.label)).toEqual(['Home', 'Cleaning Services', 'About Us', 'Blog', 'Contact', 'FAQ'])
-    expect(innerSite.footerLinks.map((l) => l.label)).toEqual(['Home', 'About Us', 'Blog', 'Contact', 'FAQ', 'Privacy Policy'])
+    expect(site.nav.map((l) => l.label)).toEqual(['Home', 'Cleaning Services', 'Areas We Serve', 'About Us', 'Blog', 'Contact', 'FAQ'])
+    expect(innerSite.footerLinks.map((l) => l.label)).toEqual(['Home', 'Areas We Serve', 'About Us', 'Blog', 'Contact', 'FAQ', 'Privacy Policy'])
     expect(sitePaths(withAbout)).toContain('/about')
   })
 

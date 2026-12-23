@@ -39,10 +39,13 @@ export function normalizeSlug(raw: string): string {
 export function reservedSlugs(cityName: string): Set<string> {
   const slug = citySlug(cityName)
   return new Set([
+    'about',
+    'areas-we-serve',
     'book-now',
     'blog',
     'book',
     'cleaning-services',
+    'cleaning-tips',
     'contact',
     'faq',
     'home',

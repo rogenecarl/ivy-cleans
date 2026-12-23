@@ -12,12 +12,12 @@ export type BreadcrumbTarget =
   | { kind: 'area'; name: string; slug: string }
   | { kind: 'post'; title: string; slug: string }
 
-// no areas index page: the crumb points at the front page's list by fragment
+// cities without suburb pages still point the unused area crumb at the front-page list
 export const AREAS_PATH = '/#areas'
 export const SERVICES_PATH = '/cleaning-services'
 
 export function breadcrumbs(
-  c: Pick<CityContent, 'city' | 'status'>,
+  c: Pick<CityContent, 'city' | 'status'> & { hasSuburbPages?: boolean },
   target: BreadcrumbTarget,
 ): Crumb[] {
   const home: Crumb = { label: 'Home', href: cityHref(c, '/') }
@@ -35,7 +35,7 @@ export function breadcrumbs(
     case 'area':
       return [
         home,
-        { label: 'Service Areas', href: cityHref(c, AREAS_PATH) },
+        { label: 'Service Areas', href: cityHref(c, c.hasSuburbPages ? '/areas-we-serve' : AREAS_PATH) },
         { label: target.name, href: cityHref(c, `/${target.slug}`) },
       ]
     case 'post':
