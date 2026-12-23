@@ -24,8 +24,8 @@ import path from 'node:path'
 import {
   cityKeyStatusLogic,
   createDraftFromFields,
-  decideClaimLogic,
-  listDecisionsLogic,
+  listLeftOutLogic,
+  putBackClaimLogic,
   finalizeLogic,
   getProgressLogic,
   isStageId,
@@ -1406,7 +1406,7 @@ describe('updateContactLogic', () => {
   })
 })
 
-describe('deciding on unconfirmed facts before writing', () => {
+describe('facts the check could not confirm are left out, not asked about', () => {
   const KEY = 'ztest-editville'
 
   // research + fact check on the stub (all confirmed), then one subdivision turned unconfirmed by hand
@@ -1425,63 +1425,83 @@ describe('deciding on unconfirmed facts before writing', () => {
     return claim.id
   }
 
+  const AREA = 'cleaning-services-mock-hollow'
   const subdivisionsOf = async (slug: string) =>
     (await loadDraft(KEY)).research!.suburbs.find((s) => s.slug === slug)?.subdivisions ?? []
 
-  it('lists the undecided facts with their area and source links', async () => {
+  it('writes the pages without waiting, and without the left-out fact', async () => {
+    await withOneUnconfirmed()
+    expect(await runStageLogic(KEY, 'front')).toEqual({ ok: true })
+    expect(await subdivisionsOf(AREA)).not.toContain('Mock Hollow Terrace')
+    await wipe(KEY)
+  })
+
+  it('lists the left-out facts with their area, reason and source links, and whether each can be put back', async () => {
     const id = await withOneUnconfirmed()
-    const r = await listDecisionsLogic(KEY)
+    const r = await listLeftOutLogic(KEY)
     expect(r.ok).toBe(true)
     if (!r.ok) return
     expect(r.claims).toHaveLength(1)
-    expect(r.claims[0]).toMatchObject({ id, areaName: 'Mock Hollow', reason: 'the source does not mention it' })
+    expect(r.claims[0]).toMatchObject({ id, areaName: 'Mock Hollow', reason: 'the source does not mention it', canPutBack: true })
     expect(r.claims[0].sourceLinks[0].url).toBe('https://stubville.example/guide')
     await wipe(KEY)
   })
 
-  it('Keep puts the fact back into the research the writers see', async () => {
+  it('Put back returns the fact to the research the writers see', async () => {
     const id = await withOneUnconfirmed()
-    expect(await subdivisionsOf('cleaning-services-mock-hollow')).not.toContain('Mock Hollow Terrace')
-    expect(await decideClaimLogic(KEY, id, 'keep')).toEqual({ ok: true })
+    expect(await putBackClaimLogic(KEY, id)).toEqual({ ok: true })
     expect((await loadDraft(KEY)).claims!.find((c) => c.id === id)?.status).toBe('kept')
-    expect(await subdivisionsOf('cleaning-services-mock-hollow')).toContain('Mock Hollow Terrace')
+    expect(await subdivisionsOf(AREA)).toContain('Mock Hollow Terrace')
+    const r = await listLeftOutLogic(KEY)
+    expect(r.ok && r.claims).toEqual([])
     await wipe(KEY)
   })
 
-  it('Drop keeps it out for good', async () => {
+  it('refuses to put back a fact whose page is already written, and says why', async () => {
     const id = await withOneUnconfirmed()
-    expect(await decideClaimLogic(KEY, id, 'drop')).toEqual({ ok: true })
-    expect((await loadDraft(KEY)).claims!.find((c) => c.id === id)?.status).toBe('dropped')
-    expect(await subdivisionsOf('cleaning-services-mock-hollow')).not.toContain('Mock Hollow Terrace')
-    await wipe(KEY)
-  })
-
-  it('refuses a second decision on the same fact, and an unknown fact', async () => {
-    const id = await withOneUnconfirmed()
-    expect(await decideClaimLogic(KEY, id, 'drop')).toEqual({ ok: true })
-    expect((await decideClaimLogic(KEY, id, 'keep')).ok).toBe(false)
-    expect((await decideClaimLogic(KEY, 'no:such:claim', 'keep')).ok).toBe(false)
-    await wipe(KEY)
-  })
-
-  it('will not write a page while a fact is undecided', async () => {
-    await withOneUnconfirmed()
-    const r = await runStageLogic(KEY, 'front')
-    expect(r.ok).toBe(false)
-    if (r.ok) return
-    expect(r.error).toMatch(/need a decision/)
-    await wipe(KEY)
-  })
-
-  it('after a reload, lists only the facts still undecided', async () => {
-    const first = await withOneUnconfirmed('Mock Hollow Terrace')
     const { saveDraft } = await import('@/server/content/drafts')
     const draft = await loadDraft(KEY)
-    draft.claims!.find((c) => c.text === 'Mock Hollow Commons')!.status = 'unconfirmed'
+    draft.sections = { ...draft.sections, [`suburb.${AREA}.intro`]: 'Already written.' }
     await saveDraft(KEY, draft)
-    expect(await decideClaimLogic(KEY, first, 'keep')).toEqual({ ok: true })
-    const r = await listDecisionsLogic(KEY)
-    expect(r.ok && r.claims.map((c) => c.text)).toEqual(['Mock Hollow Commons'])
+    const listed = await listLeftOutLogic(KEY)
+    expect(listed.ok && listed.claims[0].canPutBack).toBe(false)
+    const r = await putBackClaimLogic(KEY, id)
+    expect(r.ok).toBe(false)
+    if (r.ok) return
+    expect(r.error).toMatch(/already written/)
+    expect((await loadDraft(KEY)).claims!.find((c) => c.id === id)?.status).toBe('unconfirmed')
+    await wipe(KEY)
+  })
+
+  it('offers no put back once the build has finished and the site exists', async () => {
+    const id = await withOneUnconfirmed()
+    const { writeEntry } = await import('@/server/content/entries')
+    await writeEntry('city', KEY, { city: 'Ztest Editville', status: 'draft' })
+    const listed = await listLeftOutLogic(KEY)
+    expect(listed.ok && listed.claims[0].canPutBack).toBe(false)
+    expect((await putBackClaimLogic(KEY, id)).ok).toBe(false)
+    await wipe(KEY)
+  })
+
+  it('refuses a city-wide fact once the front page is written', async () => {
+    expect((await freshDraft(KEY)).ok).toBe(true)
+    expect(await runStageLogic(KEY, 'research')).toEqual({ ok: true })
+    expect(await runStageLogic(KEY, 'verify')).toEqual({ ok: true })
+    const { saveDraft } = await import('@/server/content/drafts')
+    const draft = await loadDraft(KEY)
+    const city = draft.claims!.find((c) => c.area === null)!
+    city.status = 'unconfirmed'
+    draft.done = [...(draft.done ?? []), 'front']
+    await saveDraft(KEY, draft)
+    expect((await putBackClaimLogic(KEY, city.id)).ok).toBe(false)
+    await wipe(KEY)
+  })
+
+  it('refuses a fact that is not left out, and an unknown fact', async () => {
+    const id = await withOneUnconfirmed()
+    expect(await putBackClaimLogic(KEY, id)).toEqual({ ok: true })
+    expect((await putBackClaimLogic(KEY, id)).ok).toBe(false)
+    expect((await putBackClaimLogic(KEY, 'no:such:claim')).ok).toBe(false)
     await wipe(KEY)
   })
 })
@@ -1503,7 +1523,7 @@ describe('the suburbs editor and research claims', () => {
     const after = await loadDraft(KEY)
     expect(after.claims!.some((c) => c.area === 'cleaning-services-mock-hollow')).toBe(false)
     expect(after.researchFull!.suburbs.map((s) => s.slug)).not.toContain('cleaning-services-mock-hollow')
-    const r = await listDecisionsLogic(KEY)
+    const r = await listLeftOutLogic(KEY)
     expect(r.ok && r.claims).toEqual([])
     await wipe(KEY)
   })

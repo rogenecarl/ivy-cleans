@@ -281,9 +281,9 @@ export async function publishCity(
     )
   }
 
-  const undecided = (doc.claims ?? []).filter((c) => c.status === 'pending' || c.status === 'unconfirmed').length
-  if (undecided > 0) {
-    throw new Error(`cannot publish "${key}": ${undecided} research facts still need a decision`)
+  const unchecked = (doc.claims ?? []).filter((c) => c.status === 'pending').length
+  if (unchecked > 0) {
+    throw new Error(`cannot publish "${key}": ${unchecked} research facts have not been checked yet`)
   }
 
   const liveKeys = (await listLiveCityKeys()).filter((k) => k !== key)

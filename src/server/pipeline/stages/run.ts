@@ -47,10 +47,6 @@ function requireResearch(draft: DraftDoc, key: string, stage: StageId): Research
   if (unchecked > 0) {
     throw new Error(`cannot run stage "${stage}" for "${key}": ${unchecked} research facts have not been checked yet`)
   }
-  const undecided = (draft.claims ?? []).filter((c) => c.status === 'unconfirmed').length
-  if (undecided > 0) {
-    throw new Error(`cannot run stage "${stage}" for "${key}": ${undecided} research facts still need a decision`)
-  }
   if (!draft.research) {
     throw new Error(`cannot run stage "${stage}" for "${key}": the research stage has not completed`)
   }
@@ -93,7 +89,7 @@ async function executeStage(
         const label = claims.length === 0
           ? 'Researched before fact checking existed — nothing to check'
           : `${confirmed} of ${claims.filter((c) => c.status !== 'unchecked').length} facts confirmed` +
-            (open ? ` · ${open} need your decision` : '')
+            (open ? ` · ${open} left out (couldn't confirm from sources)` : '')
         await appendProgress(key, { stage: 'verify', kind: 'done', label })
       }
       break

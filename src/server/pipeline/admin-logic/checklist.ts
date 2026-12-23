@@ -15,7 +15,8 @@ export type CheckItem = {
 export function publishChecklist(input: {
   key: string
   doc: CityContent
-  undecided: number
+  /** facts the fact check has not run on yet */
+  unchecked: number
   /** null = the check could not run (a live city would not load) */
   duplicationFindings: number | null
   invisibleChars: number
@@ -30,15 +31,15 @@ export function publishChecklist(input: {
     address
       ? { id: 'address', state: 'ok', required: true, label: 'Street address', detail: address }
       : { id: 'address', state: 'fail', required: true, label: 'Street address', detail: 'printed on the contact page', action: { label: 'Add', href: settings } },
-    input.undecided === 0
-      ? { id: 'facts', state: 'ok', required: true, label: 'Research facts', detail: 'every fact checked or decided' }
+    input.unchecked === 0
+      ? { id: 'facts', state: 'ok', required: true, label: 'Research facts', detail: 'every fact checked; unconfirmed ones left out' }
       : {
           id: 'facts',
           state: 'fail',
           required: true,
-          label: `${input.undecided} ${input.undecided === 1 ? 'fact' : 'facts'} undecided`,
-          detail: 'keep or drop each one',
-          action: { label: 'Decide', href: `${ADMIN_BASE}/generate/${input.key}` },
+          label: `${input.unchecked} ${input.unchecked === 1 ? 'fact' : 'facts'} not checked yet`,
+          detail: 'the fact check has to finish first',
+          action: { label: 'Continue', href: `${ADMIN_BASE}/generate/${input.key}` },
         },
     dupes === null
       ? { id: 'duplication', state: 'todo', required: true, label: 'Copy not repeated from other cities', detail: 'could not be checked — a live city would not load' }

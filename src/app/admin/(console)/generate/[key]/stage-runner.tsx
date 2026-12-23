@@ -3,20 +3,20 @@
 import Link from 'next/link'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Loader2, RotateCw } from 'lucide-react'
-import type { ProgressSnapshot, UndecidedClaim } from '@/server/pipeline/admin-logic'
+import type { ProgressSnapshot, LeftOutClaim } from '@/server/pipeline/admin-logic'
 import type { ProgressEvent } from '@/server/pipeline/progress'
 import { Button } from '@/components/ui/button'
 import { ScrollArea } from '@/components/ui/scroll-area'
 import { cn } from '@/lib/utils'
 import {
-  decideClaimAction,
   finalizeAction,
   getProgressAction,
-  listDecisionsAction,
+  listLeftOutAction,
+  putBackClaimAction,
   pendingItemsAction,
   runStageAction,
 } from './actions'
-import { DecisionPanel } from './decision-panel'
+import { LeftOutPanel } from './left-out-panel'
 import { ADMIN_BASE } from '@/server/auth/admin-routes'
 import { SERVICE_LOCAL_SLUGS } from '@/server/content/slots'
 import { STAGE_EXPECTED, stageName } from '@/app/admin/_components/stage-names'
@@ -90,10 +90,10 @@ export default function StageRunner({ cityKey, cityName, stages, initialDone }: 
   // per-area progress for the suburb stage: the client drives that loop
   // per-item progress for suburb (per area) and service (per page); one state since only one stage runs at a time
   const [itemProgress, setItemProgress] = useState<{ done: number; total: number; name: string } | null>(null)
-  // facts the check could not confirm; while non-empty the run waits before writing
-  const [decisions, setDecisions] = useState<UndecidedClaim[]>([])
-  const [deciding, setDeciding] = useState<string | null>(null)
-  const [decisionError, setDecisionError] = useState<string | null>(null)
+  // facts the check could not confirm: left out of the pages, listed for a look, never waited on
+  const [leftOut, setLeftOut] = useState<LeftOutClaim[]>([])
+  const [puttingBack, setPuttingBack] = useState<string | null>(null)
+  const [leftOutError, setLeftOutError] = useState<string | null>(null)
 
   /* Measured per stage as this session runs it — see StageTiming. */
   const [timings, setTimings] = useState<Record<string, StageTiming>>({})
@@ -170,19 +170,6 @@ export default function StageRunner({ cityKey, cityName, stages, initialDone }: 
       try {
         for (const stage of stages) {
           if (completed.includes(stage.id)) continue
-          // writing waits until every unconfirmed fact is kept or dropped; a reload lands back here too
-          if (stage.id === 'front' || stage.id === 'suburb' || stage.id === 'service') {
-            const open = await listDecisionsAction(cityKey)
-            if (!open.ok) {
-              setFailed({ stage: stage.id, message: open.error })
-              return
-            }
-            if (open.claims.length > 0) {
-              setDecisions(open.claims)
-              setCurrent(null)
-              return
-            }
-          }
           setCurrent(stage.id)
           const stageStart = Date.now()
           setRunStartedAt((v) => v ?? stageStart)
@@ -216,22 +203,37 @@ export default function StageRunner({ cityKey, cityName, stages, initialDone }: 
     [cityKey, stages, finalize, runItems],
   )
 
-  const decide = useCallback(
-    async (id: string, decision: 'keep' | 'drop') => {
-      setDeciding(id)
-      setDecisionError(null)
-      const result = await decideClaimAction(cityKey, id, decision)
-      const open = await listDecisionsAction(cityKey)
-      setDeciding(null)
-      if (!result.ok) setDecisionError(result.error)
-      if (!open.ok) {
-        setDecisionError(open.error)
-        return
-      }
-      setDecisions(open.claims)
-      if (open.claims.length === 0) void run(done)
+  const refreshLeftOut = useCallback(async () => {
+    const r = await listLeftOutAction(cityKey)
+    if (r.ok) setLeftOut(r.claims)
+    else setLeftOutError(r.error)
+  }, [cityKey])
+
+  // the list exists once the fact check has run; refreshed as pages are written and once the build finishes, so
+  // "Put back" is only offered while it can still change a page
+  useEffect(() => {
+    if (!done.includes('verify')) return
+    let stale = false
+    void listLeftOutAction(cityKey).then((r) => {
+      if (stale) return
+      if (r.ok) setLeftOut(r.claims)
+      else setLeftOutError(r.error)
+    })
+    return () => {
+      stale = true
+    }
+  }, [done, cityKey, finalizePhase])
+
+  const putBack = useCallback(
+    async (id: string) => {
+      setPuttingBack(id)
+      setLeftOutError(null)
+      const result = await putBackClaimAction(cityKey, id)
+      setPuttingBack(null)
+      if (!result.ok) setLeftOutError(result.error)
+      await refreshLeftOut()
     },
-    [cityKey, run, done],
+    [cityKey, refreshLeftOut],
   )
 
   // Kick off on mount, and only on mount: the operator lands here straight
@@ -286,9 +288,7 @@ export default function StageRunner({ cityKey, cityName, stages, initialDone }: 
   const activeName = activeIndex === -1 ? '' : stageName(stages[activeIndex].id, stages[activeIndex].label)
   const overallLeft = allDone
     ? `Done · ${stages.length} of ${stages.length} stages`
-    : decisions.length > 0
-      ? `Waiting for you · ${decisions.length === 1 ? '1 fact' : `${decisions.length} facts`} to decide`
-      : failed
+    : failed
       ? `Stopped at stage ${activeIndex + 1} of ${stages.length} · ${activeName}`
       : current !== null
         ? `Stage ${activeIndex + 1} of ${stages.length} · ${activeName}`
@@ -348,8 +348,8 @@ export default function StageRunner({ cityKey, cityName, stages, initialDone }: 
         </div>
       </div>
 
-      {decisions.length > 0 && (
-        <DecisionPanel claims={decisions} pendingId={deciding} error={decisionError} onDecide={(id, d) => void decide(id, d)} />
+      {leftOut.length > 0 && (
+        <LeftOutPanel claims={leftOut} pendingId={puttingBack} error={leftOutError} onPutBack={(id) => void putBack(id)} />
       )}
 
       <ol className="divide-y divide-border/40">

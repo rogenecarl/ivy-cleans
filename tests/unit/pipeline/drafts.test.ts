@@ -569,24 +569,26 @@ describe('drafts store', () => {
       await writeFile(DOMAINS_JSON, domainsSnapshot, 'utf-8')
     })
 
-    it('carries research claims and sources onto the document, and waits for every decision', async () => {
+    it('carries research claims and sources onto the document, and waits for every fact to be checked', async () => {
       await finalized()
       const draft = await loadDraft(key)
       draft.claims = [
-        { id: 'x:area:x', area: 'x', kind: 'area', text: 'X', sources: ['S1'], status: 'unconfirmed' },
+        { id: 'x:area:x', area: 'x', kind: 'area', text: 'X', sources: ['S1'], status: 'pending' },
+        // left out by the check: never holds up publishing
+        { id: 'x:subdivision:z', area: 'x', kind: 'subdivision', text: 'Z', sources: ['S1'], status: 'unconfirmed' },
         { id: 'x:subdivision:y', area: 'x', kind: 'subdivision', text: 'Y', sources: ['S1'], status: 'confirmed' },
       ]
       draft.sources = [{ id: 'S1', url: 'https://a.example', title: 'A', quotes: ['q'] }]
       await saveDraft(key, draft)
       await finalizeDraft(key)
       const doc = validateCityContent(JSON.parse(await readFile(cityPath(key), 'utf-8')))
-      expect(doc.claims).toHaveLength(2)
+      expect(doc.claims).toHaveLength(3)
       expect(doc.sources?.[0].url).toBe('https://a.example')
 
-      await expect(publishCity(key)).rejects.toThrow(/1 research facts still need a decision/)
+      await expect(publishCity(key)).rejects.toThrow(/1 research facts have not been checked yet/)
       expect(validateCityContent(JSON.parse(await readFile(cityPath(key), 'utf-8'))).status).toBe('draft')
 
-      draft.claims[0].status = 'kept'
+      draft.claims[0].status = 'confirmed'
       await saveDraft(key, draft)
       await finalizeDraft(key)
       await expect(publishCity(key)).resolves.toBeUndefined()

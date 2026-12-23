@@ -1,4 +1,5 @@
-import { findDraft, loadDraft, saveDraft } from '@/server/content/drafts'
+import { findDraft, loadDraft, saveDraft, type DraftDoc } from '@/server/content/drafts'
+import { readEntry } from '@/server/content/entries'
 import { addUsage, costUsd } from '@/server/pipeline/pricing'
 import { researchFromClaims, type ResearchClaim } from '@/server/pipeline/claims'
 import { SERVICE_LOCAL_SLUGS, isWritableArea, isWrittenSlot, serviceSlots, suburbSlots } from '@/server/content/slots'
@@ -123,15 +124,29 @@ export async function getProgressLogic(key: string): Promise<ProgressSnapshot> {
 
 /** Draft sidecar -> validated content/<key>.json + _cities.json registration. */
 
-// ── Decisions on unconfirmed facts (before writing) ──
+// ── Facts the check could not confirm: left out automatically, and put back by hand ──
 
-export type UndecidedClaim = ResearchClaim & { areaName: string | null; sourceLinks: { title: string; url: string }[] }
+export type LeftOutClaim = ResearchClaim & {
+  areaName: string | null
+  sourceLinks: { title: string; url: string }[]
+  /** false once the page that would use it is written; putting it back then would change nothing */
+  canPutBack: boolean
+}
 
-export async function listDecisionsLogic(
+// a left-out fact can come back only while the pages that read it are still to be written; once the build has made
+// the site document, nothing reads the draft's research again
+function writtenAlready(draft: DraftDoc, claim: ResearchClaim, built: boolean): boolean {
+  if (built) return true
+  if (claim.area === null) return draft.done.includes('front')
+  return Object.keys(draft.sections ?? {}).some((slot) => slot.startsWith(`suburb.${claim.area}.`))
+}
+
+export async function listLeftOutLogic(
   key: string,
-): Promise<{ ok: true; claims: UndecidedClaim[] } | { ok: false; error: string }> {
+): Promise<{ ok: true; claims: LeftOutClaim[] } | { ok: false; error: string }> {
   try {
     const draft = await loadDraft(key)
+    const built = (await readEntry('city', key)) !== null
     const names = new Map((draft.researchFull?.suburbs ?? []).map((s) => [s.slug, s.name]))
     const sources = new Map((draft.sources ?? []).map((s) => [s.id, s]))
     const claims = (draft.claims ?? [])
@@ -143,6 +158,7 @@ export async function listDecisionsLogic(
           const s = sources.get(id)
           return s ? [{ title: s.title, url: s.url }] : []
         }),
+        canPutBack: !writtenAlready(draft, c, built),
       }))
     return { ok: true, claims }
   } catch (err) {
@@ -150,14 +166,17 @@ export async function listDecisionsLogic(
   }
 }
 
-// keep → the fact goes back into what the writers see; drop → it stays out. Only an undecided fact can be decided.
-export async function decideClaimLogic(key: string, claimId: string, decision: 'keep' | 'drop'): Promise<ActionResult> {
+// the operator knows this fact is right: it goes back into what the writers see
+export async function putBackClaimLogic(key: string, claimId: string): Promise<ActionResult> {
   try {
     const draft = await loadDraft(key)
     const claim = draft.claims?.find((c) => c.id === claimId)
     if (!claim) return { ok: false, error: 'that fact is no longer in this draft — reload the page' }
-    if (claim.status !== 'unconfirmed') return { ok: false, error: 'that fact has already been decided' }
-    claim.status = decision === 'keep' ? 'kept' : 'dropped'
+    if (claim.status !== 'unconfirmed') return { ok: false, error: 'that fact is not left out' }
+    if (writtenAlready(draft, claim, (await readEntry('city', key)) !== null)) {
+      return { ok: false, error: 'its page is already written — regenerate the area pages on Review to use it' }
+    }
+    claim.status = 'kept'
     if (draft.researchFull) draft.research = researchFromClaims(draft.researchFull, draft.claims!)
     await saveDraft(key, draft)
     return { ok: true }
