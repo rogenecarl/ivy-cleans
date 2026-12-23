@@ -99,6 +99,8 @@ export function linkGraph(c: CityContent): LinkGraph {
   }
   for (const slug of SERVICE_SLUGS) link('/cleaning-services', `${prefix}/services/${slug}`)
   link('/faq', `${prefix}/contact`)
+  link('/blog', `${prefix}/cleaning-services`)
+  link('/blog', `${prefix}/book-now`)
   if (aboutReady(c.ops)) {
     link('/about', `${prefix}/contact`)
     link('/about', `${prefix}/book-now`)

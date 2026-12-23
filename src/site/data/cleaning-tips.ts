@@ -54,7 +54,7 @@ export function cityGuide(c: CityContent): CityGuide | null {
     meta: {
       title: 'Orlando Cleaning Tips for Pollen, Humidity & Hard Water',
       description:
-        'How oak pollen, Central Florida humidity, and hard water affect Orlando homes, and which house cleaning visit helps with each one.',
+        'How oak pollen, Central Florida humidity, and hard water affect Orlando homes, and which house cleaning visit helps with each one. Read the guide.',
     },
     h1: 'Orlando Cleaning Tips for Pollen, Humidity & Hard Water',
     eyebrow: 'LOCAL GUIDE',

@@ -26,14 +26,14 @@ describe('inner pages: the phone is a tap-to-call link', () => {
 describe('pages that had no H1 get one', () => {
   it('/cleaning-services', () => {
     expect(renderToStaticMarkup(<PlansHeader city="Minneapolis" state="MN" />)).toMatch(
-      /<h1[^>]*>Cleaning Services in Minneapolis, MN<\/h1>/,
+      /<h1[^>]*>House Cleaning Services in Minneapolis, MN<\/h1>/,
     )
   })
 
   it('/contact: the banner heading only, not the form one', () => {
     const { contactHeader } = contactData(c)
     expect(renderToStaticMarkup(<ContactHeader variant="banner" contactHeader={contactHeader} />)).toMatch(
-      /<h1[^>]*>Contact Us<\/h1>/,
+      /<h1[^>]*>Contact Ivy Cleans in Minneapolis, MN<\/h1>/,
     )
     expect(renderToStaticMarkup(<ContactHeader variant="form" contactHeader={contactHeader} />)).not.toContain('<h1')
   })

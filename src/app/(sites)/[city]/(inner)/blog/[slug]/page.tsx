@@ -12,7 +12,8 @@ import { postDate } from "@/server/blog/format";
 import { PostShell } from "@/site/components/blog/PostShell";
 import HtmlBody from "@/site/components/blog/HtmlBody";
 import { cleanArticleHtml, postOwnHosts } from "@/server/blog/html";
-import { postAreaLinks } from "@/site/data/blog";
+import { postAreaLinks, postMoneyLinks } from "@/site/data/blog";
+import PostCta from "@/site/components/blog/PostCta";
 import JsonLd from "@/site/components/JsonLd";
 import { blogPostingJsonLd } from "@/site/data/structured-data";
 
@@ -50,6 +51,7 @@ export default async function ToolPostPage({ params }: { params: Params }) {
   // posts saved before their host was known keep absolute links to it: re-clean them for the host serving them now
   const html = cleanArticleHtml(post.html, post.title, c, postOwnHosts((await headers()).get("host"), process.env.VERCEL_PROJECT_PRODUCTION_URL));
   const areas = postAreaLinks(c, post.slug);
+  const moneyLinks = postMoneyLinks(c, post.slug);
   return (
     <>
       <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "post", title: post.title, slug: post.slug })} />
@@ -62,6 +64,7 @@ export default async function ToolPostPage({ params }: { params: Params }) {
         authorBox={{ name: "Ivy Cleans", avatar: "/images/avatar-aj.jpg", href: "" }}
       >
         <HtmlBody html={html} />
+        <PostCta city={c.city} links={moneyLinks} />
         {areas.length > 0 && (
           <p className="mb-[2rem] leading-[1.5]">
             Ivy Cleans cleans homes across {c.city} and nearby, including{" "}

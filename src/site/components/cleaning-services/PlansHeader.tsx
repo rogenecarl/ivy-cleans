@@ -7,7 +7,7 @@ export default function PlansHeader({ city, state }: { city: string; state: stri
           CLEANING PLANS
         </h3>
         <h1 className="text-herogreen text-[2.5rem] leading-[1.2em] font-semibold md:text-[2.8rem] lg:text-[3.6rem]">
-          Cleaning Services in {city}, {state}
+          House Cleaning Services in {city}, {state}
         </h1>
       </div>
     </section>

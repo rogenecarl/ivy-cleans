@@ -11,7 +11,7 @@ export function preListingCleaningData(c: CityContent): ServiceContent {
     meta: {
       title: t("Real Estate & Pre-Listing Cleaning {city}", c),
       description: t(
-        "Pre-listing cleaning in {city}, {state} before photos and showings. Ivy Cleans gets kitchens, baths, floors, and surfaces buyer-ready to list.",
+        "Pre-listing cleaning in {city}, {state} before photos and showings. Ivy Cleans gets kitchens, baths, floors, and surfaces buyer-ready to list the home.",
         c
       ),
     },

@@ -6,9 +6,9 @@ import { t } from "@/server/content/interpolate";
 
 // our SEO copy, not the live page's (live: "FAQ - Ivy Cleans" / "Do you accept online bookings?")
 export const faqPageMeta = (c: CityContent) => ({
-  title: t("House Cleaning FAQ | Ivy Cleans {city}, {state}", c),
+  title: t("House Cleaning FAQ in {city}, {state} | Ivy Cleans", c),
   description: t(
-    "Answers about booking online, payment, cleaning equipment and carpet or window cleaning with Ivy Cleans in {city}, {state}.",
+    "Answers about booking, payment, equipment, and carpet or window cleaning with Ivy Cleans house cleaning in {city}, {state}. See the FAQ, then book.",
     c,
   ),
 });
@@ -17,6 +17,10 @@ export const faqPageHeader = {
   overline: "QUESTIONS", // faq dump line 30
   h2: "Frequently Asked Questions", // faq dump line 31
 };
+
+export function faqPageH1(c: CityContent): string {
+  return t("House Cleaning FAQ in {city}, {state}", c);
+}
 
 export type FaqPageItem = { q: string; a: string };
 

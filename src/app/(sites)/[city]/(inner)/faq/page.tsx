@@ -4,7 +4,7 @@ import Link from "next/link";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { Source_Serif_4 } from "next/font/google";
-import { faqPageMeta, faqPageHeader, faqPageItems } from "@/site/data/faq-page";
+import { faqPageMeta, faqPageHeader, faqPageH1, faqPageItems } from "@/site/data/faq-page";
 import JsonLd from "@/site/components/JsonLd";
 import { faqPageJsonLd } from "@/site/data/structured-data";
 import FaqAccordion from "@/site/components/faq-page/FaqAccordion";
@@ -35,7 +35,7 @@ export default async function FaqPage({ params }: { params: CityParams }) {
             {faqPageHeader.overline}
           </h3>
           <h1 className="text-herogreen text-[2.5rem] leading-[1.2em] font-semibold md:text-[2.8rem] lg:text-[3.6rem]">
-            {faqPageHeader.h2}
+            {faqPageH1(c)}
           </h1>
         </div>
       </section>

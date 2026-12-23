@@ -6,7 +6,7 @@ import type { CityContent, MarketPhoto, SlotLink, Suburb } from '@/server/conten
 import { slotLinks } from '@/server/content/links'
 import { cityHref, t } from '@/server/content/interpolate'
 import { sOpt, suburbSlots } from '@/server/content/slots'
-import { metaDescription } from './meta'
+import { suburbMetaDescription } from './meta'
 import { pickOtherServices } from './other-services'
 import { serviceBySlug } from './services/registry'
 
@@ -25,11 +25,12 @@ export type SuburbData = {
 
 const CTA_LABEL = 'Set an appointment 👈' // dump lines 21, 34, 42
 
-// the homes copy describes housing, not the service, so the snippet sells house and home cleaning in that suburb
-function areaDescription(name: string, state: string): string {
-  return metaDescription(
-    `House and home cleaning services in ${name}, ${state}. Ivy Cleans books recurring, deep, and move-out cleans for local homes. Request a quote today.`,
-  )
+// the homes copy describes housing, not the service, so the snippet sells house cleaning in that suburb
+function areaHook(c: CityContent, slug: string): string | undefined {
+  const suburb = c.research.suburbs.find((s) => s.slug === slug)
+  const hook = suburb?.conditions.find((item) => item.copySafe)?.condition
+  if (!hook) return undefined
+  return hook.length <= 42 ? hook.charAt(0).toLowerCase() + hook.slice(1) : undefined
 }
 
 export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
@@ -43,17 +44,13 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
     // description from suburb-savage.html; the title gained the brand in the 2026-11 title pass
     suburbMeta: {
       title: `House Cleaning Service in ${name}, ${c.state} | Ivy Cleans`,
-      // generated homes copy when present; the template line is only the fallback
-      description:
-        homes !== undefined
-          ? areaDescription(name, c.state)
-          : `Choose Ivy Cleans for superior house cleaning in ${name} ${c.state}. Best-in-class home cleaning service awaits. Book your cleaning now!`,
+      description: suburbMetaDescription(name, c.state, areaHook(c, suburb.slug)),
     },
 
     // dump lines 17-21. `intro` (suburb.<slug>.intro) is Task 16's generated
     // per-area hero copy; falls back to the Savage template when absent.
     hero: {
-      titleLines: [`${name}, ${c.state}`, 'Cleaning Services'],
+      titleLines: ['House Cleaning in', `${name}, ${c.state}`],
       paragraphs:
         intro !== undefined
           ? [intro]
