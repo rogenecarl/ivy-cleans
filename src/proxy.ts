@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { getSessionCookie, getCookieCache } from "better-auth/cookies";
 import { isMappedHost, isOperatorHost, isPreviewHost, loadRouting, resolveRewrite } from "@/server/content/resolve-rewrite";
+import { isRetiredLegacyPath } from "@/server/content/legacy-gone";
 import { resolveAdminRedirect } from "@/server/content/resolve-admin";
 import { isUnder } from "@/server/auth/access";
 import { ADMIN_BASE } from "@/server/auth/admin-routes";
@@ -40,6 +41,16 @@ export async function proxy(req: NextRequest) {
   // draft previews on the brand domain are for the signed-in operator; the cookie check is UX, the drafts are noindex
   const previewAllowed = operatorHost && !!getSessionCookie(req);
   const target = resolveRewrite(host, pathname, domains, cityKeys, previewAllowed);
+  // Public /<slug> is rewritten to /<city>/<slug>; a preview path is already internal.
+  // Next 308s /<slug>/ to /<slug> before this runs; the follow-up request 410s here.
+  if (isRetiredLegacyPath(target ?? pathname, cityKeys)) {
+    const res = new NextResponse("Gone", {
+      status: 410,
+      headers: { "content-type": "text/plain; charset=utf-8" },
+    });
+    if (isPreviewHost(host)) res.headers.set("X-Robots-Tag", "noindex");
+    return res;
+  }
   const url = req.nextUrl.clone();
   if (target !== null) url.pathname = target;
   const res = target === null ? NextResponse.next() : NextResponse.rewrite(url);

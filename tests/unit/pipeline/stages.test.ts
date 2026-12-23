@@ -623,7 +623,7 @@ describe('pipeline stages', () => {
       )
     })
 
-    it('reserves every WordPress-era post slug, so a suburb cannot claim a URL that still redirects', () => {
+    it('reserves every WordPress-era post slug, so a suburb cannot claim a URL that is gone or redirected', () => {
       const reserved = reservedSlugs('Ztest Stubville')
       for (const slug of LEGACY_POST_SLUGS) expect(reserved.has(slug), slug).toBe(true)
     })

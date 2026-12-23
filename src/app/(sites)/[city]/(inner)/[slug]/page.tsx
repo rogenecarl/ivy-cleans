@@ -9,7 +9,7 @@ import type { CityContent } from "@/server/content/types";
 import { getCity } from "@/server/content/store";
 import { suburbData, type SuburbRef } from "@/site/data/suburb";
 import { siteData } from "@/site/data/site";
-import { legacyTarget } from "@/site/data/legacy-urls";
+import { isRetiredLegacyPost, legacyTarget } from "@/site/data/legacy-urls";
 import SuburbHero from "@/site/components/area/SuburbHero";
 import HouseCleaning from "@/site/components/area/HouseCleaning";
 import SuburbBenefits from "@/site/components/area/Benefits";
@@ -23,7 +23,8 @@ import { areaRecruitLine } from "@/site/data/recruiting";
 import { localBusinessJsonLd } from "@/site/data/structured-data";
 
 // Root-level slugs: stored suburb slugs render here; /deep-cleaning-<city> and /<city>-move-out-cleaning-services
-// 308 to /services/..., and the WordPress-era slugs 308 to their replacement (all indexed URLs). Anything else 404s.
+// 308 to /services/..., and WordPress-era slugs with a replacement 308 there (all indexed URLs). Retired posts 410
+// from the proxy; this 404 is the fallback if a request reaches the page. Anything else 404s.
 // Static sibling routes win because Next matches them first.
 type SlugParams = Promise<{ city: string; slug: string }>;
 
@@ -50,6 +51,7 @@ async function resolveSlug(params: SlugParams): Promise<Resolved> {
   }
   const legacy = legacyTarget(slug);
   if (legacy !== null) permanentRedirect(cityHref(c, legacy));
+  if (isRetiredLegacyPost(slug)) notFound();
   const suburb = c.research.suburbs.find((s) => s.slug === slug);
   if (suburb !== undefined) return { c, suburb };
   notFound();
