@@ -31,14 +31,14 @@ function areaSummary(c: CityContent, slug: string, housing: string): string {
 }
 
 export function areasWeServeData(c: CityContent): AreasWeServeData {
-  const title = `Areas We Serve in ${c.city}, ${c.state} | Ivy Cleans`
+  const title = `House Cleaning Areas in ${c.city}, ${c.state} | Ivy Cleans`
   const description = metaDescription(
-    `House cleaning across ${c.city}, ${c.state} and the neighborhoods we serve. Open an area page, compare services, or book a visit.`,
+    `Find house cleaning across ${c.city}, ${c.state} and nearby neighborhoods. Open an area page, compare residential services, or book a visit with Ivy Cleans.`,
     META_DESCRIPTION_MAX,
   )
   return {
     meta: { title, description },
-    h1: `Areas We Serve in ${c.city}, ${c.state}`,
+    h1: `House Cleaning Areas in ${c.city}, ${c.state}`,
     intro: `Ivy Cleans cleans homes across ${c.city} and the neighborhoods around it. Each area page covers the housing and local conditions our crews actually work with. Pick a neighborhood below, read what a visit covers on our cleaning services page, or book a time that suits you.`,
     areas: c.research.suburbs.map((suburb) => ({
       name: suburb.name,

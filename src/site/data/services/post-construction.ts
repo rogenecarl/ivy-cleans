@@ -11,7 +11,7 @@ export function postConstructionCleaningData(c: CityContent): ServiceContent {
     meta: {
       title: t("Post-Construction & Renovation Cleaning {city}", c),
       description: t(
-        "Post-construction cleaning in {city}, {state} after a build or remodel. Ivy Cleans clears dust, debris, and residue so the space is ready to use.",
+        "Post-construction cleaning in {city}, {state} after a build or remodel. Ivy Cleans clears dust, debris, and residue so the home is ready to live in.",
         c
       ),
     },

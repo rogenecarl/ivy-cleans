@@ -1,6 +1,7 @@
 import type { CityContent, MarketPhoto, MarketReview } from '@/server/content/types'
 import { cityHref, realAddress } from '@/server/content/interpolate'
 import { ABOUT_STORY_SLOT, aboutReady, sinceLabel } from '@/server/pipeline/about'
+import { metaDescription } from './meta'
 
 export { aboutReady }
 
@@ -32,16 +33,18 @@ export function aboutData(c: CityContent): AboutData {
   return {
     meta: {
       title: `About Ivy Cleans | House Cleaning in ${c.city}, ${c.state}`,
-      description: [
-        `Ivy Cleans in ${c.city}`,
-        ops.servingSince ? `serving since ${sinceLabel(ops.servingSince)}` : '',
-        ops.crewLead ? `led by ${ops.crewLead}` : '',
-      ]
-        .filter(Boolean)
-        .join(', ')
-        .concat('. Who we are and what customers here say.'),
+      description: metaDescription(
+        [
+          `Ivy Cleans in ${c.city}`,
+          ops.servingSince ? `serving since ${sinceLabel(ops.servingSince)}` : '',
+          ops.crewLead ? `led by ${ops.crewLead}` : '',
+        ]
+          .filter(Boolean)
+          .join(', ')
+          .concat('. Who we are, how the crew works, and what local house cleaning customers say.'),
+      ),
     },
-    h1: `About Ivy Cleans in ${c.city}`,
+    h1: `About Ivy Cleans in ${c.city}, ${c.state}`,
     facts,
     story,
     crew: { lead: ops.crewLead, photo: crewPhoto },

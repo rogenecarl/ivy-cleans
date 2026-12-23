@@ -1,11 +1,15 @@
 import type { CityContent } from "@/server/content/types";
-import { t } from "@/server/content/interpolate";
+import { cityHref, t } from "@/server/content/interpolate";
 import { areasData, type Area } from "./areas";
 
 // our SEO copy, not the live page's (live: "Blog - Ivy Cleans" / "BLOGS Ivy Cleans news")
 export const blogMeta = (c: CityContent) => ({
-  title: t("House Cleaning Tips & News | Ivy Cleans {city}, {state}", c),
-  description: t("Cleaning tips, guides and news from Ivy Cleans, your house cleaning service in {city}, {state}.", c),
+  title: t("House Cleaning Tips in {city}, {state} | Ivy Cleans", c),
+  description: t(
+    "House cleaning tips, local guides, and news from Ivy Cleans in {city}, {state}. Read practical advice, then book the visit that fits your home.",
+    c,
+  ),
+  h1: t("House Cleaning Tips in {city}, {state}", c),
 });
 
 export const BLOG_PAGE_SIZE = 9;
@@ -36,6 +40,28 @@ export type BlogCard = {
   author?: string;
   thumb?: { src: string; width: number; height: number; alt: string; external?: true };
 };
+
+export type PostMoneyLink = { label: string; href: string }
+
+function relatedService(slug: string): { label: string; path: string } {
+  if (/move/.test(slug)) return { label: "move-out cleaning", path: "/services/move-in-move-out-cleaning" }
+  if (/airbnb|turnover|rental/.test(slug)) return { label: "Airbnb cleaning", path: "/services/airbnb-cleaning" }
+  if (/construct|renovat/.test(slug)) return { label: "post-construction cleaning", path: "/services/post-construction-cleaning" }
+  if (/list|real-estate|showing/.test(slug)) return { label: "pre-listing cleaning", path: "/services/pre-listing-cleaning" }
+  if (/apartment|condo/.test(slug)) return { label: "apartment cleaning", path: "/services/apartment-cleaning" }
+  if (/deep|mildew|grout|hard-water|bathroom|tile/.test(slug)) return { label: "deep cleaning", path: "/services/deep-cleaning" }
+  return { label: "standard cleaning", path: "/services/standard-cleaning" }
+}
+
+/** Template CTAs under a post: booking and the matching money page, never a generic homepage link. */
+export function postMoneyLinks(c: CityContent, slug: string): PostMoneyLink[] {
+  const related = relatedService(slug)
+  return [
+    { label: `Book ${related.label}`, href: cityHref(c, "/book-now") },
+    { label: `See ${related.label} in ${c.city}`, href: cityHref(c, related.path) },
+    { label: "Compare house cleaning services", href: cityHref(c, "/cleaning-services") },
+  ]
+}
 
 // three area pages under a post, picked from its slug so different posts link different areas
 export function postAreaLinks(c: CityContent, slug: string): Area[] {

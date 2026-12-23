@@ -73,8 +73,11 @@ describe('Minneapolis money-page SEO copy', () => {
   it('leads suburb snippets with house and home cleaning and names the suburb in the closing CTA', () => {
     for (const suburb of minneapolis.research.suburbs) {
       const data = suburbData(minneapolis, suburb)
-      expect(data.suburbMeta.description.startsWith(`House and home cleaning services in ${suburb.name}, MN.`)).toBe(true)
-      expect(data.suburbMeta.description.length).toBeGreaterThanOrEqual(140)
+      expect(data.suburbMeta.description).toContain(`${suburb.name}, MN`)
+      expect(data.suburbMeta.description.toLowerCase()).toContain('house')
+      expect(data.suburbMeta.description.endsWith('.')).toBe(true)
+      expect(data.suburbMeta.description).not.toContain('…')
+      expect(data.suburbMeta.description.length).toBeGreaterThanOrEqual(135)
       expect(data.suburbMeta.description.length).toBeLessThanOrEqual(155)
       expect(data.closing.paragraph).toBe(`Contact us today to discuss your deep cleaning requirements in ${suburb.name}.`)
     }

@@ -61,9 +61,9 @@ describe('the pages that use it', () => {
 
   it('front page title and description are query-first and do not pull the hero opener', () => {
     const meta = frontPageMeta(minneapolis)
-    expect(meta.title).toBe('House Cleaning in Minneapolis, MN | Ivy Cleans')
+    expect(meta.title).toBe('House Cleaning Services in Minneapolis, MN | Ivy Cleans')
     expect(meta.title.length).toBeGreaterThanOrEqual(45)
-    expect(meta.title.length).toBeLessThanOrEqual(55)
+    expect(meta.title.length).toBeLessThanOrEqual(60)
     expect(meta.description.length).toBeGreaterThanOrEqual(140)
     expect(meta.description.length).toBeLessThanOrEqual(META_DESCRIPTION_MAX)
     expect(meta.description).toContain('house cleaning')

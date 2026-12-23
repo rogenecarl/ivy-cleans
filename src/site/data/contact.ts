@@ -63,14 +63,14 @@ export function contactData(c: CityContent): ContactData {
     contactMeta: {
       title: t("Contact Ivy Cleans | House Cleaning in {city}, {state}", c),
       description: t(
-        "Call or message Ivy Cleans in {city}, {state}. We try to answer all enquiries within 24 hours on business days.",
+        "Call or message Ivy Cleans in {city}, {state} about house cleaning. We try to answer every enquiry within 24 hours on business days. Send a note anytime.",
         c,
       ),
     },
 
     contactHeader: {
       overline: "GET IN TOUCH WITH OUR TEAM",
-      h2a: "Contact Us",
+      h2a: t("Contact Ivy Cleans in {city}, {state}", c),
       h2b: "We would love to hear from you!",
       intro:
         "Give us a call, we try to answer all enquiries within 24 hours on business days.",

@@ -5,6 +5,7 @@ import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { cityFromParams, type CityParams } from "@/site/city-param";
 import { cityHref, cityKeyOf } from "@/server/content/interpolate";
 import { BLOG_PAGE_SIZE, blogCanonicalPath, blogMeta, blogPageCount, blogPageNumber } from "@/site/data/blog";
+import { siteData } from "@/site/data/site";
 import { listPosts } from "@/server/blog/store";
 import { postCards } from "@/server/blog/cards";
 import BlogCardGrid from "@/site/components/blog/BlogCardGrid";
@@ -46,6 +47,8 @@ export default async function BlogPage({
   const cards = postCards(posts.slice((page - 1) * BLOG_PAGE_SIZE, page * BLOG_PAGE_SIZE), c);
   const base = cityHref(c, "/blog");
   const guide = cityGuide(c);
+  const meta = blogMeta(c);
+  const { innerSite } = siteData(c);
   return (
     <>
       <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "page", label: "Blog", path: "/blog" })} />
@@ -56,18 +59,32 @@ export default async function BlogPage({
             BLOGS
           </h3>
           <h1 className="text-herogreen text-[2.5rem] leading-[1.2em] font-semibold md:text-[2.8rem] lg:text-[3.6rem]">
-            Ivy Cleans news
+            {meta.h1}
           </h1>
         </div>
       </section>
       <section className="mt-0 mb-0 bg-white pt-[1rem] pb-[1rem] md:mt-[95px] md:mb-[95px] md:pt-0 md:pb-[3rem] lg:pb-[8.6rem]">
         <div className="ec">
-          {guide && page === 1 && (
+          {page === 1 && (
             <p className="mb-[3rem] text-center text-[1.8rem] leading-[1.5] text-[#333]">
-              Local guide:{" "}
-              <Link href={cityHref(c, guide.path)} className="text-rust underline">
-                {guide.h1}
+              {guide && (
+                <>
+                  Local guide:{" "}
+                  <Link href={cityHref(c, guide.path)} className="text-rust underline">
+                    {guide.h1}
+                  </Link>
+                  .{" "}
+                </>
+              )}
+              Compare{" "}
+              <Link href={cityHref(c, "/cleaning-services")} className="text-rust underline">
+                house cleaning services
+              </Link>{" "}
+              or{" "}
+              <Link href={innerSite.bookUrl} className="text-rust underline">
+                book a visit
               </Link>
+              .
             </p>
           )}
           {cards.length > 0 ? (

@@ -11,7 +11,7 @@ export function apartmentCleaningData(c: CityContent): ServiceContent {
     meta: {
       title: t("Apartment & Condo Cleaning {city}", c),
       description: t(
-        "Apartment cleaning in {city}, {state} for condos and rentals, scaled to smaller rooms, building access, and shared hallways. Book Ivy Cleans.",
+        "Apartment and condo cleaning in {city}, {state} for rentals and smaller homes, including building access and shared hallways. Book Ivy Cleans.",
         c
       ),
     },

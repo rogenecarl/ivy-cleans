@@ -4,7 +4,7 @@ import { metaDescription } from "@/site/data/meta";
 import { notFound } from "next/navigation";
 import { cityFromParams } from "@/site/city-param";
 import type { CityContent } from "@/server/content/types";
-import { SERVICE_SLUGS, serviceBySlug, serviceTitle } from "@/site/data/services/registry";
+import { SERVICE_SLUGS, serviceBySlug, serviceH1, serviceTitle } from "@/site/data/services/registry";
 import type { ServiceContent } from "@/site/data/service-types";
 import { moveOutData } from "@/site/data/move-out";
 import { siteData } from "@/site/data/site";
@@ -73,9 +73,9 @@ export default async function ServicePage({ params }: { params: ServiceParams })
     <>
       <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "service", slug: entry.slug })} />
       {entry.kind === "template" ? (
-        <TemplateService c={c} content={entry.content} />
+        <TemplateService c={c} entry={entry} content={entry.content} />
       ) : (
-        <MoveOutPage c={c} />
+        <MoveOutPage c={c} entry={entry} />
       )}
       <WhereWeDoIt c={c} entry={entry} />
       <JsonLd data={localBusinessJsonLd(c)} />
@@ -101,9 +101,11 @@ function WhereWeDoIt({ c, entry }: { c: CityContent; entry: ServiceEntry }) {
  * driven by whichever template entry's content() the registry resolves. */
 function TemplateService({
   c,
+  entry,
   content,
 }: {
   c: CityContent;
+  entry: ServiceEntry;
   content: (c: CityContent) => ServiceContent;
 }) {
   const {
@@ -116,12 +118,13 @@ function TemplateService({
     servicesLinkedItemIndex,
     whyChoose,
   } = content(c);
+  const alignedHero = { ...hero, h1: serviceH1(entry, c) };
   // The four "Set an appointment" CTAs used to hardcode "/book"; sourcing them
   // from innerSite keeps a draft city's preview inside its own tree.
   const { innerSite } = siteData(c);
   return (
     <>
-      <Hero hero={hero} bookHref={innerSite.bookUrl} />
+      <Hero hero={alignedHero} bookHref={innerSite.bookUrl} />
       <WhatIs whatIs={whatIs} />
       <Benefits
         benefits={benefits}
@@ -141,12 +144,12 @@ function TemplateService({
 
 /* Was MoveOutPage in the old [serviceSlug] route — JSX unchanged, moved
  * across rather than the move-out components themselves. */
-function MoveOutPage({ c }: { c: CityContent }) {
+function MoveOutPage({ c, entry }: { c: CityContent; entry: ServiceEntry }) {
   const { moveHero, whyMoveOut, included, whyIvy, cost } = moveOutData(c);
   const { innerSite } = siteData(c);
   return (
     <>
-      <MoveHero moveHero={moveHero} bookHref={innerSite.bookUrl} />
+      <MoveHero moveHero={{ ...moveHero, h1: serviceH1(entry, c) }} bookHref={innerSite.bookUrl} />
       <WhyMoveOut whyMoveOut={whyMoveOut} bookHref={innerSite.bookUrl} />
       <IncludedServices included={included} />
       <WhyIvy whyIvy={whyIvy} />
