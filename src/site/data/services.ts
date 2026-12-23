@@ -1,13 +1,16 @@
 // src/site/data/services.ts
-import type { CityContent } from '@/server/content/types'
+import type { CityContent, SlotLink } from '@/server/content/types'
 import { s, sl } from '@/server/content/slots'
+import { slotLinks } from '@/server/content/links'
 import { t } from '@/server/content/interpolate'
 
 export type Service = { title: string; text: string; image: string; alt: string; width: number; height: number };
 
 export type ServicesData = {
   heroParagraphs: string[];
+  heroLinks: SlotLink[];
   serviceIntro: string[];
+  serviceIntroLinks: SlotLink[];
   services: Service[];
 };
 
@@ -15,8 +18,10 @@ export type ServicesData = {
 export function servicesData(c: CityContent): ServicesData {
   return {
     heroParagraphs: sl(c, 'services.heroParagraphs'),
+    heroLinks: slotLinks(c, 'services.heroParagraphs'),
 
     serviceIntro: sl(c, 'services.serviceIntro'),
+    serviceIntroLinks: slotLinks(c, 'services.serviceIntro'),
 
     // slot ids are the contract the writer schemas emit; s()/sl() throw on a missing slot for that city only
     services: [

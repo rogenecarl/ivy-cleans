@@ -23,7 +23,7 @@ export default async function CleaningServicesPage({ params }: { params: CityPar
       <Breadcrumbs
         trail={breadcrumbs(c, { kind: "page", label: "Cleaning Services", path: "/cleaning-services" })}
       />
-      <PlansHeader />
+      <PlansHeader city={c.city} state={c.state} />
       <PackagesBar innerSite={innerSite} />
       {rooms.map((r, i) => (
         <RoomChecklist key={r.name} room={r} last={i === rooms.length - 1} />

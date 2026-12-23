@@ -254,7 +254,8 @@ export function validateCityContent(raw: unknown): CityContent {
     } else {
       for (const [slot, list] of Object.entries(links as Record<string, unknown>)) {
         const text = (sections as Record<string, unknown> | null)?.[slot]
-        if (!isString(text)) {
+        const haystack = isString(text) ? text : isStringArray(text) ? text.join('\n') : undefined
+        if (haystack === undefined) {
           errors.push(`links.${slot} has no string section to link from`)
           continue
         }
@@ -268,7 +269,7 @@ export function validateCityContent(raw: unknown): CityContent {
             errors.push(`links.${slot}[${i}] must be { anchor: string, href: string }`)
             return
           }
-          if (!text.includes(link.anchor)) {
+          if (!haystack.includes(link.anchor)) {
             errors.push(`links.${slot}[${i}] anchor "${link.anchor}" is not in the copy verbatim`)
           }
           if (!/^\/(?!\/)/.test(link.href)) {

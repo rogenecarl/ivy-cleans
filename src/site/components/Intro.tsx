@@ -1,12 +1,16 @@
+import type { SlotLink } from "@/server/content/types";
 import type { TokenSource } from "@/server/content/interpolate";
 import { t } from "@/server/content/interpolate";
 import IntroVideo from "./IntroVideo";
+import Linked from "./Linked";
 
 export default function Intro({
   serviceIntro,
+  serviceIntroLinks,
   bits,
 }: {
   serviceIntro: string[];
+  serviceIntroLinks?: readonly SlotLink[];
   bits: TokenSource;
 }) {
   return (
@@ -41,7 +45,7 @@ export default function Intro({
           <div className="text-[1.7rem] leading-[1.5em] font-light md:text-[1.9rem] lg:mx-[4rem] lg:text-[2rem]">
             {serviceIntro.map((p) => (
               <p key={p.slice(0, 40)} className="mb-[2rem] last:mb-0">
-                {p}
+                <Linked text={p} links={serviceIntroLinks} />
               </p>
             ))}
           </div>

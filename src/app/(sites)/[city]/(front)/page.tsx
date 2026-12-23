@@ -12,17 +12,17 @@ import BeforeAfter from "@/site/components/BeforeAfter";
 import Reviews from "@/site/components/Reviews";
 import Faq from "@/site/components/Faq";
 import JsonLd from "@/site/components/JsonLd";
-import { localBusinessJsonLd } from "@/site/data/structured-data";
+import { faqPageJsonLd, localBusinessJsonLd } from "@/site/data/structured-data";
+import { faqs } from "@/site/data/faqs";
 import { mapSrc } from "@/site/data/maps";
 import BlogPreview from "@/site/components/BlogPreview";
 import { cityBits } from "@/server/content/store";
 import { listPosts } from "@/server/blog/store";
 import { cityKeyOf } from "@/server/content/interpolate";
 import { cityFromParams, type CityParams } from "@/site/city-param";
-import { t } from "@/server/content/interpolate";
 import { siteData } from "@/site/data/site";
 import { servicesData } from "@/site/data/services";
-import { metaDescription } from "@/site/data/meta";
+import { frontPageMeta } from "@/site/data/meta";
 import { packagesData } from "@/site/data/packages";
 import RecruitBand from "@/site/components/recruiting/RecruitBand";
 import { homeRecruitBand } from "@/site/data/recruiting";
@@ -35,11 +35,8 @@ export async function generateMetadata({
   params: CityParams;
 }): Promise<Metadata> {
   const c = await cityFromParams(params);
-  const bits = cityBits(c);
   return {
-    title: t("House Cleaning Service in {city} {stateName} - Ivy Cleans", bits),
-    // from the page's own hero, not the old Minneapolis line
-    description: metaDescription(servicesData(c).heroParagraphs[0]),
+    ...frontPageMeta(c),
     ...canonicalFor(c, "/"),
   };
 }
@@ -50,15 +47,15 @@ export default async function Home({ params }: { params: CityParams }) {
   // the store is optional here: a database outage must not take the front page down
   const posts = await listPosts(cityKeyOf(c)).catch(() => []);
   const { site } = siteData(c);
-  const { heroParagraphs, serviceIntro, services } = servicesData(c);
+  const { heroParagraphs, heroLinks, serviceIntro, serviceIntroLinks, services } = servicesData(c);
   const { packagesIntro, packages } = packagesData(c);
   const { areas } = areasData(c);
   const recruit = homeRecruitBand(c);
   return (
     <main>
-      <Hero site={site} heroParagraphs={heroParagraphs} bits={bits} />
+      <Hero site={site} heroParagraphs={heroParagraphs} heroLinks={heroLinks} bits={bits} />
       <FeaturedIn />
-      <Intro serviceIntro={serviceIntro} bits={bits} />
+      <Intro serviceIntro={serviceIntro} serviceIntroLinks={serviceIntroLinks} bits={bits} />
       <ServiceTypes services={services} />
       <CtaBand site={site} bits={bits} />
       <Packages packagesIntro={packagesIntro} packages={packages} site={site} />
@@ -79,6 +76,7 @@ export default async function Home({ params }: { params: CityParams }) {
       <BlogPreview c={c} posts={posts} />
       {recruit && <RecruitBand band={recruit} />}
       <JsonLd data={localBusinessJsonLd(c)} />
+      <JsonLd data={faqPageJsonLd(faqs)} />
     </main>
   );
 }

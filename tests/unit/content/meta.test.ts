@@ -4,6 +4,7 @@
 import { describe, expect, it } from 'vitest'
 import { META_DESCRIPTION_MAX, metaDescription } from '@/site/data/meta'
 import { homeData } from '@/site/data/home'
+import { frontPageMeta } from '@/site/data/meta'
 import { getCity } from '@/server/content/store'
 import { loadCityFixture } from '../../fixtures/cities/load'
 
@@ -56,5 +57,20 @@ describe('the pages that use it', () => {
       // and not the template line it replaced
       expect(homeMeta.description).not.toContain('great choice for all of your home cleaning needs')
     }
+  })
+
+  it('front page title and description are query-first and do not pull the hero opener', () => {
+    const meta = frontPageMeta(minneapolis)
+    expect(meta.title).toBe('House Cleaning in Minneapolis, MN | Ivy Cleans')
+    expect(meta.title.length).toBeGreaterThanOrEqual(45)
+    expect(meta.title.length).toBeLessThanOrEqual(55)
+    expect(meta.description.length).toBeGreaterThanOrEqual(140)
+    expect(meta.description.length).toBeLessThanOrEqual(META_DESCRIPTION_MAX)
+    expect(meta.description).toContain('house cleaning')
+    expect(meta.description).toContain('deep cleaning')
+    expect(meta.description).toContain('apartment cleaning')
+    expect(meta.description).not.toContain('assertively declare')
+    const hero = minneapolis.sections['services.heroParagraphs'] as string[]
+    expect(meta.description).not.toBe(hero[0])
   })
 })

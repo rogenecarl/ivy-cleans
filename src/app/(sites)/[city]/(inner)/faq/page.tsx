@@ -4,7 +4,9 @@ import Link from "next/link";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { Source_Serif_4 } from "next/font/google";
-import { faqPageMeta, faqPageHeader } from "@/site/data/faq-page";
+import { faqPageMeta, faqPageHeader, faqPageItems } from "@/site/data/faq-page";
+import JsonLd from "@/site/components/JsonLd";
+import { faqPageJsonLd } from "@/site/data/structured-data";
 import FaqAccordion from "@/site/components/faq-page/FaqAccordion";
 import { cityFromParams, type CityParams } from "@/site/city-param";
 import { cityHref } from "@/server/content/interpolate";
@@ -52,6 +54,7 @@ export default async function FaqPage({ params }: { params: CityParams }) {
           </div>
         </div>
       </section>
+      <JsonLd data={faqPageJsonLd(faqPageItems)} />
     </>
   );
 }
