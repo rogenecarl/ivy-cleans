@@ -1,5 +1,5 @@
-// The WordPress-era URLs (ivycleans.com sitemap, 2026-11-21). Post content is gone: a post 308s to the page that
-// answers its topic, else to the blog listing. The slugs stay reserved so no area page can take one.
+// The WordPress-era URLs (ivycleans.com sitemap, 2026-11-21). A post with a closer replacement 308s there;
+// every other post is gone (410). The slugs stay reserved so no area page can take one.
 export const LEGACY_POST_SLUGS: readonly string[] = [
   '10-questions-to-ask-house-cleaning-services-a-comprehensive-guide',
   'best-way-to-clean-hair-off-bathroom-floor',
@@ -122,7 +122,12 @@ export function isLegacyPostSlug(slug: string): boolean {
   return LEGACY.has(slug)
 }
 
-/** Where a retired root-level slug now lives (a path relative to the city root), or null when it never existed. */
+/** A deleted WordPress post with no 1-to-1 replacement: the URL is gone, not moved. */
+export function isRetiredLegacyPost(slug: string): boolean {
+  return LEGACY.has(slug) && TARGETS[slug] === undefined
+}
+
+/** Where a root-level slug now lives (a path relative to the city root), or null when it is gone or never existed. */
 export function legacyTarget(slug: string): string | null {
-  return TARGETS[slug] ?? (LEGACY.has(slug) ? '/blog' : null)
+  return TARGETS[slug] ?? null
 }
