@@ -71,7 +71,7 @@ export function airbnbCleaningData(c: CityContent): ServiceContent {
         "Removing trash and preparing the unit for the next guest arrival",
       ],
       note: t(
-        "We understand that every listing in {city} runs on its own booking calendar, which is why we offer flexible turnover scheduling to match your check-in and checkout times.",
+        "Listings in {city} turn over on different clocks. We schedule the clean between checkout and the next check-in.",
         c
       ),
       contact: t("Contact us today to set up recurring turnover cleaning for your {city} listing.", c),
@@ -84,13 +84,10 @@ export function airbnbCleaningData(c: CityContent): ServiceContent {
       h2: t("Why Choose Ivy Cleans for Airbnb & Short-Term Rental Cleaning {city}?", c),
       paragraphs: [
         t(
-          "To be brief, Ivy Cleans offers the highest quality turnover cleaning services in {city}. We take the time to do our work properly, effectively, and as quickly as your booking calendar demands. We pride ourselves in our work and the results that we have for our host customers.",
+          "Ivy Cleans turns over Airbnb and short-term rentals in {city}. We reset kitchens, baths, beds, and floors so the unit is ready for the next guest.",
           c
         ),
-        t(
-          "We continually refine our turnover checklist to keep pace with what guests expect from a short-term rental. Always learning more about hosting standards is what makes Ivy Cleans the company you should choose for Airbnb cleaning in {city}.",
-          c
-        ),
+        "We work from a repeatable checklist, restock the amenities you provide, and tell you if something in the unit needs repair before the next arrival.",
       ],
       listIntro: "Here is a brief list of our best qualities:",
       qualities: [
@@ -106,7 +103,7 @@ export function airbnbCleaningData(c: CityContent): ServiceContent {
         },
         {
           title: "Safety",
-          text: "We also understand the importance of trust and safety when it comes to giving cleaners access to your rental between guests, which is why all of our cleaners are carefully screened and trained to handle your property with care.",
+          text: "Cleaners are screened before they enter a rental. We treat furniture, finishes, and host supplies with care between guests.",
           icon: "/images/deep-icon2.png",
           width: 82,
           height: 82,
@@ -133,7 +130,7 @@ export function airbnbCleaningData(c: CityContent): ServiceContent {
         },
       ],
       closing: t(
-        "That being said, if you’re looking for dependable Airbnb and short-term rental turnover cleaning in {city}, look no further than Ivy Cleans. Our experience. Our dedication. Our motivation is to help your listing earn great reviews, visit after visit. We’re different from the competition and we know it, so give us a call.",
+        "If your {city} listing needs kitchens, baths, beds, and floors reset between guests, book turnover cleaning with Ivy Cleans.",
         c
       ),
       contact:

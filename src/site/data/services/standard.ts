@@ -68,7 +68,7 @@ export function standardCleaningData(c: CityContent): ServiceContent {
         "Emptying trash and replacing liners",
       ],
       note: t(
-        "We understand that every home in {city} has different upkeep needs, which is why we offer flexible standard cleaning schedules to fit your routine.",
+        "Homes in {city} differ in size and how often they need a visit. We set a weekly, biweekly, or monthly plan around that.",
         c
       ),
       contact: t("Contact us today to set up your standard cleaning plan in {city}.", c),
@@ -81,13 +81,10 @@ export function standardCleaningData(c: CityContent): ServiceContent {
       h2: t("Why Choose Ivy Cleans for Standard Cleaning {city}?", c),
       paragraphs: [
         t(
-          "To be brief, Ivy Cleans offers the highest quality standard cleaning services in {city}. We take the time to do our work properly, effectively, and as conveniently as possible for the homeowner. We pride ourselves in our work and the results that we have for our customers. Our drive is in executing our knowledge of cleaning to best suit the needs of all of our clients on a recurring basis. That’s what differentiates us from the competition.",
+          "Ivy Cleans runs recurring house cleaning in {city}. Each visit covers kitchens, baths, floors, and the everyday surfaces that collect dust between appointments.",
           c
         ),
-        t(
-          "We continually refine our routines, tools, and products to find what works best for us and our customers. Always learning more and more about the industry with each passing day, is what makes Ivy Cleans the company you should choose for standard cleaning in {city}.",
-          c
-        ),
+        "We follow the same checklist from visit to visit, and we tell you if a stain or hard-water film will not come out.",
       ],
       listIntro: "Here is a brief list of our best qualities:",
       qualities: [
@@ -103,7 +100,7 @@ export function standardCleaningData(c: CityContent): ServiceContent {
         },
         {
           title: "Safety",
-          text: "We also understand the importance of trust and safety when it comes to allowing cleaners into your home on a recurring basis, which is why all of our cleaners are carefully screened and trained to handle your belongings with care.",
+          text: "Cleaners are screened before they enter a home. We treat furniture, finishes, and belongings with care on every recurring visit.",
           icon: "/images/deep-icon2.png",
           width: 82,
           height: 82,
@@ -130,7 +127,7 @@ export function standardCleaningData(c: CityContent): ServiceContent {
         },
       ],
       closing: t(
-        "That being said, if you’re looking for dependable, recurring standard cleaning services in {city}, look no further than Ivy Cleans. Our experience. Our dedication. Our motivation is to provide our customers with the best cleaning services in the area. We’re different from the competition and we know it, so give us a call.",
+        "If you want kitchens, baths, and floors kept up on a weekly, biweekly, or monthly schedule in {city}, book standard cleaning with Ivy Cleans.",
         c
       ),
       contact:

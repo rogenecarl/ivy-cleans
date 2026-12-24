@@ -71,7 +71,7 @@ export function postConstructionCleaningData(c: CityContent): ServiceContent {
         "Removing loose trash and light packaging generated during the cleaning",
       ],
       note: t(
-        "We understand that every build or remodel in {city} leaves behind a different mix of dust and debris, which is why we tailor our post-construction cleaning to your project.",
+        "Builds and remodels in {city} leave different mixes of dust, adhesive, and debris. We match the passes to what the job site left behind.",
         c
       ),
       contact: t("Contact us today to schedule your post-construction cleaning in {city}.", c),
@@ -84,13 +84,10 @@ export function postConstructionCleaningData(c: CityContent): ServiceContent {
       h2: t("Why Choose Ivy Cleans for Post-Construction & Renovation Cleaning {city}?", c),
       paragraphs: [
         t(
-          "To be brief, Ivy Cleans offers the highest quality post-construction cleaning services in {city}. We take the time to do our work properly, effectively, and as thoroughly as a job site deserves. We pride ourselves in working through a space pass after pass until the construction dust and residue our customers are left with have been cleared.",
+          "Ivy Cleans cleans homes in {city} after a build or remodel. We vacuum drywall dust, wipe sills and vents, scrape residue off glass and floors, and mop until the dust stops resettling.",
           c
         ),
-        t(
-          "We continually refine our approach to construction dust and residue as building materials and finishes change. Always learning more about what a job site leaves behind is what makes Ivy Cleans the company you should choose for post-construction cleaning in {city}.",
-          c
-        ),
+        "Fine dust often needs more than one pass. We work the rooms in order and tell you if paint or adhesive will not come off a finish.",
       ],
       listIntro: "Here is a brief list of our best qualities:",
       qualities: [
@@ -106,7 +103,7 @@ export function postConstructionCleaningData(c: CityContent): ServiceContent {
         },
         {
           title: "Safety",
-          text: "We also understand the importance of trust and safety when it comes to allowing cleaners into a freshly built or renovated space, which is why all of our cleaners are carefully screened and trained to work respectfully around your property.",
+          text: "Cleaners are screened before they enter a newly built or renovated home. We work carefully around new finishes, fixtures, and leftover materials.",
           icon: "/images/deep-icon2.png",
           width: 82,
           height: 82,
@@ -133,7 +130,7 @@ export function postConstructionCleaningData(c: CityContent): ServiceContent {
         },
       ],
       closing: t(
-        "That being said, if you’re looking for thorough post-construction and renovation cleaning services in {city}, look no further than Ivy Cleans. Our experience. Our dedication. Our motivation is to turn a job site back into a livable space for our customers. We’re different from the competition and we know it, so give us a call.",
+        "If your {city} home still has drywall dust, residue, and debris after a build or remodel, book post-construction cleaning with Ivy Cleans.",
         c
       ),
       contact:

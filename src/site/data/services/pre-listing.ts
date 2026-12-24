@@ -71,7 +71,7 @@ export function preListingCleaningData(c: CityContent): ServiceContent {
         "Tidying and wiping down surfaces to support staging and photos",
       ],
       note: t(
-        "We understand that every listing in {city} runs on its agent’s timeline, which is why we schedule around your photo shoot and showing dates.",
+        "Listings in {city} run on photo and showing dates. We schedule the clean so the house is ready before those appointments.",
         c
       ),
       contact: t("Contact us today to schedule your pre-listing cleaning in {city}.", c),
@@ -84,13 +84,10 @@ export function preListingCleaningData(c: CityContent): ServiceContent {
       h2: t("Why Choose Ivy Cleans for Real Estate & Pre-Listing Cleaning {city}?", c),
       paragraphs: [
         t(
-          "To be brief, Ivy Cleans offers the highest quality pre-listing cleaning services in {city}. We take the time to do our work properly, effectively, and as conveniently as possible ahead of your listing date. We pride ourselves in helping homes show at their best.",
+          "Ivy Cleans cleans homes in {city} before photos and showings. We wipe kitchens, baths, floors, windows, and mirrors so the rooms hold up to a walkthrough and a camera.",
           c
         ),
-        t(
-          "We continually refine our approach to what buyers and agents notice first. Always learning more about what makes a listing stand out is what makes Ivy Cleans the company you should choose for pre-listing cleaning in {city}.",
-          c
-        ),
+        "We schedule around the listing date and tell you if a stain or hard-water film will not come out before the photographer arrives.",
       ],
       listIntro: "Here is a brief list of our best qualities:",
       qualities: [
@@ -106,7 +103,7 @@ export function preListingCleaningData(c: CityContent): ServiceContent {
         },
         {
           title: "Safety",
-          text: "We also understand the importance of trust and safety when it comes to allowing cleaners into a home that’s about to be shown to the public, which is why all of our cleaners are carefully screened and trained to handle your belongings with care.",
+          text: "Cleaners are screened before they enter a home that is about to be shown. We treat furniture, finishes, and belongings with care.",
           icon: "/images/deep-icon2.png",
           width: 82,
           height: 82,
@@ -133,7 +130,7 @@ export function preListingCleaningData(c: CityContent): ServiceContent {
         },
       ],
       closing: t(
-        "That being said, if you’re looking for exceptional real estate and pre-listing cleaning services in {city}, look no further than Ivy Cleans. Our experience. Our dedication. Our motivation is to help your home show at its best for every buyer who walks through the door. We’re different from the competition and we know it, so give us a call.",
+        "If your {city} listing needs kitchens, baths, floors, and glass cleaned before photos or a showing, book pre-listing cleaning with Ivy Cleans.",
         c
       ),
       contact:

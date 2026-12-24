@@ -23,11 +23,11 @@ export default function Values({ bits }: { bits: TokenSource }) {
         />
         <div className="text-[1.7rem] leading-[1.5em] font-light md:text-[1.9rem] lg:text-[2rem]">
           <p className="mb-[2rem]">
-            To be brief, <strong className="font-bold">{t("Ivy cleans offers the highest quality cleaning services in {city}", bits)}</strong>. We take the time to do our work properly, effectively, and as conveniently as possible for the homeowner. We pride ourselves in our work and the results that we have for our customers. Our drive is in executing our knowledge of cleaning to best suit the needs of all of our clients. That&rsquo;s what differentiates us from the competition. We truly care about the services we provide, making sure that they are the best they can be.
+            <strong className="font-bold">{t("Ivy Cleans cleans homes in {city}.", bits)}</strong> We wipe kitchens, baths, floors, and the trim a regular visit can skip, including baseboards, vents, and fan blades.
           </p>
           <p className="mb-[2rem]">
             {t(
-              "We continually change our techniques, tools, and products to find what works best for us and our customers. Always learning more and more about the industry with each passing day, is what makes Ivy cleans the only company in {city} the company you should choose for deep cleaning.",
+              "If a stain or hard-water film will not come out, we say so. You get a clear scope, a booked time, and your {city} home cleaned to that scope.",
               bits,
             )}
           </p>

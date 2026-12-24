@@ -177,7 +177,7 @@ function CrewLine({ c, lead }: { c: CityContent; lead: string | undefined }) {
           {c.ops?.crewSize !== undefined ? ` of ${c.ops.crewSize}` : ""}.
         </>
       ) : (
-        <>The people who clean your home are our own crew, not contractors.</>
+        <>The people who clean your home are a vetted local cleaning team.</>
       )}
     </p>
   );
