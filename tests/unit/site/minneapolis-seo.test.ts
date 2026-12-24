@@ -79,7 +79,7 @@ describe('Minneapolis money-page SEO copy', () => {
       expect(data.suburbMeta.description).not.toContain('…')
       expect(data.suburbMeta.description.length).toBeGreaterThanOrEqual(135)
       expect(data.suburbMeta.description.length).toBeLessThanOrEqual(155)
-      expect(data.closing.paragraph).toBe(`Contact us today to discuss your deep cleaning requirements in ${suburb.name}.`)
+      expect(data.closing.paragraph).toBe(`Contact us today to book house cleaning in ${suburb.name}.`)
     }
   })
 

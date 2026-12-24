@@ -1,5 +1,4 @@
-// Verbatim from deep-cleaning-content-dump.txt (lines 32-95) and deep-cleaning.html. Dump lines 42-43 are injected spam — never reproduce.
-// {city}/{state} tokens where Minneapolis/MN appeared; whatIs.local is the one generated slot.
+// Deep cleaning page copy. {city}/{state} tokens; whatIs.local is the one generated slot.
 
 import type { CityContent } from '@/server/content/types'
 import { sOpt, serviceSlots } from '@/server/content/slots'
@@ -21,7 +20,7 @@ export function deepCleaningData(c: CityContent): ServiceContent {
       h1: t("Deep Cleaning {city}", c),
       paragraphs: [
         t(
-          "At Ivy Cleans, we specialize in providing exceptional deep cleaning services to individuals in {city} and the surrounding areas. We understand the importance of a clean and comfortable living environment, so we are committed to providing top-notch cleaning services that meet your needs.",
+          "Ivy Cleans deep cleans homes in {city} and the surrounding towns. We scrub grout, wipe baseboards and vents, degrease the kitchen, and clean the buildup a regular visit leaves behind.",
           c
         ),
         "Contact us today to book your quote.",
@@ -43,19 +42,19 @@ export function deepCleaningData(c: CityContent): ServiceContent {
     benefits: {
       h2: t("Benefits of Deep Cleaning {city}", c),
       intro: [
-        "Deep cleaning is the most intensive cleaning service available. When you request these services you can assure yourself not only of the quality you’re going to receive but also of the depth of the services. We make sure that your home is ready to turn into a landlord, incoming homeowner, or current homeowner.",
-        "The benefits of deep cleaning really come in because the service is so comprehensive. Areas that aren’t typically cleaned are covered, wiped down, and sanitized. Ivy cleans specializes in improving the cleanliness of clients’ homes that’s why we offer deep cleaning. To offer the most comprehensive service available, making sure that there isn’t a single box we leave unchecked.",
+        "A deep clean is for the dirt a weekly wipe does not reach. We scrub grout, clean behind and under furniture that moves, and take the grease off the range hood, oven, and backsplash.",
+        "Bathrooms get the same pass: shower glass, taps, grout, and the corners where soap film sits. Vents, ceiling fans, blinds, and window tracks get wiped so dust does not keep falling back onto the rooms below.",
       ],
-      listIntro: t("There are many benefits to deep cleaning your home in {city}, including:", c),
+      listIntro: t("A deep clean in {city} covers work like this:", c),
       items: [
-        "Reducing the number of allergens in your home",
-        "Improving indoor air quality",
-        "Preventing the spread of germs and bacteria",
-        "Removing stubborn stains and dirt buildup",
-        "Creating a more comfortable living environment",
+        "Scrubbing grout, shower glass, and bathroom fixtures",
+        "Wiping baseboards, door frames, switch plates, and cabinet tops",
+        "Degreasing the range hood, oven, and kitchen surfaces",
+        "Dusting vents, ceiling fans, blinds, and window tracks",
+        "Cleaning floors, including edges and transitions a mop often misses",
       ],
       outro:
-        "At Ivy Cleans, we use eco-friendly cleaning products and techniques to ensure that your home is not only clean but also safe for you, your family, and your pets. It is important to us that you’re as comfortable as possible in your freshly cleaned home.",
+        "We use cleaning products that are safe around kids and pets. Tell us about any surfaces that need a gentler hand, and we will work those by hand.",
     },
 
     services: {
@@ -71,10 +70,10 @@ export function deepCleaningData(c: CityContent): ServiceContent {
         "Removal of trash and recycling",
       ],
       note: t(
-        "We understand that every home in {city} is unique, which is why we offer customized cleaning services to meet your specific needs.",
+        "Homes in {city} differ in size, flooring, and how long it has been since the last deep clean. We match the visit to the house in front of us.",
         c
       ),
-      contact: t("Contact us today to discuss your deep cleaning requirements in {city}.", c),
+      contact: t("Contact us today to book a deep clean in {city}.", c),
     },
 
     // live linked one item to an ivycleans.com post no tenant serves; unlinked (no link may leave the tenant)
@@ -85,20 +84,17 @@ export function deepCleaningData(c: CityContent): ServiceContent {
       h2: t("Why Choose Ivy Cleans for Deep Cleaning {city}?", c),
       paragraphs: [
         t(
-          "To be brief, Ivycleans offers the highest quality cleaning services in {city}. We take the time to do our work properly, effectively, and as conveniently as possible for the homeowner. We pride ourselves in our work and the results that we have for our customers. Our drive is in executing our knowledge of cleaning to best suit the needs of all of our clients. That’s what differentiates us from the competition. We truly care about the services we provide, making sure that they are the best they can be.",
+          "Ivy Cleans deep cleans houses in {city}. We work through the rooms in order, clean the surfaces on the checklist, and tell you if a stain or hard-water film will not come out.",
           c
         ),
-        t(
-          "We continually change our techniques, tools, and products to find what works best for us and our customers. Always learning more and more about the industry with each passing day, is what makes Ivy cleans the only company in {city} the company you should choose for deep cleaning.",
-          c
-        ),
+        "We bring our own products and equipment. You get a clear scope before we start, and we stick to it.",
       ],
       listIntro: "Here is a brief list of our best qualities:",
       qualities: [
         {
           title: "Attention to Detail",
           text: t(
-            "At Ivy Cleans, we take great pride in our attention to detail regarding deep cleaning in {city}. Our experienced cleaners will leave no stone unturned in our quest to make your home as clean and comfortable as possible.",
+            "We clean the spots a quick pass skips in {city} homes: grout lines, fan blades, the tops of door frames, and the track under a sliding door.",
             c
           ),
           icon: "/images/deep-icon1.png",
@@ -107,7 +103,7 @@ export function deepCleaningData(c: CityContent): ServiceContent {
         },
         {
           title: "Safety",
-          text: "We also understand the importance of trust and safety when it comes to allowing cleaners into your home, which is why all of our cleaners are carefully screened and trained to handle your belongings with care.",
+          text: "Cleaners are screened before they enter a home. We treat furniture, finishes, and belongings with care, and we ask before moving anything fragile.",
           icon: "/images/deep-icon2.png",
           width: 82,
           height: 82,
@@ -115,7 +111,7 @@ export function deepCleaningData(c: CityContent): ServiceContent {
         {
           title: "On-time",
           text: t(
-            "In addition, we are committed to arriving on time and completing our deep cleaning services in a timely and efficient manner. We will work with you to create a cleaning schedule that fits your needs and preferences in {city}.",
+            "We arrive in the window we booked and work through the house without rushing the detail work. If the visit needs a different day in {city}, we reschedule with you.",
             c
           ),
           icon: "/images/deep-icon3.png",
@@ -125,7 +121,7 @@ export function deepCleaningData(c: CityContent): ServiceContent {
         {
           title: "Results",
           text: t(
-            "At Ivy Cleans, we don’t turn in the house until it meets our standards of deep cleaning in {city}. We take pride in the quality of our work and will always strive to exceed your expectations. If you are not satisfied with our services, we will work with you to make it right.",
+            "We walk the house before we leave a deep clean in {city}. If a listed item was missed, we come back and finish it.",
             c
           ),
           icon: "/images/deep-icon4.png",
@@ -134,11 +130,11 @@ export function deepCleaningData(c: CityContent): ServiceContent {
         },
       ],
       closing: t(
-        "That being said, if you’re looking for exceptional deep cleaning services in {city}, look no further than Ivy Cleans. Our experience. Our dedication. Our motivation is to provide our customers with the best cleaning services in the area. We’re different from the competition and we know it, so give us a call.",
+        "If your {city} home needs grout, vents, baseboards, and kitchen grease taken care of in one visit, book a deep clean with Ivy Cleans.",
         c
       ),
       contact:
-        "Contact us today to schedule your deep cleaning appointment and experience the benefits of deep cleaning.",
+        "Contact us today to schedule your deep cleaning appointment.",
     },
   };
 }

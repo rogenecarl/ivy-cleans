@@ -1,5 +1,4 @@
-// Verbatim from move-out-content-dump.txt (lines 32-93) and move-out.html; casing and curly apostrophes kept.
-// {city}/{state} tokens where Minneapolis/MN appeared; no generated slots on this page.
+// Move-out page copy. {city}/{state} tokens; local is the optional generated slot.
 
 import type { CityContent, SlotLink } from '@/server/content/types'
 import { sOpt, serviceSlots } from '@/server/content/slots'
@@ -47,17 +46,12 @@ export function moveOutData(c: CityContent): MoveOutData {
       h1: t("{city} Move Out Cleaning Services", c),
       paragraphs: [
         t(
-          "Looking for a reliable move-out cleaning service in {city}? Look no further than IVYCleans! We understand that moving out of a house can be a daunting task, and cleaning the entire property before you leave can add to the stress. That’s why we offer comprehensive {city} move-out cleaning services to make the transition easier for you.",
+          "Move-out cleaning in {city} is the last clean before you hand the keys back. We clean kitchens, bathrooms, floors, and interiors after the furniture is out.",
           c
         ),
-        "Our move-out cleaning service is designed to leave your property in top condition for the next tenants or the landlord. Our team of professionals pays attention to every detail when cleaning your property, ensuring that nothing is overlooked. We use the latest cleaning techniques and equipment to deliver outstanding results, and we’ll keep you informed every step of the way.",
+        "The visit covers cabinets, appliances, baseboards, doors, window tracks, and the bathrooms a walkthrough looks at first.",
         t(
-          "Our move-out cleaning service in {city} includes dusting and wiping all surfaces, cleaning the floors, removing cobwebs, cleaning bathrooms and kitchens, emptying all trash cans and disposing of trash, cleaning windows and mirrors, cleaning light fixtures and switches, and much more.",
-          c
-        ),
-        "At IVYCleans, we believe in open and honest communication with our clients. We’ll work closely with you to ensure that your property is cleaned to the highest standard and that you’re satisfied with the results. Our goal is to exceed your expectations and deliver great results every time.",
-        t(
-          "Don’t stress about cleaning your property before you leave. Contact IVYCleans today to schedule your {city} move-out cleaning service and make the transition easier and stress-free. We’ll take care of everything, so you can focus on your move and enjoy peace of mind knowing that your property is in good hands.",
+          "Book it in {city} for a rental turnover, a sale, or the day you move into a house that needs a full clean before your things arrive.",
           c
         ),
       ],
@@ -69,19 +63,19 @@ export function moveOutData(c: CityContent): MoveOutData {
         image: "/images/out-img1.jpg",
         paragraphs: [
           t(
-            "Move-out cleaning is an essential task that you should undertake before leaving a rental property in {city}. It’s a responsibility that ensures that the property is left in good condition for the next tenant or the landlord.",
+            "A move-out clean in {city} leaves the house ready for the next occupant. Empty rooms show dust on baseboards, grease in the oven, and film on shower glass that furniture used to hide.",
             c
           ),
-          "Move-out cleaning is also an excellent opportunity to inspect the property for any damages or repairs that need to be done. By identifying these issues early, you can address them before leaving the property and avoid any disputes or legal action in the future.",
+          "We clean the kitchen and baths thoroughly, wipe doors and trim, and vacuum and mop the floors so the place is ready for a walkthrough or a new set of keys.",
         ],
         local: sOpt(c, serviceSlots('move-in-move-out-cleaning')[0]),
         localLinks: slotLinks(c, serviceSlots('move-in-move-out-cleaning')[0]),
       },
       row2: {
         paragraphs: [
-          "Moreover, move-out cleaning gives you the chance to show that you’re a responsible tenant who takes care of the property. Leaving the property in excellent condition reflects positively on you as a tenant and can help you secure good references and recommendations for future rentals.",
+          "Renters use this visit before a landlord inspection. Owners use it before listing photos or before moving into a newly purchased home.",
           t(
-            "In conclusion, move-out cleaning is an essential task that you should undertake before leaving a rental property in {city}. It’s your responsibility to ensure that the property is left in good condition for the next tenant or the landlord. Hiring a professional cleaning service like IVYCleans can make the task easier and more efficient, ensuring that the property is left spotless and ready for the next occupants.",
+            "Ivy Cleans handles the move-out cleaning in {city} so you can spend the day on the move itself.",
             c
           ),
         ],
@@ -109,13 +103,13 @@ export function moveOutData(c: CityContent): MoveOutData {
     whyIvy: {
       h2: t("Move out cleaning service in {city}", c),
       intro: t(
-        "IVYCleans is an excellent choice for move-out cleaning services in {city} because we provide exceptional attention to detail, and expertise, have a long-standing time in the industry, have effective communication, and have consistent quality.",
+        "A move-out clean in {city} follows a room-by-room checklist so cabinets, appliances, baths, and floors get the same pass in every house.",
         c
       ),
       qualities: [
         {
           title: "Attention to Detail",
-          text: "Our attention to detail is unparalleled, and we leave no stone unturned when it comes to ensuring that the property is left in pristine condition. we understand that every nook and cranny of the property needs to be thoroughly cleaned, and we use specialized equipment and techniques to achieve this.",
+          text: "We clean inside cabinets and drawers, wipe the oven and fridge, and take dust off baseboards, door frames, and window tracks.",
           icon: "/images/service-icon1.png",
           width: 86,
           height: 86,
@@ -124,7 +118,7 @@ export function moveOutData(c: CityContent): MoveOutData {
         {
           title: "Expertise",
           text: t(
-            "IVYCleans has years of experience in providing move-out cleaning services in {city}. We have honed our skills over the years and can tackle even the most challenging cleaning tasks. our expertise ensures that the job is done efficiently and effectively, saving you time and energy.",
+            "Move-out work in {city} is mostly kitchens, baths, and floors after the furniture is gone. We clean those rooms in order so grease, soap film, and grit come off before the walkthrough.",
             c
           ),
           icon: "/images/service-icon3.png",
@@ -134,7 +128,7 @@ export function moveOutData(c: CityContent): MoveOutData {
         },
         {
           title: "Industry experience",
-          text: "The company has been in the industry for a long time, and this longevity is a testament to its commitment to providing high-quality services. We have built a reputation for excellence, and our track record speaks for itself.",
+          text: "Empty houses show what furniture hid: crumbs in cabinet corners, dust on closet shelves, and soap film on shower glass. Those are the spots this visit is for.",
           icon: "/images/out-icon1.png",
           width: 87,
           height: 87,
@@ -142,7 +136,7 @@ export function moveOutData(c: CityContent): MoveOutData {
         },
         {
           title: "Effective communication",
-          text: "Effective communication is another hallmark of IVYCleans’ move-out cleaning services. We listen to our client’s needs and requirements, and we keep them updated throughout the cleaning process. This communication ensures that everyone is on the same page, and there are no surprises at the end of the job. From the second you call us, you’ll realize what separates us from the competition.",
+          text: "Tell us the move-out date, whether the house will be empty, and any rooms that need extra time. We confirm the scope before the visit and update you if something on site changes the work.",
           icon: "/images/out-icon2.png",
           width: 87,
           height: 79,
@@ -150,7 +144,7 @@ export function moveOutData(c: CityContent): MoveOutData {
         },
         {
           title: "High-quality results",
-          text: "Finally, high quality is a top priority for IVYCleans. we strive to maintain our high standards of cleaning on every job we undertake, ensuring that every property is left spotless and ready for the next occupants. We refuse to turn in a house to a client without making sure that it not only reaches our standards but also, those of the client.",
+          text: "We walk the house before we leave. If a listed item was missed, we come back and finish it so the home is ready for the next occupant.",
           icon: "/images/out-icon3.png",
           width: 88,
           height: 88,
@@ -163,11 +157,11 @@ export function moveOutData(c: CityContent): MoveOutData {
     cost: {
       h2: "How much does a move-out cleaning cost?",
       paragraphs: [
-        "The cost of move-out cleaning services can vary depending on several factors. The size of the property, the level of cleaning required, and the location are some of the key factors that can influence the price.",
-        "Smaller properties typically cost less to clean than larger ones, as there is less surface area to cover. However, the level of cleaning required can also play a role. If the property is particularly dirty or has not been cleaned regularly, it may require more time and effort to clean, which can increase the cost.",
-        "The location of the property can also affect the price of move-out cleaning services. Properties in more affluent areas or those that are more difficult to access may be more expensive to clean due to the additional time and resources required.",
+        "Price depends on the size of the home and how dirty it is when we arrive. A small apartment with regular upkeep takes less time than a large house that has gone months without a deep clean.",
+        "Empty rooms are faster to clean than furnished ones, but ovens, grout, and window tracks still take the same care.",
+        "Call for a quote. We will ask for the bedroom and bathroom count, the flooring, and whether the house will be empty.",
         t(
-          "IVYCleans is committed to providing top-quality move-out cleaning services in {city}. Schedule your cleaning appointment today to ensure your property is left spotless before you leave.",
+          "Schedule your {city} move-out clean and we will leave the kitchens, baths, and floors ready for the next occupant.",
           c
         ),
       ],
