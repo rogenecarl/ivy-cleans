@@ -1,14 +1,9 @@
 /*
- * suburbData is a pure token-substitution builder (Task 1 of the suburb-pages
- * plan): the template copy is byte-verbatim from
- * docs/superpowers/reference/ivycleans-live/suburb-savage-content-dump.txt,
- * with only the {suburb}/{ST}/{city}/{citySlug} tokens spliced in per call.
- * These tests pin that byte-equality against the live Savage reference and
- * exercise the cityHref draft-preview prefixing via a draft city (Miami).
+ * suburbData builds one area page from the city document. Generated slots win;
+ * the fallback template is pinned here, along with cityHref draft-preview
+ * prefixing via a draft city (Miami).
  */
 import { describe, expect, test } from 'vitest'
-import { readFile } from 'fs/promises'
-import path from 'path'
 import { getCity } from '@/server/content/store'
 import { loadCityFixture } from '../../fixtures/cities/load'
 import { suburbData } from '@/site/data/suburb'
@@ -25,20 +20,8 @@ const templateOnly = {
 const miami = await loadCityFixture('miami')
 const orlando = await getCity('orlando')
 
-const dumpPath = path.join(
-  process.cwd(),
-  'docs/superpowers/reference/ivycleans-live/suburb-savage-content-dump.txt',
-)
-const dumpLines = (await readFile(dumpPath, 'utf-8')).split('\n')
-
-function dumpLineContaining(needle: string): string {
-  const line = dumpLines.find((l) => l.includes(needle))
-  if (line === undefined) throw new Error(`dump line containing ${JSON.stringify(needle)} not found`)
-  return line
-}
-
 describe('suburbData', () => {
-  describe('Savage (live city) byte-equality against the content dump', () => {
+  describe('Savage fallback template', () => {
     const savage = { name: 'Savage', slug: 'cleaning-service-savage-mn' }
     const data = suburbData(templateOnly, savage)
 
@@ -62,15 +45,18 @@ describe('suburbData', () => {
       expect(data.houseCleaning.heading).toBe('House Cleaning Savage MN')
     })
 
-    test('houseCleaning paragraph matches the dump line verbatim', () => {
-      const dumpLine = dumpLineContaining('Do you live in Savage MN?')
-      expect(data.houseCleaning.paragraph).toBe(dumpLine)
+    test('houseCleaning paragraph names the suburb and the rooms a visit covers', () => {
+      expect(data.houseCleaning.paragraph).toBe(
+        'House cleaning in Savage covers the rooms you use every day. We dust reachable surfaces, clean kitchens and baths, vacuum and mop floors, and leave the house ready for the week ahead.',
+      )
     })
 
-    test('benefits static paragraphs match the dump verbatim', () => {
-      expect(data.benefits.paragraphs[0]).toBe(dumpLineContaining('one of the vital aspects of health'))
+    test('benefits static paragraphs describe the work, not filler', () => {
+      expect(data.benefits.paragraphs[0]).toBe(
+        'A clean house is easier to live in. We wipe the kitchen, scrub the baths, and take dust off floors, sills, and baseboards.',
+      )
       expect(data.benefits.paragraphs[1]).toBe(
-        dumpLineContaining("Ivy cleans specializes in improving the cleanliness of clients’ homes"),
+        'Regular visits keep grease, soap film, and tracked-in dirt from building up. Book a deep clean when grout, vents, and cabinet tops need more time.',
       )
     })
 
@@ -101,7 +87,7 @@ describe('suburbData', () => {
       // The live heading — "We understand that every home in Savage is
       // unique…" — is on the banned list and is gone (item 7).
       expect(data.closing.heading).toBe('Ready to book in Savage?')
-      expect(data.closing.paragraph).toBe('Contact us today to discuss your deep cleaning requirements in Savage.')
+      expect(data.closing.paragraph).toBe('Contact us today to book house cleaning in Savage.')
       expect(data.closing.ctaLabel).toBe('Set an appointment 👈')
       expect(data.hero.ctaLabel).toBe('Set an appointment 👈')
     })
@@ -149,8 +135,8 @@ describe('suburbData', () => {
     })
 
     test('houseCleaning paragraph interpolates suburb, state, and metro', () => {
-      expect(data.houseCleaning.paragraph).toContain('Do you live in Coconut Grove FL?')
-      expect(data.houseCleaning.paragraph).toContain('the entire Miami area')
+      expect(data.houseCleaning.paragraph).toContain('House cleaning in Coconut Grove')
+      expect(data.houseCleaning.paragraph).toContain('kitchens and baths')
     })
 
     test('otherServices links carry the draft-preview prefix via cityHref', () => {
@@ -289,19 +275,19 @@ describe('suburbData', () => {
     test('hero.paragraphs renders the generated intro, not the Savage template', () => {
       const data = suburbData(cityWithSuburbCopy, katy)
       expect(data.hero.paragraphs).toEqual(['Katy homeowners know us for the developments near Cinco Ranch.'])
-      expect(data.hero.paragraphs.join(' ')).not.toContain('exceptional house cleaning services')
+      expect(data.hero.paragraphs.join(' ')).not.toContain('Ivy Cleans cleans homes in')
     })
 
-    test('houseCleaning.paragraph renders the generated homes text, not the "You’re in luck" template', () => {
+    test('houseCleaning.paragraph renders the generated homes text, not the fallback template', () => {
       const data = suburbData(cityWithSuburbCopy, katy)
       expect(data.houseCleaning.paragraph).toBe('Homes in Katy tend to be newer builds with tile floors and HOAs.')
-      expect(data.houseCleaning.paragraph).not.toContain('You’re in luck')
+      expect(data.houseCleaning.paragraph).not.toContain('House cleaning in Katy covers')
     })
 
     test('benefits.paragraphs renders the generated local text, not the static template', () => {
       const data = suburbData(cityWithSuburbCopy, katy)
       expect(data.benefits.paragraphs).toEqual(['Katy summers bring dust and pollen that settle fast on floors here.'])
-      expect(data.benefits.paragraphs.join(' ')).not.toContain('vital aspects of health')
+      expect(data.benefits.paragraphs.join(' ')).not.toContain('A clean house is easier to live in')
     })
 
     const cityWithBlankSuburbCopy = {
@@ -320,8 +306,8 @@ describe('suburbData', () => {
 
     test('a blank ("" or whitespace-only) slot falls back to the template, not an empty paragraph', () => {
       const data = suburbData(cityWithBlankSuburbCopy, katy)
-      expect(data.hero.paragraphs.join(' ')).toContain('exceptional house cleaning services')
-      expect(data.houseCleaning.paragraph).toContain('You’re in luck')
+      expect(data.hero.paragraphs.join(' ')).toContain('Ivy Cleans cleans homes in Miami')
+      expect(data.houseCleaning.paragraph).toContain('House cleaning in Katy covers')
       // A non-blank slot alongside blank ones still renders as generated.
       expect(data.benefits.paragraphs).toEqual(['Katy summers bring dust and pollen that settle fast on floors here.'])
     })
@@ -331,9 +317,9 @@ describe('suburbData', () => {
       expect(() => suburbData(templateOnly, savage)).not.toThrow()
       const data = suburbData(templateOnly, savage)
       expect(data.hero.paragraphs.length).toBeGreaterThan(0)
-      expect(data.houseCleaning.paragraph).toContain('You’re in luck')
+      expect(data.houseCleaning.paragraph).toContain('House cleaning in Savage covers')
       expect(data.benefits.paragraphs.length).toBeGreaterThan(0)
-      expect(data.benefits.paragraphs[0]).toContain('vital aspects of health')
+      expect(data.benefits.paragraphs[0]).toContain('A clean house is easier to live in')
     })
   })
 

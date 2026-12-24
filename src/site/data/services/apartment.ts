@@ -71,7 +71,7 @@ export function apartmentCleaningData(c: CityContent): ServiceContent {
         "Removal of trash and recycling per building guidelines",
       ],
       note: t(
-        "We understand that every apartment and condo in {city} has different building rules and access requirements, which is why we coordinate scheduling around your property’s policies.",
+        "Buildings in {city} differ on access hours, check-in, and trash rules. We schedule the visit around those policies.",
         c
       ),
       contact: t("Contact us today to discuss your apartment or condo cleaning needs in {city}.", c),
@@ -84,13 +84,10 @@ export function apartmentCleaningData(c: CityContent): ServiceContent {
       h2: t("Why Choose Ivy Cleans for Apartment & Condo Cleaning {city}?", c),
       paragraphs: [
         t(
-          "To be brief, Ivy Cleans offers the highest quality apartment and condo cleaning services in {city}. We take the time to do our work properly, effectively, and as conveniently as possible for the renter or owner. We pride ourselves in our work and the results that we have for our customers, no matter the size of the space.",
+          "Ivy Cleans cleans apartments and condos in {city}. The visit covers kitchens, baths, floors, and the glass and tracks that collect dust in a smaller floor plan.",
           c
         ),
-        t(
-          "We continually adjust our approach to fit the buildings we work in, from access procedures to shared-space etiquette. Always learning more about the properties we serve is what makes Ivy Cleans the company you should choose for apartment and condo cleaning in {city}.",
-          c
-        ),
+        "We work around building check-in, elevator time, and posted access hours, and we tell you if a stain or hard-water film will not come out.",
       ],
       listIntro: "Here is a brief list of our best qualities:",
       qualities: [
@@ -106,7 +103,7 @@ export function apartmentCleaningData(c: CityContent): ServiceContent {
         },
         {
           title: "Safety",
-          text: "We also understand the importance of trust and safety when it comes to allowing cleaners into your apartment or condo, which is why all of our cleaners are carefully screened, trained, and comfortable following building check-in procedures.",
+          text: "Cleaners are screened before they enter a unit. We follow building check-in procedures and treat furniture, finishes, and belongings with care.",
           icon: "/images/deep-icon2.png",
           width: 82,
           height: 82,
@@ -133,7 +130,7 @@ export function apartmentCleaningData(c: CityContent): ServiceContent {
         },
       ],
       closing: t(
-        "That being said, if you’re looking for exceptional apartment and condo cleaning services in {city}, look no further than Ivy Cleans. Our experience. Our dedication. Our motivation is to provide our customers with the best cleaning services in the area, no matter how compact the space. We’re different from the competition and we know it, so give us a call.",
+        "If your {city} apartment or condo needs kitchens, baths, floors, and glass cleaned on a schedule that fits the building, book with Ivy Cleans.",
         c
       ),
       contact:

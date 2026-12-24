@@ -1,6 +1,5 @@
-// Template copy verbatim from suburb-savage-content-dump.txt (page 664); tokens {suburb} {ST} {city}.
-// hero/houseCleaning/benefits read the generated suburb.<slug>.intro/.homes/.local slots and fall back to
-// the template when absent (Minneapolis has no generated area copy). Takes the suburb ref: it repeats per area.
+// Area-page copy. hero/houseCleaning/benefits read the generated suburb.<slug>.intro/.homes/.local slots
+// and fall back to the template when absent. Closing CTAs name the suburb, not the metro.
 
 import type { CityContent, MarketPhoto, SlotLink, Suburb } from '@/server/content/types'
 import { slotLinks } from '@/server/content/links'
@@ -56,7 +55,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
           ? [intro]
           : [
               t(
-                'At Ivy Cleans, we specialize in providing exceptional house cleaning services to individuals in {city} and the surrounding areas. We understand the importance of a clean and comfortable living environment, so we are committed to providing top-notch cleaning services that meet your needs.',
+                `Ivy Cleans cleans homes in {city} and nearby towns, including ${name}. We wipe kitchens, baths, floors, and the surfaces that collect dust between visits.`,
                 c,
               ),
               'Contact us today to book your quote.',
@@ -73,7 +72,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
         homes !== undefined
           ? homes
           : t(
-              `Do you live in ${name} {state}? You’re in luck our cleaning services span the entire {city} area. We have been providing the highest quality cleaning services for years. That being said if you want your home to be cleaner, more appealing, and tidy than ever, just give us a call and we can turn your house into a home because a clean home is a place where you can belong.`,
+              `House cleaning in ${name} covers the rooms you use every day. We dust reachable surfaces, clean kitchens and baths, vacuum and mop floors, and leave the house ready for the week ahead.`,
               c,
             ),
     },
@@ -86,10 +85,8 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
         local !== undefined
           ? [local]
           : [
-              // Static — no city/suburb mention (dump line 25).
-              'House cleaning is one of the vital aspects of health. Your home is where you spend much of your time on your own or with children, why risk sickness or infection. When you request these services you can assure yourself not only of the quality you’re going to receive but also of the depth of the services. We make sure that your home is ready to turn into a landlord, incoming homeowner, or current homeowner.',
-              // Static — no city/suburb mention (dump line 26).
-              'The benefits of our house cleaning really come in because the service is so comprehensive. Areas that aren’t typically cleaned are covered, wiped down, and sanitized. Ivy cleans specializes in improving the cleanliness of clients’ homes. To offer the most comprehensive service available, making sure that there isn’t a single box we leave unchecked.',
+              'A clean house is easier to live in. We wipe the kitchen, scrub the baths, and take dust off floors, sills, and baseboards.',
+              'Regular visits keep grease, soap film, and tracked-in dirt from building up. Book a deep clean when grout, vents, and cabinet tops need more time.',
             ],
       // the benefits list (dump 27-32) and eco line (33) are gone: identical on every area page
     },
@@ -126,7 +123,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
     // dump lines 40-42 minus the heading, which was a banned phrase
     closing: {
       heading: `Ready to book in ${name}?`,
-      paragraph: `Contact us today to discuss your deep cleaning requirements in ${name}.`,
+      paragraph: `Contact us today to book house cleaning in ${name}.`,
       ctaLabel: CTA_LABEL,
     },
   }

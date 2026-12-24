@@ -74,6 +74,8 @@ describe('Orlando title, H1, and snippet alignment', () => {
         expect(data.suburbMeta.description).toContain(`${suburb.name}, ${city.state}`)
         expectSnippet(data.suburbMeta.description)
         expect(data.hero.titleLines.join(' ')).toBe(`House Cleaning in ${suburb.name}, ${city.state}`)
+        expect(data.closing.heading).toBe(`Ready to book in ${suburb.name}?`)
+        expect(data.closing.paragraph).toBe(`Contact us today to book house cleaning in ${suburb.name}.`)
       }
     }
   })
