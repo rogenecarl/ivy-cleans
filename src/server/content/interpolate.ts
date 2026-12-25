@@ -59,7 +59,7 @@ export function pendingAddress(city: string): string {
 export function realAddress(address: string | undefined): string | undefined {
   if (address === undefined) return undefined
   if (/ — address pending$/.test(address)) return undefined
-  // maps, contact, and LocalBusiness all need a street; a sentence is not one
+  // maps and the contact street line need a street; a sentence is not one
   if (!/\d/.test(address)) return undefined
   return address
 }

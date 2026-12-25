@@ -47,10 +47,23 @@ describe('Austin SEO roast fixes', () => {
     expect(home).not.toMatch(/commercial|janitorial|offices|office cleaning|office upkeep/)
   })
 
-  it('does not treat the service-area disclaimer as a street address', () => {
-    expect(localBusinessJsonLd(austin)).toBeNull()
+  it('keeps maps hidden and emits service-area LocalBusiness without a street', () => {
     expect(mapSrc(austin, 'front')).toBeNull()
     expect(mapSrc(austin, 'contact')).toBeNull()
+    const node = localBusinessJsonLd(austin)
+    expect(node['@type']).toBe('LocalBusiness')
+    expect(node.telephone).toBe('5122733392')
+    expect(node.url).toBe('https://www.ivycleansaustin.com')
+    expect(node.address).toEqual({
+      '@type': 'PostalAddress',
+      addressLocality: 'Austin',
+      addressRegion: 'TX',
+      addressCountry: 'US',
+    })
+    expect((node.areaServed as { name: string }[]).map((a) => a.name)).toEqual([
+      'Austin',
+      ...austin.research.suburbs.map((s) => s.name),
+    ])
   })
 
   it('lists money pages and every Austin area in the sitemap paths', () => {
