@@ -8,10 +8,14 @@ export default function Packages({
   packagesIntro,
   packages,
   site,
+  compareHref,
+  heading,
 }: {
   packagesIntro: string;
   packages: Pkg[];
   site: SiteData["site"];
+  compareHref: string;
+  heading?: string;
 }) {
   return (
     <section className="bg-white py-[1rem] md:py-[2rem] lg:py-[5rem]">
@@ -20,12 +24,16 @@ export default function Packages({
       <div className="ec mx-auto max-w-[131.1rem]!">
         {/* 6e409d4: widget-container margin-bottom -1rem below 768px */}
         <h2 className="mb-[1rem] text-center text-[2.8rem] leading-[1.2em] font-bold md:mb-[2rem] md:text-[4rem] lg:text-[4.5rem]">
-          Our Cleaning Service Packages
+          {heading ?? "Our Cleaning Service Packages"}
         </h2>
         {/* 5b465a0 keeps its paragraph's own 2rem margin on top of the kit's 2rem
             widget spacing — live probe gap to the first card row: 33.2px @1440 */}
         <p className="mb-[2rem] text-center text-[1.7rem] leading-[1.5em] font-light md:mb-[4rem] md:text-[1.9rem] lg:text-[2rem]">
-          {packagesIntro}
+          {packagesIntro}{" "}
+          <Link href={compareHref} className="text-rust underline">
+            Compare house cleaning packages
+          </Link>
+          .
         </p>
         <div className="flex flex-wrap">
           {/* 31afa6b rows: centred, 1rem margin, 2.5rem padding, 1px #40907A border */}

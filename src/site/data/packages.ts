@@ -19,9 +19,11 @@ export type PackagesData = {
 export function packagesData(c: CityContent): PackagesData {
   return {
     packagesIntro:
-      cityKeyOf(c) === 'orlando'
-        ? t("Under this section, we provide different types of house cleaning services in {city}. Our services include recurring cleaning, deep cleaning, move-out cleaning, and more. Our team of professional cleaners is experienced in handling residential cleaning jobs, from condos to larger homes. We use high-quality cleaning products and equipment to ensure the best possible results for our clients. Our team is also flexible, and we work around our client’s schedules to provide cleaning services at a time that is convenient for them.", c)
-        : t("Under this section, we provide different types of cleaning services in {city}. Our services include residential cleaning, commercial cleaning, office cleaning, and more. Our team of professional cleaners is experienced in handling any type of cleaning job, no matter how big or small. We use high-quality cleaning products and equipment to ensure the best possible results for our clients. Our team is also flexible, and we work around our client’s schedules to provide cleaning services at a time that is convenient for them.", c),
+      cityKeyOf(c) === 'minneapolis'
+        ? t("Under this section, we provide different types of cleaning services in {city}. Our services include residential cleaning, commercial cleaning, office cleaning, and more. Our team of professional cleaners is experienced in handling any type of cleaning job, no matter how big or small. We use high-quality cleaning products and equipment to ensure the best possible results for our clients. Our team is also flexible, and we work around our client’s schedules to provide cleaning services at a time that is convenient for them.", c)
+        : cityKeyOf(c) === 'austin'
+          ? 'Ivy Cleans offers recurring, deep, and move-out house cleaning in Austin. Pick a package below, or compare Basic, Deep, and Moving visits on the packages page. Quotes are free. We do not publish a fixed price list.'
+          : t("Under this section, we provide different types of house cleaning services in {city}. Our services include recurring cleaning, deep cleaning, move-out cleaning, and more. Our team of professional cleaners is experienced in handling residential cleaning jobs, from condos to larger homes. We use high-quality cleaning products and equipment to ensure the best possible results for our clients. Our team is also flexible, and we work around our client’s schedules to provide cleaning services at a time that is convenient for them.", c),
 
     packages: [
       card("standard-cleaning", "Maintaining frequently used sections of your household ensures a worry-free living experience. Choose between scheduling one-time, bi-weekly, or monthly services!", "/images/icon1.png", c),

@@ -1,15 +1,22 @@
 import type { CityContent } from "@/server/content/types";
 import { cityHref, t } from "@/server/content/interpolate";
 import { allServices } from "./services/registry";
+import { austinPackagesH1, austinPackagesMeta, isAustin } from "./austin-pages";
 
 // our SEO copy, not the live page's: live had a city-less title and a description scraped from the page text
-export const csMeta = (c: CityContent) => ({
-  title: t("House Cleaning Services in {city}, {state} | Ivy Cleans", c),
-  description: t(
-    "Compare house cleaning services in {city}, {state}: Basic, Deep, and Moving packages from Ivy Cleans, with a room-by-room list of what each visit covers.",
-    c,
-  ),
-});
+export const csMeta = (c: CityContent) =>
+  isAustin(c)
+    ? austinPackagesMeta()
+    : {
+        title: t("House Cleaning Packages in {city}, {state} | Ivy Cleans", c),
+        description: t(
+          "Compare house cleaning services in {city}, {state}: Basic, Deep, and Moving packages from Ivy Cleans, with a room-by-room list of what each visit covers.",
+          c,
+        ),
+      };
+
+export const csH1 = (c: CityContent) =>
+  isAustin(c) ? austinPackagesH1() : t("House Cleaning Services in {city}, {state}", c);
 
 export const tiers = ["Basic", "Deep", "Moving"] as const;
 

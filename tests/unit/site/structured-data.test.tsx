@@ -30,11 +30,25 @@ describe('mapSrc', () => {
 })
 
 describe('localBusinessJsonLd', () => {
-  it('is null without a real address', () => {
-    expect(localBusinessJsonLd(orlando)).toBeNull()
+  it('emits a locality-only address when the city has no street address', () => {
+    const node = localBusinessJsonLd(orlando)
+    expect(node['@type']).toBe('LocalBusiness')
+    expect(node.telephone).toBe(orlando.phoneHref.replace(/^tel:\s*/, ''))
+    expect(node.address).toEqual({
+      '@type': 'PostalAddress',
+      addressLocality: 'Orlando',
+      addressRegion: 'FL',
+      addressCountry: 'US',
+    })
+    expect(node.address).not.toHaveProperty('streetAddress')
+    expect(node.address).not.toHaveProperty('postalCode')
+    expect((node.areaServed as { name: string }[]).map((a) => a.name)).toEqual([
+      'Orlando',
+      ...orlando.research.suburbs.map((s) => s.name),
+    ])
   })
   it('carries name, phone, address and every area, from the city fields', () => {
-    const node = localBusinessJsonLd(withAddress)!
+    const node = localBusinessJsonLd(withAddress)
     expect(node['@type']).toBe('LocalBusiness')
     expect(node['@id']).toBe(BUSINESS_ID)
     expect(node.name).toBe('Ivy Cleans')
@@ -48,13 +62,16 @@ describe('localBusinessJsonLd', () => {
       postalCode: '32801',
       addressCountry: 'US',
     })
-    expect((node.areaServed as { name: string }[]).map((a) => a.name)).toEqual(orlando.research.suburbs.map((s) => s.name))
+    expect((node.areaServed as { name: string }[]).map((a) => a.name)).toEqual([
+      'Orlando',
+      ...orlando.research.suburbs.map((s) => s.name),
+    ])
     expect(node.review).toBeUndefined()
     expect(node.url).toBeUndefined()
     expect(node.geo).toBeUndefined()
   })
   it('adds url and geo for Minneapolis from the stored domain and map embed', () => {
-    const node = localBusinessJsonLd(minneapolis)!
+    const node = localBusinessJsonLd(minneapolis)
     expect(node['@id']).toBe('https://www.ivycleans.com/#business')
     expect(node.url).toBe('https://www.ivycleans.com')
     expect(node.geo).toEqual({
@@ -70,13 +87,14 @@ describe('localBusinessJsonLd', () => {
       postalCode: '55416',
       addressCountry: 'US',
     })
-    expect(node.areaServed).toEqual(
-      minneapolis.research.suburbs.map((s) => ({
+    expect(node.areaServed).toEqual([
+      { '@type': 'City', name: 'Minneapolis', url: 'https://www.ivycleans.com' },
+      ...minneapolis.research.suburbs.map((s) => ({
         '@type': 'Place',
         name: s.name,
         url: `https://www.ivycleans.com/${s.slug}`,
       })),
-    )
+    ])
     expect(node.logo).toBe('https://www.ivycleans.com/images/Logo.png')
     expect(node.image).toEqual(minneapolis.ops!.photos!.map((p) => `https://www.ivycleans.com${p.path}`))
   })
@@ -88,7 +106,7 @@ describe('localBusinessJsonLd', () => {
         photos: [{ path: '/images/a.jpg', alt: 'a' }],
         reviews: [{ quote: 'Spotless.', firstName: 'Dan', area: 'Lake Mary', date: '2025-06' }],
       },
-    })!
+    })
     expect(node.foundingDate).toBe('2024-03')
     expect(node.image).toEqual(['/images/a.jpg'])
     expect(node.review).toEqual([
@@ -99,19 +117,13 @@ describe('localBusinessJsonLd', () => {
 
 describe('serviceJsonLd', () => {
   const deep = serviceBySlug('deep-cleaning')!
-  it('points at the business node when the city has one', () => {
+  it('points at the business node even when the city has no street address', () => {
     const node = serviceJsonLd(withAddress, deep)
     expect(node['@type']).toBe('Service')
     expect(node.name).toBe('Deep Cleaning')
     expect(node.areaServed).toEqual({ '@type': 'City', name: 'Orlando' })
     expect(node.provider).toEqual({ '@id': BUSINESS_ID })
-  })
-  it('names the business inline when there is no address yet', () => {
-    expect(serviceJsonLd(orlando, deep).provider).toEqual({
-      '@type': 'LocalBusiness',
-      name: 'Ivy Cleans',
-      telephone: orlando.phoneHref.replace(/^tel:\s*/, ''),
-    })
+    expect(serviceJsonLd(orlando, deep).provider).toEqual({ '@id': BUSINESS_ID })
   })
 })
 

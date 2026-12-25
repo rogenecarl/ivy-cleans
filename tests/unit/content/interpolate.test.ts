@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest'
-import { t, citySlug } from '@/server/content/interpolate'
+import { realAddress, t, citySlug } from '@/server/content/interpolate'
 
 const c = {
   city: 'Minneapolis',
@@ -42,5 +42,21 @@ describe('t()', () => {
   test('citySlug lowercases and hyphenates', () => {
     expect(citySlug('Minneapolis')).toBe('minneapolis')
     expect(citySlug('St. Louis Park')).toBe('st-louis-park')
+  })
+})
+
+describe('realAddress', () => {
+  test('keeps a street address', () => {
+    expect(realAddress('120 W Robinson St, Orlando, FL 32801')).toBe('120 W Robinson St, Orlando, FL 32801')
+  })
+  test('drops the finalizeDraft placeholder', () => {
+    expect(realAddress('Austin — address pending')).toBeUndefined()
+  })
+  test('drops a service-area disclaimer with no street number', () => {
+    expect(
+      realAddress(
+        'We are a service-area cleaning business and do not operate a staffed office. Our cleaners come directly to your home.',
+      ),
+    ).toBeUndefined()
   })
 })

@@ -11,6 +11,7 @@ export default function ServiceArea({
   hasSuburbPages,
   heading,
   id,
+  areaHeading,
 }: {
   areas: Area[];
   bits: TokenSource;
@@ -21,6 +22,7 @@ export default function ServiceArea({
   heading?: { title: string };
   /** Fragment target; the front page sets "areas" so breadcrumbs can point here. */
   id?: string;
+  areaHeading?: string;
 }) {
   // column-first grid, rows = half the list. `grid-rows-12` stays literal for Tailwind's
   // scanner and Minneapolis's markup; any other count goes inline.
@@ -47,7 +49,7 @@ export default function ServiceArea({
         )}
         {/* e140447: widget-container margin-bottom -1rem below 768px */}
         <h2 className="mb-[1rem] text-center text-[2.8rem] leading-[1.2em] font-bold md:mb-[2rem] md:text-[4rem] lg:text-[4.5rem]">
-          {heading?.title ?? "Areas We Serve"}
+          {heading?.title ?? areaHeading ?? "Areas We Serve"}
         </h2>
         {/* 8c1d4ea: map 80c999d + list 117763a, stacked below 768 */}
         <div className="md:flex md:items-start lg:items-center">
@@ -77,7 +79,7 @@ export default function ServiceArea({
                   <li key={a.name}>
                     <Link href={a.href} className={itemClass}>
                       <MapMarkerIcon className="text-brand mt-[1px] h-[2rem] w-[2rem] shrink-0" />
-                      {a.name}
+                      {a.label ?? a.name}
                     </Link>
                   </li>
                 ) : (

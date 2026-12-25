@@ -1,0 +1,2414 @@
+{
+  "generatedAt": "2026-12-25T04:32:01.813Z",
+  "city": "austin",
+  "pages": [
+    "/",
+    "/cleaning-services",
+    "/contact",
+    "/faq",
+    "/book-now",
+    "/blog",
+    "/privacy-policy",
+    "/about",
+    "/areas-we-serve",
+    "/services/standard-cleaning",
+    "/services/deep-cleaning",
+    "/services/move-in-move-out-cleaning",
+    "/services/apartment-cleaning",
+    "/services/airbnb-cleaning",
+    "/services/post-construction-cleaning",
+    "/services/pre-listing-cleaning",
+    "/round-rock",
+    "/georgetown",
+    "/cedar-park",
+    "/leander",
+    "/pflugerville",
+    "/hyde-park",
+    "/travis-heights",
+    "/south-congress-soco",
+    "/tarrytown",
+    "/cleaning-jobs/austin-tx",
+    "/cleaning-jobs/round-rock-tx",
+    "/cleaning-jobs/georgetown-tx",
+    "/cleaning-jobs/cedar-park-tx",
+    "/cleaning-jobs/leander-tx",
+    "/cleaning-jobs/pflugerville-tx",
+    "/cleaning-jobs/hyde-park-tx",
+    "/cleaning-jobs/travis-heights-tx",
+    "/cleaning-jobs/south-congress-soco-tx",
+    "/cleaning-jobs/tarrytown-tx",
+    "/cleaning-subcontract-work/austin-tx"
+  ],
+  "moneyPages": [
+    "/cleaning-services",
+    "/book-now",
+    "/services/standard-cleaning",
+    "/services/deep-cleaning",
+    "/services/move-in-move-out-cleaning",
+    "/services/apartment-cleaning",
+    "/services/airbnb-cleaning",
+    "/services/post-construction-cleaning",
+    "/services/pre-listing-cleaning"
+  ],
+  "edges": [
+    {
+      "from": "/",
+      "to": "/round-rock",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/",
+      "to": "/georgetown",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/",
+      "to": "/cedar-park",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/",
+      "to": "/leander",
+      "anchor": "Leander"
+    },
+    {
+      "from": "/",
+      "to": "/pflugerville",
+      "anchor": "Pflugerville"
+    },
+    {
+      "from": "/",
+      "to": "/hyde-park",
+      "anchor": "Hyde Park"
+    },
+    {
+      "from": "/",
+      "to": "/travis-heights",
+      "anchor": "Travis Heights"
+    },
+    {
+      "from": "/",
+      "to": "/south-congress-soco",
+      "anchor": "South Congress (SoCo)"
+    },
+    {
+      "from": "/",
+      "to": "/tarrytown",
+      "anchor": "Tarrytown"
+    },
+    {
+      "from": "/",
+      "to": "/services/standard-cleaning",
+      "anchor": "Standard Cleaning"
+    },
+    {
+      "from": "/",
+      "to": "/services/deep-cleaning",
+      "anchor": "Deep Cleaning"
+    },
+    {
+      "from": "/",
+      "to": "/services/move-in-move-out-cleaning",
+      "anchor": "Move In / Move Out Cleaning"
+    },
+    {
+      "from": "/",
+      "to": "/services/apartment-cleaning",
+      "anchor": "Apartment & Condo Cleaning"
+    },
+    {
+      "from": "/",
+      "to": "/services/airbnb-cleaning",
+      "anchor": "Airbnb & Short-Term Rental Cleaning"
+    },
+    {
+      "from": "/",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "Post-Construction & Renovation Cleaning"
+    },
+    {
+      "from": "/",
+      "to": "/services/pre-listing-cleaning",
+      "anchor": "Real Estate & Pre-Listing Cleaning"
+    },
+    {
+      "from": "/",
+      "to": "/cleaning-services",
+      "anchor": "Compare house cleaning packages"
+    },
+    {
+      "from": "/",
+      "to": "/book-now",
+      "anchor": "Set an appointment"
+    },
+    {
+      "from": "/",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Become a Cleaning Provider"
+    },
+    {
+      "from": "/cleaning-services",
+      "to": "/services/standard-cleaning",
+      "anchor": "Standard Cleaning"
+    },
+    {
+      "from": "/cleaning-services",
+      "to": "/services/deep-cleaning",
+      "anchor": "Deep Cleaning"
+    },
+    {
+      "from": "/cleaning-services",
+      "to": "/services/move-in-move-out-cleaning",
+      "anchor": "Move In / Move Out Cleaning"
+    },
+    {
+      "from": "/cleaning-services",
+      "to": "/services/apartment-cleaning",
+      "anchor": "Apartment & Condo Cleaning"
+    },
+    {
+      "from": "/cleaning-services",
+      "to": "/services/airbnb-cleaning",
+      "anchor": "Airbnb & Short-Term Rental Cleaning"
+    },
+    {
+      "from": "/cleaning-services",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "Post-Construction & Renovation Cleaning"
+    },
+    {
+      "from": "/cleaning-services",
+      "to": "/services/pre-listing-cleaning",
+      "anchor": "Real Estate & Pre-Listing Cleaning"
+    },
+    {
+      "from": "/cleaning-services",
+      "to": "/book-now",
+      "anchor": "Set an appointment"
+    },
+    {
+      "from": "/faq",
+      "to": "/contact",
+      "anchor": "Contact Us"
+    },
+    {
+      "from": "/about",
+      "to": "/contact",
+      "anchor": "Contact Us"
+    },
+    {
+      "from": "/about",
+      "to": "/book-now",
+      "anchor": "Book Now"
+    },
+    {
+      "from": "/blog",
+      "to": "/cleaning-services",
+      "anchor": "house cleaning services"
+    },
+    {
+      "from": "/blog",
+      "to": "/book-now",
+      "anchor": "book a visit"
+    },
+    {
+      "from": "/areas-we-serve",
+      "to": "/round-rock",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/areas-we-serve",
+      "to": "/georgetown",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/areas-we-serve",
+      "to": "/cedar-park",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/areas-we-serve",
+      "to": "/leander",
+      "anchor": "Leander"
+    },
+    {
+      "from": "/areas-we-serve",
+      "to": "/pflugerville",
+      "anchor": "Pflugerville"
+    },
+    {
+      "from": "/areas-we-serve",
+      "to": "/hyde-park",
+      "anchor": "Hyde Park"
+    },
+    {
+      "from": "/areas-we-serve",
+      "to": "/travis-heights",
+      "anchor": "Travis Heights"
+    },
+    {
+      "from": "/areas-we-serve",
+      "to": "/south-congress-soco",
+      "anchor": "South Congress (SoCo)"
+    },
+    {
+      "from": "/areas-we-serve",
+      "to": "/tarrytown",
+      "anchor": "Tarrytown"
+    },
+    {
+      "from": "/areas-we-serve",
+      "to": "/cleaning-services",
+      "anchor": "cleaning services"
+    },
+    {
+      "from": "/areas-we-serve",
+      "to": "/book-now",
+      "anchor": "book now"
+    },
+    {
+      "from": "/contact",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Become a Cleaning Provider"
+    },
+    {
+      "from": "/services/standard-cleaning",
+      "to": "/book-now",
+      "anchor": "Set an appointment"
+    },
+    {
+      "from": "/services/standard-cleaning",
+      "to": "/round-rock",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/services/standard-cleaning",
+      "to": "/georgetown",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/services/standard-cleaning",
+      "to": "/cedar-park",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/services/standard-cleaning",
+      "to": "/leander",
+      "anchor": "Leander"
+    },
+    {
+      "from": "/services/standard-cleaning",
+      "to": "/pflugerville",
+      "anchor": "Pflugerville"
+    },
+    {
+      "from": "/services/standard-cleaning",
+      "to": "/hyde-park",
+      "anchor": "Hyde Park"
+    },
+    {
+      "from": "/services/standard-cleaning",
+      "to": "/travis-heights",
+      "anchor": "Travis Heights"
+    },
+    {
+      "from": "/services/standard-cleaning",
+      "to": "/south-congress-soco",
+      "anchor": "South Congress (SoCo)"
+    },
+    {
+      "from": "/services/standard-cleaning",
+      "to": "/tarrytown",
+      "anchor": "Tarrytown"
+    },
+    {
+      "from": "/services/standard-cleaning",
+      "to": "/hyde-park",
+      "anchor": "an older bungalow in Hyde Park"
+    },
+    {
+      "from": "/services/standard-cleaning",
+      "to": "/cedar-park",
+      "anchor": "a newer house in Cedar Park"
+    },
+    {
+      "from": "/services/deep-cleaning",
+      "to": "/book-now",
+      "anchor": "Set an appointment"
+    },
+    {
+      "from": "/services/deep-cleaning",
+      "to": "/round-rock",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/services/deep-cleaning",
+      "to": "/georgetown",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/services/deep-cleaning",
+      "to": "/cedar-park",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/services/deep-cleaning",
+      "to": "/leander",
+      "anchor": "Leander"
+    },
+    {
+      "from": "/services/deep-cleaning",
+      "to": "/pflugerville",
+      "anchor": "Pflugerville"
+    },
+    {
+      "from": "/services/deep-cleaning",
+      "to": "/hyde-park",
+      "anchor": "Hyde Park"
+    },
+    {
+      "from": "/services/deep-cleaning",
+      "to": "/travis-heights",
+      "anchor": "Travis Heights"
+    },
+    {
+      "from": "/services/deep-cleaning",
+      "to": "/south-congress-soco",
+      "anchor": "South Congress (SoCo)"
+    },
+    {
+      "from": "/services/deep-cleaning",
+      "to": "/tarrytown",
+      "anchor": "Tarrytown"
+    },
+    {
+      "from": "/services/deep-cleaning",
+      "to": "/hyde-park",
+      "anchor": "older bungalows in Hyde Park"
+    },
+    {
+      "from": "/services/deep-cleaning",
+      "to": "/cedar-park",
+      "anchor": "newer builds in Cedar Park"
+    },
+    {
+      "from": "/services/move-in-move-out-cleaning",
+      "to": "/book-now",
+      "anchor": "Set an appointment"
+    },
+    {
+      "from": "/services/move-in-move-out-cleaning",
+      "to": "/round-rock",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/services/move-in-move-out-cleaning",
+      "to": "/georgetown",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/services/move-in-move-out-cleaning",
+      "to": "/cedar-park",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/services/move-in-move-out-cleaning",
+      "to": "/leander",
+      "anchor": "Leander"
+    },
+    {
+      "from": "/services/move-in-move-out-cleaning",
+      "to": "/pflugerville",
+      "anchor": "Pflugerville"
+    },
+    {
+      "from": "/services/move-in-move-out-cleaning",
+      "to": "/hyde-park",
+      "anchor": "Hyde Park"
+    },
+    {
+      "from": "/services/move-in-move-out-cleaning",
+      "to": "/travis-heights",
+      "anchor": "Travis Heights"
+    },
+    {
+      "from": "/services/move-in-move-out-cleaning",
+      "to": "/south-congress-soco",
+      "anchor": "South Congress (SoCo)"
+    },
+    {
+      "from": "/services/move-in-move-out-cleaning",
+      "to": "/tarrytown",
+      "anchor": "Tarrytown"
+    },
+    {
+      "from": "/services/apartment-cleaning",
+      "to": "/book-now",
+      "anchor": "Set an appointment"
+    },
+    {
+      "from": "/services/apartment-cleaning",
+      "to": "/round-rock",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/services/apartment-cleaning",
+      "to": "/georgetown",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/services/apartment-cleaning",
+      "to": "/cedar-park",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/services/apartment-cleaning",
+      "to": "/leander",
+      "anchor": "Leander"
+    },
+    {
+      "from": "/services/apartment-cleaning",
+      "to": "/pflugerville",
+      "anchor": "Pflugerville"
+    },
+    {
+      "from": "/services/apartment-cleaning",
+      "to": "/hyde-park",
+      "anchor": "Hyde Park"
+    },
+    {
+      "from": "/services/apartment-cleaning",
+      "to": "/travis-heights",
+      "anchor": "Travis Heights"
+    },
+    {
+      "from": "/services/apartment-cleaning",
+      "to": "/south-congress-soco",
+      "anchor": "South Congress (SoCo)"
+    },
+    {
+      "from": "/services/apartment-cleaning",
+      "to": "/tarrytown",
+      "anchor": "Tarrytown"
+    },
+    {
+      "from": "/services/apartment-cleaning",
+      "to": "/south-congress-soco",
+      "anchor": "a condo off South Congress (SoCo)"
+    },
+    {
+      "from": "/services/apartment-cleaning",
+      "to": "/hyde-park",
+      "anchor": "a garden apartment in Hyde Park"
+    },
+    {
+      "from": "/services/airbnb-cleaning",
+      "to": "/book-now",
+      "anchor": "Set an appointment"
+    },
+    {
+      "from": "/services/airbnb-cleaning",
+      "to": "/round-rock",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/services/airbnb-cleaning",
+      "to": "/georgetown",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/services/airbnb-cleaning",
+      "to": "/cedar-park",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/services/airbnb-cleaning",
+      "to": "/leander",
+      "anchor": "Leander"
+    },
+    {
+      "from": "/services/airbnb-cleaning",
+      "to": "/pflugerville",
+      "anchor": "Pflugerville"
+    },
+    {
+      "from": "/services/airbnb-cleaning",
+      "to": "/hyde-park",
+      "anchor": "Hyde Park"
+    },
+    {
+      "from": "/services/airbnb-cleaning",
+      "to": "/travis-heights",
+      "anchor": "Travis Heights"
+    },
+    {
+      "from": "/services/airbnb-cleaning",
+      "to": "/south-congress-soco",
+      "anchor": "South Congress (SoCo)"
+    },
+    {
+      "from": "/services/airbnb-cleaning",
+      "to": "/tarrytown",
+      "anchor": "Tarrytown"
+    },
+    {
+      "from": "/services/airbnb-cleaning",
+      "to": "/travis-heights",
+      "anchor": "a Travis Heights rental"
+    },
+    {
+      "from": "/services/post-construction-cleaning",
+      "to": "/book-now",
+      "anchor": "Set an appointment"
+    },
+    {
+      "from": "/services/post-construction-cleaning",
+      "to": "/round-rock",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/services/post-construction-cleaning",
+      "to": "/georgetown",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/services/post-construction-cleaning",
+      "to": "/cedar-park",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/services/post-construction-cleaning",
+      "to": "/leander",
+      "anchor": "Leander"
+    },
+    {
+      "from": "/services/post-construction-cleaning",
+      "to": "/pflugerville",
+      "anchor": "Pflugerville"
+    },
+    {
+      "from": "/services/post-construction-cleaning",
+      "to": "/hyde-park",
+      "anchor": "Hyde Park"
+    },
+    {
+      "from": "/services/post-construction-cleaning",
+      "to": "/travis-heights",
+      "anchor": "Travis Heights"
+    },
+    {
+      "from": "/services/post-construction-cleaning",
+      "to": "/south-congress-soco",
+      "anchor": "South Congress (SoCo)"
+    },
+    {
+      "from": "/services/post-construction-cleaning",
+      "to": "/tarrytown",
+      "anchor": "Tarrytown"
+    },
+    {
+      "from": "/services/post-construction-cleaning",
+      "to": "/hyde-park",
+      "anchor": "from Hyde Park"
+    },
+    {
+      "from": "/services/post-construction-cleaning",
+      "to": "/round-rock",
+      "anchor": "to Round Rock"
+    },
+    {
+      "from": "/services/pre-listing-cleaning",
+      "to": "/book-now",
+      "anchor": "Set an appointment"
+    },
+    {
+      "from": "/services/pre-listing-cleaning",
+      "to": "/round-rock",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/services/pre-listing-cleaning",
+      "to": "/georgetown",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/services/pre-listing-cleaning",
+      "to": "/cedar-park",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/services/pre-listing-cleaning",
+      "to": "/leander",
+      "anchor": "Leander"
+    },
+    {
+      "from": "/services/pre-listing-cleaning",
+      "to": "/pflugerville",
+      "anchor": "Pflugerville"
+    },
+    {
+      "from": "/services/pre-listing-cleaning",
+      "to": "/hyde-park",
+      "anchor": "Hyde Park"
+    },
+    {
+      "from": "/services/pre-listing-cleaning",
+      "to": "/travis-heights",
+      "anchor": "Travis Heights"
+    },
+    {
+      "from": "/services/pre-listing-cleaning",
+      "to": "/south-congress-soco",
+      "anchor": "South Congress (SoCo)"
+    },
+    {
+      "from": "/services/pre-listing-cleaning",
+      "to": "/tarrytown",
+      "anchor": "Tarrytown"
+    },
+    {
+      "from": "/round-rock",
+      "to": "/book-now",
+      "anchor": "Set an appointment 👈"
+    },
+    {
+      "from": "/round-rock",
+      "to": "/services/move-in-move-out-cleaning",
+      "anchor": "a move-out clean"
+    },
+    {
+      "from": "/round-rock",
+      "to": "/services/deep-cleaning",
+      "anchor": "treat grout and shower glass"
+    },
+    {
+      "from": "/round-rock",
+      "to": "/georgetown",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/round-rock",
+      "to": "/cedar-park",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/round-rock",
+      "to": "/leander",
+      "anchor": "Leander"
+    },
+    {
+      "from": "/round-rock",
+      "to": "/pflugerville",
+      "anchor": "Pflugerville"
+    },
+    {
+      "from": "/round-rock",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "Post-Construction & Renovation Cleaning Round Rock"
+    },
+    {
+      "from": "/round-rock",
+      "to": "/services/deep-cleaning",
+      "anchor": "Deep Cleaning Round Rock"
+    },
+    {
+      "from": "/round-rock",
+      "to": "/services/standard-cleaning",
+      "anchor": "Standard Cleaning Round Rock"
+    },
+    {
+      "from": "/round-rock",
+      "to": "/cleaning-jobs/round-rock-tx",
+      "anchor": "See cleaning jobs in Round Rock"
+    },
+    {
+      "from": "/georgetown",
+      "to": "/book-now",
+      "anchor": "Set an appointment 👈"
+    },
+    {
+      "from": "/georgetown",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "fine construction dust that lingers in new houses"
+    },
+    {
+      "from": "/georgetown",
+      "to": "/round-rock",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/georgetown",
+      "to": "/cedar-park",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/georgetown",
+      "to": "/leander",
+      "anchor": "Leander"
+    },
+    {
+      "from": "/georgetown",
+      "to": "/pflugerville",
+      "anchor": "Pflugerville"
+    },
+    {
+      "from": "/georgetown",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "Post-Construction & Renovation Cleaning Georgetown"
+    },
+    {
+      "from": "/georgetown",
+      "to": "/services/deep-cleaning",
+      "anchor": "Deep Cleaning Georgetown"
+    },
+    {
+      "from": "/georgetown",
+      "to": "/services/standard-cleaning",
+      "anchor": "Standard Cleaning Georgetown"
+    },
+    {
+      "from": "/georgetown",
+      "to": "/cleaning-jobs/georgetown-tx",
+      "anchor": "See cleaning jobs in Georgetown"
+    },
+    {
+      "from": "/cedar-park",
+      "to": "/book-now",
+      "anchor": "Set an appointment 👈"
+    },
+    {
+      "from": "/cedar-park",
+      "to": "/services/standard-cleaning",
+      "anchor": "clean houses in Cedar Park"
+    },
+    {
+      "from": "/cedar-park",
+      "to": "/round-rock",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/cedar-park",
+      "to": "/georgetown",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/cedar-park",
+      "to": "/leander",
+      "anchor": "Leander"
+    },
+    {
+      "from": "/cedar-park",
+      "to": "/pflugerville",
+      "anchor": "Pflugerville"
+    },
+    {
+      "from": "/cedar-park",
+      "to": "/services/deep-cleaning",
+      "anchor": "Deep Cleaning Cedar Park"
+    },
+    {
+      "from": "/cedar-park",
+      "to": "/services/standard-cleaning",
+      "anchor": "Standard Cleaning Cedar Park"
+    },
+    {
+      "from": "/cedar-park",
+      "to": "/services/move-in-move-out-cleaning",
+      "anchor": "Move In / Move Out Cleaning Cedar Park"
+    },
+    {
+      "from": "/cedar-park",
+      "to": "/cleaning-jobs/cedar-park-tx",
+      "anchor": "See cleaning jobs in Cedar Park"
+    },
+    {
+      "from": "/leander",
+      "to": "/book-now",
+      "anchor": "Set an appointment 👈"
+    },
+    {
+      "from": "/leander",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "drywall dust in window tracks from the build"
+    },
+    {
+      "from": "/leander",
+      "to": "/round-rock",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/leander",
+      "to": "/georgetown",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/leander",
+      "to": "/cedar-park",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/leander",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "Post-Construction & Renovation Cleaning Leander"
+    },
+    {
+      "from": "/leander",
+      "to": "/services/deep-cleaning",
+      "anchor": "Deep Cleaning Leander"
+    },
+    {
+      "from": "/leander",
+      "to": "/services/standard-cleaning",
+      "anchor": "Standard Cleaning Leander"
+    },
+    {
+      "from": "/leander",
+      "to": "/cleaning-jobs/leander-tx",
+      "anchor": "See cleaning jobs in Leander"
+    },
+    {
+      "from": "/pflugerville",
+      "to": "/book-now",
+      "anchor": "Set an appointment 👈"
+    },
+    {
+      "from": "/pflugerville",
+      "to": "/services/pre-listing-cleaning",
+      "anchor": "a cleaning before you list"
+    },
+    {
+      "from": "/pflugerville",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "a post-construction clean"
+    },
+    {
+      "from": "/pflugerville",
+      "to": "/round-rock",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/pflugerville",
+      "to": "/georgetown",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/pflugerville",
+      "to": "/cedar-park",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/pflugerville",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "Post-Construction & Renovation Cleaning Pflugerville"
+    },
+    {
+      "from": "/pflugerville",
+      "to": "/services/deep-cleaning",
+      "anchor": "Deep Cleaning Pflugerville"
+    },
+    {
+      "from": "/pflugerville",
+      "to": "/services/standard-cleaning",
+      "anchor": "Standard Cleaning Pflugerville"
+    },
+    {
+      "from": "/pflugerville",
+      "to": "/cleaning-jobs/pflugerville-tx",
+      "anchor": "See cleaning jobs in Pflugerville"
+    },
+    {
+      "from": "/hyde-park",
+      "to": "/book-now",
+      "anchor": "Set an appointment 👈"
+    },
+    {
+      "from": "/hyde-park",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "a post-construction cleaning to clear the fine dust"
+    },
+    {
+      "from": "/hyde-park",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "Post-Construction & Renovation Cleaning Hyde Park"
+    },
+    {
+      "from": "/hyde-park",
+      "to": "/services/deep-cleaning",
+      "anchor": "Deep Cleaning Hyde Park"
+    },
+    {
+      "from": "/hyde-park",
+      "to": "/services/standard-cleaning",
+      "anchor": "Standard Cleaning Hyde Park"
+    },
+    {
+      "from": "/hyde-park",
+      "to": "/cleaning-jobs/hyde-park-tx",
+      "anchor": "See cleaning jobs in Hyde Park"
+    },
+    {
+      "from": "/travis-heights",
+      "to": "/book-now",
+      "anchor": "Set an appointment 👈"
+    },
+    {
+      "from": "/travis-heights",
+      "to": "/services/deep-cleaning",
+      "anchor": "first deep cleaning"
+    },
+    {
+      "from": "/travis-heights",
+      "to": "/services/standard-cleaning",
+      "anchor": "regular house cleaning visits"
+    },
+    {
+      "from": "/travis-heights",
+      "to": "/south-congress-soco",
+      "anchor": "South Congress (SoCo)"
+    },
+    {
+      "from": "/travis-heights",
+      "to": "/services/deep-cleaning",
+      "anchor": "Deep Cleaning Travis Heights"
+    },
+    {
+      "from": "/travis-heights",
+      "to": "/services/standard-cleaning",
+      "anchor": "Standard Cleaning Travis Heights"
+    },
+    {
+      "from": "/travis-heights",
+      "to": "/services/move-in-move-out-cleaning",
+      "anchor": "Move In / Move Out Cleaning Travis Heights"
+    },
+    {
+      "from": "/travis-heights",
+      "to": "/cleaning-jobs/travis-heights-tx",
+      "anchor": "See cleaning jobs in Travis Heights"
+    },
+    {
+      "from": "/south-congress-soco",
+      "to": "/book-now",
+      "anchor": "Set an appointment 👈"
+    },
+    {
+      "from": "/south-congress-soco",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "a post-construction clean"
+    },
+    {
+      "from": "/south-congress-soco",
+      "to": "/travis-heights",
+      "anchor": "Travis Heights"
+    },
+    {
+      "from": "/south-congress-soco",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "Post-Construction & Renovation Cleaning South Congress (SoCo)"
+    },
+    {
+      "from": "/south-congress-soco",
+      "to": "/services/deep-cleaning",
+      "anchor": "Deep Cleaning South Congress (SoCo)"
+    },
+    {
+      "from": "/south-congress-soco",
+      "to": "/services/standard-cleaning",
+      "anchor": "Standard Cleaning South Congress (SoCo)"
+    },
+    {
+      "from": "/south-congress-soco",
+      "to": "/cleaning-jobs/south-congress-soco-tx",
+      "anchor": "See cleaning jobs in South Congress (SoCo)"
+    },
+    {
+      "from": "/tarrytown",
+      "to": "/book-now",
+      "anchor": "Set an appointment 👈"
+    },
+    {
+      "from": "/tarrytown",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "needs a post-construction clean"
+    },
+    {
+      "from": "/tarrytown",
+      "to": "/services/post-construction-cleaning",
+      "anchor": "Post-Construction & Renovation Cleaning Tarrytown"
+    },
+    {
+      "from": "/tarrytown",
+      "to": "/services/deep-cleaning",
+      "anchor": "Deep Cleaning Tarrytown"
+    },
+    {
+      "from": "/tarrytown",
+      "to": "/services/standard-cleaning",
+      "anchor": "Standard Cleaning Tarrytown"
+    },
+    {
+      "from": "/tarrytown",
+      "to": "/cleaning-jobs/tarrytown-tx",
+      "anchor": "See cleaning jobs in Tarrytown"
+    },
+    {
+      "from": "/cleaning-jobs/austin-tx",
+      "to": "/cleaning-subcontract-work/austin-tx",
+      "anchor": "Run a cleaning business? See subcontract work"
+    },
+    {
+      "from": "/cleaning-jobs/austin-tx",
+      "to": "/cleaning-jobs/round-rock-tx",
+      "anchor": "Round Rock"
+    },
+    {
+      "from": "/cleaning-jobs/austin-tx",
+      "to": "/cleaning-jobs/georgetown-tx",
+      "anchor": "Georgetown"
+    },
+    {
+      "from": "/cleaning-jobs/austin-tx",
+      "to": "/cleaning-jobs/cedar-park-tx",
+      "anchor": "Cedar Park"
+    },
+    {
+      "from": "/cleaning-jobs/austin-tx",
+      "to": "/cleaning-jobs/leander-tx",
+      "anchor": "Leander"
+    },
+    {
+      "from": "/cleaning-jobs/austin-tx",
+      "to": "/cleaning-jobs/pflugerville-tx",
+      "anchor": "Pflugerville"
+    },
+    {
+      "from": "/cleaning-jobs/austin-tx",
+      "to": "/cleaning-jobs/hyde-park-tx",
+      "anchor": "Hyde Park"
+    },
+    {
+      "from": "/cleaning-jobs/austin-tx",
+      "to": "/cleaning-jobs/travis-heights-tx",
+      "anchor": "Travis Heights"
+    },
+    {
+      "from": "/cleaning-jobs/austin-tx",
+      "to": "/cleaning-jobs/south-congress-soco-tx",
+      "anchor": "South Congress (SoCo)"
+    },
+    {
+      "from": "/cleaning-jobs/austin-tx",
+      "to": "/cleaning-jobs/tarrytown-tx",
+      "anchor": "Tarrytown"
+    },
+    {
+      "from": "/cleaning-jobs/round-rock-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Cleaning Jobs"
+    },
+    {
+      "from": "/cleaning-jobs/round-rock-tx",
+      "to": "/cleaning-subcontract-work/austin-tx",
+      "anchor": "Run a cleaning business? See subcontract work"
+    },
+    {
+      "from": "/cleaning-jobs/round-rock-tx",
+      "to": "/cleaning-jobs/georgetown-tx",
+      "anchor": "Cleaning jobs in Georgetown"
+    },
+    {
+      "from": "/cleaning-jobs/round-rock-tx",
+      "to": "/cleaning-jobs/cedar-park-tx",
+      "anchor": "House cleaning jobs in Cedar Park"
+    },
+    {
+      "from": "/cleaning-jobs/round-rock-tx",
+      "to": "/cleaning-jobs/leander-tx",
+      "anchor": "Leander cleaning jobs"
+    },
+    {
+      "from": "/cleaning-jobs/round-rock-tx",
+      "to": "/cleaning-jobs/pflugerville-tx",
+      "anchor": "Clean homes in Pflugerville"
+    },
+    {
+      "from": "/cleaning-jobs/round-rock-tx",
+      "to": "/cleaning-jobs/hyde-park-tx",
+      "anchor": "Contractor cleaning work in Hyde Park"
+    },
+    {
+      "from": "/cleaning-jobs/round-rock-tx",
+      "to": "/cleaning-jobs/travis-heights-tx",
+      "anchor": "Jobs near Travis Heights"
+    },
+    {
+      "from": "/cleaning-jobs/round-rock-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "All cleaning jobs in the Austin area"
+    },
+    {
+      "from": "/cleaning-jobs/georgetown-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Cleaning Jobs"
+    },
+    {
+      "from": "/cleaning-jobs/georgetown-tx",
+      "to": "/cleaning-subcontract-work/austin-tx",
+      "anchor": "Run a cleaning business? See subcontract work"
+    },
+    {
+      "from": "/cleaning-jobs/georgetown-tx",
+      "to": "/cleaning-jobs/cedar-park-tx",
+      "anchor": "Cedar Park cleaning jobs"
+    },
+    {
+      "from": "/cleaning-jobs/georgetown-tx",
+      "to": "/cleaning-jobs/leander-tx",
+      "anchor": "Clean homes in Leander"
+    },
+    {
+      "from": "/cleaning-jobs/georgetown-tx",
+      "to": "/cleaning-jobs/pflugerville-tx",
+      "anchor": "Contractor cleaning work in Pflugerville"
+    },
+    {
+      "from": "/cleaning-jobs/georgetown-tx",
+      "to": "/cleaning-jobs/round-rock-tx",
+      "anchor": "Jobs near Round Rock"
+    },
+    {
+      "from": "/cleaning-jobs/georgetown-tx",
+      "to": "/cleaning-jobs/hyde-park-tx",
+      "anchor": "Cleaning work in Hyde Park"
+    },
+    {
+      "from": "/cleaning-jobs/georgetown-tx",
+      "to": "/cleaning-jobs/travis-heights-tx",
+      "anchor": "Open cleaning jobs in Travis Heights"
+    },
+    {
+      "from": "/cleaning-jobs/georgetown-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Every Austin area cleaning job"
+    },
+    {
+      "from": "/cleaning-jobs/cedar-park-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Cleaning Jobs"
+    },
+    {
+      "from": "/cleaning-jobs/cedar-park-tx",
+      "to": "/cleaning-subcontract-work/austin-tx",
+      "anchor": "Run a cleaning business? See subcontract work"
+    },
+    {
+      "from": "/cleaning-jobs/cedar-park-tx",
+      "to": "/cleaning-jobs/leander-tx",
+      "anchor": "Contractor cleaning work in Leander"
+    },
+    {
+      "from": "/cleaning-jobs/cedar-park-tx",
+      "to": "/cleaning-jobs/pflugerville-tx",
+      "anchor": "Jobs near Pflugerville"
+    },
+    {
+      "from": "/cleaning-jobs/cedar-park-tx",
+      "to": "/cleaning-jobs/round-rock-tx",
+      "anchor": "Cleaning work in Round Rock"
+    },
+    {
+      "from": "/cleaning-jobs/cedar-park-tx",
+      "to": "/cleaning-jobs/georgetown-tx",
+      "anchor": "Open cleaning jobs in Georgetown"
+    },
+    {
+      "from": "/cleaning-jobs/cedar-park-tx",
+      "to": "/cleaning-jobs/hyde-park-tx",
+      "anchor": "Cleaning jobs in Hyde Park"
+    },
+    {
+      "from": "/cleaning-jobs/cedar-park-tx",
+      "to": "/cleaning-jobs/travis-heights-tx",
+      "anchor": "House cleaning jobs in Travis Heights"
+    },
+    {
+      "from": "/cleaning-jobs/cedar-park-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Austin house cleaning jobs"
+    },
+    {
+      "from": "/cleaning-jobs/leander-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Cleaning Jobs"
+    },
+    {
+      "from": "/cleaning-jobs/leander-tx",
+      "to": "/cleaning-subcontract-work/austin-tx",
+      "anchor": "Run a cleaning business? See subcontract work"
+    },
+    {
+      "from": "/cleaning-jobs/leander-tx",
+      "to": "/cleaning-jobs/round-rock-tx",
+      "anchor": "Cleaning work in Round Rock"
+    },
+    {
+      "from": "/cleaning-jobs/leander-tx",
+      "to": "/cleaning-jobs/georgetown-tx",
+      "anchor": "Open cleaning jobs in Georgetown"
+    },
+    {
+      "from": "/cleaning-jobs/leander-tx",
+      "to": "/cleaning-jobs/cedar-park-tx",
+      "anchor": "Cleaning jobs in Cedar Park"
+    },
+    {
+      "from": "/cleaning-jobs/leander-tx",
+      "to": "/cleaning-jobs/pflugerville-tx",
+      "anchor": "House cleaning jobs in Pflugerville"
+    },
+    {
+      "from": "/cleaning-jobs/leander-tx",
+      "to": "/cleaning-jobs/hyde-park-tx",
+      "anchor": "Hyde Park cleaning jobs"
+    },
+    {
+      "from": "/cleaning-jobs/leander-tx",
+      "to": "/cleaning-jobs/travis-heights-tx",
+      "anchor": "Clean homes in Travis Heights"
+    },
+    {
+      "from": "/cleaning-jobs/leander-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Cleaning work across Austin"
+    },
+    {
+      "from": "/cleaning-jobs/pflugerville-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Cleaning Jobs"
+    },
+    {
+      "from": "/cleaning-jobs/pflugerville-tx",
+      "to": "/cleaning-subcontract-work/austin-tx",
+      "anchor": "Run a cleaning business? See subcontract work"
+    },
+    {
+      "from": "/cleaning-jobs/pflugerville-tx",
+      "to": "/cleaning-jobs/round-rock-tx",
+      "anchor": "Cleaning jobs in Round Rock"
+    },
+    {
+      "from": "/cleaning-jobs/pflugerville-tx",
+      "to": "/cleaning-jobs/georgetown-tx",
+      "anchor": "House cleaning jobs in Georgetown"
+    },
+    {
+      "from": "/cleaning-jobs/pflugerville-tx",
+      "to": "/cleaning-jobs/cedar-park-tx",
+      "anchor": "Cedar Park cleaning jobs"
+    },
+    {
+      "from": "/cleaning-jobs/pflugerville-tx",
+      "to": "/cleaning-jobs/hyde-park-tx",
+      "anchor": "Clean homes in Hyde Park"
+    },
+    {
+      "from": "/cleaning-jobs/pflugerville-tx",
+      "to": "/cleaning-jobs/travis-heights-tx",
+      "anchor": "Contractor cleaning work in Travis Heights"
+    },
+    {
+      "from": "/cleaning-jobs/pflugerville-tx",
+      "to": "/cleaning-jobs/south-congress-soco-tx",
+      "anchor": "Jobs near South Congress (SoCo)"
+    },
+    {
+      "from": "/cleaning-jobs/pflugerville-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Back to Austin cleaning jobs"
+    },
+    {
+      "from": "/cleaning-jobs/hyde-park-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Cleaning Jobs"
+    },
+    {
+      "from": "/cleaning-jobs/hyde-park-tx",
+      "to": "/cleaning-subcontract-work/austin-tx",
+      "anchor": "Run a cleaning business? See subcontract work"
+    },
+    {
+      "from": "/cleaning-jobs/hyde-park-tx",
+      "to": "/cleaning-jobs/travis-heights-tx",
+      "anchor": "Travis Heights cleaning jobs"
+    },
+    {
+      "from": "/cleaning-jobs/hyde-park-tx",
+      "to": "/cleaning-jobs/south-congress-soco-tx",
+      "anchor": "Clean homes in South Congress (SoCo)"
+    },
+    {
+      "from": "/cleaning-jobs/hyde-park-tx",
+      "to": "/cleaning-jobs/tarrytown-tx",
+      "anchor": "Contractor cleaning work in Tarrytown"
+    },
+    {
+      "from": "/cleaning-jobs/hyde-park-tx",
+      "to": "/cleaning-jobs/round-rock-tx",
+      "anchor": "Jobs near Round Rock"
+    },
+    {
+      "from": "/cleaning-jobs/hyde-park-tx",
+      "to": "/cleaning-jobs/georgetown-tx",
+      "anchor": "Cleaning work in Georgetown"
+    },
+    {
+      "from": "/cleaning-jobs/hyde-park-tx",
+      "to": "/cleaning-jobs/cedar-park-tx",
+      "anchor": "Open cleaning jobs in Cedar Park"
+    },
+    {
+      "from": "/cleaning-jobs/hyde-park-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "See all Austin jobs"
+    },
+    {
+      "from": "/cleaning-jobs/travis-heights-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Cleaning Jobs"
+    },
+    {
+      "from": "/cleaning-jobs/travis-heights-tx",
+      "to": "/cleaning-subcontract-work/austin-tx",
+      "anchor": "Run a cleaning business? See subcontract work"
+    },
+    {
+      "from": "/cleaning-jobs/travis-heights-tx",
+      "to": "/cleaning-jobs/south-congress-soco-tx",
+      "anchor": "Contractor cleaning work in South Congress (SoCo)"
+    },
+    {
+      "from": "/cleaning-jobs/travis-heights-tx",
+      "to": "/cleaning-jobs/tarrytown-tx",
+      "anchor": "Jobs near Tarrytown"
+    },
+    {
+      "from": "/cleaning-jobs/travis-heights-tx",
+      "to": "/cleaning-jobs/round-rock-tx",
+      "anchor": "Cleaning work in Round Rock"
+    },
+    {
+      "from": "/cleaning-jobs/travis-heights-tx",
+      "to": "/cleaning-jobs/georgetown-tx",
+      "anchor": "Open cleaning jobs in Georgetown"
+    },
+    {
+      "from": "/cleaning-jobs/travis-heights-tx",
+      "to": "/cleaning-jobs/cedar-park-tx",
+      "anchor": "Cleaning jobs in Cedar Park"
+    },
+    {
+      "from": "/cleaning-jobs/travis-heights-tx",
+      "to": "/cleaning-jobs/leander-tx",
+      "anchor": "House cleaning jobs in Leander"
+    },
+    {
+      "from": "/cleaning-jobs/travis-heights-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "More cleaning jobs around Austin"
+    },
+    {
+      "from": "/cleaning-jobs/south-congress-soco-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Cleaning Jobs"
+    },
+    {
+      "from": "/cleaning-jobs/south-congress-soco-tx",
+      "to": "/cleaning-subcontract-work/austin-tx",
+      "anchor": "Run a cleaning business? See subcontract work"
+    },
+    {
+      "from": "/cleaning-jobs/south-congress-soco-tx",
+      "to": "/cleaning-jobs/travis-heights-tx",
+      "anchor": "Cleaning work in Travis Heights"
+    },
+    {
+      "from": "/cleaning-jobs/south-congress-soco-tx",
+      "to": "/cleaning-jobs/tarrytown-tx",
+      "anchor": "Open cleaning jobs in Tarrytown"
+    },
+    {
+      "from": "/cleaning-jobs/south-congress-soco-tx",
+      "to": "/cleaning-jobs/round-rock-tx",
+      "anchor": "Cleaning jobs in Round Rock"
+    },
+    {
+      "from": "/cleaning-jobs/south-congress-soco-tx",
+      "to": "/cleaning-jobs/georgetown-tx",
+      "anchor": "House cleaning jobs in Georgetown"
+    },
+    {
+      "from": "/cleaning-jobs/south-congress-soco-tx",
+      "to": "/cleaning-jobs/cedar-park-tx",
+      "anchor": "Cedar Park cleaning jobs"
+    },
+    {
+      "from": "/cleaning-jobs/south-congress-soco-tx",
+      "to": "/cleaning-jobs/leander-tx",
+      "anchor": "Clean homes in Leander"
+    },
+    {
+      "from": "/cleaning-jobs/south-congress-soco-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Independent cleaning work in Austin"
+    },
+    {
+      "from": "/cleaning-jobs/tarrytown-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Cleaning Jobs"
+    },
+    {
+      "from": "/cleaning-jobs/tarrytown-tx",
+      "to": "/cleaning-subcontract-work/austin-tx",
+      "anchor": "Run a cleaning business? See subcontract work"
+    },
+    {
+      "from": "/cleaning-jobs/tarrytown-tx",
+      "to": "/cleaning-jobs/round-rock-tx",
+      "anchor": "Cleaning jobs in Round Rock"
+    },
+    {
+      "from": "/cleaning-jobs/tarrytown-tx",
+      "to": "/cleaning-jobs/georgetown-tx",
+      "anchor": "House cleaning jobs in Georgetown"
+    },
+    {
+      "from": "/cleaning-jobs/tarrytown-tx",
+      "to": "/cleaning-jobs/cedar-park-tx",
+      "anchor": "Cedar Park cleaning jobs"
+    },
+    {
+      "from": "/cleaning-jobs/tarrytown-tx",
+      "to": "/cleaning-jobs/leander-tx",
+      "anchor": "Clean homes in Leander"
+    },
+    {
+      "from": "/cleaning-jobs/tarrytown-tx",
+      "to": "/cleaning-jobs/pflugerville-tx",
+      "anchor": "Contractor cleaning work in Pflugerville"
+    },
+    {
+      "from": "/cleaning-jobs/tarrytown-tx",
+      "to": "/cleaning-jobs/hyde-park-tx",
+      "anchor": "Jobs near Hyde Park"
+    },
+    {
+      "from": "/cleaning-jobs/tarrytown-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "All cleaning jobs in the Austin area"
+    },
+    {
+      "from": "/cleaning-subcontract-work/austin-tx",
+      "to": "/cleaning-jobs/austin-tx",
+      "anchor": "Solo cleaner? See cleaning jobs in Austin"
+    }
+  ],
+  "inbound": {
+    "/": {
+      "contextualInbound": 0,
+      "linkedFrom": [],
+      "anchors": []
+    },
+    "/cleaning-services": {
+      "contextualInbound": 3,
+      "linkedFrom": [
+        "/",
+        "/areas-we-serve",
+        "/blog"
+      ],
+      "anchors": [
+        "Compare house cleaning packages",
+        "house cleaning services",
+        "cleaning services"
+      ]
+    },
+    "/contact": {
+      "contextualInbound": 2,
+      "linkedFrom": [
+        "/about",
+        "/faq"
+      ],
+      "anchors": [
+        "Contact Us",
+        "Contact Us"
+      ]
+    },
+    "/faq": {
+      "contextualInbound": 0,
+      "linkedFrom": [],
+      "anchors": []
+    },
+    "/book-now": {
+      "contextualInbound": 21,
+      "linkedFrom": [
+        "/",
+        "/about",
+        "/areas-we-serve",
+        "/blog",
+        "/cedar-park",
+        "/cleaning-services",
+        "/georgetown",
+        "/hyde-park",
+        "/leander",
+        "/pflugerville",
+        "/round-rock",
+        "/services/airbnb-cleaning",
+        "/services/apartment-cleaning",
+        "/services/deep-cleaning",
+        "/services/move-in-move-out-cleaning",
+        "/services/post-construction-cleaning",
+        "/services/pre-listing-cleaning",
+        "/services/standard-cleaning",
+        "/south-congress-soco",
+        "/tarrytown",
+        "/travis-heights"
+      ],
+      "anchors": [
+        "Set an appointment",
+        "Set an appointment",
+        "Book Now",
+        "book a visit",
+        "book now",
+        "Set an appointment",
+        "Set an appointment",
+        "Set an appointment",
+        "Set an appointment",
+        "Set an appointment",
+        "Set an appointment",
+        "Set an appointment",
+        "Set an appointment 👈",
+        "Set an appointment 👈",
+        "Set an appointment 👈",
+        "Set an appointment 👈",
+        "Set an appointment 👈",
+        "Set an appointment 👈",
+        "Set an appointment 👈",
+        "Set an appointment 👈",
+        "Set an appointment 👈"
+      ]
+    },
+    "/blog": {
+      "contextualInbound": 0,
+      "linkedFrom": [],
+      "anchors": []
+    },
+    "/privacy-policy": {
+      "contextualInbound": 0,
+      "linkedFrom": [],
+      "anchors": []
+    },
+    "/about": {
+      "contextualInbound": 0,
+      "linkedFrom": [],
+      "anchors": []
+    },
+    "/areas-we-serve": {
+      "contextualInbound": 0,
+      "linkedFrom": [],
+      "anchors": []
+    },
+    "/services/standard-cleaning": {
+      "contextualInbound": 11,
+      "linkedFrom": [
+        "/",
+        "/cedar-park",
+        "/cleaning-services",
+        "/georgetown",
+        "/hyde-park",
+        "/leander",
+        "/pflugerville",
+        "/round-rock",
+        "/south-congress-soco",
+        "/tarrytown",
+        "/travis-heights"
+      ],
+      "anchors": [
+        "Standard Cleaning",
+        "Standard Cleaning",
+        "Standard Cleaning Round Rock",
+        "Standard Cleaning Georgetown",
+        "clean houses in Cedar Park",
+        "Standard Cleaning Cedar Park",
+        "Standard Cleaning Leander",
+        "Standard Cleaning Pflugerville",
+        "Standard Cleaning Hyde Park",
+        "regular house cleaning visits",
+        "Standard Cleaning Travis Heights",
+        "Standard Cleaning South Congress (SoCo)",
+        "Standard Cleaning Tarrytown"
+      ]
+    },
+    "/services/deep-cleaning": {
+      "contextualInbound": 11,
+      "linkedFrom": [
+        "/",
+        "/cedar-park",
+        "/cleaning-services",
+        "/georgetown",
+        "/hyde-park",
+        "/leander",
+        "/pflugerville",
+        "/round-rock",
+        "/south-congress-soco",
+        "/tarrytown",
+        "/travis-heights"
+      ],
+      "anchors": [
+        "Deep Cleaning",
+        "Deep Cleaning",
+        "treat grout and shower glass",
+        "Deep Cleaning Round Rock",
+        "Deep Cleaning Georgetown",
+        "Deep Cleaning Cedar Park",
+        "Deep Cleaning Leander",
+        "Deep Cleaning Pflugerville",
+        "Deep Cleaning Hyde Park",
+        "first deep cleaning",
+        "Deep Cleaning Travis Heights",
+        "Deep Cleaning South Congress (SoCo)",
+        "Deep Cleaning Tarrytown"
+      ]
+    },
+    "/services/move-in-move-out-cleaning": {
+      "contextualInbound": 5,
+      "linkedFrom": [
+        "/",
+        "/cedar-park",
+        "/cleaning-services",
+        "/round-rock",
+        "/travis-heights"
+      ],
+      "anchors": [
+        "Move In / Move Out Cleaning",
+        "Move In / Move Out Cleaning",
+        "a move-out clean",
+        "Move In / Move Out Cleaning Cedar Park",
+        "Move In / Move Out Cleaning Travis Heights"
+      ]
+    },
+    "/services/apartment-cleaning": {
+      "contextualInbound": 2,
+      "linkedFrom": [
+        "/",
+        "/cleaning-services"
+      ],
+      "anchors": [
+        "Apartment & Condo Cleaning",
+        "Apartment & Condo Cleaning"
+      ]
+    },
+    "/services/airbnb-cleaning": {
+      "contextualInbound": 2,
+      "linkedFrom": [
+        "/",
+        "/cleaning-services"
+      ],
+      "anchors": [
+        "Airbnb & Short-Term Rental Cleaning",
+        "Airbnb & Short-Term Rental Cleaning"
+      ]
+    },
+    "/services/post-construction-cleaning": {
+      "contextualInbound": 9,
+      "linkedFrom": [
+        "/",
+        "/cleaning-services",
+        "/georgetown",
+        "/hyde-park",
+        "/leander",
+        "/pflugerville",
+        "/round-rock",
+        "/south-congress-soco",
+        "/tarrytown"
+      ],
+      "anchors": [
+        "Post-Construction & Renovation Cleaning",
+        "Post-Construction & Renovation Cleaning",
+        "Post-Construction & Renovation Cleaning Round Rock",
+        "fine construction dust that lingers in new houses",
+        "Post-Construction & Renovation Cleaning Georgetown",
+        "drywall dust in window tracks from the build",
+        "Post-Construction & Renovation Cleaning Leander",
+        "a post-construction clean",
+        "Post-Construction & Renovation Cleaning Pflugerville",
+        "a post-construction cleaning to clear the fine dust",
+        "Post-Construction & Renovation Cleaning Hyde Park",
+        "a post-construction clean",
+        "Post-Construction & Renovation Cleaning South Congress (SoCo)",
+        "needs a post-construction clean",
+        "Post-Construction & Renovation Cleaning Tarrytown"
+      ]
+    },
+    "/services/pre-listing-cleaning": {
+      "contextualInbound": 3,
+      "linkedFrom": [
+        "/",
+        "/cleaning-services",
+        "/pflugerville"
+      ],
+      "anchors": [
+        "Real Estate & Pre-Listing Cleaning",
+        "Real Estate & Pre-Listing Cleaning",
+        "a cleaning before you list"
+      ]
+    },
+    "/round-rock": {
+      "contextualInbound": 13,
+      "linkedFrom": [
+        "/",
+        "/areas-we-serve",
+        "/cedar-park",
+        "/georgetown",
+        "/leander",
+        "/pflugerville",
+        "/services/airbnb-cleaning",
+        "/services/apartment-cleaning",
+        "/services/deep-cleaning",
+        "/services/move-in-move-out-cleaning",
+        "/services/post-construction-cleaning",
+        "/services/pre-listing-cleaning",
+        "/services/standard-cleaning"
+      ],
+      "anchors": [
+        "Round Rock",
+        "Round Rock",
+        "Round Rock",
+        "Round Rock",
+        "Round Rock",
+        "Round Rock",
+        "Round Rock",
+        "Round Rock",
+        "to Round Rock",
+        "Round Rock",
+        "Round Rock",
+        "Round Rock",
+        "Round Rock",
+        "Round Rock"
+      ]
+    },
+    "/georgetown": {
+      "contextualInbound": 13,
+      "linkedFrom": [
+        "/",
+        "/areas-we-serve",
+        "/cedar-park",
+        "/leander",
+        "/pflugerville",
+        "/round-rock",
+        "/services/airbnb-cleaning",
+        "/services/apartment-cleaning",
+        "/services/deep-cleaning",
+        "/services/move-in-move-out-cleaning",
+        "/services/post-construction-cleaning",
+        "/services/pre-listing-cleaning",
+        "/services/standard-cleaning"
+      ],
+      "anchors": [
+        "Georgetown",
+        "Georgetown",
+        "Georgetown",
+        "Georgetown",
+        "Georgetown",
+        "Georgetown",
+        "Georgetown",
+        "Georgetown",
+        "Georgetown",
+        "Georgetown",
+        "Georgetown",
+        "Georgetown",
+        "Georgetown"
+      ]
+    },
+    "/cedar-park": {
+      "contextualInbound": 13,
+      "linkedFrom": [
+        "/",
+        "/areas-we-serve",
+        "/georgetown",
+        "/leander",
+        "/pflugerville",
+        "/round-rock",
+        "/services/airbnb-cleaning",
+        "/services/apartment-cleaning",
+        "/services/deep-cleaning",
+        "/services/move-in-move-out-cleaning",
+        "/services/post-construction-cleaning",
+        "/services/pre-listing-cleaning",
+        "/services/standard-cleaning"
+      ],
+      "anchors": [
+        "Cedar Park",
+        "Cedar Park",
+        "Cedar Park",
+        "a newer house in Cedar Park",
+        "Cedar Park",
+        "newer builds in Cedar Park",
+        "Cedar Park",
+        "Cedar Park",
+        "Cedar Park",
+        "Cedar Park",
+        "Cedar Park",
+        "Cedar Park",
+        "Cedar Park",
+        "Cedar Park",
+        "Cedar Park"
+      ]
+    },
+    "/leander": {
+      "contextualInbound": 12,
+      "linkedFrom": [
+        "/",
+        "/areas-we-serve",
+        "/cedar-park",
+        "/georgetown",
+        "/round-rock",
+        "/services/airbnb-cleaning",
+        "/services/apartment-cleaning",
+        "/services/deep-cleaning",
+        "/services/move-in-move-out-cleaning",
+        "/services/post-construction-cleaning",
+        "/services/pre-listing-cleaning",
+        "/services/standard-cleaning"
+      ],
+      "anchors": [
+        "Leander",
+        "Leander",
+        "Leander",
+        "Leander",
+        "Leander",
+        "Leander",
+        "Leander",
+        "Leander",
+        "Leander",
+        "Leander",
+        "Leander",
+        "Leander"
+      ]
+    },
+    "/pflugerville": {
+      "contextualInbound": 12,
+      "linkedFrom": [
+        "/",
+        "/areas-we-serve",
+        "/cedar-park",
+        "/georgetown",
+        "/round-rock",
+        "/services/airbnb-cleaning",
+        "/services/apartment-cleaning",
+        "/services/deep-cleaning",
+        "/services/move-in-move-out-cleaning",
+        "/services/post-construction-cleaning",
+        "/services/pre-listing-cleaning",
+        "/services/standard-cleaning"
+      ],
+      "anchors": [
+        "Pflugerville",
+        "Pflugerville",
+        "Pflugerville",
+        "Pflugerville",
+        "Pflugerville",
+        "Pflugerville",
+        "Pflugerville",
+        "Pflugerville",
+        "Pflugerville",
+        "Pflugerville",
+        "Pflugerville",
+        "Pflugerville"
+      ]
+    },
+    "/hyde-park": {
+      "contextualInbound": 9,
+      "linkedFrom": [
+        "/",
+        "/areas-we-serve",
+        "/services/airbnb-cleaning",
+        "/services/apartment-cleaning",
+        "/services/deep-cleaning",
+        "/services/move-in-move-out-cleaning",
+        "/services/post-construction-cleaning",
+        "/services/pre-listing-cleaning",
+        "/services/standard-cleaning"
+      ],
+      "anchors": [
+        "Hyde Park",
+        "Hyde Park",
+        "Hyde Park",
+        "an older bungalow in Hyde Park",
+        "Hyde Park",
+        "older bungalows in Hyde Park",
+        "Hyde Park",
+        "Hyde Park",
+        "a garden apartment in Hyde Park",
+        "Hyde Park",
+        "Hyde Park",
+        "from Hyde Park",
+        "Hyde Park"
+      ]
+    },
+    "/travis-heights": {
+      "contextualInbound": 10,
+      "linkedFrom": [
+        "/",
+        "/areas-we-serve",
+        "/services/airbnb-cleaning",
+        "/services/apartment-cleaning",
+        "/services/deep-cleaning",
+        "/services/move-in-move-out-cleaning",
+        "/services/post-construction-cleaning",
+        "/services/pre-listing-cleaning",
+        "/services/standard-cleaning",
+        "/south-congress-soco"
+      ],
+      "anchors": [
+        "Travis Heights",
+        "Travis Heights",
+        "Travis Heights",
+        "Travis Heights",
+        "Travis Heights",
+        "Travis Heights",
+        "Travis Heights",
+        "a Travis Heights rental",
+        "Travis Heights",
+        "Travis Heights",
+        "Travis Heights"
+      ]
+    },
+    "/south-congress-soco": {
+      "contextualInbound": 10,
+      "linkedFrom": [
+        "/",
+        "/areas-we-serve",
+        "/services/airbnb-cleaning",
+        "/services/apartment-cleaning",
+        "/services/deep-cleaning",
+        "/services/move-in-move-out-cleaning",
+        "/services/post-construction-cleaning",
+        "/services/pre-listing-cleaning",
+        "/services/standard-cleaning",
+        "/travis-heights"
+      ],
+      "anchors": [
+        "South Congress (SoCo)",
+        "South Congress (SoCo)",
+        "South Congress (SoCo)",
+        "South Congress (SoCo)",
+        "South Congress (SoCo)",
+        "South Congress (SoCo)",
+        "a condo off South Congress (SoCo)",
+        "South Congress (SoCo)",
+        "South Congress (SoCo)",
+        "South Congress (SoCo)",
+        "South Congress (SoCo)"
+      ]
+    },
+    "/tarrytown": {
+      "contextualInbound": 9,
+      "linkedFrom": [
+        "/",
+        "/areas-we-serve",
+        "/services/airbnb-cleaning",
+        "/services/apartment-cleaning",
+        "/services/deep-cleaning",
+        "/services/move-in-move-out-cleaning",
+        "/services/post-construction-cleaning",
+        "/services/pre-listing-cleaning",
+        "/services/standard-cleaning"
+      ],
+      "anchors": [
+        "Tarrytown",
+        "Tarrytown",
+        "Tarrytown",
+        "Tarrytown",
+        "Tarrytown",
+        "Tarrytown",
+        "Tarrytown",
+        "Tarrytown",
+        "Tarrytown"
+      ]
+    },
+    "/cleaning-jobs/austin-tx": {
+      "contextualInbound": 12,
+      "linkedFrom": [
+        "/",
+        "/cleaning-jobs/cedar-park-tx",
+        "/cleaning-jobs/georgetown-tx",
+        "/cleaning-jobs/hyde-park-tx",
+        "/cleaning-jobs/leander-tx",
+        "/cleaning-jobs/pflugerville-tx",
+        "/cleaning-jobs/round-rock-tx",
+        "/cleaning-jobs/south-congress-soco-tx",
+        "/cleaning-jobs/tarrytown-tx",
+        "/cleaning-jobs/travis-heights-tx",
+        "/cleaning-subcontract-work/austin-tx",
+        "/contact"
+      ],
+      "anchors": [
+        "Become a Cleaning Provider",
+        "Become a Cleaning Provider",
+        "Cleaning Jobs",
+        "All cleaning jobs in the Austin area",
+        "Cleaning Jobs",
+        "Every Austin area cleaning job",
+        "Cleaning Jobs",
+        "Austin house cleaning jobs",
+        "Cleaning Jobs",
+        "Cleaning work across Austin",
+        "Cleaning Jobs",
+        "Back to Austin cleaning jobs",
+        "Cleaning Jobs",
+        "See all Austin jobs",
+        "Cleaning Jobs",
+        "More cleaning jobs around Austin",
+        "Cleaning Jobs",
+        "Independent cleaning work in Austin",
+        "Cleaning Jobs",
+        "All cleaning jobs in the Austin area",
+        "Solo cleaner? See cleaning jobs in Austin"
+      ]
+    },
+    "/cleaning-jobs/round-rock-tx": {
+      "contextualInbound": 10,
+      "linkedFrom": [
+        "/cleaning-jobs/austin-tx",
+        "/cleaning-jobs/cedar-park-tx",
+        "/cleaning-jobs/georgetown-tx",
+        "/cleaning-jobs/hyde-park-tx",
+        "/cleaning-jobs/leander-tx",
+        "/cleaning-jobs/pflugerville-tx",
+        "/cleaning-jobs/south-congress-soco-tx",
+        "/cleaning-jobs/tarrytown-tx",
+        "/cleaning-jobs/travis-heights-tx",
+        "/round-rock"
+      ],
+      "anchors": [
+        "See cleaning jobs in Round Rock",
+        "Round Rock",
+        "Jobs near Round Rock",
+        "Cleaning work in Round Rock",
+        "Cleaning work in Round Rock",
+        "Cleaning jobs in Round Rock",
+        "Jobs near Round Rock",
+        "Cleaning work in Round Rock",
+        "Cleaning jobs in Round Rock",
+        "Cleaning jobs in Round Rock"
+      ]
+    },
+    "/cleaning-jobs/georgetown-tx": {
+      "contextualInbound": 10,
+      "linkedFrom": [
+        "/cleaning-jobs/austin-tx",
+        "/cleaning-jobs/cedar-park-tx",
+        "/cleaning-jobs/hyde-park-tx",
+        "/cleaning-jobs/leander-tx",
+        "/cleaning-jobs/pflugerville-tx",
+        "/cleaning-jobs/round-rock-tx",
+        "/cleaning-jobs/south-congress-soco-tx",
+        "/cleaning-jobs/tarrytown-tx",
+        "/cleaning-jobs/travis-heights-tx",
+        "/georgetown"
+      ],
+      "anchors": [
+        "See cleaning jobs in Georgetown",
+        "Georgetown",
+        "Cleaning jobs in Georgetown",
+        "Open cleaning jobs in Georgetown",
+        "Open cleaning jobs in Georgetown",
+        "House cleaning jobs in Georgetown",
+        "Cleaning work in Georgetown",
+        "Open cleaning jobs in Georgetown",
+        "House cleaning jobs in Georgetown",
+        "House cleaning jobs in Georgetown"
+      ]
+    },
+    "/cleaning-jobs/cedar-park-tx": {
+      "contextualInbound": 10,
+      "linkedFrom": [
+        "/cedar-park",
+        "/cleaning-jobs/austin-tx",
+        "/cleaning-jobs/georgetown-tx",
+        "/cleaning-jobs/hyde-park-tx",
+        "/cleaning-jobs/leander-tx",
+        "/cleaning-jobs/pflugerville-tx",
+        "/cleaning-jobs/round-rock-tx",
+        "/cleaning-jobs/south-congress-soco-tx",
+        "/cleaning-jobs/tarrytown-tx",
+        "/cleaning-jobs/travis-heights-tx"
+      ],
+      "anchors": [
+        "See cleaning jobs in Cedar Park",
+        "Cedar Park",
+        "House cleaning jobs in Cedar Park",
+        "Cedar Park cleaning jobs",
+        "Cleaning jobs in Cedar Park",
+        "Cedar Park cleaning jobs",
+        "Open cleaning jobs in Cedar Park",
+        "Cleaning jobs in Cedar Park",
+        "Cedar Park cleaning jobs",
+        "Cedar Park cleaning jobs"
+      ]
+    },
+    "/cleaning-jobs/leander-tx": {
+      "contextualInbound": 8,
+      "linkedFrom": [
+        "/cleaning-jobs/austin-tx",
+        "/cleaning-jobs/cedar-park-tx",
+        "/cleaning-jobs/georgetown-tx",
+        "/cleaning-jobs/round-rock-tx",
+        "/cleaning-jobs/south-congress-soco-tx",
+        "/cleaning-jobs/tarrytown-tx",
+        "/cleaning-jobs/travis-heights-tx",
+        "/leander"
+      ],
+      "anchors": [
+        "See cleaning jobs in Leander",
+        "Leander",
+        "Leander cleaning jobs",
+        "Clean homes in Leander",
+        "Contractor cleaning work in Leander",
+        "House cleaning jobs in Leander",
+        "Clean homes in Leander",
+        "Clean homes in Leander"
+      ]
+    },
+    "/cleaning-jobs/pflugerville-tx": {
+      "contextualInbound": 7,
+      "linkedFrom": [
+        "/cleaning-jobs/austin-tx",
+        "/cleaning-jobs/cedar-park-tx",
+        "/cleaning-jobs/georgetown-tx",
+        "/cleaning-jobs/leander-tx",
+        "/cleaning-jobs/round-rock-tx",
+        "/cleaning-jobs/tarrytown-tx",
+        "/pflugerville"
+      ],
+      "anchors": [
+        "See cleaning jobs in Pflugerville",
+        "Pflugerville",
+        "Clean homes in Pflugerville",
+        "Contractor cleaning work in Pflugerville",
+        "Jobs near Pflugerville",
+        "House cleaning jobs in Pflugerville",
+        "Contractor cleaning work in Pflugerville"
+      ]
+    },
+    "/cleaning-jobs/hyde-park-tx": {
+      "contextualInbound": 8,
+      "linkedFrom": [
+        "/cleaning-jobs/austin-tx",
+        "/cleaning-jobs/cedar-park-tx",
+        "/cleaning-jobs/georgetown-tx",
+        "/cleaning-jobs/leander-tx",
+        "/cleaning-jobs/pflugerville-tx",
+        "/cleaning-jobs/round-rock-tx",
+        "/cleaning-jobs/tarrytown-tx",
+        "/hyde-park"
+      ],
+      "anchors": [
+        "See cleaning jobs in Hyde Park",
+        "Hyde Park",
+        "Contractor cleaning work in Hyde Park",
+        "Cleaning work in Hyde Park",
+        "Cleaning jobs in Hyde Park",
+        "Hyde Park cleaning jobs",
+        "Clean homes in Hyde Park",
+        "Jobs near Hyde Park"
+      ]
+    },
+    "/cleaning-jobs/travis-heights-tx": {
+      "contextualInbound": 9,
+      "linkedFrom": [
+        "/cleaning-jobs/austin-tx",
+        "/cleaning-jobs/cedar-park-tx",
+        "/cleaning-jobs/georgetown-tx",
+        "/cleaning-jobs/hyde-park-tx",
+        "/cleaning-jobs/leander-tx",
+        "/cleaning-jobs/pflugerville-tx",
+        "/cleaning-jobs/round-rock-tx",
+        "/cleaning-jobs/south-congress-soco-tx",
+        "/travis-heights"
+      ],
+      "anchors": [
+        "See cleaning jobs in Travis Heights",
+        "Travis Heights",
+        "Jobs near Travis Heights",
+        "Open cleaning jobs in Travis Heights",
+        "House cleaning jobs in Travis Heights",
+        "Clean homes in Travis Heights",
+        "Contractor cleaning work in Travis Heights",
+        "Travis Heights cleaning jobs",
+        "Cleaning work in Travis Heights"
+      ]
+    },
+    "/cleaning-jobs/south-congress-soco-tx": {
+      "contextualInbound": 5,
+      "linkedFrom": [
+        "/cleaning-jobs/austin-tx",
+        "/cleaning-jobs/hyde-park-tx",
+        "/cleaning-jobs/pflugerville-tx",
+        "/cleaning-jobs/travis-heights-tx",
+        "/south-congress-soco"
+      ],
+      "anchors": [
+        "See cleaning jobs in South Congress (SoCo)",
+        "South Congress (SoCo)",
+        "Jobs near South Congress (SoCo)",
+        "Clean homes in South Congress (SoCo)",
+        "Contractor cleaning work in South Congress (SoCo)"
+      ]
+    },
+    "/cleaning-jobs/tarrytown-tx": {
+      "contextualInbound": 5,
+      "linkedFrom": [
+        "/cleaning-jobs/austin-tx",
+        "/cleaning-jobs/hyde-park-tx",
+        "/cleaning-jobs/south-congress-soco-tx",
+        "/cleaning-jobs/travis-heights-tx",
+        "/tarrytown"
+      ],
+      "anchors": [
+        "See cleaning jobs in Tarrytown",
+        "Tarrytown",
+        "Contractor cleaning work in Tarrytown",
+        "Jobs near Tarrytown",
+        "Open cleaning jobs in Tarrytown"
+      ]
+    },
+    "/cleaning-subcontract-work/austin-tx": {
+      "contextualInbound": 10,
+      "linkedFrom": [
+        "/cleaning-jobs/austin-tx",
+        "/cleaning-jobs/cedar-park-tx",
+        "/cleaning-jobs/georgetown-tx",
+        "/cleaning-jobs/hyde-park-tx",
+        "/cleaning-jobs/leander-tx",
+        "/cleaning-jobs/pflugerville-tx",
+        "/cleaning-jobs/round-rock-tx",
+        "/cleaning-jobs/south-congress-soco-tx",
+        "/cleaning-jobs/tarrytown-tx",
+        "/cleaning-jobs/travis-heights-tx"
+      ],
+      "anchors": [
+        "Run a cleaning business? See subcontract work",
+        "Run a cleaning business? See subcontract work",
+        "Run a cleaning business? See subcontract work",
+        "Run a cleaning business? See subcontract work",
+        "Run a cleaning business? See subcontract work",
+        "Run a cleaning business? See subcontract work",
+        "Run a cleaning business? See subcontract work",
+        "Run a cleaning business? See subcontract work",
+        "Run a cleaning business? See subcontract work",
+        "Run a cleaning business? See subcontract work"
+      ]
+    }
+  },
+  "clickDepth": {
+    "/": 0,
+    "/round-rock": 1,
+    "/georgetown": 1,
+    "/cedar-park": 1,
+    "/leander": 1,
+    "/pflugerville": 1,
+    "/hyde-park": 1,
+    "/travis-heights": 1,
+    "/south-congress-soco": 1,
+    "/tarrytown": 1,
+    "/services/standard-cleaning": 1,
+    "/services/deep-cleaning": 1,
+    "/services/move-in-move-out-cleaning": 1,
+    "/services/apartment-cleaning": 1,
+    "/services/airbnb-cleaning": 1,
+    "/services/post-construction-cleaning": 1,
+    "/services/pre-listing-cleaning": 1,
+    "/cleaning-services": 1,
+    "/book-now": 1,
+    "/cleaning-jobs/austin-tx": 1,
+    "/areas-we-serve": 1,
+    "/about": 1,
+    "/blog": 1,
+    "/contact": 1,
+    "/faq": 1,
+    "/privacy-policy": 1,
+    "/cleaning-jobs/round-rock-tx": 2,
+    "/cleaning-jobs/georgetown-tx": 2,
+    "/cleaning-jobs/cedar-park-tx": 2,
+    "/cleaning-jobs/leander-tx": 2,
+    "/cleaning-jobs/pflugerville-tx": 2,
+    "/cleaning-jobs/hyde-park-tx": 2,
+    "/cleaning-jobs/travis-heights-tx": 2,
+    "/cleaning-jobs/south-congress-soco-tx": 2,
+    "/cleaning-jobs/tarrytown-tx": 2,
+    "/cleaning-subcontract-work/austin-tx": 2
+  },
+  "orphanMoneyPages": [
+    "/services/apartment-cleaning",
+    "/services/airbnb-cleaning"
+  ],
+  "deepMoneyPages": [],
+  "anchorReuse": [
+    {
+      "anchor": "Round Rock",
+      "count": 14
+    },
+    {
+      "anchor": "Georgetown",
+      "count": 14
+    },
+    {
+      "anchor": "Cedar Park",
+      "count": 14
+    },
+    {
+      "anchor": "Leander",
+      "count": 13
+    },
+    {
+      "anchor": "Pflugerville",
+      "count": 13
+    },
+    {
+      "anchor": "Travis Heights",
+      "count": 11
+    },
+    {
+      "anchor": "South Congress (SoCo)",
+      "count": 11
+    },
+    {
+      "anchor": "Hyde Park",
+      "count": 10
+    },
+    {
+      "anchor": "Tarrytown",
+      "count": 10
+    },
+    {
+      "anchor": "Run a cleaning business? See subcontract work",
+      "count": 10
+    },
+    {
+      "anchor": "Set an appointment",
+      "count": 9
+    },
+    {
+      "anchor": "Set an appointment 👈",
+      "count": 9
+    },
+    {
+      "anchor": "Cleaning Jobs",
+      "count": 9
+    },
+    {
+      "anchor": "Cedar Park cleaning jobs",
+      "count": 4
+    }
+  ]
+}

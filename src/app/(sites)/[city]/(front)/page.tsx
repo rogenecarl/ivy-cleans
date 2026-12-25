@@ -18,7 +18,7 @@ import { mapSrc } from "@/site/data/maps";
 import BlogPreview from "@/site/components/BlogPreview";
 import { cityBits } from "@/server/content/store";
 import { listPosts } from "@/server/blog/store";
-import { cityKeyOf } from "@/server/content/interpolate";
+import { cityHref, cityKeyOf } from "@/server/content/interpolate";
 import { cityFromParams, type CityParams } from "@/site/city-param";
 import { siteData } from "@/site/data/site";
 import { servicesData } from "@/site/data/services";
@@ -27,6 +27,7 @@ import { packagesData } from "@/site/data/packages";
 import RecruitBand from "@/site/components/recruiting/RecruitBand";
 import { homeRecruitBand } from "@/site/data/recruiting";
 import { areasData } from "@/site/data/areas";
+import { austinFrontH1, austinHomeHeadings, isAustin } from "@/site/data/austin-pages";
 
 // title verbatim from ivycleans.html (page 2035). Lives here, not on the root layout, so /book-now doesn't inherit it.
 export async function generateMetadata({
@@ -49,14 +50,33 @@ export default async function Home({ params }: { params: CityParams }) {
   const { packagesIntro, packages } = packagesData(c);
   const { areas } = areasData(c);
   const recruit = homeRecruitBand(c);
+  const austin = isAustin(c) ? austinHomeHeadings() : undefined;
   return (
     <main>
-      <Hero site={site} heroParagraphs={heroParagraphs} heroLinks={heroLinks} bits={bits} />
+      <Hero
+        site={site}
+        heroParagraphs={heroParagraphs}
+        heroLinks={heroLinks}
+        bits={bits}
+        heading={austin ? austinFrontH1() : undefined}
+      />
       <FeaturedIn />
-      <Intro serviceIntro={serviceIntro} serviceIntroLinks={serviceIntroLinks} bits={bits} />
+      <Intro
+        serviceIntro={serviceIntro}
+        serviceIntroLinks={serviceIntroLinks}
+        bits={bits}
+        heading={austin?.intro}
+        priorityHeading={austin ? "How Ivy Cleans works in Austin" : undefined}
+      />
       <ServiceTypes services={services} />
       <CtaBand site={site} bits={bits} />
-      <Packages packagesIntro={packagesIntro} packages={packages} site={site} />
+      <Packages
+        packagesIntro={packagesIntro}
+        packages={packages}
+        site={site}
+        compareHref={cityHref(c, "/cleaning-services")}
+        heading={austin?.packages}
+      />
       {/* id="areas": the target of every area page's "Service Areas" crumb */}
       <ServiceArea
         id="areas"
@@ -64,12 +84,13 @@ export default async function Home({ params }: { params: CityParams }) {
         bits={bits}
         mapSrc={mapSrc(c, "front")}
         hasSuburbPages={c.hasSuburbPages}
+        areaHeading={austin?.areas}
       />
       <Values bits={bits} />
       <CtaBand site={site} bits={bits} />
       <BeforeAfter site={site} />
       <Reviews reviews={c.ops?.reviews ?? []} />
-      <Faq />
+      <Faq heading={austin?.faq} />
       <CtaBand site={site} bits={bits} />
       <BlogPreview c={c} posts={posts} />
       {recruit && <RecruitBand band={recruit} />}

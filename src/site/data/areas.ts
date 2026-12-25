@@ -1,7 +1,7 @@
 import type { CityContent } from '@/server/content/types'
 import { cityHref } from '@/server/content/interpolate'
 
-export type Area = { name: string; href: string };
+export type Area = { name: string; href: string; label?: string };
 
 export type AreasData = {
   areas: Area[];

@@ -6,6 +6,7 @@
 import type { CityContent } from "@/server/content/types";
 import { t } from "@/server/content/interpolate";
 import { allServices } from "./services/registry";
+import { austinBookMeta, isAustin } from "./austin-pages";
 import { BOOKING_FIELDS, browserLimits, type BrowserLimits } from "@/server/leads/schema";
 
 export type BookField =
@@ -56,13 +57,15 @@ export type BookData = {
 export function bookData(c: CityContent): BookData {
   return {
     // our SEO copy, not the live pages' ("Book Now - Ivy Cleans" with no description, "Book - Ivy Cleans")
-    bookNowMeta: {
-      title: t("Book House Cleaning in {city}, {state} | Ivy Cleans", c),
-      description: t(
-        "Book a house cleaning with Ivy Cleans in {city}, {state}. Fill in the short form and we’ll send a free quote for the visit your home needs.",
-        c,
-      ),
-    },
+    bookNowMeta: isAustin(c)
+      ? austinBookMeta()
+      : {
+          title: t("Book House Cleaning in {city}, {state} | Ivy Cleans", c),
+          description: t(
+            "Book a house cleaning with Ivy Cleans in {city}, {state}. Fill in the short form and we’ll send a free quote for the visit your home needs.",
+            c,
+          ),
+        },
     // lead-in above the form, from book.html:319-323 (widgets 6d970af1 / 30422d1e)
     bookLeadIn: {
       heading: "A Couple of Questions For Your FREE Quote!",
