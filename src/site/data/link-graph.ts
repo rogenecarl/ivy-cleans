@@ -100,6 +100,13 @@ export function linkGraph(c: CityContent): LinkGraph {
   }
   for (const slug of SERVICE_SLUGS) link('/cleaning-services', `${prefix}/services/${slug}`)
   link('/faq', `${prefix}/contact`)
+  if (c.city === 'Austin') {
+    link('/faq', `${prefix}/cleaning-services`)
+    link('/faq', `${prefix}/areas-we-serve`)
+    link('/faq', `${prefix}/book-now`)
+    link('/book-now', `${prefix}/faq`)
+    link('/book-now', `${prefix}/contact`)
+  }
   link('/blog', `${prefix}/cleaning-services`)
   link('/blog', `${prefix}/book-now`)
   if (aboutReady(c.ops)) {

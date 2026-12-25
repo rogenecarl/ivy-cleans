@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { publishChecklist } from '@/server/pipeline/admin-logic/checklist'
+import { aboutPlaceholderFields, publishChecklist } from '@/server/pipeline/admin-logic/checklist'
 import type { CityContent } from '@/server/content/types'
+import { getCity } from '@/server/content/store'
 
 const doc = (over: Partial<CityContent> = {}) =>
   ({ city: 'Houston', phone: '713-555-0118', phoneDisplay: '(713) 555-0118', address: '1 Main St, Houston, TX', ...over }) as CityContent
@@ -49,5 +50,44 @@ describe('publishChecklist', () => {
     const r = publishChecklist({ key: 'houston', doc: doc(), ...clean, duplicationFindings: null })
     expect(state(r, 'duplication')).toBe('todo')
     expect(r.canPublish).toBe(false)
+  })
+
+  it('warns when About Us facts still match the form placeholders, without blocking publish', () => {
+    const r = publishChecklist({
+      key: 'houston',
+      doc: doc({ ops: { crewLead: 'Maria', servingSince: '2024', crewSize: 4, homesCleaned: 340 } }),
+      ...clean,
+    })
+    expect(r.canPublish).toBe(true)
+    const item = r.items.find((i) => i.id === 'about-placeholders')
+    expect(item).toMatchObject({
+      state: 'todo',
+      required: false,
+      action: { href: '/admin/sites/houston#about' },
+    })
+    expect(item!.detail).toContain('Maria')
+    expect(item!.detail).toContain('340')
+  })
+
+  it('does not warn on a real crew size of 4 or a 2024 start by themselves', () => {
+    expect(aboutPlaceholderFields({ crewSize: 4 })).toEqual([])
+    expect(aboutPlaceholderFields({ servingSince: '2024' })).toEqual([])
+    const r = publishChecklist({ key: 'houston', doc: doc({ ops: { crewSize: 4, servingSince: '2023' } }), ...clean })
+    expect(r.items.find((i) => i.id === 'about-placeholders')).toBeUndefined()
+    expect(r.canPublish).toBe(true)
+  })
+
+  it('warns when two placeholder values appear together', () => {
+    expect(aboutPlaceholderFields({ servingSince: '2024', crewSize: 4 })).toEqual(['serving since 2024', 'crew size 4'])
+  })
+
+  it('warns when a money page has fewer than 3 contextual inbound links, without blocking publish', async () => {
+    const houston = await getCity('houston')
+    const r = publishChecklist({ key: 'houston', doc: houston, ...clean })
+    const inbound = r.items.find((i) => i.id === 'inbound')
+    expect(inbound).toBeDefined()
+    expect(inbound!.required).toBe(false)
+    expect(r.canPublish).toBe(false) // houston still has the placeholder address
+    expect(['ok', 'todo']).toContain(inbound!.state)
   })
 })

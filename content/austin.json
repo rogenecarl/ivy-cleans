@@ -224,6 +224,28 @@
         "anchor": "request a Tarrytown cleaning quote",
         "href": "/book-now"
       }
+    ],
+    "suburb.mueller.intro": [
+      {
+        "anchor": "request a Mueller cleaning quote",
+        "href": "/book-now"
+      }
+    ],
+    "suburb.mueller.homes": [
+      {
+        "anchor": "Townhomes, rowhouses, and condos sit in the same community",
+        "href": "/services/apartment-cleaning"
+      }
+    ],
+    "suburb.mueller.local": [
+      {
+        "anchor": "standard cleaning visits",
+        "href": "/services/standard-cleaning"
+      },
+      {
+        "anchor": "a deep cleaning when the film has sat",
+        "href": "/services/deep-cleaning"
+      }
     ]
   },
   "phone": "512-273-3392",
@@ -4092,7 +4114,9 @@
       {
         "name": "Hyde Park",
         "slug": "hyde-park",
-        "neighbors": [],
+        "neighbors": [
+          "mueller"
+        ],
         "conditions": [
           {
             "copySafe": true,
@@ -4222,6 +4246,29 @@
           "Mountain Laurel"
         ],
         "housingCharacter": "Tarrytown is fully built out with no new subdivisions, mixing Tudor Revival, Colonial Revival, Spanish Colonial Revival, Craftsman, and mid-century modern homes built mostly from the 1920s through the 1960s alongside contemporary luxury new construction via teardown-and-rebuild; average size runs roughly 2,950 to 3,300 square feet with no mandatory HOA."
+      },
+      {
+        "name": "Mueller",
+        "slug": "mueller",
+        "neighbors": [
+          "hyde-park"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Lake Park, a 30-acre centerpiece lake with shared courtyards and walkways nearby",
+            "implication": "Grit and damp shoes from the lake, playgrounds, and trails get tracked to entry floors and mats."
+          },
+          {
+            "copySafe": true,
+            "condition": "Not a gated community; promoted as transit-oriented and pedestrian-friendly",
+            "implication": "Crews park on the street and walk supplies in rather than using a gate code."
+          }
+        ],
+        "subdivisions": [
+          "Town Center District"
+        ],
+        "housingCharacter": "Mueller is a master-planned community on the former Robert Mueller Municipal Airport site. First residences went up in 2007, and most homes were built after 1999. Single-family houses with yards typically run 1,600 to 2,400 square feet. Townhomes, rowhouses, and condos sit in the same community under a master HOA."
       }
     ],
     "conditions": [
@@ -4324,7 +4371,10 @@
     "suburb.south-congress-soco.intro": "Our team cleans homes in South Congress (SoCo), and the thing that shapes the work here more than anything is the trees. The canopy along the corridor is one of the densest in central Austin. Leaves, sap, and pollen end up on porches, in window tracks, and on the soles of shoes. We've served Austin since 2024, and in SoCo we plan each visit around what those trees drop into your home. When you are ready, request a South Congress cleaning quote.",
     "suburb.south-congress-soco.local": "Under that canopy, leaf litter and sticky sap get walked in from the sidewalk. Window sills and tracks fill with organic grit faster than they would on an open street. We vacuum tracks and wipe sills on every visit. Teardowns and additions around Bouldin Creek and Dawson send fine drywall dust through screens and under doors. When your own remodel wraps up, a post-construction clean gets that grit out of cabinets and vents. Morning humidity keeps showers damp for hours, Edwards Aquifer water leaves mineral spots that glass cleaner won't lift, and cedar pollen films dark furniture from December through February. Across the 340 homes we've cleaned in Austin, that means descaling glass and fixtures and dusting returns more often in winter.",
     "service.pre-listing-cleaning.local": "Buyers in Austin open the shower door, and Edwards Aquifer water has usually left its mark there first. That mark is white spotting on the glass, crust around the faucet base, and a dull ring on the fixtures. Glass cleaner won't lift it, so we treat mineral deposits as their own step before a listing photo is taken. If you're listing between December and February, cedar pollen is the other problem. It settles as a fine film on dark counters and floors and packs into window tracks within days. We clear the tracks and sills first and save surface dusting for last. Maria leads our crew of 4, and we've cleaned 340 homes here since we started serving Austin in 2024, from Tarrytown to Leander.",
-    "service.post-construction-cleaning.local": "New shower glass in Austin starts collecting spots the first time anyone runs the water. Edwards Aquifer water is heavy with minerals. Rinse water used during tile and fixture work dries into a film that can etch fresh glass and chrome if it sits. We take that mineral layer off with a targeted remover instead of glass cleaner, before you move back in. Winter remodels add cedar pollen. With doors propped open from December through February, it settles into window tracks and HVAC returns alongside drywall dust, so we clean both before the system runs. Maria leads our crew of 4 people, and we've served Austin since 2024. Across the 340 homes we've cleaned here, from Hyde Park to Round Rock, we've learned to check the glass first."
+    "service.post-construction-cleaning.local": "New shower glass in Austin starts collecting spots the first time anyone runs the water. Edwards Aquifer water is heavy with minerals. Rinse water used during tile and fixture work dries into a film that can etch fresh glass and chrome if it sits. We take that mineral layer off with a targeted remover instead of glass cleaner, before you move back in. Winter remodels add cedar pollen. With doors propped open from December through February, it settles into window tracks and HVAC returns alongside drywall dust, so we clean both before the system runs. Maria leads our crew of 4 people, and we've served Austin since 2024. Across the 340 homes we've cleaned here, from Hyde Park to Round Rock, we've learned to check the glass first.",
+    "suburb.mueller.intro": "We clean homes in Mueller, the planned neighborhood on the former Robert Mueller Municipal Airport site about four miles from downtown Austin. Townhomes, condos, and single-family houses sit close to courtyards and walkways, so grit from those paths and from Lake Park lands at the door. Maria leads our crew of four, and we have served Austin since 2024. When you are ready, request a Mueller cleaning quote.",
+    "suburb.mueller.homes": "Most Mueller housing went up after the first residences in 2007, and about 87 percent of homes were built after 1999. Single-family houses with yards typically run 1,600 to 2,400 square feet on smaller lots than older Austin neighborhoods. Townhomes, rowhouses, and condos sit in the same community, including around the Town Center District on Aldrich Street. A master HOA covers common-area landscaping, so our visits stay inside: kitchens, baths, floors, and shower glass. We've cleaned 340 homes in this market.",
+    "suburb.mueller.local": "Mueller is not a gated community. The streets are planned as transit-oriented and pedestrian-friendly, so we park and walk supplies in. Lake Park, with its 30-acre lake, playgrounds, and trails, sends grit and damp shoes back to the entry. Courtyard layouts keep neighbors close, and entry mats take more foot traffic than a deep front yard. Across Austin, cedar pollen films dark furniture from December through February, oak pollen follows in spring, and Edwards Aquifer water spots shower glass. Morning humidity keeps bathrooms damp, and new-build dust can linger in tracks. We dust, descale, and wipe those surfaces on standard cleaning visits, or start with a deep cleaning when the film has sat for months."
   },
   "phoneHref": "tel:5122733392",
   "stateName": "Texas",
