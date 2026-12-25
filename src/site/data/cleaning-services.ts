@@ -4,7 +4,7 @@ import { allServices } from "./services/registry";
 
 // our SEO copy, not the live page's: live had a city-less title and a description scraped from the page text
 export const csMeta = (c: CityContent) => ({
-  title: t("House Cleaning Services in {city}, {state} | Ivy Cleans", c),
+  title: t("House Cleaning Packages in {city}, {state} | Ivy Cleans", c),
   description: t(
     "Compare house cleaning services in {city}, {state}: Basic, Deep, and Moving packages from Ivy Cleans, with a room-by-room list of what each visit covers.",
     c,

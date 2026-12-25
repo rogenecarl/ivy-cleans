@@ -77,6 +77,7 @@ export function linkGraph(c: CityContent): LinkGraph {
   // front page
   if (c.hasSuburbPages) for (const a of areasData(c).areas) link('/', a.href)
   for (const p of packagesData(c).packages) link('/', p.href)
+  link('/', `${prefix}/cleaning-services`)
   const front = servicesData(c)
   for (const l of [...front.heroLinks, ...front.serviceIntroLinks]) link('/', l.href)
 

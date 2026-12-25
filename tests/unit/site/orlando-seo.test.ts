@@ -28,7 +28,7 @@ function expectSnippet(text: string) {
 
 describe('Orlando title, H1, and snippet alignment', () => {
   it('aligns the hub pages around house-cleaning intent', () => {
-    expect(csMeta(orlando).title).toBe('House Cleaning Services in Orlando, FL | Ivy Cleans')
+    expect(csMeta(orlando).title).toBe('House Cleaning Packages in Orlando, FL | Ivy Cleans')
     expect(blogMeta(orlando).title).toBe('House Cleaning Tips in Orlando, FL | Ivy Cleans')
     expect(blogMeta(orlando).h1).toBe('House Cleaning Tips in Orlando, FL')
     expect(areasWeServeData(orlando).meta.title).toBe('House Cleaning Areas in Orlando, FL | Ivy Cleans')

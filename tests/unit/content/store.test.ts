@@ -41,7 +41,7 @@ describe("resolveCityKey", () => {
 
 describe("listLiveCityKeys", () => {
   it("resolves to the keys of cities whose status is live", async () => {
-    expect(await listLiveCityKeys()).toEqual(["minneapolis"]);
+    expect(await listLiveCityKeys()).toEqual(["austin", "minneapolis"]);
   });
 });
 

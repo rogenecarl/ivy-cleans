@@ -55,8 +55,11 @@ export function pendingAddress(city: string): string {
   return `${city} — address pending`
 }
 
-// a real street address, or undefined for the finalizeDraft placeholder (exact suffix match)
+// a real street address, or undefined for a placeholder or a service-area disclaimer with no street number
 export function realAddress(address: string | undefined): string | undefined {
   if (address === undefined) return undefined
-  return / — address pending$/.test(address) ? undefined : address
+  if (/ — address pending$/.test(address)) return undefined
+  // maps and the contact street line need a street; a sentence is not one
+  if (!/\d/.test(address)) return undefined
+  return address
 }

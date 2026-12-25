@@ -62,19 +62,33 @@ function geoFromMaps(c: CityContent): { latitude: number; longitude: number } | 
   return { longitude: Number(match[1]), latitude: Number(match[2]) }
 }
 
-function areaServed(c: CityContent): JsonLd[] {
-  return c.research.suburbs.map((s) => {
-    const place: JsonLd = { '@type': 'Place', name: s.name }
-    const url = cityOrigin(c) ? absoluteHref(c, `/${s.slug}`) : undefined
-    if (url && c.hasSuburbPages) place.url = url
-    return place
-  })
+function localityAddress(c: Pick<CityContent, 'city' | 'state'>): JsonLd {
+  return {
+    '@type': 'PostalAddress',
+    addressLocality: c.city,
+    addressRegion: c.state,
+    addressCountry: 'US',
+  }
 }
 
-/** The canonical LocalBusiness node, or null while the city has no real address — a placeholder address is a wrong fact. */
-export function localBusinessJsonLd(c: CityContent): JsonLd | null {
-  const address = realAddress(c.address)
-  if (address === undefined) return null
+function areaServed(c: CityContent): JsonLd[] {
+  const origin = cityOrigin(c)
+  const city: JsonLd = { '@type': 'City', name: c.city }
+  if (origin) city.url = origin
+  return [
+    city,
+    ...c.research.suburbs.map((s) => {
+      const place: JsonLd = { '@type': 'Place', name: s.name }
+      const url = origin ? absoluteHref(c, `/${s.slug}`) : undefined
+      if (url && c.hasSuburbPages) place.url = url
+      return place
+    }),
+  ]
+}
+
+/** LocalBusiness for every city. A service-area business with no street still gets a locality-only address. */
+export function localBusinessJsonLd(c: CityContent): JsonLd {
+  const street = realAddress(c.address)
   const origin = cityOrigin(c)
   const node: JsonLd = {
     '@context': 'https://schema.org',
@@ -83,7 +97,7 @@ export function localBusinessJsonLd(c: CityContent): JsonLd | null {
     name: 'Ivy Cleans',
     telephone: telephone(c),
     email: BUSINESS_EMAIL,
-    address: postalAddress(c, address),
+    address: street ? postalAddress(c, street) : localityAddress(c),
     areaServed: areaServed(c),
   }
   if (origin) {
@@ -108,18 +122,15 @@ export function localBusinessJsonLd(c: CityContent): JsonLd | null {
   return node
 }
 
-/** One service page's Service node. Points at the business node when it exists, else names the business inline. */
+/** One service page's Service node. Always points at the city's LocalBusiness node. */
 export function serviceJsonLd(c: CityContent, entry: Pick<ServiceEntry, 'name'>): JsonLd {
-  const hasBusiness = realAddress(c.address) !== undefined
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: entry.name,
     serviceType: entry.name,
     areaServed: { '@type': 'City', name: c.city },
-    provider: hasBusiness
-      ? { '@id': businessId(c) }
-      : { '@type': 'LocalBusiness', name: 'Ivy Cleans', telephone: telephone(c) },
+    provider: { '@id': businessId(c) },
   }
 }
 
