@@ -6,19 +6,20 @@ import cityKeys from "@content/_cities.json";
 export type DomainsIndex = { default: string; hosts: Record<string, string> };
 
 // Routing tables: Global Config merged over the deployed JSON so a new domain routes without a redeploy.
-// Never throws — a throw here is the whole site down. The store is consulted only when EDGE_CONFIG is set.
+// Never throws — a throw here is the whole site down. The store is consulted only when GLOBAL_CONFIG (or the older
+// EDGE_CONFIG) holds its connection string.
 export async function loadRouting(): Promise<{ domains: DomainsIndex; cityKeys: string[] }> {
   const fallback = {
     domains: domainsJson as DomainsIndex,
     cityKeys: cityKeys as string[],
   };
 
-  if (!process.env.EDGE_CONFIG) return fallback;
+  if (!process.env.GLOBAL_CONFIG?.trim() && !process.env.EDGE_CONFIG?.trim()) return fallback;
 
   try {
     // Imported lazily so a deployment without the store never loads the
     // client, and so a missing package degrades like any other failure.
-    const { getAll } = await import("@vercel/edge-config");
+    const { getAll } = await import("@vercel/global-config");
     const { hosts, cityKeys: keys } = await getAll<{
       hosts?: Record<string, string>;
       cityKeys?: string[];

@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it } from 'vitest'
 import { provisioningStatus } from '@/server/pipeline/provision'
 
-const KEYS = ['STUB_MODEL', 'PORKBUN_API_KEY', 'PORKBUN_SECRET_KEY', 'VERCEL_TOKEN', 'VERCEL_PROJECT_ID', 'GLOBAL_CONFIG_ID', 'EDGE_CONFIG'] as const
+const KEYS = ['STUB_MODEL', 'PORKBUN_API_KEY', 'PORKBUN_SECRET_KEY', 'VERCEL_TOKEN', 'VERCEL_PROJECT_ID', 'GLOBAL_CONFIG_ID', 'EDGE_CONFIG', 'GLOBAL_CONFIG'] as const
 const saved = Object.fromEntries(KEYS.map((k) => [k, process.env[k]]))
 const set = (env: Partial<Record<(typeof KEYS)[number], string>>) => {
   for (const k of KEYS) delete process.env[k]
@@ -42,5 +42,9 @@ describe('provisioningStatus', () => {
   it('is fully on under the stub model, so tests and the E2E run see every control', () => {
     set({ STUB_MODEL: '1' })
     expect(provisioningStatus()).toEqual({ autoRouting: true, canBuy: true })
+  })
+  it('counts the GLOBAL_CONFIG setting Vercel creates today the same as the old EDGE_CONFIG', () => {
+    set({ VERCEL_TOKEN: 't', GLOBAL_CONFIG_ID: 'ecfg_1', GLOBAL_CONFIG: 'https://edge-config.vercel.com/x' })
+    expect(provisioningStatus().autoRouting).toBe(true)
   })
 })

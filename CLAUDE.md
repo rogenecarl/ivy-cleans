@@ -8,7 +8,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 **Principles:** KISS, YAGNI, DRY. Pure logic in plain modules, framework glue thin. Extend what exists before adding a layer.
 
-**Stack:** Next.js 16.2 (App Router, `src/proxy.ts` — Next 16 calls middleware `proxy`) · React 19.2 · TypeScript 5 (strict) · Tailwind CSS v4 + shadcn/ui (new-york, lucide) · Prisma 7 + `@prisma/adapter-pg` on Neon Postgres · better-auth · Anthropic SDK (city generator) · Resend (lead email) · Backblaze B2 (photos) · Vercel + Global Config (`@vercel/edge-config`) · Zod 4 · Vitest 4 · pnpm.
+**Stack:** Next.js 16.2 (App Router, `src/proxy.ts` — Next 16 calls middleware `proxy`) · React 19.2 · TypeScript 5 (strict) · Tailwind CSS v4 + shadcn/ui (new-york, lucide) · Prisma 7 + `@prisma/adapter-pg` on Neon Postgres · better-auth · Anthropic SDK (city generator) · Resend (lead email) · Backblaze B2 (photos) · Vercel + Global Config (`@vercel/global-config`, formerly Edge Config) · Zod 4 · Vitest 4 · pnpm.
 
 One Next.js app, two halves: the **public city sites** (a pixel-faithful clone of ivycleans.com, one tenant per city domain) and the **operator console** at `/admin` (leads CRM + the Claude pipeline that generates a new city site).
 
@@ -158,7 +158,7 @@ Flow: `/admin/new` (city, facts, ops, About Us inputs) → `createDraftFromField
 - City documents, drafts, progress logs and both indexes go through `src/server/content/entries.ts`, the only place that knows where they live. City documents are validated by `src/server/content/validate.ts` and read through `src/server/content/store.ts`.
 - **The Vercel filesystem is read-only**, so on Vercel (`VERCEL=1`) entries are rows in the `ContentEntry` table, layered over the deployed `content/` files: a row wins, `deleted` hides a file, no row means the file answers. Locally and in tests they are the files. `CONTENT_STORE=db|file` overrides.
 - Once a city has a row, committing its `content/<key>.json` no longer changes production. Public reads fall back to the deployed file when Neon is down; writers throw instead, so a failed read is never mistaken for "no document".
-- The database has no per-process cache: another server may have changed the city. The proxy cannot read the database, so a new city's preview path and any domain reach it through Global Config (`EDGE_CONFIG`, `GLOBAL_CONFIG_ID`, `VERCEL_TOKEN`).
+- The database has no per-process cache: another server may have changed the city. The proxy cannot read the database, so a new city's preview path and any domain reach it through Global Config: the proxy reads it through `GLOBAL_CONFIG` (the connection string Vercel adds when the store is connected; the older `EDGE_CONFIG` also works), the admin writes it with `VERCEL_TOKEN` + `GLOBAL_CONFIG_ID`. Without them, a new city or domain needs `content/_cities.json` / `_domains.json` and a release.
 
 ## Database (Prisma 7 + Neon)
 
@@ -181,7 +181,7 @@ Flow: `/admin/new` (city, facts, ops, About Us inputs) → `createDraftFromField
 
 `.env.local`: `ANTHROPIC_API_KEY`, `STUB_MODEL`, `RESEND_API_KEY`, `LEADS_FROM_EMAIL`, `LEADS_DASHBOARD_ORIGIN`, `IP_HASH_SALT`, `STUB_EMAIL`, `BETTER_AUTH_SECRET` (keep stable — changing it signs everyone out), `BETTER_AUTH_URL`. Template: `.env.local.example`.
 
-Provisioning: `PORKBUN_API_KEY`, `PORKBUN_SECRET_KEY`, `VERCEL_TOKEN`, `VERCEL_TEAM_ID`, `VERCEL_PROJECT_ID`, `GLOBAL_CONFIG_ID`, `EDGE_CONFIG`.
+Provisioning: `PORKBUN_API_KEY`, `PORKBUN_SECRET_KEY`, `VERCEL_TOKEN`, `VERCEL_TEAM_ID`, `VERCEL_PROJECT_ID`, `GLOBAL_CONFIG_ID`, `GLOBAL_CONFIG` (or the older `EDGE_CONFIG`).
 
 Env fallbacks: `??` fires only on undefined, and env templates ship blank lines (`''`). Treat blank as unset.
 

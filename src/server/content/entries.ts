@@ -8,6 +8,10 @@ export type EntryKind = 'city' | 'draft' | 'progress' | 'index'
 export const CONTENT_DIR = path.join(process.cwd(), 'content')
 export const DRAFTS_DIR = path.join(CONTENT_DIR, '_drafts')
 
+// one shared import: parallel first calls each importing it raced Vitest's module mock and reached the real database
+let dbStore: Promise<typeof import('./db-store')> | undefined
+const db = () => (dbStore ??= import('./db-store'))
+
 export function usesDatabase(): boolean {
   const store = process.env.CONTENT_STORE
   return store === 'db' || (process.env.VERCEL === '1' && store !== 'file')
@@ -35,7 +39,7 @@ export async function readFileEntry(kind: EntryKind, key: string): Promise<unkno
 /** The entry, or null when there is none. A database failure throws: it is not "nothing there". */
 export async function readEntry(kind: EntryKind, key: string): Promise<unknown | null> {
   if (!usesDatabase()) return readFileEntry(kind, key)
-  const { readRow } = await import('./db-store')
+  const { readRow } = await db()
   const row = await readRow(kind, key)
   if (row === null) return readFileEntry(kind, key)
   return row.deleted ? null : row.data
@@ -43,7 +47,7 @@ export async function readEntry(kind: EntryKind, key: string): Promise<unknown |
 
 export async function writeEntry(kind: EntryKind, key: string, data: unknown): Promise<void> {
   if (usesDatabase()) {
-    const { writeRow } = await import('./db-store')
+    const { writeRow } = await db()
     await writeRow(kind, key, data)
     return
   }
@@ -54,18 +58,17 @@ export async function writeEntry(kind: EntryKind, key: string, data: unknown): P
 
 export async function deleteEntry(kind: EntryKind, key: string): Promise<void> {
   if (usesDatabase()) {
-    const { deleteRow } = await import('./db-store')
+    const { deleteRow } = await db()
     await deleteRow(kind, key)
     return
   }
   await rm(filePath(kind, key), { force: true })
 }
 
-/** Keys of the committed city or draft files. */
 /** Gone for good: the database row is removed, unless a committed file would then answer, which only a tombstone hides. */
 export async function purgeEntry(kind: EntryKind, key: string): Promise<void> {
   if (usesDatabase()) {
-    const { deleteRow, removeRow } = await import('./db-store')
+    const { deleteRow, removeRow } = await db()
     if ((await readFileEntry(kind, key)) !== null) await deleteRow(kind, key)
     else await removeRow(kind, key)
     return
@@ -73,6 +76,7 @@ export async function purgeEntry(kind: EntryKind, key: string): Promise<void> {
   await rm(filePath(kind, key), { force: true })
 }
 
+/** Keys of the committed city or draft files. */
 export async function listFileKeys(kind: 'city' | 'draft'): Promise<string[]> {
   let entries
   try {
@@ -89,7 +93,7 @@ export async function listFileKeys(kind: 'city' | 'draft'): Promise<string[]> {
 export async function listEntryKeys(kind: 'city' | 'draft'): Promise<string[]> {
   const files = await listFileKeys(kind)
   if (!usesDatabase()) return files
-  const { listRows } = await import('./db-store')
+  const { listRows } = await db()
   const rows = await listRows(kind)
   const deleted = new Set(rows.filter((r) => r.deleted).map((r) => r.key))
   const keys = new Set([...files, ...rows.filter((r) => !r.deleted).map((r) => r.key)])

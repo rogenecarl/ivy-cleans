@@ -300,16 +300,32 @@ export class GlobalConfigRouter implements Router {
     return t && c ? new GlobalConfigRouter(t, c, process.env.VERCEL_TEAM_ID) : null
   }
 
+  // throws rather than returning an empty map: the caller saves what this returns, so an empty read would wipe
+  // every other city's host
   private async read(): Promise<{ hosts: Record<string, string>; cityKeys: string[] }> {
     const q = this.teamId ? `?teamId=${this.teamId}` : ''
     const res = await fetch(`${VC}/v1/global-config/${this.configId}/items${q}`, {
       headers: { Authorization: `Bearer ${this.token}` },
     })
-    const items = (await res.json().catch(() => ({}))) as Record<string, unknown>
-    return {
-      hosts: (items.hosts as Record<string, string>) ?? {},
-      cityKeys: (items.cityKeys as string[]) ?? [],
+    if (!res.ok) throw new Error(`Global Config read: ${res.status}`)
+    const body: unknown = await res.json()
+    // the API lists items as [{ key, value }]; an object keyed by item is accepted too
+    let items: Record<string, unknown>
+    if (Array.isArray(body)) {
+      items = Object.fromEntries(
+        body.filter((i): i is { key: string; value: unknown } => typeof i?.key === 'string').map((i) => [i.key, i.value]),
+      )
+    } else if (body !== null && typeof body === 'object') {
+      items = body as Record<string, unknown>
+    } else {
+      throw new Error('Global Config read: unexpected answer')
     }
+    const hosts = items.hosts ?? {}
+    const cityKeys = items.cityKeys ?? []
+    if (typeof hosts !== 'object' || hosts === null || Array.isArray(hosts) || !Array.isArray(cityKeys)) {
+      throw new Error('Global Config read: hosts or cityKeys has an unexpected shape')
+    }
+    return { hosts: hosts as Record<string, string>, cityKeys: cityKeys as string[] }
   }
 
   private async patch(items: Array<{ operation: 'upsert'; key: string; value: unknown }>) {
@@ -413,7 +429,7 @@ export function buildProvisioners(): { registrar: Registrar; host: Host; router:
 export function provisioningStatus(): { autoRouting: boolean; canBuy: boolean } {
   if (process.env.STUB_MODEL === '1') return { autoRouting: true, canBuy: true }
   const has = (...names: string[]) => names.every((n) => Boolean(process.env[n]?.trim()))
-  // written through the API (token + config id), read by the proxy through the EDGE_CONFIG connection string
-  const autoRouting = has('VERCEL_TOKEN', 'GLOBAL_CONFIG_ID', 'EDGE_CONFIG')
+  // written through the API (token + config id), read by the proxy through the connection string Vercel adds on connect
+  const autoRouting = has('VERCEL_TOKEN', 'GLOBAL_CONFIG_ID') && (has('GLOBAL_CONFIG') || has('EDGE_CONFIG'))
   return { autoRouting, canBuy: autoRouting && has('PORKBUN_API_KEY', 'PORKBUN_SECRET_KEY', 'VERCEL_PROJECT_ID') }
 }
