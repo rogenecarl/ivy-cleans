@@ -4,6 +4,7 @@ import type { CityContent } from '@/server/content/types'
 import { realAddress, t } from '@/server/content/interpolate'
 import { mapSrc } from "./maps";
 import { CONTACT_FIELDS, browserLimits, type BrowserLimits } from "@/server/leads/schema";
+import { austinContactMeta, isAustin } from "./austin-pages";
 
 export type ContactField =
   | {
@@ -60,17 +61,19 @@ export type ContactData = {
 export function contactData(c: CityContent): ContactData {
   return {
     // our SEO copy, not the live page's city-less "Contact - Ivy Cleans"
-    contactMeta: {
-      title: t("Contact Ivy Cleans | House Cleaning in {city}, {state}", c),
-      description: t(
-        "Call or message Ivy Cleans in {city}, {state} about house cleaning. We try to answer every enquiry within 24 hours on business days. Send a note anytime.",
-        c,
-      ),
-    },
+    contactMeta: isAustin(c)
+      ? austinContactMeta()
+      : {
+          title: t("Contact Ivy Cleans | House Cleaning in {city}, {state}", c),
+          description: t(
+            "Call or message Ivy Cleans in {city}, {state} about house cleaning. We try to answer every enquiry within 24 hours on business days. Send a note anytime.",
+            c,
+          ),
+        },
 
     contactHeader: {
       overline: "GET IN TOUCH WITH OUR TEAM",
-      h2a: t("Contact Ivy Cleans in {city}, {state}", c),
+      h2a: isAustin(c) ? "House Cleaning Contact in Austin, TX" : t("Contact Ivy Cleans in {city}, {state}", c),
       h2b: "We would love to hear from you!",
       intro:
         "Give us a call, we try to answer all enquiries within 24 hours on business days.",
@@ -131,7 +134,9 @@ export function contactData(c: CityContent): ContactData {
       address: realAddress(c.contactAddress ?? c.address),
       hoursHeading: "Hours",
       // contact.html df404d9: three lines split by <br />, en dashes
-      hours: [
+      hours: isAustin(c)
+        ? ["Mon-Fri: 8:00 AM to 5:00 PM", "Sat: 8:00 AM to 5:00 PM", "Sun: 8:00 AM to 5:00 PM"]
+        : [
         "Mon-Fri: 8:00 AM – 5:00 PM",
         "Sat: 8:00 AM – 5:00 PM",
         "Sun: 8:00 AM – 5:00 PM",

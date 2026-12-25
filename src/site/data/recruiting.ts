@@ -7,6 +7,7 @@ import { cityHref } from '@/server/content/interpolate'
 import { jobPath, partnerPath, payLine, recruitingFor, type AreaJobPage, type Recruiting } from '@/server/recruiting/config'
 import { applicationFields, fieldLimits, type FieldLimits } from '@/server/recruiting/schema'
 import type { ApplicationKind } from '@/server/recruiting/types'
+import { austinJobTitle, austinPartnerTitle, isAustin } from '@/site/data/austin-pages'
 
 export const PROVIDER_LINK_LABEL = 'Become a Cleaning Provider'
 
@@ -139,7 +140,12 @@ export function jobPageData(c: CityContent, r: Recruiting, page?: AreaJobPage): 
           `Jobs on this page are in ${name}${subs.length > 0 ? `, including ${subs.length > 1 ? `${subs.slice(0, -1).join(', ')} and ${subs.at(-1)}` : subs[0]}` : ''}.`,
         ],
         links: [
-          ...nearbyPages(r, page).map((p, i) => ({ label: nearbyAnchor(p.area.name, i + 2 * r.areaPages.indexOf(page)), href: cityHref(c, jobPath(p.slug)) })),
+          ...nearbyPages(r, page).map((p, i) => ({
+            label: isAustin(c)
+              ? `${name === 'South Congress (SoCo)' ? 'South Congress' : name} jobs near ${p.area.name === 'South Congress (SoCo)' ? 'South Congress' : p.area.name}`
+              : nearbyAnchor(p.area.name, i + 2 * r.areaPages.indexOf(page)),
+            href: cityHref(c, jobPath(p.slug)),
+          })),
           { label: hubAnchor(c.city, r.areaPages.indexOf(page)), href: cityHref(c, jobPath(r.slug)) },
         ],
       }
@@ -210,7 +216,7 @@ export function jobPageData(c: CityContent, r: Recruiting, page?: AreaJobPage): 
 
   return {
     meta: {
-      title: jobTitle(place, s),
+      title: isAustin(c) ? austinJobTitle(place) : jobTitle(place, s),
       description: `Independent contractor house cleaning jobs in ${place}. Earn ${pay}, choose your jobs and set your own availability.`.slice(0, 160),
     },
     h1: `House Cleaning Jobs in ${place} for Independent Contractors`,
@@ -220,7 +226,14 @@ export function jobPageData(c: CityContent, r: Recruiting, page?: AreaJobPage): 
     local: page ? page.local : (r.jobs?.local ?? ''),
     faqs,
     open: r.open,
-    related: r.partner ? [{ label: 'Run a cleaning business? See subcontract work', href: cityHref(c, partnerPath(r.slug)) }] : [],
+    related: r.partner
+      ? [{
+          label: isAustin(c)
+            ? `Austin subcontract work from ${name === 'South Congress (SoCo)' ? 'South Congress' : name}`
+            : 'Run a cleaning business? See subcontract work',
+          href: cityHref(c, partnerPath(r.slug)),
+        }]
+      : [],
     formHeading: r.open ? `Apply for cleaning jobs in ${name}` : `Join our contractor list for ${name}`,
   }
 }
@@ -245,7 +258,7 @@ export function partnerPageData(c: CityContent, r: Recruiting): PartnerPageData 
 
   return {
     meta: {
-      title: `Cleaning Subcontract Work in ${place} | Ivy Cleans`,
+      title: isAustin(c) ? austinPartnerTitle() : `Cleaning Subcontract Work in ${place} | Ivy Cleans`,
       description: `Residential cleaning subcontract work in the ${c.city} area for cleaning companies and crews with room for more jobs.`,
     },
     h1: `Residential Cleaning Subcontract Work in ${place}`,

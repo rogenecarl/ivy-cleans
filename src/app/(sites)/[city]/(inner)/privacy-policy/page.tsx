@@ -6,14 +6,21 @@ import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { privacyPolicyMeta, privacyPolicyHeader, privacyPolicyParagraphs } from "@/site/data/privacy-policy";
 import { cityFromParams, type CityParams } from "@/site/city-param";
 import { t } from "@/server/content/interpolate";
+import { austinPrivacyMeta, isAustin } from "@/site/data/austin-pages";
 
 export async function generateMetadata({ params }: { params: CityParams }): Promise<Metadata> {
   const c = await cityFromParams(params);
   // our SEO title; the live one ("Privacy Policy - Ivy Cleans") named no city
-  return pageMetadata(c, "/privacy-policy", {
-    title: t("Privacy Policy | Ivy Cleans {city}, {state}", c),
-    description: privacyPolicyMeta.description,
-  });
+  return pageMetadata(
+    c,
+    "/privacy-policy",
+    isAustin(c)
+      ? austinPrivacyMeta()
+      : {
+          title: t("Privacy Policy | Ivy Cleans {city}, {state}", c),
+          description: privacyPolicyMeta.description,
+        },
+  );
 }
 
 // post-3.css e217928: Source Serif Pro on live; Source Serif 4 is its successor on next/font

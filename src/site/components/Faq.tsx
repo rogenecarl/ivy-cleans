@@ -4,7 +4,7 @@ import { useState } from "react";
 import { faqs } from "@/site/data/faqs";
 
 // Front page only; /home uses HomeFaqStatic.
-export default function Faq() {
+export default function Faq({ heading }: { heading?: string }) {
   // live opens item 0 on load
   const [openIdx, setOpenIdx] = useState<number | null>(0);
   return (
@@ -17,7 +17,7 @@ export default function Faq() {
         <div>
           {/* b8c7976: widget-container margin-bottom -1rem below 768px */}
           <h2 className="mb-[1rem] text-center text-[2.8rem] leading-[1.2em] font-bold md:mb-[2rem] md:text-[4rem] lg:text-[4.5rem]">
-            Frequently Asked Questions
+            {heading ?? "Frequently Asked Questions"}
           </h2>
           {/* live 4542…: the intro paragraph keeps its own 2rem margin inside the
               text widget, so the gap to the accordion is 2x2rem (probe: 33.3px) */}

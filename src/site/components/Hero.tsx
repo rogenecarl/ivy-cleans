@@ -19,11 +19,13 @@ export default function Hero({
   heroParagraphs,
   heroLinks,
   bits,
+  heading,
 }: {
   site: SiteData["site"];
   heroParagraphs: string[];
   heroLinks?: readonly SlotLink[];
   bits: TokenSource;
+  heading?: string;
 }) {
   return (
     <section
@@ -41,7 +43,7 @@ export default function Hero({
         <div className="p-[10px] lg:w-[50%] 2xl:w-[54.848%]">
           {/* 6e13d81: 7.2rem, 4rem at <=1024 (live probe @1024: 40px), 3rem at <=767 */}
           <h1 className="text-herogreen mb-[2rem] text-[3rem] leading-[1em] font-bold md:text-[4rem] lg:text-[7.2rem]">
-            {t("Cleaning Services {city}", bits)}
+            {heading ?? t("Cleaning Services {city}", bits)}
           </h1>
           {/* 2018238: 1.9rem, 1.8rem at <=1024, 1.6rem at <=767 */}
           <div className="text-[1.6rem] leading-[1.5em] font-light md:text-[1.8rem] lg:text-[1.9rem]">

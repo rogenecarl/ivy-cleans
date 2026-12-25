@@ -8,10 +8,14 @@ export default function Intro({
   serviceIntro,
   serviceIntroLinks,
   bits,
+  heading,
+  priorityHeading,
 }: {
   serviceIntro: string[];
   serviceIntroLinks?: readonly SlotLink[];
   bits: TokenSource;
+  heading?: string;
+  priorityHeading?: string;
 }) {
   return (
     <>
@@ -23,7 +27,7 @@ export default function Intro({
           {/* e32c6fb: widget-container margin-bottom 1rem base, 0 at <=767 — leads
               straight into the video widget below it in the same column */}
           <h2 className="mb-0 text-[2.8rem] leading-[1.2em] font-bold md:mb-[1rem] md:text-[4rem] lg:text-[4.5rem]">
-            Your Happiness is our Priority
+            {priorityHeading ?? "Your Happiness is our Priority"}
           </h2>
           {/* the video widget keeps its 2rem trailing margin even as last child */}
           <div className="mb-[2rem]">
@@ -39,7 +43,7 @@ export default function Intro({
           {/* b8a2ade: widget-container margin-bottom -1rem below 768px, so the kit's
               2rem widget spacing collapses to 1rem there */}
           <h2 className="mb-[1rem] text-center text-[2.8rem] leading-[1.2em] font-bold md:mb-[2rem] md:text-[4rem] lg:text-[4.5rem]">
-            {t("Professional Cleaning Services {city}, {state}", bits)}
+            {heading ?? t("Professional Cleaning Services {city}, {state}", bits)}
           </h2>
           {/* 9ed19e9 margin-bottom 3rem / 0 / -3rem on top of the 2rem widget spacing */}
           <div className="text-[1.7rem] leading-[1.5em] font-light md:text-[1.9rem] lg:mx-[4rem] lg:text-[2rem]">
