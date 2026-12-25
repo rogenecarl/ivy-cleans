@@ -200,6 +200,21 @@ describe('createDraftFromFields', () => {
     expect(draft.sections).toEqual({})
   })
 
+  it('stores a service-area business with no street address', async () => {
+    const result = await createDraftFromFields({
+      city: 'Ztest Adminville',
+      state: 'mn',
+      phone: '(612) 555-0142',
+      address: 'should be ignored',
+      serviceAreaBusiness: 'on',
+    })
+    expect(result).toEqual({ ok: true, key: KEY })
+    const draft = await loadDraft(KEY)
+    expect(draft.facts.address).toBeUndefined()
+    expect(draft.facts.ops?.serviceAreaBusiness).toBe(true)
+    expect(draft.facts.serviceAreaBusiness).toBe(true)
+  })
+
   it('starts every new site with the main site recruiting settings', async () => {
     const main = JSON.parse(readFileSync(path.join(process.cwd(), 'content', 'minneapolis.json'), 'utf8'))
     const result = await createDraftFromFields({ city: 'Ztest Adminville', state: 'mn', phone: '(612) 555-0142' })

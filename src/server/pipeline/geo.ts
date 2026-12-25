@@ -6,9 +6,11 @@ import { stubFixturePath } from './model'
 
 export type GeoPoint = { lat: number; lon: number; state: string | null }
 
+export type GeocodeContext = { state: string; near: GeoPoint | null }
+
 export interface Geocoder {
   /** null = not found. Throws on a network error, a timeout or a refusal (429): the caller treats that as neutral. */
-  locate(query: string): Promise<GeoPoint | null>
+  locate(query: string, context?: GeocodeContext): Promise<GeoPoint | null>
 }
 
 export const MAX_DISTANCE_MILES = 40
@@ -53,6 +55,40 @@ export function checkZip(zip: string, city: GeoPoint | null, state: string): 'co
   return 'confirmed'
 }
 
+const SUGGEST_ZIP_LIMIT = 40
+
+/** Census ZIPs in this state within 40 miles of the city, nearest first. */
+export function zipsNear(city: GeoPoint, state: string, limit = SUGGEST_ZIP_LIMIT): string[] {
+  const hits: { zip: string; miles: number }[] = []
+  for (const [zip, row] of Object.entries(TABLE)) {
+    if (row[2] !== state) continue
+    const miles = milesBetween(city, { lat: row[0], lon: row[1] })
+    if (miles <= MAX_DISTANCE_MILES) hits.push({ zip, miles })
+  }
+  hits.sort((a, b) => a.miles - b.miles || a.zip.localeCompare(b.zip))
+  return hits.slice(0, limit).map((h) => h.zip)
+}
+
+/** Among Nominatim hits, prefer an in-state place near the city over a namesake elsewhere. */
+export function pickGeocodeHit(hits: readonly GeoPoint[], context?: GeocodeContext): GeoPoint | null {
+  if (hits.length === 0) return null
+  if (!context) return hits[0]
+  const inState = hits.filter((h) => h.state === null || h.state === context.state)
+  const pool = inState.length > 0 ? inState : hits
+  if (context.near === null) return pool[0]
+  const ranked = [...pool].sort((a, b) => milesBetween(a, context.near!) - milesBetween(b, context.near!))
+  const nearby = ranked.find((h) => milesBetween(h, context.near!) <= MAX_DISTANCE_MILES)
+  return nearby ?? ranked[0]
+}
+
+/** Queries to try for an area, subdivision, neighbourhood or unincorporated place. */
+export function placeQueries(name: string, areaName: string | null, city: string, state: string): string[] {
+  const queries = areaName
+    ? [`${name}, ${areaName}, ${state}`, `${name}, ${city}, ${state}`, `${name}, ${state}`]
+    : [`${name}, ${state}`, `${name}, ${city}, ${state}`]
+  return [...new Set(queries)]
+}
+
 const USER_AGENT = 'IvyCleansAdmin/1.0 (+https://ivycleans.com)'
 const TIMEOUT_MS = 8000
 
@@ -65,27 +101,42 @@ export class NominatimGeocoder implements Geocoder {
     private readonly spacingMs = 1000,
   ) {}
 
-  async locate(query: string): Promise<GeoPoint | null> {
+  async locate(query: string, context?: GeocodeContext): Promise<GeoPoint | null> {
     const now = Date.now()
     const at = Math.max(now, nextSlot)
     nextSlot = at + this.spacingMs
     if (at > now) await new Promise((resolve) => setTimeout(resolve, at - now))
 
     const url = new URL('https://nominatim.openstreetmap.org/search')
-    url.search = new URLSearchParams({ q: query, format: 'jsonv2', addressdetails: '1', countrycodes: 'us', limit: '1' }).toString()
+    url.search = new URLSearchParams({ q: query, format: 'jsonv2', addressdetails: '1', countrycodes: 'us', limit: '8' }).toString()
     const res = await this.fetchFn(url, { headers: { 'User-Agent': USER_AGENT }, signal: AbortSignal.timeout(TIMEOUT_MS) })
     if (!res.ok) throw new Error(`geocoder answered ${res.status}`)
-    const hits = (await res.json()) as Array<{ lat: string; lon: string; address?: Record<string, string> }>
-    if (hits.length === 0) return null
-    const iso = hits[0].address?.['ISO3166-2-lvl4'] ?? ''
-    return { lat: Number(hits[0].lat), lon: Number(hits[0].lon), state: iso.startsWith('US-') ? iso.slice(3) : null }
+    const raw = (await res.json()) as Array<{ lat: string; lon: string; address?: Record<string, string> }>
+    const hits = raw.map((hit) => {
+      const iso = hit.address?.['ISO3166-2-lvl4'] ?? ''
+      return { lat: Number(hit.lat), lon: Number(hit.lon), state: iso.startsWith('US-') ? iso.slice(3) : null }
+    })
+    return pickGeocodeHit(hits, context)
   }
 }
 
 export class StubGeocoder implements Geocoder {
   constructor(private readonly map: Record<string, GeoPoint | null>) {}
-  async locate(query: string): Promise<GeoPoint | null> {
+  async locate(query: string, _context?: GeocodeContext): Promise<GeoPoint | null> {
+    void _context
     return this.map[query] ?? null
+  }
+}
+
+/** Geocode the city, then list Census ZIPs within 40 miles. Empty when the city cannot be placed. */
+export async function suggestZipsForCity(city: string, state: string, geocoder: Geocoder = makeGeocoder()): Promise<string[]> {
+  const code = state.trim().toUpperCase()
+  try {
+    const point = await geocoder.locate(`${city.trim()}, ${code}`, { state: code, near: null })
+    if (point === null) return []
+    return zipsNear(point, code)
+  } catch {
+    return []
   }
 }
 

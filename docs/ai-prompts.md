@@ -62,6 +62,8 @@ Landmarks are no longer requested. They fed one sentence that read identically o
 
 ### Step 1b. Turning findings into data
 
+Organising now runs one area at a time (`structure:<slug>`), then a city-wide pass. Each area pass sees only that area's findings, so housing and subdivisions stay on that suburb. A draft that already finished the old one-shot `structure` step is left as it is. The standing instruction is unchanged:
+
 A second pass converts the findings text into the site's data (the areas list with URL slugs and their subdivisions, local conditions, the ZIP list, keywords). Its standing instruction:
 
 > You convert a block of local-market research findings into strict JSON.
@@ -78,13 +80,13 @@ The brief this pass receives asks it to turn each area's findings into: a name a
 
 Every area, subdivision, housing description, condition and ZIP comes back with the S-numbers of the pages that state it. Code then throws away anything with no real source behind it — an area with no source loses its page and everything in it — and keeps the rest as a list of claims to be checked (see Step 1c), each remembering the pages it came from.
 
-On keywords specifically, this pass is told one of two things: with no real search-volume keywords supplied (today), return an empty list — never phrases guessed from the findings; once the keyword-research provider is wired in, it is handed an exact list and told to use it unchanged.
+On keywords specifically, this pass is handed an exact list and told to use it unchanged. When DataForSEO is connected that list is the live search-volume set. When it is not configured, or it returns nothing, the list is a default residential set localised with the city, state and researched areas (`house cleaning austin`, `maid service austin`, and so on). The model is never asked to invent phrases from the findings.
 
 ### Step 1c. Checking every fact against its source
 
 Before anything is written, every area, neighbourhood, housing description, printable local condition and ZIP code is checked, one area at a time:
 
-1. **By code, against public data.** ZIP codes are looked up in the Census ZIP list: one that isn't there, or sits in another state or more than 40 miles from the city, is not used. Areas and neighbourhoods are looked up on OpenStreetMap: one the map finds in another state, or more than 40 miles away, is held for the owner. A place the map simply doesn't know is not held against it — small neighbourhoods often aren't on the map.
+1. **By code, against public data.** ZIP codes are looked up in the Census ZIP list: one that isn't there, or sits in another state or more than 40 miles from the city, is not used. Areas, subdivisions, neighbourhoods and unincorporated places are looked up on OpenStreetMap: several hits are considered, and an in-state place within 40 miles of the city is confirmed. One the map finds only in another state, or more than 40 miles away, is held for the owner. A place the map simply doesn't know is not held against it — small neighbourhoods often aren't on the map.
 2. **By a small, cheap AI model (Haiku), against the page it came from.** It sees each fact and only the exact lines quoted from its own sources. Its standing instruction:
 
 > You check research claims about a city against the source text they came from.

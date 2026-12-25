@@ -118,6 +118,9 @@ export function validateCityContent(raw: unknown): CityContent {
       if (o.zips !== undefined && !isStringArray(o.zips)) {
         errors.push('ops.zips must be an array of strings when present')
       }
+      if (o.serviceAreaBusiness !== undefined && typeof o.serviceAreaBusiness !== 'boolean') {
+        errors.push('ops.serviceAreaBusiness must be a boolean when present')
+      }
       for (const field of ['servingSince', 'crewLead', 'insurance'] as const) {
         if (o[field] !== undefined && !isString(o[field])) {
           errors.push(`ops.${field} must be a string when present`)

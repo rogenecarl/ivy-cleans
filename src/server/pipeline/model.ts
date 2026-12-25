@@ -294,11 +294,35 @@ export class StubModelClient implements ModelClient {
   async generate<T>(args: GenerateArgs<T>): Promise<T> {
     // counted even though the stub spends nothing: tests assert a resumed stage doesn't pay twice
     this.usage.calls += 1
-    if (!(args.key in this.fixtures.generated)) {
+    const canned = stubGenerated(this.fixtures.generated, args.key)
+    if (canned === undefined) {
       throw new Error(`StubModelClient has no canned generated output for key "${args.key}"`)
     }
-    return args.schema.parse(this.fixtures.generated[args.key])
+    return args.schema.parse(canned)
   }
+}
+
+function slugName(name: string): string {
+  return name
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')
+}
+
+// Per-area and city-wide structure keys fall back to the legacy one-shot `research.structure` fixture.
+function stubGenerated(generated: Record<string, unknown>, key: string): unknown {
+  if (key in generated) return generated[key]
+  const full = generated['research.structure']
+  if (full === null || typeof full !== 'object') return undefined
+  const structured = full as { suburbs?: Array<{ name?: string; slug?: string }>; conditions?: unknown; zips?: unknown; keywords?: unknown }
+  if (key === 'research.structure.city') {
+    return { conditions: structured.conditions ?? [], zips: structured.zips ?? [], keywords: structured.keywords ?? [] }
+  }
+  if (key.startsWith('research.structure.') && key !== 'research.structure.areas') {
+    const slug = key.slice('research.structure.'.length)
+    return structured.suburbs?.find((s) => slugName(s.name ?? '') === slug || s.slug === slug)
+  }
+  return undefined
 }
 
 // stub fixture (tests/fixtures/stub-pipeline.json), read lazily when STUB_MODEL=1

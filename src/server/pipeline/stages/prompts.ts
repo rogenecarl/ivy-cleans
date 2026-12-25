@@ -251,6 +251,49 @@ FINDINGS
 ${findings}`
 }
 
+/** One area only: housing, subdivisions and conditions stay on this suburb, never a neighbour's. */
+export function buildAreaStructuringPrompt(
+  findings: string,
+  facts: Facts,
+  area: string,
+  allAreas: readonly string[],
+): string {
+  const others = allAreas.filter((a) => a !== area)
+  return `Below are research findings for ${area}, an area served from ${facts.city}, ${facts.stateName}. Convert ONLY this area into the required JSON.
+
+Transcribe this area. Do not copy housing, subdivisions or conditions that the findings place in a different area${others.length ? ` (${others.join(', ')})` : ''}. A named subdivision inside ${area} goes in subdivisions, never as its own suburb.
+
+name: the place name exactly as the findings write it.
+slug: that name lowercased, with spaces and punctuation replaced by single hyphens. Nothing else: no prefix, no suffix.
+sources: S-numbers whose quoted lines state this area.
+subdivisions: { name, sources } for each named development the findings place inside ${area}. Empty array if none.
+housing: { text, sources } — one or two sentences on what the homes in ${area} are like. Empty text if the findings give none.
+conditions: local conditions specific to ${area}, each with what it means for cleaning.
+neighbors: the two to four OTHER areas from this list that the findings say border ${area}: ${allAreas.join(', ')}. Empty array if unknown.
+
+FINDINGS
+${findings}`
+}
+
+/** City-wide slice after every area has been structured: metro conditions, ZIPs, keywords. */
+export function buildCityStructuringPrompt(findings: string, facts: Facts, keywords: readonly string[]): string {
+  const keywordsSection =
+    keywords.length === 0
+      ? 'keywords — return an empty array. Search phrases come from a separate source, never from these findings.'
+      : `keywords — use exactly this list, unchanged. It comes from search-volume data, not from the findings:\n${keywords.map((k) => `  ${k}`).join('\n')}`
+
+  return `Below are research findings for ${facts.city}, ${facts.stateName}. Convert the CITY-WIDE material into the required JSON. Do not emit suburbs: each area was structured on its own so its housing stays with that area.
+
+conditions — the METRO-WIDE conditions, the ones true across ${facts.city} rather than of one area. Climate, humidity, seasons, air conditioning, pollen, hard water, road salt, dust, the dominant construction and flooring of the metro. Each needs its condition, its cleaning implication, its copySafe flag, and sources.
+
+zips — ZIP codes the findings name for this service area, each with sources. Empty array if none.
+
+${keywordsSection}
+
+FINDINGS
+${findings}`
+}
+
 /** Front page: hero paragraphs, service intro, five cards. */
 export function buildFrontPrompt(facts: Facts, research: ResearchOutput): string {
   const suburbList = research.suburbs.map((s) => s.name).join(', ')

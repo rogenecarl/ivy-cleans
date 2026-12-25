@@ -42,6 +42,8 @@ export type MarketOps = {
   profiles?: MarketProfile[]
   /** Recruiting pages settings, owner-entered (src/server/recruiting/config.ts validates them). */
   recruiting?: RecruitingOps
+  /** True when this branch has no street address and serves a radius instead. */
+  serviceAreaBusiness?: boolean
 }
 
 export type CityContent = {

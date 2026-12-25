@@ -190,6 +190,7 @@ describe('admin-only pipeline actions', () => {
   const cases: [string, () => Promise<any>, (m: any) => Promise<unknown>][] = [
     ['createDraftAction', NEW, (m) => m.createDraftAction(new FormData())],
     ['checkCityKeyAction', NEW, (m) => m.checkCityKeyAction('Miami')],
+    ['suggestZipsAction', NEW, (m) => m.suggestZipsAction('Miami', 'FL')],
     ['runStageAction', GENERATE, (m) => m.runStageAction('miami', 'facts')],
     ['regenerateAction', REVIEW, (m) => m.regenerateAction('miami', 'facts')],
     ['finalizeAction', GENERATE, (m) => m.finalizeAction('miami')],

@@ -11,7 +11,17 @@ type SaveState = { savedAt: number } | null
 
 // Phone and street address, editable on a draft or a live city. Same wrapper shape as FactsForm: a refused value
 // redirects with the error, so no false toast.
-export function ContactForm({ cityKey, phone, address }: { cityKey: string; phone: string; address: string }) {
+export function ContactForm({
+  cityKey,
+  phone,
+  address,
+  serviceArea = false,
+}: {
+  cityKey: string
+  phone: string
+  address: string
+  serviceArea?: boolean
+}) {
   const [state, formAction] = useActionState<SaveState, FormData>(async (_prev, formData) => {
     await saveContactAction(cityKey, formData)
     return { savedAt: Date.now() }
@@ -57,7 +67,9 @@ export function ContactForm({ cityKey, phone, address }: { cityKey: string; phon
         </div>
       </div>
       <p className="text-[0.75rem] text-muted-foreground">
-        Printed on every page and in the booking flow. A city needs a real address before it can be published.
+        {serviceArea
+          ? 'This city is a service-area business. Leave the street blank; maps stay hidden.'
+          : 'Printed on every page and in the booking flow. A city needs a real address before it can be published.'}
       </p>
 
       <SubmitButton pendingLabel="Saving">Save phone and address</SubmitButton>

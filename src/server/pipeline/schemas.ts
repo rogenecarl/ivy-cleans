@@ -42,6 +42,8 @@ export const MarketOpsSchema = z
     profiles: z.array(z.object({ label: z.string(), url: z.string() }).strict()).optional(),
     /** Recruiting pages settings (operator input, never model output). */
     recruiting: RecruitingOpsSchema.optional(),
+    /** True when this branch has no street address and serves a radius instead. */
+    serviceAreaBusiness: z.boolean().optional(),
   })
   .strict()
 export type MarketOps = z.infer<typeof MarketOpsSchema>
@@ -107,6 +109,20 @@ export const ResearchStructuredSchema = z
   })
   .strict()
 export type ResearchStructured = z.infer<typeof ResearchStructuredSchema>
+
+// One area's slice of the structuring pass. Same suburb object as ResearchStructured, so a merge is a list of these.
+export const AreaStructureSchema = ResearchStructuredSchema.shape.suburbs.element
+export type AreaStructure = z.infer<typeof AreaStructureSchema>
+
+// City-wide slice: metro conditions, ZIPs, keywords. Per-area housing stays on AreaStructureSchema.
+export const CityStructureSchema = z
+  .object({
+    conditions: ResearchStructuredSchema.shape.conditions,
+    zips: ResearchStructuredSchema.shape.zips,
+    keywords: ResearchStructuredSchema.shape.keywords,
+  })
+  .strict()
+export type CityStructure = z.infer<typeof CityStructureSchema>
 
 // The fact check's answer: one verdict per claim id it was given.
 export const FactCheckSchema = z

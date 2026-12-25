@@ -55,6 +55,15 @@ export function pendingAddress(city: string): string {
   return `${city} — address pending`
 }
 
+/** Locality line for a service-area business: city and state, no street number, so maps stay hidden. */
+export function localityAddress(city: string, state: string): string {
+  return `${city}, ${state}`
+}
+
+export function isServiceAreaBusiness(ops: { serviceAreaBusiness?: boolean } | undefined): boolean {
+  return ops?.serviceAreaBusiness === true
+}
+
 // a real street address, or undefined for a placeholder or a service-area disclaimer with no street number
 export function realAddress(address: string | undefined): string | undefined {
   if (address === undefined) return undefined

@@ -329,6 +329,7 @@ function clearStageOutputs(draft: DraftDoc, stage: StageId): void {
     delete draft.findings
     delete draft.researchParts
     delete draft.researchAreaNames
+    delete draft.researchAreaStructures
     delete draft.sources
     delete draft.researchFull
     delete draft.claims
