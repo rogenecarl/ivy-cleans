@@ -93,6 +93,8 @@ describe('Austin SEO roast fixes', () => {
     expect(text).toContain('https://www.ivycleansaustin.com/round-rock')
     expect(text).toContain('(512) 273-3392')
     expect(text).toContain('does not publish a fixed price list')
+    expect(text).toContain('https://www.ivycleansaustin.com/sitemap.xml')
     expect(text).not.toMatch(/\$\d/)
+    expect(text.toLowerCase()).not.toMatch(/commercial|janitorial|office cleaning/)
   })
 })
