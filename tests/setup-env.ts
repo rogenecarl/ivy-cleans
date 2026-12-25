@@ -37,3 +37,18 @@ try {
   // No .env present — fall back to whatever .env.local / the ambient
   // environment already provided.
 }
+
+// tests publish fake ztest- cities: with the real Global Config, Vercel or Porkbun settings loaded they would write
+// to the live routing store (and could buy domains). Tests that need these set their own values.
+for (const key of [
+  'GLOBAL_CONFIG',
+  'EDGE_CONFIG',
+  'GLOBAL_CONFIG_ID',
+  'VERCEL_TOKEN',
+  'VERCEL_TEAM_ID',
+  'VERCEL_PROJECT_ID',
+  'PORKBUN_API_KEY',
+  'PORKBUN_SECRET_KEY',
+]) {
+  delete process.env[key]
+}
