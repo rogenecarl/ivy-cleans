@@ -63,9 +63,12 @@ describe('research, one step per request', () => {
     await runStage(newClient(), KEY, 'research', 'areas')
     await runStage(newClient(), KEY, 'research', 'area-list')
     const next = await pending()
-    expect(next.at(-1)).toBe('structure')
-    expect(next.slice(0, -1).every((slug) => slug.startsWith('area:'))).toBe(true)
+    expect(next.every((slug) => slug.startsWith('area:'))).toBe(true)
     expect(next.length).toBeGreaterThan(1)
+    for (const slug of next) await runStage(newClient(), KEY, 'research', slug)
+    const structuring = await pending()
+    expect(structuring.at(-1)).toBe('structure')
+    expect(structuring.slice(0, -1).every((slug) => slug.startsWith('structure:'))).toBe(true)
   })
 
   it('finishing the last step completes the stage with the same research as one long run', async () => {
@@ -90,7 +93,7 @@ describe('research, one step per request', () => {
 
   it('refuses a step it does not know, and structuring before the areas are in', async () => {
     await expect(runStage(newClient(), KEY, 'research', 'area:nowhere')).rejects.toThrow('nowhere')
-    await expect(runStage(newClient(), KEY, 'research', 'structure')).rejects.toThrow('structure')
+    await expect(runStage(newClient(), KEY, 'research', 'structure')).rejects.toThrow(/structure|metro|areas/)
   })
 
   it('the console asks for the steps, by name', async () => {
@@ -138,6 +141,24 @@ describe('research, one step per request', () => {
     const draft = await loadDraft(KEY)
     expect(draft.research).toBeUndefined()
     expect(draft.done).not.toContain('research')
-    expect(await pending()).toEqual(['structure'])
+    expect((await pending()).at(-1)).toBe('structure')
+  })
+
+  it('organises one area per request so housing stays on that area', async () => {
+    await runStage(newClient(), KEY, 'research', 'metro')
+    await runStage(newClient(), KEY, 'research', 'areas')
+    await runStage(newClient(), KEY, 'research', 'area-list')
+    for (const slug of (await pending()).filter((s) => s.startsWith('area:'))) await runStage(newClient(), KEY, 'research', slug)
+    const first = (await pending())[0]
+    expect(first.startsWith('structure:')).toBe(true)
+    const client = newClient()
+    await runStage(client, KEY, 'research', first)
+    expect(client.calls).toEqual([`generate:research.${first.replace(':', '.')}`])
+    const draft = await loadDraft(KEY)
+    expect(draft.research).toBeUndefined()
+    expect(draft.researchAreaStructures?.[first.slice('structure:'.length)]).toBeDefined()
+    const again = newClient()
+    await runStage(again, KEY, 'research', first)
+    expect(again.calls).toEqual([])
   })
 })

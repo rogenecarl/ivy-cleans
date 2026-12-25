@@ -88,6 +88,8 @@ export interface DeriveFactsInput {
   address?: string
   /** Operator-entered market facts. Passes through untouched — see Facts.ops. */
   ops?: MarketOps
+  /** Service-area business: no street address. Also stored on ops so it survives publish. */
+  serviceAreaBusiness?: boolean
 }
 
 export interface Facts {
@@ -100,6 +102,8 @@ export interface Facts {
   address?: string
   // operator-entered market facts; prompts must use every present field
   ops?: MarketOps
+  /** Service-area business: no street address. */
+  serviceAreaBusiness?: boolean
 }
 
 /** Formats a validated 10-digit string as `305-555-0142`. */
@@ -152,6 +156,7 @@ export function deriveFacts(input: DeriveFactsInput): Facts {
 
   if (address !== undefined) facts.address = address
   if (ops !== undefined) facts.ops = ops
+  if (input.serviceAreaBusiness || ops?.serviceAreaBusiness) facts.serviceAreaBusiness = true
 
   return facts
 }

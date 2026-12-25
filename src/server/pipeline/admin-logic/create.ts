@@ -37,6 +37,15 @@ export type NewCityFields = Omit<OpsFields, 'reviews'> & {
   /** Any format — formatting characters are stripped here, not by the form. */
   phone: string
   address?: string
+  /** Checkbox / flag: this branch has no street address. */
+  serviceAreaBusiness?: boolean | string
+}
+
+function isServiceAreaFlag(raw: boolean | string | undefined): boolean {
+  if (raw === true) return true
+  if (typeof raw !== 'string') return false
+  const v = raw.trim().toLowerCase()
+  return v === 'on' || v === 'true' || v === '1' || v === 'yes'
 }
 
 // ZIP paste -> five-digit codes; forgiving separators, anything else dropped
@@ -199,7 +208,8 @@ export function formatOpsFields(ops: MarketOps | undefined): OpsFields {
 export async function createDraftFromFields(fields: NewCityFields): Promise<CreateResult> {
   try {
     const digits = phoneDigitsFrom(fields.phone) ?? fields.phone.replace(/\D/g, '')
-    const address = fields.address?.trim()
+    const serviceAreaBusiness = isServiceAreaFlag(fields.serviceAreaBusiness)
+    const address = serviceAreaBusiness ? undefined : fields.address?.trim()
 
     // owner rule: no sites in the blocked states, refused before anything is stored or any model is called
     const stateCode = resolveStateCode(fields.state)
@@ -210,14 +220,20 @@ export async function createDraftFromFields(fields: NewCityFields): Promise<Crea
 
     // every new site starts with the main site's recruiting settings (pay, opening, requirements); editable per city
     const recruiting = await mainSiteRecruiting()
-    const ops = recruiting ? { ...(built.ops ?? {}), recruiting } : built.ops
+    const ops = {
+      ...(built.ops ?? {}),
+      ...(recruiting ? { recruiting } : {}),
+      ...(serviceAreaBusiness ? { serviceAreaBusiness: true } : {}),
+    }
+    const opsOrUndef = Object.keys(ops).length ? ops : undefined
 
     const facts = deriveFacts({
       city: fields.city,
       state: fields.state.trim(),
       phoneDigits: digits,
       ...(address ? { address } : {}),
-      ...(ops ? { ops } : {}),
+      ...(opsOrUndef ? { ops: opsOrUndef } : {}),
+      ...(serviceAreaBusiness ? { serviceAreaBusiness: true } : {}),
     })
     const key = await createDraft(facts)
     return { ok: true, key }

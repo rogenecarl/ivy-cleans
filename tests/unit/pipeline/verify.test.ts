@@ -71,6 +71,32 @@ describe('the verify stage', () => {
     expect(north.subdivisions).toContain('Assertion Acres')
   })
 
+  it('confirms an in-state subdivision the map finds within 40 miles', async () => {
+    const claims = await researched()
+    const city: GeoPoint = { lat: 44.9778, lon: -93.265, state: 'MN' }
+    const nearby: GeoPoint = { lat: 44.8547, lon: -93.4708, state: 'MN' }
+    const geocoder = new StubGeocoder({
+      'Ztest Stubville, MN': city,
+      'Assertion Acres, North Stubville, MN': nearby,
+    })
+    await runStage(clientFor(claims).client, KEY, 'verify', NORTH, geocoder)
+    expect(await statusOf('Assertion Acres')).toBe('confirmed')
+  })
+
+  it('does not reject a valid in-state place just because the first query found a far namesake', async () => {
+    const claims = await researched()
+    const city: GeoPoint = { lat: 44.9778, lon: -93.265, state: 'MN' }
+    const far: GeoPoint = { lat: 45.56, lon: -94.16, state: 'MN' }
+    const nearby: GeoPoint = { lat: 44.8547, lon: -93.4708, state: 'MN' }
+    const geocoder = new StubGeocoder({
+      'Ztest Stubville, MN': city,
+      'Assertion Acres, North Stubville, MN': far,
+      'Assertion Acres, Ztest Stubville, MN': nearby,
+    })
+    await runStage(clientFor(claims).client, KEY, 'verify', NORTH, geocoder)
+    expect(await statusOf('Assertion Acres')).toBe('confirmed')
+  })
+
   it('a place the map finds 60 miles away stays unconfirmed even when the source supports it', async () => {
     const claims = await researched()
     const far: GeoPoint = { lat: 45.56, lon: -94.16, state: 'MN' }

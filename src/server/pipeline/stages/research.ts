@@ -23,6 +23,8 @@ export const MODEL_KEYS = {
   researchAreaList: 'research.structure.areas',
   researchArea: (slug: string) => `research.area.${slug}`,
   researchStructure: 'research.structure',
+  researchStructureArea: (slug: string) => `research.structure.${slug}`,
+  researchStructureCity: 'research.structure.city',
   verify: (item: string) => `verify.${item}`,
   front: 'front',
   suburb: (slug: string) => `suburb.${slug}`,

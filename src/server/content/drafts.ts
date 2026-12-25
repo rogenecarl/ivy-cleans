@@ -17,7 +17,7 @@ import {
   stageSlots,
 } from './slots'
 import type { CityContent, SlotLink } from './types'
-import { citySlug, pendingAddress } from './interpolate'
+import { citySlug, isServiceAreaBusiness, localityAddress, pendingAddress } from './interpolate'
 import { checkCity, findInvisibleChars } from './similarity'
 import { checkQuality } from './quality'
 import { buildProvisioners, buildRouter, provisionDomain } from '@/server/pipeline/provision'
@@ -34,6 +34,8 @@ export type DraftDoc = {
   researchParts?: Record<string, string | ResearchResult>
   // the areas the research stage walks, once the area list step has run
   researchAreaNames?: string[]
+  // per-area structuring output, keyed by area slug; merged on the city-wide structure step
+  researchAreaStructures?: Record<string, unknown>
   // every web source research cited, by id (S1…); facts point at these
   sources?: ResearchSource[]
   research?: ResearchOutput
@@ -203,8 +205,8 @@ export async function finalizeDraft(key: string): Promise<void> {
     phone: facts.phone,
     phoneDisplay: facts.phoneDisplay,
     phoneHref: facts.phoneHref,
-    // placeholder when the form left the address blank; validate refuses it on a live city
-    address: facts.address ?? pendingAddress(facts.city),
+    // SAB cities store a locality line (no street number) so maps stay hidden; a blank non-SAB address stays the placeholder
+    address: facts.address ?? (isServiceAreaBusiness(facts.ops) || facts.serviceAreaBusiness ? localityAddress(facts.city, facts.state) : pendingAddress(facts.city)),
     // carried from the previous document: a finalize never publishes or un-publishes
     status: published?.status ?? 'draft',
     // every finalized draft gets area pages once research.suburbs exists
@@ -227,6 +229,9 @@ export async function finalizeDraft(key: string): Promise<void> {
   if (Object.keys(links).length > 0) doc.links = links
   if (facts.address !== undefined) {
     doc.contactAddress = facts.address
+  }
+  if (isServiceAreaBusiness(facts.ops) || facts.serviceAreaBusiness) {
+    doc.ops = { ...(doc.ops ?? {}), serviceAreaBusiness: true }
   }
   // Operator facts move onto the document because publishCity deletes the
   // sidecar they arrived in. See CityContent.ops.

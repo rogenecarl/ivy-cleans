@@ -24,7 +24,7 @@ source is `src/server/pipeline/stages/prompts.ts`. Read `CLAUDE.md` first for th
 
 | Step | Screen | Notes |
 |---|---|---|
-| 1 | **New site** (`/admin/new`) | City, state, phone, street address. Optional About Us facts (serving since, crew lead, crew size, homes cleaned, photos). Blocked states (CA, MA, NJ, CT, VT) are refused here because of the recruiting rules. |
+| 1 | **New site** (`/admin/new`) | City, state, phone, street address or the service-area-business toggle (no street). Optional ZIP codes (Census suggestions within 40 miles) and About Us facts. Blocked states (CA, MA, NJ, CT, VT) are refused here because of the recruiting rules. |
 | 2 | **Build page** (`/admin/generate/<key>`) | Keep the tab open, about 30-40 minutes for 10 areas. The browser drives the build one step per request; a refresh or Resume continues from the last finished step and never pays twice. |
 | 3 | **Review** (`/admin/review/<key>`) | Preview (only for a signed-in operator), publish checklist, regenerate a stage, edit the area list. |
 | 4 | Domain | Buy at Porkbun; Vercel: `www.<domain>` = Production, bare domain 308 to www; Porkbun DNS: A `@` and CNAME `www` exactly as Vercel shows (delete Porkbun's parking records first). |
@@ -64,8 +64,10 @@ The step list grows as it goes:
 2. `areas`: which areas the business serves. Web search.
 3. `area-list`: one structured call turning the areas pass into a list of names (at most `MAX_AREAS` = 10).
 4. `area:<slug>`: one web-search pass per area (subdivisions, housing, local conditions, neighbours).
-5. `structure`: one call turning all findings into `ResearchStructured` (areas, subdivisions, housing, conditions,
-   ZIPs, keywords), every item citing source ids.
+5. `structure:<slug>`: one call per area turning that area's findings into its suburb object (subdivisions, housing,
+   conditions), so housing stays on that area.
+6. `structure`: one city-wide call for metro conditions, ZIPs and keywords, then the per-area objects are merged.
+   A draft that already finished the old one-shot `structure` step is left as it is.
 
 Each search pass returns text plus sources (URL, title, short cited quotes) via `citationsToResult()` in `model.ts`.
 `toResearchAndClaims()` (`src/server/pipeline/claims.ts`) keeps only items that cite a real source and turns each into
