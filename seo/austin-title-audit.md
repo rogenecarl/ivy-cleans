@@ -67,4 +67,4 @@ Live production still served some pre-PR-13 titles at audit time (homepage and `
 | `/south-congress-soco` | House cleaning in South Congress, TX from Ivy Cleans. Recurring, deep, and move-out visits for local homes. Request a free quote for your house today. | 150 |
 | `/tarrytown` | House cleaning in Tarrytown, TX from Ivy Cleans. Recurring, deep, and move-out visits for local homes. Request a free quote for your house today. | 145 |
 
-Minneapolis and other cities keep the shared title helpers. Austin overrides live in `src/site/data/austin-pages.ts` and the Austin branches of the page data modules.
+Minneapolis keeps the clone title helpers. Austin and every other generated city use the shared SEO templates.

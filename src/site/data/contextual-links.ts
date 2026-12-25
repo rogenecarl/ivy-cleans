@@ -1,6 +1,7 @@
 // Contextual body links for one city. Nav, header booking, and footer chrome are excluded.
 import type { CityContent } from '@/server/content/types'
 import { cityHref, cityKeyOf } from '@/server/content/interpolate'
+import { isMinneapolis, shortAreaName } from './clone-city'
 import { sitePaths } from './routes'
 import { siteData } from './site'
 import { aboutReady } from './about'
@@ -133,10 +134,9 @@ export function contextualLinkGraph(c: CityContent): ContextualGraph {
     const entry = serviceBySlug(slug)
     if (c.hasSuburbPages) {
       for (const a of areasData(c).areas) {
-        const areaName = a.name === 'South Congress (SoCo)' ? 'South Congress' : a.name
         const label =
-          c.city === 'Austin' && entry
-            ? `${entry.searchName} in ${areaName}`
+          !isMinneapolis(c) && entry
+            ? `${entry.searchName} in ${shortAreaName(a.name)}`
             : a.name
         add(page, a.href, label)
       }

@@ -23,17 +23,18 @@ export function firstSentence(text: string): string {
 }
 
 export function frontPageMeta(c: { city: string; state: string }): { title: string; description: string } {
-  if (c.city === 'Austin' && c.state === 'TX') {
+  if (c.city === 'Minneapolis') {
     return {
-      title: 'House Cleaning in Austin, TX | Ivy Cleans',
-      description:
-        'Ivy Cleans provides house cleaning in Austin, TX, including recurring, deep, and move-out visits for homes, condos, and rentals. Request a quote.',
+      title: `House Cleaning Services in ${c.city}, ${c.state} | Ivy Cleans`,
+      description: metaDescription(
+        `Ivy Cleans provides house cleaning, deep cleaning, and recurring home cleaning in ${c.city}, ${c.state}, plus apartment cleaning for condos and rentals.`,
+      ),
     }
   }
   return {
-    title: `House Cleaning Services in ${c.city}, ${c.state} | Ivy Cleans`,
+    title: `House Cleaning in ${c.city}, ${c.state} | Ivy Cleans`,
     description: metaDescription(
-      `Ivy Cleans provides house cleaning, deep cleaning, and recurring home cleaning in ${c.city}, ${c.state}, plus apartment cleaning for condos and rentals.`,
+      `Ivy Cleans provides house cleaning in ${c.city}, ${c.state}, including recurring, deep, and move-out visits for homes, condos, and rentals. Request a quote.`,
     ),
   }
 }

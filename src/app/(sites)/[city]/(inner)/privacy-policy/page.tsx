@@ -6,7 +6,7 @@ import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { privacyPolicyMeta, privacyPolicyHeader, privacyPolicyParagraphs } from "@/site/data/privacy-policy";
 import { cityFromParams, type CityParams } from "@/site/city-param";
 import { t } from "@/server/content/interpolate";
-import { austinPrivacyMeta, isAustin } from "@/site/data/austin-pages";
+import { isMinneapolis } from "@/site/data/clone-city";
 
 export async function generateMetadata({ params }: { params: CityParams }): Promise<Metadata> {
   const c = await cityFromParams(params);
@@ -14,12 +14,17 @@ export async function generateMetadata({ params }: { params: CityParams }): Prom
   return pageMetadata(
     c,
     "/privacy-policy",
-    isAustin(c)
-      ? austinPrivacyMeta()
-      : {
-          title: t("Privacy Policy | Ivy Cleans {city}, {state}", c),
-          description: privacyPolicyMeta.description,
-        },
+    {
+      title: isMinneapolis(c)
+        ? t("Privacy Policy | Ivy Cleans {city}, {state}", c)
+        : t("Privacy Policy for {city} Clients | Ivy Cleans", c),
+      description: isMinneapolis(c)
+        ? privacyPolicyMeta.description
+        : t(
+            "This policy explains how Ivy Cleans collects, uses, and protects personal information when you visit the {city} site or book a house cleaning.",
+            c,
+          ),
+    },
   );
 }
 

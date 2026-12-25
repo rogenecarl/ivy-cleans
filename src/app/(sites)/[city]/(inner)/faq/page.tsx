@@ -5,7 +5,7 @@ import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { Source_Serif_4 } from "next/font/google";
 import { faqPageMeta, faqPageHeader, faqPageH1, faqPageItemsFor } from "@/site/data/faq-page";
-import { isAustin } from "@/site/data/austin-pages";
+import { isAustin } from "@/site/data/clone-city";
 import JsonLd from "@/site/components/JsonLd";
 import { faqPageJsonLd } from "@/site/data/structured-data";
 import FaqAccordion from "@/site/components/faq-page/FaqAccordion";

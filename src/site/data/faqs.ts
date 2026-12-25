@@ -1,4 +1,9 @@
+import type { CityContent } from '@/server/content/types'
+import { isMinneapolis } from './clone-city'
+
 export type Faq = { q: string; a: string };
+
+/** Minneapolis keeps the live clone FAQ copy. */
 export const faqs: Faq[] = [
   { q: "What types of services are available for household cleaning purposes?", a: "Our selection of cleaning services is extensive, encompassing general household cleaning, thorough cleaning, relocation-related cleaning, as well as home organization." },
   { q: "What is the pricing structure for your residential cleaning services?", a: "The rates we offer are flexible and are determined by factors such as the size and condition of your residence, alongside the specific services you require. We offer complimentary estimates and are more than willing to provide you with a personalized quote that caters to your individual needs." },
@@ -11,3 +16,20 @@ export const faqs: Faq[] = [
   { q: "Are disinfection services offered by your company?", a: "Certainly, we offer disinfection services. Our team will employ high-quality products to ensure thorough sanitization and disinfection of every area and surface within the premises, encompassing bathrooms, kitchens, and bedrooms." },
   { q: "What is the procedure for managing payment?", a: "We authorize a range of payment methods, such as debit cards and all forms credit cards. Full payment is only required after the completion of the service." },
 ];
+
+const sharedFaqs: Faq[] = [
+  { q: "What house cleaning services can I book?", a: "You can book standard, deep, move-out, apartment, Airbnb, post-construction, and pre-listing cleaning. Each service has its own page with what that visit covers." },
+  { q: "How is house cleaning priced?", a: "The quote depends on the size and condition of the home and the visit you need. Estimates are free, and we do not publish a fixed price list." },
+  { q: "What does a standard house cleaning cover?", a: "A standard visit covers dusting, vacuuming, mopping, and cleaning kitchens and baths. We do not offer standalone window cleaning or carpet cleaning; reachable interior glass is wiped as part of a house clean." },
+  { q: "How often should I book house cleaning?", a: "Weekly, biweekly, monthly, or one-time visits all work. Pick the schedule that matches how the home is used." },
+  { q: "What does a deep cleaning visit cover?", a: "A deep clean goes past a regular visit. We wipe baseboards, blinds, vents, and interior glass, and we clean buildup that routine upkeep leaves behind." },
+  { q: "What does move-out cleaning cover?", a: "Move-out cleaning covers every room, including the insides of kitchen and bath surfaces, so the home is ready for the next occupant or a walkthrough." },
+  { q: "Do you offer home organization?", a: "Ask when you request a quote. We can talk through decluttering and organizing living areas and storage if that is part of the visit you need." },
+  { q: "How do I schedule a cleaning?", a: "Call, email, or use the booking form. We will set a visit that fits the home and your calendar." },
+  { q: "Do you disinfect surfaces?", a: "Yes. We clean and disinfect kitchens, baths, and other high-touch surfaces as part of the visit you book." },
+  { q: "How do I pay?", a: "We take debit and credit cards. Payment is due after the visit is finished." },
+];
+
+export function faqsFor(c: Pick<CityContent, 'city'>): Faq[] {
+  return isMinneapolis(c) ? faqs : sharedFaqs
+}

@@ -16,7 +16,6 @@ import { faqPageItemsFor } from '@/site/data/faq-page'
 import { bookData } from '@/site/data/book'
 import { areasWeServeData } from '@/site/data/areas-we-serve'
 import { sitePaths } from '@/site/data/routes'
-import { austinSuburbTitle } from '@/site/data/austin-pages'
 
 const austin = await getCity('austin')
 const minneapolis = await getCity('minneapolis')
@@ -43,6 +42,7 @@ describe('Austin SEO roast fixes', () => {
   it('gives the homepage and packages page different titles', () => {
     expect(frontPageMeta(austin).title).toBe('House Cleaning in Austin, TX | Ivy Cleans')
     expect(csMeta(austin).title).toBe('House Cleaning Packages in Austin, TX | Ivy Cleans')
+    expect(csMeta(austin).title).not.toBe(frontPageMeta(austin).title)
   })
 
   it('keeps homepage and package copy residential', () => {
@@ -116,12 +116,12 @@ describe('Austin Wave 1 pages', () => {
     expect(sitemapPaths(austin)).toContain('/mueller')
     const mueller = austin.research.suburbs.find((s) => s.slug === 'mueller')!
     const data = suburbData(austin, mueller)
-    expect(data.suburbMeta.title).toBe(austinSuburbTitle('Mueller'))
+    expect(data.suburbMeta.title).toBe('House Cleaning in Mueller, TX | Ivy Cleans')
     expect(data.suburbMeta.title.length).toBeLessThanOrEqual(60)
     expect(data.hero.titleLines.join(' ')).toBe('House Cleaning in Mueller, TX')
     expect(data.hero.paragraphs[0]).toContain('Mueller')
     expect(areasWeServeData(austin).areas.some((a) => a.href.endsWith('/mueller'))).toBe(true)
-    expect(areasWeServeData(austin).intro).toContain('Mueller')
+    expect(areasWeServeData(austin).areas.some((a) => a.name === 'Mueller')).toBe(true)
     const hrefs = [
       ...data.hero.links.map((l) => l.href),
       ...data.houseCleaning.links.map((l) => l.href),

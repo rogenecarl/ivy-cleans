@@ -69,10 +69,10 @@ describe('suburbData.nearby', () => {
 
   it('links the neighbours that still exist, through cityHref', () => {
     const { nearby } = suburbData(withNeighbors, { name: a.name, slug: a.slug })
-    expect(nearby.heading).toBe('Nearby areas we also serve')
+    expect(nearby.heading).toBe('Which nearby areas do we also serve?')
     expect(nearby.links).toEqual([
-      { label: b.name, href: `/miami/${b.slug}` },
-      { label: c.name, href: `/miami/${c.slug}` },
+      { label: `${a.name} neighbors ${b.name}`, href: `/miami/${b.slug}` },
+      { label: `${a.name} neighbors ${c.name}`, href: `/miami/${c.slug}` },
     ])
   })
 
