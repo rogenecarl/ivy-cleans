@@ -185,16 +185,22 @@ describe('loadRouting', () => {
    * live site: a Global Config outage, or an unconfigured environment, must
    * degrade to the last deployed map rather than to nothing.
    */
-  const priorEdgeConfig = process.env.EDGE_CONFIG
+  const prior = { GLOBAL_CONFIG: process.env.GLOBAL_CONFIG, EDGE_CONFIG: process.env.EDGE_CONFIG }
+  const unset = () => {
+    delete process.env.GLOBAL_CONFIG
+    delete process.env.EDGE_CONFIG
+  }
 
   afterEach(() => {
-    if (priorEdgeConfig === undefined) delete process.env.EDGE_CONFIG
-    else process.env.EDGE_CONFIG = priorEdgeConfig
+    for (const [k, v] of Object.entries(prior)) {
+      if (v === undefined) delete process.env[k]
+      else process.env[k] = v
+    }
   })
 
   it('returns the build-time JSON when Global Config is not configured at all', async () => {
     // The state every deployment is in today, and the one this must not break.
-    delete process.env.EDGE_CONFIG
+    unset()
     const { loadRouting } = await import('@/server/content/resolve-rewrite')
     const routing = await loadRouting()
 
@@ -210,6 +216,15 @@ describe('loadRouting', () => {
     await expect(loadRouting()).resolves.toBeDefined()
   })
 
+  it('reads the store through the GLOBAL_CONFIG setting Vercel creates today, and still degrades safely', async () => {
+    unset()
+    process.env.GLOBAL_CONFIG = 'https://edge-config.vercel.com/nonexistent?token=nope'
+    const { loadRouting } = await import('@/server/content/resolve-rewrite')
+    const routing = await loadRouting()
+    expect(routing.domains.default).toBe('minneapolis')
+    expect(routing.cityKeys).toContain('minneapolis')
+  })
+
   it('degrades to the deployed map, not to nothing, when the store is unreachable', async () => {
     process.env.EDGE_CONFIG = 'https://edge-config.vercel.com/nonexistent?token=nope'
     const { loadRouting } = await import('@/server/content/resolve-rewrite')
@@ -220,7 +235,7 @@ describe('loadRouting', () => {
   })
 
   it('feeds resolveRewrite unchanged — the pure functions keep their contract', async () => {
-    delete process.env.EDGE_CONFIG
+    unset()
     const { loadRouting, resolveRewrite } = await import('@/server/content/resolve-rewrite')
     const { domains, cityKeys } = await loadRouting()
 
