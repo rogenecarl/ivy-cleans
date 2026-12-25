@@ -1,5 +1,15 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { NominatimGeocoder, checkPlace, checkZip, milesBetween, zipInfo, type GeoPoint } from '@/server/pipeline/geo'
+import {
+  NominatimGeocoder,
+  checkPlace,
+  checkZip,
+  milesBetween,
+  pickGeocodeHit,
+  placeQueries,
+  zipInfo,
+  zipsNear,
+  type GeoPoint,
+} from '@/server/pipeline/geo'
 
 const MPLS: GeoPoint = { lat: 44.9778, lon: -93.265, state: 'MN' }
 const STPAUL: GeoPoint = { lat: 44.9537, lon: -93.09, state: 'MN' }
@@ -36,6 +46,33 @@ describe('checkPlace', () => {
     expect(r.verdict).toBe('far')
     expect(r.reason).toMatch(/miles/)
   })
+
+  it('accepts an in-state subdivision within 40 miles', () => {
+    const edenPrairie: GeoPoint = { lat: 44.8547, lon: -93.4708, state: 'MN' }
+    expect(checkPlace(edenPrairie, MPLS, 'MN').verdict).toBe('ok')
+  })
+})
+
+describe('pickGeocodeHit', () => {
+  const wiNamesake: GeoPoint = { lat: 44.98, lon: -92.75, state: 'WI' }
+  const mnPlace: GeoPoint = { lat: 44.8547, lon: -93.4708, state: 'MN' }
+
+  it('prefers the in-state hit within 40 miles over a namesake in another state', () => {
+    expect(pickGeocodeHit([wiNamesake, mnPlace], { state: 'MN', near: MPLS })).toEqual(mnPlace)
+  })
+
+  it('still returns an out-of-state hit when that is all the map found, so the caller can reject it', () => {
+    expect(pickGeocodeHit([wiNamesake], { state: 'MN', near: MPLS })).toEqual(wiNamesake)
+  })
+})
+
+describe('placeQueries', () => {
+  it('asks for a subdivision as a neighbourhood, then with the city, then with the state', () => {
+    expect(placeQueries('Mueller', 'Austin', 'Austin', 'TX')).toEqual([
+      'Mueller, Austin, TX',
+      'Mueller, TX',
+    ])
+  })
 })
 
 describe('zip table', () => {
@@ -51,6 +88,13 @@ describe('zip table', () => {
 
   it('confirms a ZIP in the right state when the city has no location', () => {
     expect(checkZip('55401', null, 'MN')).toBe('confirmed')
+  })
+
+  it('suggests Census ZIPs within 40 miles of Minneapolis', () => {
+    const suggested = zipsNear(MPLS, 'MN')
+    expect(suggested).toContain('55401')
+    expect(suggested.every((z) => zipInfo(z)?.state === 'MN')).toBe(true)
+    expect(suggested).not.toContain('33101')
   })
 })
 

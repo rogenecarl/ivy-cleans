@@ -65,6 +65,15 @@ describe('prompts', () => {
       expect(prompt).toContain('FINDINGS TEXT HERE')
     })
 
+    it('an area structuring prompt keeps that area’s housing on that area', async () => {
+      const { buildAreaStructuringPrompt } = await import('@/server/pipeline/stages')
+      const prompt = buildAreaStructuringPrompt('AREA FINDINGS', facts, 'North Stubville', ['North Stubville', 'Mock Hollow'])
+      expect(prompt).toContain('North Stubville')
+      expect(prompt).toContain('Mock Hollow')
+      expect(prompt).toMatch(/ONLY this area/)
+      expect(prompt).toContain('AREA FINDINGS')
+    })
+
     it('the front prompt carries the Minneapolis hero as a shape example, marked as such', () => {
       const prompt = buildFrontPrompt(facts, fixtureResearch())
       expect(prompt).toContain(

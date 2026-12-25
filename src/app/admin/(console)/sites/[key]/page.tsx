@@ -48,10 +48,15 @@ export default async function SiteSettingsPage({
 
       {market.ok && (
         <Panel title="Phone and address">
-          {market.address === '' && (
+          {market.address === '' && !market.ops?.serviceAreaBusiness && (
             <p className="mb-3 text-[0.8rem] text-amber-800">No street address yet, so this city can&rsquo;t be published.</p>
           )}
-          <ContactForm cityKey={key} phone={market.phone} address={market.address} />
+          {market.ops?.serviceAreaBusiness && (
+            <p className="mb-3 text-[0.8rem] text-muted-foreground">
+              Service-area business: no street address. Maps stay hidden and LocalBusiness markup uses the city and state only.
+            </p>
+          )}
+          <ContactForm cityKey={key} phone={market.phone} address={market.address} serviceArea={Boolean(market.ops?.serviceAreaBusiness)} />
         </Panel>
       )}
 
@@ -69,13 +74,16 @@ export default async function SiteSettingsPage({
         <>
           <AboutStatus missing={aboutMissing(market.ops)} cityKey={key} />
 
+          <div id="facts">
           <Panel title="Facts">
+
             <p className="mb-4 text-[0.8rem] text-muted-foreground">
               All optional, all printed as typed. Only you can say who cleans here, since when, and what a customer
               actually said. Nothing here is written by the model.
             </p>
-            <FactsForm cityKey={key} fields={formatOpsFields(market.ops)} />
+            <FactsForm cityKey={key} fields={formatOpsFields(market.ops)} city={market.city} stateCode={market.state} />
           </Panel>
+          </div>
 
           <Panel title="Photos">
             <p className="mb-4 text-[0.8rem] text-muted-foreground">

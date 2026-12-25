@@ -45,11 +45,13 @@ export async function updateOpsLogic(key: string, fields: OpsFields): Promise<Ac
     const keepPhotos = (previous: MarketOps | undefined): MarketOps | undefined => {
       const photos = previous?.photos
       const recruiting = previous?.recruiting
-      if (!photos?.length && !recruiting) return built.ops
+      const serviceAreaBusiness = previous?.serviceAreaBusiness
+      if (!photos?.length && !recruiting && !serviceAreaBusiness) return built.ops
       return {
         ...(built.ops ?? {}),
         ...(photos?.length ? { photos } : {}),
         ...(recruiting ? { recruiting } : {}),
+        ...(serviceAreaBusiness ? { serviceAreaBusiness: true } : {}),
       }
     }
 
@@ -211,7 +213,8 @@ export async function updateContactLogic(key: string, input: { phone: string; ad
     const draft = await findDraft(key)
     const doc = await readCityDoc(key)
     if (!draft && !doc) return { ok: false, error: `no draft or published document found for "${key}"` }
-    if (address === '' && doc?.status === 'live') {
+    const sab = Boolean(draft?.facts.serviceAreaBusiness || draft?.facts.ops?.serviceAreaBusiness || doc?.ops?.serviceAreaBusiness)
+    if (address === '' && doc?.status === 'live' && !sab) {
       return { ok: false, error: 'a live city needs a street address; it is printed on the contact page' }
     }
 
@@ -230,7 +233,7 @@ export async function updateContactLogic(key: string, input: { phone: string; ad
           doc.address = address
           doc.contactAddress = address
         } else {
-          doc.address = pendingAddress(doc.city)
+          doc.address = sab ? `${doc.city}, ${doc.state}` : pendingAddress(doc.city)
           delete doc.contactAddress
         }
       }
@@ -256,7 +259,10 @@ export async function listSiteSummaries(): Promise<SiteSummary[]> {
       const draft = row.hasDraft ? await findDraft(row.key).catch(() => null) : null
       const doc = row.status === 'error' ? null : await readCityDoc(row.key)
       const events = draft ? await readProgress(row.key) : []
-      const hasAddress = Boolean(draft ? draft.facts.address : realAddress(doc?.address))
+      const sab = Boolean(
+        draft?.facts.serviceAreaBusiness || draft?.facts.ops?.serviceAreaBusiness || doc?.ops?.serviceAreaBusiness,
+      )
+      const hasAddress = sab || Boolean(draft ? draft.facts.address : realAddress(doc?.address))
       const blockingQuality = doc ? checkQuality(doc).filter((f) => f.blocking).length : 0
       const view = siteStage({ row, lastEventKind: events.at(-1)?.kind ?? null, hasAddress, blockingQuality })
       return { ...row, ...view, totalStages: STAGE_IDS.length, costUsd: costUsd(draft?.usage), hasAddress }

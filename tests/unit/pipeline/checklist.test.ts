@@ -4,7 +4,14 @@ import type { CityContent } from '@/server/content/types'
 import { getCity } from '@/server/content/store'
 
 const doc = (over: Partial<CityContent> = {}) =>
-  ({ city: 'Houston', phone: '713-555-0118', phoneDisplay: '(713) 555-0118', address: '1 Main St, Houston, TX', ...over }) as CityContent
+  ({
+    city: 'Houston',
+    phone: '713-555-0118',
+    phoneDisplay: '(713) 555-0118',
+    address: '1 Main St, Houston, TX',
+    ops: { zips: ['77002'] },
+    ...over,
+  }) as CityContent
 
 const clean = { unchecked: 0, duplicationFindings: 0, invisibleChars: 0, blockingQuality: 0, aboutMissing: [] as string[] }
 const state = (r: ReturnType<typeof publishChecklist>, id: string) => r.items.find((i) => i.id === id)?.state
@@ -14,6 +21,26 @@ describe('publishChecklist', () => {
     const r = publishChecklist({ key: 'houston', doc: doc(), ...clean })
     expect(r.canPublish).toBe(true)
     expect(r.items.every((i) => i.state === 'ok')).toBe(true)
+  })
+
+  it('lets a service-area business publish without a street address', () => {
+    const r = publishChecklist({
+      key: 'austin',
+      doc: doc({ city: 'Austin', address: 'Austin, TX', ops: { serviceAreaBusiness: true } }),
+      ...clean,
+    })
+    expect(r.canPublish).toBe(true)
+    expect(r.items.find((i) => i.id === 'address')).toMatchObject({ state: 'ok', label: 'Service-area business' })
+  })
+
+  it('reminds the operator when no ZIP codes are listed, without blocking publish', () => {
+    const r = publishChecklist({
+      key: 'houston',
+      doc: doc({ ops: {} }),
+      ...clean,
+    })
+    expect(r.canPublish).toBe(true)
+    expect(r.items.find((i) => i.id === 'zips')).toMatchObject({ state: 'todo', required: false })
   })
 
   it('blocks publish on the placeholder address, with an action to Settings', () => {

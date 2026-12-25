@@ -2,7 +2,7 @@
 // claims code could not settle. Anything not confirmed comes out of the research the writers see.
 import type { DraftDoc } from '@/server/content/drafts'
 import { researchFromClaims, type ClaimStatus, type ResearchClaim } from '@/server/pipeline/claims'
-import { checkPlace, checkZip, type GeoPoint, type Geocoder } from '@/server/pipeline/geo'
+import { checkPlace, checkZip, placeQueries, type GeoPoint, type Geocoder } from '@/server/pipeline/geo'
 import { MODELS, type ModelClient } from '@/server/pipeline/model'
 import { FactCheckSchema } from '@/server/pipeline/schemas'
 import { FACT_CHECK_SYSTEM, buildFactCheckPrompt } from './prompts'
@@ -37,10 +37,11 @@ export async function verifyItem(args: {
 
   const cache = (draft.geocodes ??= {})
   // a failed lookup is neutral and not cached, so a resume can try again
+  let cityHint: GeoPoint | null = null
   const locate = async (query: string): Promise<GeoPoint | null> => {
     if (query in cache) return cache[query]
     try {
-      const point = await geocoder.locate(query)
+      const point = await geocoder.locate(query, { state: facts.state, near: cityHint })
       cache[query] = point
       return point
     } catch {
@@ -49,6 +50,7 @@ export async function verifyItem(args: {
   }
 
   const city = await locate(`${facts.city}, ${facts.state}`)
+  cityHint = city
   const areaName = item === CITY_ITEM ? null : (draft.researchFull.suburbs.find((s) => s.slug === item)?.name ?? null)
   const outcome = new Map<string, Outcome>()
 
@@ -61,9 +63,22 @@ export async function verifyItem(args: {
         ...(verdict === 'unconfirmed' ? { reason: `ZIP ${c.text} is not in the Census ZIP list` } : {}),
       })
     } else if (c.kind === 'area' || c.kind === 'subdivision') {
-      const query = c.kind === 'area' ? `${c.text}, ${facts.state}` : `${c.text}, ${areaName ?? facts.city}, ${facts.state}`
-      const place = checkPlace(await locate(query), city, facts.state)
-      if (place.verdict === 'far') outcome.set(c.id, { status: 'unconfirmed', reason: place.reason })
+      const queries = placeQueries(c.text, c.kind === 'subdivision' ? (areaName ?? facts.city) : null, facts.city, facts.state)
+      let far: string | undefined
+      let confirmedNearby = false
+      for (const query of queries) {
+        const found = await locate(query)
+        if (found === null) continue
+        const place = checkPlace(found, city, facts.state)
+        if (place.verdict === 'ok') {
+          confirmedNearby = true
+          break
+        }
+        far = place.reason
+      }
+      // a map hit in-state within 40 miles confirms the place; a namesake far away is not held against it if a later query finds the right one
+      if (confirmedNearby) outcome.set(c.id, { status: 'confirmed' })
+      else if (far) outcome.set(c.id, { status: 'unconfirmed', reason: far })
     }
   }
 

@@ -31,6 +31,7 @@ export async function createDraftAction(formData: FormData): Promise<void> {
     state: field(formData, 'state'),
     phone: field(formData, 'phone'),
     address: field(formData, 'address'),
+    serviceAreaBusiness: field(formData, 'serviceAreaBusiness'),
     // The ops block. Parsed in createDraftFromFields, which already owns
     // turning form text into facts — this just forwards the raw strings.
     zips: field(formData, 'zips'),
@@ -65,4 +66,11 @@ export async function createDraftAction(formData: FormData): Promise<void> {
 export async function checkCityKeyAction(city: string) {
   await requireAdmin()
   return cityKeyStatusLogic(city)
+}
+
+/** Census ZIPs within 40 miles of the city, for the new-site and settings reminders. */
+export async function suggestZipsAction(city: string, state: string): Promise<string[]> {
+  await requireAdmin()
+  const { suggestZipsForCity } = await import('@/server/pipeline/geo')
+  return suggestZipsForCity(city, state)
 }

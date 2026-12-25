@@ -36,6 +36,10 @@ describe('siteStage', () => {
     expect(s.next.href).toBe('/admin/sites/orlando')
   })
 
+  it('a service-area business with no street still counts as having an address for staging', () => {
+    expect(siteStage({ ...base, hasAddress: true, row: row() }).stage).toBe('ready')
+  })
+
   it('a draft with blocking quality findings goes to Review', () => {
     const s = siteStage({ ...base, blockingQuality: 2, row: row() })
     expect(s).toMatchObject({ stage: 'needs-review', reason: '2 quality problems to fix', next: { label: 'Review', href: '/admin/review/orlando' } })

@@ -1,11 +1,11 @@
 // "Before it can go live": every check publish makes, shown before the button rather than after it fails.
 import { ADMIN_BASE } from '@/server/auth/admin-routes'
-import { realAddress } from '@/server/content/interpolate'
+import { isServiceAreaBusiness, realAddress } from '@/server/content/interpolate'
 import type { CityContent, MarketOps } from '@/server/content/types'
 import { contextualLinkGraph } from '@/site/data/contextual-links'
 
 export type CheckItem = {
-  id: 'phone' | 'address' | 'facts' | 'duplication' | 'quality' | 'inbox' | 'about' | 'about-placeholders' | 'inbound'
+  id: 'phone' | 'address' | 'zips' | 'facts' | 'duplication' | 'quality' | 'inbox' | 'about' | 'about-placeholders' | 'inbound'
   state: 'ok' | 'fail' | 'todo'
   required: boolean
   label: string
@@ -65,12 +65,26 @@ export function publishChecklist(input: {
 }): { items: CheckItem[]; canPublish: boolean } {
   const settings = `${ADMIN_BASE}/sites/${input.key}`
   const address = realAddress(input.doc.address)
+  const sab = isServiceAreaBusiness(input.doc.ops)
+  const zips = input.doc.ops?.zips?.length ? input.doc.ops.zips : (input.doc.research?.zips ?? [])
   const dupes = input.duplicationFindings
   const items: CheckItem[] = [
     { id: 'phone', state: input.doc.phone ? 'ok' : 'fail', required: true, label: 'Phone', detail: input.doc.phoneDisplay, action: input.doc.phone ? undefined : { label: 'Add', href: settings } },
-    address
-      ? { id: 'address', state: 'ok', required: true, label: 'Street address', detail: address }
-      : { id: 'address', state: 'fail', required: true, label: 'Street address', detail: 'printed on the contact page', action: { label: 'Add', href: settings } },
+    sab
+      ? { id: 'address', state: 'ok', required: true, label: 'Service-area business', detail: 'no street address; maps stay hidden' }
+      : address
+        ? { id: 'address', state: 'ok', required: true, label: 'Street address', detail: address }
+        : { id: 'address', state: 'fail', required: true, label: 'Street address', detail: 'printed on the contact page', action: { label: 'Add', href: settings } },
+    zips.length > 0
+      ? { id: 'zips', state: 'ok', required: false, label: 'ZIP codes', detail: `${zips.length} listed` }
+      : {
+          id: 'zips',
+          state: 'todo',
+          required: false,
+          label: 'ZIP codes you serve',
+          detail: 'none entered — Census ZIPs within 40 miles are suggested in Settings',
+          action: { label: 'Add', href: `${settings}#facts` },
+        },
     input.unchecked === 0
       ? { id: 'facts', state: 'ok', required: true, label: 'Research facts', detail: 'every fact checked; unconfirmed ones left out' }
       : {

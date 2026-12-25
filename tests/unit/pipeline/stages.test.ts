@@ -227,7 +227,10 @@ describe('pipeline stages', () => {
         'research:research.area.north-stubville',
         'research:research.area.mock-hollow',
         'research:research.area.fixture-heights',
-        'generate:research.structure',
+        'generate:research.structure.north-stubville',
+        'generate:research.structure.mock-hollow',
+        'generate:research.structure.fixture-heights',
+        'generate:research.structure.city',
         // the fact check: one call per area with claims, then the city-wide item
         'generate:verify.house-cleaning-north-stubville',
         'generate:verify.cleaning-services-mock-hollow',
@@ -377,7 +380,10 @@ describe('pipeline stages', () => {
         'research:research.area.north-stubville',
         'research:research.area.mock-hollow',
         'research:research.area.fixture-heights',
-        'generate:research.structure',
+        'generate:research.structure.north-stubville',
+        'generate:research.structure.mock-hollow',
+        'generate:research.structure.fixture-heights',
+        'generate:research.structure.city',
       ])
 
       const draft = await loadDraft(KEY)
@@ -519,7 +525,13 @@ describe('pipeline stages', () => {
       }
       return {
         research: fixtures.research,
-        generated: { ...fixtures.generated, 'research.structure': structured },
+        generated: {
+          ...fixtures.generated,
+          'research.structure': structured,
+          'research.structure.north-stubville': structured.suburbs[0],
+          'research.structure.mock-hollow': structured.suburbs[2],
+          'research.structure.fixture-heights': structured.suburbs[4],
+        },
       }
     }
 

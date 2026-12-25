@@ -10,7 +10,7 @@ import { SubmitButton } from '@/app/admin/_components/submit-button'
 import { ADMIN_SITES } from '@/server/auth/admin-routes'
 import { phoneDigitsFrom, phoneFields, resolveStateCode } from '@/server/pipeline/facts'
 import { cn } from '@/lib/utils'
-import { checkCityKeyAction, createDraftAction } from './actions'
+import { checkCityKeyAction, createDraftAction, suggestZipsAction } from './actions'
 
 // One form, three panels: nothing is created until Start, so leaving halfway leaves nothing behind. Hidden panels
 // stay in the DOM (display:none) so every field and the photos still submit together.
@@ -25,6 +25,9 @@ export function NewSiteWizard() {
   const [state, setState] = useState('')
   const [phone, setPhone] = useState('')
   const [address, setAddress] = useState('')
+  const [serviceArea, setServiceArea] = useState(false)
+  const [zips, setZips] = useState('')
+  const [zipHint, setZipHint] = useState<string[] | null>(null)
   const [about, setAbout] = useState({ crewLead: '', servingSince: '', crewSize: '', homesCleaned: '' })
   const [keyStatus, setKeyStatus] = useState<KeyStatus>(null)
   const [stepError, setStepError] = useState<string | null>(null)
@@ -46,6 +49,18 @@ export function NewSiteWizard() {
     }, 400)
     return () => clearTimeout(timer)
   }, [city])
+
+  useEffect(() => {
+    const name = city.trim()
+    const st = state.trim()
+    if (name === '' || st === '' || resolveStateCode(st) === null) return
+    const timer = setTimeout(() => {
+      suggestZipsAction(name, st)
+        .then((suggested) => setZipHint(suggested))
+        .catch(() => setZipHint(null))
+    }, 500)
+    return () => clearTimeout(timer)
+  }, [city, state])
 
   const digits = phoneDigitsFrom(phone)
   const phoneShown = digits ? phoneFields(digits).phoneDisplay : null
@@ -135,13 +150,68 @@ export function NewSiteWizard() {
             )}
           </div>
           <div>
-            <Label htmlFor="address" className="mb-1.5">
-              Street address
+            <label className="flex items-start gap-2 text-[0.9rem]">
+              <input
+                type="checkbox"
+                name="serviceAreaBusiness"
+                value="on"
+                checked={serviceArea}
+                onChange={(e) => {
+                  setServiceArea(e.target.checked)
+                  if (e.target.checked) setAddress('')
+                }}
+                className="mt-1"
+                data-role="sab-toggle"
+              />
+              <span>
+                Service-area business (no street address)
+                <span className="mt-0.5 block text-[0.8rem] font-normal text-muted-foreground">
+                  Cleaners go to the home. Maps stay hidden, and LocalBusiness markup uses the city and state only.
+                </span>
+              </span>
+            </label>
+          </div>
+          {!serviceArea && (
+            <div>
+              <Label htmlFor="address" className="mb-1.5">
+                Street address
+              </Label>
+              <Input id="address" name="address" value={address} onChange={(e) => setAddress(e.target.value)} className="min-h-11 sm:min-h-9" placeholder="1200 Lake Ave, Orlando, FL 32801" />
+              {address.trim() === '' && (
+                <p className="mt-1 text-[0.8rem] text-amber-800" data-role="address-warning">
+                  You can add this later in Settings, but the site can’t go live without it.
+                </p>
+              )}
+            </div>
+          )}
+          {serviceArea && <input type="hidden" name="address" value="" />}
+          <div>
+            <Label htmlFor="zips" className="mb-1.5">
+              ZIP codes you serve
             </Label>
-            <Input id="address" name="address" value={address} onChange={(e) => setAddress(e.target.value)} className="min-h-11 sm:min-h-9" placeholder="1200 Lake Ave, Orlando, FL 32801" />
-            {address.trim() === '' && (
-              <p className="mt-1 text-[0.8rem] text-amber-800" data-role="address-warning">
-                You can add this later in Settings, but the site can’t go live without it.
+            <Input
+              id="zips"
+              name="zips"
+              value={zips}
+              onChange={(e) => setZips(e.target.value)}
+              className="min-h-11 sm:min-h-9"
+              placeholder="78701, 78702, 78703"
+            />
+            <p className="mt-1 text-[0.8rem] text-muted-foreground" data-role="zip-reminder">
+              Enter every ZIP this branch actually serves. Census data later drops a ZIP that is not real, sits in another
+              state, or is more than 40 miles from the city.
+            </p>
+            {zipHint && zipHint.length > 0 && (
+              <p className="mt-1 text-[0.8rem] text-emerald-800" data-role="zip-suggestions">
+                Census ZIPs within 40 miles:{' '}
+                <button
+                  type="button"
+                  className="underline"
+                  onClick={() => setZips(zipHint.join(', '))}
+                >
+                  use {zipHint.slice(0, 12).join(', ')}
+                  {zipHint.length > 12 ? '…' : ''}
+                </button>
               </p>
             )}
           </div>
@@ -206,7 +276,11 @@ export function NewSiteWizard() {
             <dt className="text-muted-foreground">Phone</dt>
             <dd>{phoneShown ?? phone}</dd>
             <dt className="text-muted-foreground">Street address</dt>
-            <dd className={address.trim() ? '' : 'text-amber-800'}>{address.trim() || 'Not yet — needed before it can go live'}</dd>
+            <dd className={serviceArea || address.trim() ? '' : 'text-amber-800'}>
+              {serviceArea ? 'Service-area business — no street address' : address.trim() || 'Not yet — needed before it can go live'}
+            </dd>
+            <dt className="text-muted-foreground">ZIP codes</dt>
+            <dd>{zips.trim() || 'None yet — add the ZIPs you serve so the home page can list them'}</dd>
             <dt className="text-muted-foreground">About Us</dt>
             <dd>
               {Object.values(about).some((v) => v.trim() !== '')
