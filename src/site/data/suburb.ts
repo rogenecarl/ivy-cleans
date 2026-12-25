@@ -63,6 +63,15 @@ export function areaMoneyLinks(c: CityContent, name: string, slug: string): { la
   ]
 }
 
+function uniqueAreaLinks(links: { label: string; href: string }[]): { label: string; href: string }[] {
+  const seen = new Set<string>()
+  return links.filter((link) => {
+    if (seen.has(link.href)) return false
+    seen.add(link.href)
+    return true
+  })
+}
+
 function suburbTitle(c: CityContent, name: string): string {
   if (isMinneapolis(c)) return `House Cleaning Service in ${name}, ${c.state} | Ivy Cleans`
   return fitTitle(`House Cleaning in ${shortAreaName(name)}, ${c.state}`)
@@ -161,7 +170,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
     otherServices: {
       heading: clone ? 'Our Different Services' : `Which other cleaning services are available in ${short}?`,
       intro: clone ? `Other Services Offered In ${name} Include:` : `These house cleaning services are available in ${short}.`,
-      links: [
+      links: uniqueAreaLinks([
         ...pickOtherServices(c.research.suburbs.find((s) => s.slug === suburb.slug)).map((slug) => ({
           label: clone
             ? `${serviceBySlug(slug)?.name ?? slug} ${name}`
@@ -169,7 +178,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
           href: cityHref(c, `/services/${slug}`),
         })),
         ...(clone ? [] : areaMoneyLinks(c, name, suburb.slug)),
-      ],
+      ]),
     },
 
     // the operator's own photos, or nothing

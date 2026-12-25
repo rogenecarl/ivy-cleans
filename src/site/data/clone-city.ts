@@ -6,6 +6,10 @@ export function isMinneapolis(c: Pick<CityContent, 'city'>): boolean {
   return cityKeyOf(c) === 'minneapolis'
 }
 
+export function isAustin(c: Pick<CityContent, 'city'>): boolean {
+  return cityKeyOf(c) === 'austin'
+}
+
 /** Drop a trailing nickname so long area names stay readable in titles. */
 export function shortAreaName(name: string): string {
   return name.replace(/\s*\([^)]*\)\s*$/, '').trim() || name

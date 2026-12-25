@@ -98,6 +98,13 @@ export function contextualLinkGraph(c: CityContent): ContextualGraph {
 
   // booking + contact + faq + about + blog
   add('/faq', cityHref(c, '/contact'), 'Contact Us')
+  if (c.city === 'Austin') {
+    add('/faq', cityHref(c, '/cleaning-services'), 'Austin house cleaning packages')
+    add('/faq', cityHref(c, '/areas-we-serve'), 'Austin neighborhoods we serve')
+    add('/faq', cityHref(c, '/book-now'), 'request a free Austin cleaning quote')
+    add('/book-now', cityHref(c, '/faq'), 'Read the Austin house cleaning FAQ')
+    add('/book-now', cityHref(c, '/contact'), 'Call or message Ivy Cleans Austin')
+  }
   if (aboutReady(c.ops)) {
     const about = aboutData(c)
     add('/about', about.contact.contactHref, 'Contact Us')
