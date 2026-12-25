@@ -9,7 +9,7 @@ describe('Austin residential rewrite keeps the local opener', () => {
     const { heroParagraphs, serviceIntro } = servicesData(austin)
     const hero = heroParagraphs.join(' ')
     const intro = serviceIntro.join(' ')
-    expect(hero.toLowerCase()).toContain('house cleaning services across austin')
+    expect(hero.toLowerCase()).toContain('house cleaning in austin, tx')
     expect(hero).toContain('since 2024')
     expect(hero).toContain('340 homes')
     expect(intro.toLowerCase()).toContain('recurring house cleaning')

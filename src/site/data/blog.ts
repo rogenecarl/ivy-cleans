@@ -1,16 +1,20 @@
 import type { CityContent } from "@/server/content/types";
 import { cityHref, t } from "@/server/content/interpolate";
 import { areasData, type Area } from "./areas";
+import { austinBlogMeta, isAustin } from "./austin-pages";
 
 // our SEO copy, not the live page's (live: "Blog - Ivy Cleans" / "BLOGS Ivy Cleans news")
-export const blogMeta = (c: CityContent) => ({
-  title: t("House Cleaning Tips in {city}, {state} | Ivy Cleans", c),
-  description: t(
-    "House cleaning tips, local guides, and news from Ivy Cleans in {city}, {state}. Read practical advice, then book the visit that fits your home.",
-    c,
-  ),
-  h1: t("House Cleaning Tips in {city}, {state}", c),
-});
+export const blogMeta = (c: CityContent) =>
+  isAustin(c)
+    ? austinBlogMeta()
+    : {
+        title: t("House Cleaning Tips in {city}, {state} | Ivy Cleans", c),
+        description: t(
+          "House cleaning tips, local guides, and news from Ivy Cleans in {city}, {state}. Read practical advice, then book the visit that fits your home.",
+          c,
+        ),
+        h1: t("House Cleaning Tips in {city}, {state}", c),
+      };
 
 export const BLOG_PAGE_SIZE = 9;
 

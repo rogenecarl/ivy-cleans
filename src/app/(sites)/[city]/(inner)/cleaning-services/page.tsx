@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/site/data/seo";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
-import { csMeta, rooms } from "@/site/data/cleaning-services";
+import { csH1, csMeta, rooms } from "@/site/data/cleaning-services";
 import { cityFromParams, type CityParams } from "@/site/city-param";
 import { siteData } from "@/site/data/site";
 import PlansHeader from "@/site/components/cleaning-services/PlansHeader";
@@ -24,7 +24,7 @@ export default async function CleaningServicesPage({ params }: { params: CityPar
         city={c}
         trail={breadcrumbs(c, { kind: "page", label: "Cleaning Services", path: "/cleaning-services" })}
       />
-      <PlansHeader city={c.city} state={c.state} />
+      <PlansHeader city={c.city} state={c.state} heading={csH1(c)} />
       <PackagesBar innerSite={innerSite} />
       {rooms.map((r, i) => (
         <RoomChecklist key={r.name} room={r} last={i === rooms.length - 1} />

@@ -8,6 +8,14 @@ import { sOpt, suburbSlots } from '@/server/content/slots'
 import { suburbMetaDescription } from './meta'
 import { pickOtherServices } from './other-services'
 import { serviceBySlug } from './services/registry'
+import {
+  austinAreaMoneyLinks,
+  austinSuburbH1,
+  austinSuburbHeadings,
+  austinSuburbMeta,
+  austinSuburbTitle,
+  isAustin,
+} from './austin-pages'
 
 export type SuburbRef = { name: string; slug: string }
 
@@ -42,14 +50,16 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
   return {
     // description from suburb-savage.html; the title gained the brand in the 2026-11 title pass
     suburbMeta: {
-      title: `House Cleaning Service in ${name}, ${c.state} | Ivy Cleans`,
-      description: suburbMetaDescription(name, c.state, areaHook(c, suburb.slug)),
+      title: isAustin(c) ? austinSuburbTitle(name) : `House Cleaning Service in ${name}, ${c.state} | Ivy Cleans`,
+      description: isAustin(c)
+        ? austinSuburbMeta(name)
+        : suburbMetaDescription(name, c.state, areaHook(c, suburb.slug)),
     },
 
     // dump lines 17-21. `intro` (suburb.<slug>.intro) is Task 16's generated
     // per-area hero copy; falls back to the Savage template when absent.
     hero: {
-      titleLines: ['House Cleaning in', `${name}, ${c.state}`],
+      titleLines: isAustin(c) ? austinSuburbH1(name) : ['House Cleaning in', `${name}, ${c.state}`],
       paragraphs:
         intro !== undefined
           ? [intro]
@@ -66,7 +76,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
 
     // dump lines 22-23; generated homes slot when present
     houseCleaning: {
-      heading: `House Cleaning ${name} ${c.state}`,
+      heading: isAustin(c) ? austinSuburbHeadings(name).homes : `House Cleaning ${name} ${c.state}`,
       links: slotLinks(c, homesSlot),
       paragraph:
         homes !== undefined
@@ -79,7 +89,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
 
     // dump lines 24-33; generated local slot when present
     benefits: {
-      heading: `Benefits of House Cleaning ${name}`,
+      heading: isAustin(c) ? austinSuburbHeadings(name).local : `Benefits of House Cleaning ${name}`,
       links: slotLinks(c, localSlot),
       paragraphs:
         local !== undefined
@@ -94,23 +104,35 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
     // dump lines 35-38
     // the areas next to this one, linked only when their pages exist
     nearby: {
-      heading: 'Nearby areas we also serve',
+      heading: isAustin(c) ? austinSuburbHeadings(name).nearby : 'Nearby areas we also serve',
       links: c.hasSuburbPages
         ? (c.research.suburbs.find((s) => s.slug === suburb.slug)?.neighbors ?? [])
             .map((slug) => c.research.suburbs.find((s) => s.slug === slug))
             .filter((s): s is Suburb => s !== undefined)
-            .map((s) => ({ label: s.name, href: cityHref(c, `/${s.slug}`) }))
+            .map((s) => ({
+              label: isAustin(c)
+                ? `${name} neighbors ${s.name === 'South Congress (SoCo)' ? 'South Congress' : s.name}`
+                : s.name,
+              href: cityHref(c, `/${s.slug}`),
+            }))
         : [],
     },
 
     // three services chosen from this area's research, so sibling pages differ
     otherServices: {
-      heading: 'Our Different Services',
-      intro: `Other Services Offered In ${name} Include:`,
-      links: pickOtherServices(c.research.suburbs.find((s) => s.slug === suburb.slug)).map((slug) => ({
-        label: `${serviceBySlug(slug)?.name ?? slug} ${name}`,
-        href: cityHref(c, `/services/${slug}`),
-      })),
+      heading: isAustin(c) ? austinSuburbHeadings(name).other : 'Our Different Services',
+      intro: isAustin(c)
+        ? `These house cleaning services are available in ${name}.`
+        : `Other Services Offered In ${name} Include:`,
+      links: [
+        ...pickOtherServices(c.research.suburbs.find((s) => s.slug === suburb.slug)).map((slug) => ({
+          label: isAustin(c)
+            ? `${serviceBySlug(slug)?.name ?? slug} in ${name}`
+            : `${serviceBySlug(slug)?.name ?? slug} ${name}`,
+          href: cityHref(c, `/services/${slug}`),
+        })),
+        ...(isAustin(c) ? austinAreaMoneyLinks(c, name, suburb.slug) : []),
+      ],
     },
 
     // the operator's own photos, or nothing
