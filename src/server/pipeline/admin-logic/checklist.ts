@@ -1,16 +1,36 @@
 // "Before it can go live": every check publish makes, shown before the button rather than after it fails.
 import { ADMIN_BASE } from '@/server/auth/admin-routes'
 import { realAddress } from '@/server/content/interpolate'
-import type { CityContent } from '@/server/content/types'
+import type { CityContent, MarketOps } from '@/server/content/types'
 import { contextualLinkGraph } from '@/site/data/contextual-links'
 
 export type CheckItem = {
-  id: 'phone' | 'address' | 'facts' | 'duplication' | 'quality' | 'inbox' | 'about' | 'inbound'
+  id: 'phone' | 'address' | 'facts' | 'duplication' | 'quality' | 'inbox' | 'about' | 'about-placeholders' | 'inbound'
   state: 'ok' | 'fail' | 'todo'
   required: boolean
   label: string
   detail: string
   action?: { label: string; href: string }
+}
+
+// Wizard and Settings hints. Distinctive ones (Maria, 340) are enough to warn;
+// crew size 4 or serving-since 2024 alone is too common to flag by itself.
+const ABOUT_PLACEHOLDERS = {
+  crewLead: 'maria',
+  servingSince: '2024',
+  crewSize: 4,
+  homesCleaned: 340,
+} as const
+
+export function aboutPlaceholderFields(ops: MarketOps | undefined): string[] {
+  if (!ops) return []
+  const found: string[] = []
+  if (ops.crewLead?.trim().toLowerCase() === ABOUT_PLACEHOLDERS.crewLead) found.push('crew lead Maria')
+  if (ops.servingSince?.trim() === ABOUT_PLACEHOLDERS.servingSince) found.push('serving since 2024')
+  if (ops.crewSize === ABOUT_PLACEHOLDERS.crewSize) found.push('crew size 4')
+  if (ops.homesCleaned === ABOUT_PLACEHOLDERS.homesCleaned) found.push('340 homes cleaned')
+  const distinctive = found.some((f) => f === 'crew lead Maria' || f === '340 homes cleaned')
+  return distinctive || found.length >= 2 ? found : []
 }
 
 function inboundWarning(doc: CityContent): CheckItem | null {
@@ -79,6 +99,17 @@ export function publishChecklist(input: {
       ? { id: 'about', state: 'ok', required: false, label: 'About Us page', detail: 'on' }
       : { id: 'about', state: 'todo', required: false, label: 'About Us page', detail: `optional · needs ${input.aboutMissing.join(' and ')}`, action: { label: 'Set up', href: `${settings}#about` } },
   ]
+  const placeholders = aboutPlaceholderFields(input.doc.ops)
+  if (placeholders.length > 0) {
+    items.push({
+      id: 'about-placeholders',
+      state: 'todo',
+      required: false,
+      label: 'About Us facts look like form placeholders',
+      detail: placeholders.join(', '),
+      action: { label: 'Set up', href: `${settings}#about` },
+    })
+  }
   const inbound = inboundWarning(input.doc)
   if (inbound) items.push(inbound)
   return { items, canPublish: items.every((i) => !i.required || i.state === 'ok') }

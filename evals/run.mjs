@@ -264,6 +264,9 @@ try {
     const banned = r.quality.filter((f) => f.rule === 'banned-phrase')
     push('banned phrases', banned.length === 0, banned.map((f) => `${f.slot} ${f.detail}`).join('; '))
 
+    const slop = r.quality.filter((f) => f.rule === 'slop-pattern')
+    push('slop patterns', slop.length === 0, slop.map((f) => `${f.slot} ${f.detail}`).join('; '))
+
     const siblings = siblingPairs(r)
     const worst = siblings.reduce((a, b) => (b.score > a.score ? b : a), { score: 0, pair: '—', kind: '' })
     push(

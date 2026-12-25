@@ -68,13 +68,28 @@ describe('prompts', () => {
     it('the front prompt carries the Minneapolis hero as a shape example, marked as such', () => {
       const prompt = buildFrontPrompt(facts, fixtureResearch())
       expect(prompt).toContain(
-        'As a local and insured business, Ivy Cleans is thrilled to be providing cleaning and janitorial services across various areas of Minneapolis.'
+        'Ivy Cleans provides residential house cleaning in Minneapolis. We clean houses, condos, and rentals'
       )
       expect(prompt).toMatch(/never copy its sentences/i)
       expect(prompt).toContain('Ztest Stubville')
       // Keywords and suburb names reach the writer.
       expect(prompt).toContain('cleaning services stubville')
       expect(prompt).toContain('Mock Hollow')
+    })
+
+    it('keeps writer prompts residential and free of the old Minneapolis slop', () => {
+      const prompt = buildFrontPrompt(facts, fixtureResearch())
+      expect(SYSTEM_BASE).toMatch(/residential house cleaning company/)
+      expect(SYSTEM_BASE).not.toMatch(/residential and commercial/)
+      expect(SYSTEM_BASE).toMatch(/ANTI-SLOP/)
+      expect(SYSTEM_BASE).toMatch(/em dashes or en dashes/)
+      expect(SYSTEM_BASE).toMatch(/not just X/)
+      expect(SYSTEM_BASE).toMatch(/direct answer/)
+      expect(prompt).toMatch(/residential house cleaning/)
+      expect(prompt).not.toMatch(/janitorial|workplace|office upkeep|home or business|commercial cleaning/)
+      expect(prompt).not.toContain('assertively declare')
+      expect(prompt).not.toContain('unmatched')
+      expect(prompt).not.toMatch(/[—–]/)
     })
 
     it('does not ship the two exempt one-sentence hero paragraphs (4 and 5) as structural examples', () => {
@@ -92,7 +107,7 @@ describe('prompts', () => {
       )
       // The first two paragraphs are still shown as examples.
       expect(prompt).toContain(
-        'That is why we hold fast to the notion that our services are the top most in the Minneapolis area.',
+        'We keep the same standard on a small apartment and a large house.',
       )
       /*
        * Paragraph 3 is NOT shown any more (Abdi's Orlando review, item 8).
@@ -340,7 +355,7 @@ describe('the research passes', () => {
     it('lists only this area’s subdivisions and forbids adding any', () => {
       const p = buildSuburbPrompt(facts, research, katy)
       expect(p).toContain('Cinco Ranch')
-      expect(p).toMatch(/never add one/)
+      expect(p).toMatch(/never add one/i)
     })
 
     // The load-bearing test: a copySafe:false condition is flood risk, crime
@@ -382,9 +397,9 @@ describe('the research passes', () => {
 
     it('asks for exactly the three paragraphs intro, homes, local', () => {
       const p = buildSuburbPrompt(facts, research, katy)
-      expect(p).toMatch(/1\. intro —/)
-      expect(p).toMatch(/2\. homes —/)
-      expect(p).toMatch(/3\. local —/)
+      expect(p).toMatch(/1\. intro:/)
+      expect(p).toMatch(/2\. homes:/)
+      expect(p).toMatch(/3\. local:/)
     })
 
     it('MODEL_KEYS.suburb(slug) is keyed per area, distinct for each slug', () => {

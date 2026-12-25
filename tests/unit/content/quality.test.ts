@@ -193,7 +193,44 @@ describe('banned phrases', () => {
     // model was never told to avoid.
     expect(BANNED_PHRASES).toContain('nestled in the heart of')
     expect(BANNED_PHRASES).toContain('assertively declare')
+    expect(BANNED_PHRASES).toContain('janitorial')
+    expect(BANNED_PHRASES).toContain('workplace')
     expect(BANNED_PHRASES.length).toBeGreaterThan(10)
+  })
+
+  it('flags commercial drift terms as warnings', () => {
+    const c = doc({ sections: { 'services.serviceIntro': 'We also take janitorial jobs in the workplace.' } })
+    const findings = checkQuality(c)
+    expect(findings.map((f) => f.detail)).toEqual(
+      expect.arrayContaining(['contains "janitorial"', 'contains "workplace"']),
+    )
+    expect(findings.every((f) => f.blocking === false)).toBe(true)
+  })
+})
+
+describe('slop patterns', () => {
+  it('warns on an em dash or en dash without blocking', () => {
+    const em = checkQuality(doc({ sections: { 'deep.whatIs': 'We clean kitchens — then baths.' } }))
+    expect(em).toHaveLength(1)
+    expect(em[0]).toMatchObject({ rule: 'slop-pattern', blocking: false, slot: 'deep.whatIs' })
+    expect(em[0].detail).toMatch(/dash/)
+
+    const en = checkQuality(doc({ sections: { 'deep.whatIs': 'Open 9–5 for quotes.' } }))
+    expect(en[0].rule).toBe('slop-pattern')
+  })
+
+  it('warns on "not just" and "more than just" frames', () => {
+    const notJust = checkQuality(doc({ sections: { 'deep.whatIs': 'We clean the whole house, not just the kitchen.' } }))
+    expect(notJust[0]).toMatchObject({ rule: 'slop-pattern', blocking: false })
+    expect(notJust[0].detail).toContain('not just')
+
+    const more = checkQuality(doc({ sections: { 'deep.whatIs': 'We are more than just a maid service.' } }))
+    expect(more[0].detail).toContain('more than just')
+  })
+
+  it('leaves ordinary hyphens alone', () => {
+    const c = doc({ sections: { 'deep.whatIs': 'A two-story home with a well-used kitchen.' } })
+    expect(checkQuality(c)).toEqual([])
   })
 })
 

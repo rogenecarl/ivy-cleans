@@ -8,66 +8,71 @@ import { isWritableArea } from '@/server/content/slots'
 import { SERVICE_SLUGS, serviceBySlug } from '@/site/data/services/registry'
 import type { ResearchSource } from '@/server/pipeline/sources'
 
-// ── Shape examples: real Minneapolis copy, used as structural models in the prompts ──
+// ── Shape examples: residential Minneapolis copy, used as structural models in the prompts ──
 
 const MPLS_HERO_PARAGRAPHS = [
-  'As a local and insured business, Ivy Cleans is thrilled to be providing cleaning and janitorial services across various areas of Minneapolis. Our experienced team, backed by a life-long dedication to cleanliness, is committed to delivering outstanding house cleaning services that our loyal customers cherish. We are proudly invested in the exceptional results we achieve with every clean. Having established our roots in the industry, we can assertively declare that our business ethos is unmatched. We take care of all cleaning aspects, from all surfaces to the tiniest nooks, and always supersede our client’s expectations, a trait we believe sets us apart.',
-  'That is why we hold fast to the notion that our services are the top most in the Minneapolis area. The cornerstone of our success lies in our diligent effort, our transparent communication, and our spectacular results. No matter what cleaning jobs come our way, we approach each one with the same level of enthusiasm and professionalism. No matter what aspect of our business you scrutinize, it is the epitome of excellence. We have meticulously refined our house cleaning services in Minneapolis, leaving no room for questions.',
-  'Do you have a mess that needs cleaning? Or perhaps you’re after a cleaner household or workplace? Do you have any cleaning project on your radar?',
-  'Whether it’s your home or business, give our professional cleaning company a call today, request your quote, and put our skills to an effective test!',
-  'Call our professional cleaning company Ivy Cleans today, get an estimate of our prices and put us to the test!',
+  'Ivy Cleans provides residential house cleaning in Minneapolis. We clean houses, condos, and rentals, and we work through kitchens, bathrooms, floors, and the dust that sits on trim, blinds, and ceiling fans. Our crew is local and insured. We wipe the surfaces that collect winter grit, clean the rooms you actually use, and leave the home ready to live in. If you want a recurring visit or a one-time clean, tell us about the house and we will quote the work.',
+  'We keep the same standard on a small apartment and a large house. You hear from us about timing, what the visit includes, and anything in the home that needs a closer look. The work is the same either way: dust from the top of the room down, floors cleared of salt and grit, bathrooms cleaned where moisture sits. That is the job we do in Minneapolis, and it is the job we show up to do.',
 ]
 
 const MPLS_SERVICE_INTRO = [
-  'Ivy Cleans is known to provide an array of professional cleaning services including home cleaning services and maid service in Minneapolis and nearby cities. Whether it’s residential or commercial cleaning, or even office upkeep, our team of professional house cleaners, with their years of experience, are equipped to handle any cleaning job, regardless of its size. We utilize top-notch cleaning products and equipment to ensure the best possible results for our clients. Understanding that people lead busy lives, we offer flexible services tailored to their convenience.',
-  'Whether you live in a quiet suburb or the bustling heart of Minneapolis, one thing is certain – dusting is an unavoidable part of maintaining a clean home. With its varied climate, Minneapolis is prone to dust and allergen accumulation. Our dusting services ensure a breathable, dust-free environment for you and your family.',
-  'Given Minneapolis’ infamous cold winters where indoor living is predominant, maintaining clean floors and carpets is vital. Our professional vacuuming services guarantee a home cleared of grime and dust, providing a sanitized and welcoming living environment.',
-  'Just like the janitorial services we offer for local businesses, our residential cleaning services include comprehensive bathroom cleaning – a necessary yet often dreaded task. Despite Minneapolis’ unpredictable weather, it’s essential to ensure a clean and sanitized bathroom environment. Our bathroom cleaning services aim to eliminate germs and bacteria, providing a safe and healthy space for your family.',
-  'The cold and snow-laden winters of Minneapolis might make window cleaning a daunting task but fret not as Ivy Cleans has got you covered. Our professional window cleaners ensure your windows are sparkling clean, free from dirt and streaks, providing a noticeably brighter living space.',
+  'Ivy Cleans provides residential house cleaning in Minneapolis and nearby cities, including recurring visits, deep cleans, and move-out work. Our house cleaners bring their own products and equipment, and they match the cloth and the cleaner to wood, tile, or stone. People here keep full weeks, so we book weekly, every other week, monthly, or once, around the hours you are home. A condo downtown and a house on a quiet street get the same careful pass through the rooms that collect the most use.',
+  'Dusting matters in Minneapolis because the long indoor season keeps windows shut while furnace air moves fine dust through every room. Pollen and grit ride in on shoes after the thaw. We dust from the top of the room down so that film does not settle back onto the furniture you just wiped.',
+  'Vacuuming matters here because winter salt, sand, and slush come in on boots and sit in rugs and entry tile. Once the snow melts, that grit gets walked through the house. We vacuum floors, rugs, and the edges along baseboards so the dirt does not stay in the rooms you live in.',
+  'Bathroom cleaning matters in Minneapolis because cold weather keeps showers closed up and moisture sits on grout, glass, and caulk. We scrub those surfaces, wipe fixtures, and clean the spots where soap and hard water collect. The room is left clean and dry enough for the family that uses it every day.',
+  'Window cleaning matters here because winter film, road salt spray, and spring pollen dull the glass. We clean the panes, sills, and tracks so daylight comes through without a gray haze. A brighter room is the result you notice first.',
 ]
 
 const MPLS_CARD_DUSTING =
-  'Dusting is an essential part of keeping a home clean and healthy. Minneapolis area is known for its diverse climate, which can contribute to the buildup of dust and allergens in homes. Our dusting services ensure that your home is free from dust and other airborne particles, providing a healthier living environment for you and your family.'
+  'Dusting is part of keeping a Minneapolis home clean through the long indoor season. Furnace air moves fine dust onto shelves, blinds, and ceiling fans while the windows stay shut, and spring pollen adds another layer once the thaw starts. Our dusting covers those surfaces from the top of the room down, so the rooms you live in stay clearer between visits.'
 
 const MPLS_CARD_VACUUMING =
-  'Vacuuming is another crucial cleaning service that is particularly important in Minneapolis. The city’s cold winters mean that people spend more time indoors, leading to a buildup of dirt and debris on floors and carpets. Our professional vacuuming services ensure that your home is free from dirt and dust, providing a more pleasant and hygienic living environment.'
+  'Vacuuming matters in Minneapolis because salt, sand, and slush come in on boots for months and settle into rugs, entry tile, and the edges of the floor. After the snow melts, that grit keeps moving through the house. Our vacuuming clears floors, rugs, and baseboard edges so the dirt does not stay where people walk.'
 
 // ── System prompts ──
 
 // shared prefix, byte-identical across stages for a future cache breakpoint
 // The phrasings that mark copy as machine-written; interpolated into SYSTEM_BASE so prompt and checker agree.
 
-export const SYSTEM_BASE = `You write website copy for Ivy Cleans, a local, insured residential and commercial cleaning company. Each Ivy Cleans website serves one specific city, and you are writing that city's copy. Everything you write must read as though the people who actually clean houses in that city wrote it about their own city.
+export const SYSTEM_BASE = `You write website copy for Ivy Cleans, a local, insured residential house cleaning company. Each Ivy Cleans website serves one specific city, and you are writing that city's copy. Everything you write must read as though the people who actually clean houses in that city wrote it about their own city.
 
 VOICE
-- First person plural, always: "we", "our team", "our professional house cleaners". Speak to the reader as "you" and about "your home" — never "the customer", never "clients may wish to".
-- Plain, specific, confident. The register of a good tradesperson explaining the job at your kitchen table — not a brochure, not an advertisement, not a mission statement. Short sentences are fine. Say the concrete thing.
+- First person plural, always: "we", "our team", "our professional house cleaners". Speak to the reader as "you" and about "your home". Never "the customer", never "clients may wish to".
+- Plain, specific, confident. The register of a good tradesperson explaining the job at your kitchen table. Not a brochure, not an advertisement, not a mission statement. Short sentences are fine. Say the concrete thing.
 - Prefer a fact to an adjective. "Tile grout in a 2,400 square foot Cinco Ranch home takes our crew most of a morning" beats "we deliver exceptional results with meticulous attention to detail." A fact a resident recognises is worth more than any amount of praise.
 - Contractions are welcome. Never open a paragraph with the city name followed by a comma, never open with a rhetorical question, and no exclamation marks.
 - Full flowing paragraphs of real sentences. NEVER bullet points, NEVER headings, NEVER markdown, NEVER emoji. Every field you return is plain prose that will be dropped straight into a paragraph tag.
-- The brand name is exactly "Ivy Cleans" — capital I, capital C, no other spelling.
+- The brand name is exactly "Ivy Cleans": capital I, capital C, no other spelling.
 - Use the typographic apostrophe ’ (U+2019) in every contraction and possessive. Never the straight ASCII apostrophe '. Write it’s, the city’s, your family’s.
 - American English, US spelling, and no British idiom.
 
-BANNED — these phrasings are the tells that mark copy as machine-written. Using one fails the page:
-${BANNED_PHRASES.map((p) => `  "${p}"`).join('\n')}
-  "peace of mind" and "exceptional" — at most once per page each.
+RESIDENTIAL ONLY
+- Ivy Cleans cleans homes. Write about houses, apartments, condos, and rentals. Never mention janitorial work, workplaces, offices, commercial cleaning, or business cleaning.
 
-SUBSTANCE — this is what separates a page worth reading from filler
+ANTI-SLOP
+- Do not use em dashes or en dashes. Use a period, a comma, or a new sentence.
+- Do not use "not just X, but Y", "not just X, Y", or "more than just" frames. Say the thing directly.
+- Open the hero with a direct answer: plainly state that we provide residential house cleaning in this city and what the customer gets. No throat-clearing, no "thrilled to", and no scene-setting before the service.
+
+BANNED: these phrasings are the tells that mark copy as machine-written. Using one fails the page:
+${BANNED_PHRASES.map((p) => `  "${p}"`).join('\n')}
+  "peace of mind" and "exceptional": at most once per page each.
+
+SUBSTANCE: this is what separates a page worth reading from filler
 - Name only places that appear in the data you are given: the city, its areas, and the neighborhoods listed for them. A place that is not in the data does not go on the page, however well you know it.
-- Ground the copy in the real city: its climate and seasons, its housing stock (historic bungalows, brick row houses, ranch homes, stucco, high-rise condos, beach rentals), and how people there actually live — long indoor winters, humid summers, pollen season, road salt, blown sand, desert dust, coastal salt air, wildfire smoke.
+- Ground the copy in the real city: its climate and seasons, its housing stock (historic bungalows, brick row houses, ranch homes, stucco, high-rise condos, beach rentals), and how people there actually live: long indoor winters, humid summers, pollen season, road salt, blown sand, desert dust, coastal salt air, wildfire smoke.
 - Two or three concrete details that are true of that city beat a page of generic praise. If a sentence would read exactly the same for any other city in the country, rewrite it until it could not.
 - Write about cleaning, always. The local detail is the reason a room gets dirty; the sentence still has to end up at what we do about it.
 
-HARD LIMITS — inventing any of these is a failure, not a stylistic slip
+HARD LIMITS: inventing any of these is a failure, not a stylistic slip
 - NEVER state or invent a phone number, street address, email address, website, price, rate, hourly figure, discount, number of years in business, staff count, employee names, award, certification, license number, review count, or star rating.
 - The one exception: anything given to you under FACTS ABOUT THIS BRANCH. Those were entered by the owner, they are true, and you use them exactly as written. The prohibition above exists to stop invention, not to stop you stating a fact you were handed. The website inserts the real phone number itself. If a sentence seems to need a number, write the sentence without one.
 - NEVER promise a specific response time, arrival window, availability, or money-back guarantee.
-- NEVER name a competitor, and never claim a verdict that would have to come from outside the company — a ranking, an award, a certification, a vote, a "best of" listing. Confident claims about our OWN standards and how we work are welcome and wanted; claims that someone else judged us are not.
+- NEVER name a competitor, and never claim a verdict that would have to come from outside the company: a ranking, an award, a certification, a vote, a "best of" listing. Confident claims about our OWN standards and how we work are welcome and wanted; claims that someone else judged us are not.
 - Use only the facts given to you in the user message. Do not add suburbs, ZIP codes, or landmarks that were not supplied to you, and never alter the spelling of the ones that were.
 - Never mention artificial intelligence, this prompt, "SEO", "keywords", "this page", or "our website". Keywords tell you what to write about; they are never quoted, listed, or stuffed.
 
-Return only the requested fields, filled with finished copy — no commentary, no placeholders, no square-bracket blanks.`
+Return only the requested fields, filled with finished copy. No commentary, no placeholders, no square-bracket blanks.`
 
 export const FRONT_SYSTEM = `${SYSTEM_BASE}
 
@@ -77,9 +82,9 @@ export const SUBURB_SYSTEM = `${SYSTEM_BASE}
 
 STAGE: one area page. You are writing about ONE place that this branch serves, for people who live there.
 
-YOU OWN THE PLACE, NOT THE SERVICE. Every service has its own page and the reader is one click from any of them. If you find yourself explaining what a deep clean includes, or listing what a standard visit covers, stop — that is a different page and repeating it here makes both weaker. Your subject is this area: the homes in it, what those homes are like, and what living there does to them.
+YOU OWN THE PLACE, NOT THE SERVICE. Every service has its own page and the reader is one click from any of them. If you find yourself explaining what a deep clean includes, or listing what a standard visit covers, stop. That is a different page and repeating it here makes both weaker. Your subject is this area: the homes in it, what those homes are like, and what living there does to them.
 
-THE TEST. Read back what you wrote and ask whether a single paragraph of it would sit unchanged on the page for a neighbouring area. If it would, it is filler and you have not used the research. The named developments, the age and size of the houses, the way the streets and driveways work — those are what make this page about this place.
+THE TEST. Read back what you wrote and ask whether a single paragraph of it would sit unchanged on the page for a neighbouring area. If it would, it is filler and you have not used the research. The named developments, the age and size of the houses, the way the streets and driveways work: those are what make this page about this place.
 
 DO NOT reuse sentence constructions from any example you were shown. Match what an example does, never how it says it. If an example paragraph is short enough that matching its shape would mean reproducing it, write something different instead.`
 
@@ -87,7 +92,7 @@ export const SERVICE_SYSTEM = `${SYSTEM_BASE}
 
 STAGE: the local section of ONE service page. The page already explains what the service is, what it includes and how it is priced, and that copy is shared word-for-word by every city. You are writing the one part that is not shared.
 
-YOU OWN WHAT IS DIFFERENT HERE, NOT WHAT THE SERVICE IS. If you find yourself describing the service — what gets cleaned, what is included, how long it takes in general — stop. That is the copy above you on the same page, and repeating it makes both weaker. Your subject is this city: what its homes, its weather, or the way people live in it changes about doing this particular job.
+YOU OWN WHAT IS DIFFERENT HERE, NOT WHAT THE SERVICE IS. If you find yourself describing the service (what gets cleaned, what is included, how long it takes in general), stop. That is the copy above you on the same page, and repeating it makes both weaker. Your subject is this city: what its homes, its weather, or the way people live in it changes about doing this particular job.
 
 THE TEST. Read back what you wrote and ask whether it would sit unchanged on the same service page for a different city. If it would, you have not used the research and it is filler.
 
@@ -124,15 +129,15 @@ function opsBlock(facts: Facts): string {
   if (!o) return ''
   const lines: string[] = []
   if (o.servingSince) lines.push(`- We have served ${facts.city} since ${o.servingSince}. Say it once, plainly.`)
-  if (o.crewLead) lines.push(`- The crew here is led by ${o.crewLead}. Use the first name once, naturally — never invent a surname.`)
+  if (o.crewLead) lines.push(`- The crew here is led by ${o.crewLead}. Use the first name once, naturally. Never invent a surname.`)
   if (o.crewSize) lines.push(`- The crew is ${o.crewSize} people.`)
   if (o.homesCleaned) lines.push(`- We have cleaned ${o.homesCleaned.toLocaleString()} homes in this market. Use the number as written; do not round it up.`)
   if (o.reviews?.length) {
     lines.push('- Real reviews from customers in this market. Quote at most two, VERBATIM, attributed by first name and area:')
-    for (const r of o.reviews) lines.push(`    "${r.quote}" — ${r.firstName}, ${r.area}`)
+    for (const r of o.reviews) lines.push(`    "${r.quote}" (${r.firstName}, ${r.area})`)
   }
   if (lines.length === 0) return ''
-  return `\nFACTS ABOUT THIS BRANCH — every one of these is true, and you must use each one that appears here. Do not embellish them, do not round them, and do not invent a companion fact to sit beside them.\n${lines.join('\n')}\n`
+  return `\nFACTS ABOUT THIS BRANCH: every one of these is true, and you must use each one that appears here. Do not embellish them, do not round them, and do not invent a companion fact to sit beside them.\n${lines.join('\n')}\n`
 }
 
 
@@ -253,45 +258,45 @@ export function buildFrontPrompt(facts: Facts, research: ResearchOutput): string
   const keywordSection =
     research.keywords.length === 0
       ? ''
-      : `\nSEARCH PHRASES people here use to find a cleaner. Write copy that would genuinely answer these searches — never quote or list them:\n${research.keywords.map((k) => `- ${k}`).join('\n')}\n`
+      : `\nSEARCH PHRASES people here use to find a cleaner. Write copy that would genuinely answer these searches. Never quote or list them:\n${research.keywords.map((k) => `- ${k}`).join('\n')}\n`
 
   return `Write the front-page copy for the Ivy Cleans website serving ${facts.city}, ${facts.stateName}.
 ${opsBlock(facts)}
 ${keywordSection}
-AREAS this branch serves, for your awareness only — do not list them in this copy, they have their own section on the page:
+AREAS this branch serves, for your awareness only. Do not list them in this copy, they have their own section on the page:
 ${suburbList}
 
 Produce three things.
 
-1. heroParagraphs — exactly 5 paragraphs, following this arc, one paragraph per step:
-   1) Who we are and where we work: a local, insured business providing cleaning and janitorial services across ${facts.city}; our experienced team, our care for detail, what our customers get. Roughly 80 to 110 words.
-   2) Confidence: why our work in ${facts.city} stands up to scrutiny — effort, clear communication, results, the same standard on every job regardless of size. Roughly 70 to 90 words.
-   3) Three questions a homeowner in ${facts.city} might actually be asking themselves — about their own house, their schedule, or one specific room — one sentence each, in a single paragraph. Under 35 words in total. Every question must be one this city's conditions make likely; a question that could be asked anywhere is wrong here.
-   4) One sentence: home or business, call our professional cleaning company today and request a quote.
+1. heroParagraphs: exactly 5 paragraphs, following this arc, one paragraph per step:
+   1) Direct answer: plainly state that we provide residential house cleaning in ${facts.city} and what the customer gets: a local, insured crew, the rooms and surfaces we clean, and a home left ready to live in. No throat-clearing. Roughly 80 to 110 words.
+   2) Confidence: why our work in ${facts.city} stands up to scrutiny: effort, clear communication, results, the same standard on every job regardless of size. Roughly 70 to 90 words.
+   3) Three questions a homeowner in ${facts.city} might actually be asking themselves, about their own house, their schedule, or one specific room, one sentence each, in a single paragraph. Under 35 words in total. Every question must be one this city's conditions make likely; a question that could be asked anywhere is wrong here.
+   4) One sentence: call our professional house cleaning company today and request a quote.
    5) One sentence: call Ivy Cleans today and get an estimate. Similar in spirit to paragraph 4 but not a repeat of its wording.
 
-   STRUCTURAL EXAMPLE — this is the Minneapolis version of the first two of these paragraphs. Match its SHAPE, its paragraph lengths and its rhythm; never copy its sentences, and never carry over a Minneapolis detail. This shows the length and structure only — its voice is not the target, the VOICE section above is. Paragraph 3 is deliberately NOT shown: every city that saw the Minneapolis questions wrote the same three.
-${numberedExample(MPLS_HERO_PARAGRAPHS.slice(0, 2))}
+   STRUCTURAL EXAMPLE: this is the Minneapolis version of the first two of these paragraphs. Match its SHAPE, its paragraph lengths and its rhythm; never copy its sentences, and never carry over a Minneapolis detail. This shows the length and structure only. Its voice is not the target, the VOICE section above is. Paragraph 3 is deliberately NOT shown: every city that saw the Minneapolis questions wrote the same three.
+${numberedExample(MPLS_HERO_PARAGRAPHS)}
 
-   Paragraphs 4 and 5 are one sentence each, so there is no shape left to imitate once you match it — write them to the spec in steps 4 and 5 above: a direct call to action, then a request for a quote or estimate close in spirit to it but not a repeat of its wording. Do not imitate a sample sentence for either.
+   Paragraphs 4 and 5 are one sentence each, so there is no shape left to imitate once you match it. Write them to the spec in steps 4 and 5 above: a direct call to action, then a request for a quote or estimate close in spirit to it but not a repeat of its wording. Do not imitate a sample sentence for either.
 
-2. serviceIntro — exactly 5 paragraphs:
-   1) An overview: the range of professional cleaning services we provide in ${facts.city} and nearby areas — residential, commercial, office upkeep, maid service — our experienced house cleaners, quality products and equipment, and flexible scheduling for busy people. Roughly 80 to 100 words.
+2. serviceIntro: exactly 5 paragraphs:
+   1) An overview: residential house cleaning in ${facts.city} and nearby areas, including recurring visits, deep cleans, and move-out work; our experienced house cleaners, quality products and equipment, and flexible scheduling for busy people. Roughly 80 to 100 words.
    2) Dusting, tied to something specific about ${facts.city}: what puts dust and allergens into homes there. 35 to 55 words.
    3) Vacuuming, tied to how the seasons and daily life in ${facts.city} bring dirt onto floors and carpets. 35 to 55 words.
-   4) Bathroom cleaning, tied to the local climate — humidity, damp, hard water, whatever is true there — and ending on germs, safety and a healthy space. 35 to 55 words.
+   4) Bathroom cleaning, tied to the local climate (humidity, damp, hard water, whatever is true there) and ending on germs, safety and a healthy space. 35 to 55 words.
    5) Window cleaning, tied to what actually dirties windows in ${facts.city}, ending on a brighter home. 35 to 55 words.
 
-   STRUCTURAL EXAMPLE — the Minneapolis version of these five paragraphs. Note how each one names a real local condition and then turns to the service. Match the shape, never the sentences. This shows the length and structure only — its voice is not the target, the VOICE section above is.
+   STRUCTURAL EXAMPLE: the Minneapolis version of these five paragraphs. Note how each one names a real local condition and then turns to the service. Match the shape, never the sentences. This shows the length and structure only. Its voice is not the target, the VOICE section above is.
 ${numberedExample(MPLS_SERVICE_INTRO)}
 
-3. cards — one self-contained paragraph for each of the five services, 55 to 75 words each: dusting, vacuuming, bathroom, window, upholstery. Each card names the service, gives the reason it matters specifically in ${facts.city} (climate, housing, how people live), and closes on what our service delivers for the reader's home. These cards sit beside the paragraphs above on the same page — they must cover the same ground WITHOUT reusing their sentences or phrasing.
+3. cards: one self-contained paragraph for each of the five services, 55 to 75 words each: dusting, vacuuming, bathroom, window, upholstery. Each card names the service, gives the reason it matters specifically in ${facts.city} (climate, housing, how people live), and closes on what our service delivers for the reader's home. These cards sit beside the paragraphs above on the same page. They must cover the same ground WITHOUT reusing their sentences or phrasing.
 
-   STRUCTURAL EXAMPLES — the Minneapolis dusting and vacuuming cards. Match their length and construction; write entirely different sentences, and carry over no Minneapolis detail. This shows the length and structure only — its voice is not the target, the VOICE section above is.
+   STRUCTURAL EXAMPLES: the Minneapolis dusting and vacuuming cards. Match their length and construction; write entirely different sentences, and carry over no Minneapolis detail. This shows the length and structure only. Its voice is not the target, the VOICE section above is.
    dusting: ${MPLS_CARD_DUSTING}
    vacuuming: ${MPLS_CARD_VACUUMING}
 
-   Note that the real Minneapolis card and its matching intro paragraph overlap heavily. Yours must not — the two sit on one page and a reader sees both.`
+   Note that the real Minneapolis card and its matching intro paragraph overlap heavily. Yours must not. The two sit on one page and a reader sees both.`
 }
 
 const EXEMPLAR_LOCAL =
@@ -316,7 +321,7 @@ export function buildSuburbPrompt(
   const safe = suburb.conditions.filter((c) => c.copySafe)
   const metroSafe = research.conditions.filter((c) => c.copySafe)
   const conditionLines = [...safe, ...metroSafe]
-    .map((c) => `- ${c.condition} — ${c.implication}`)
+    .map((c) => `- ${c.condition}: ${c.implication}`)
     .join('\n')
 
   const siblings = research.suburbs
@@ -337,7 +342,7 @@ export function buildSuburbPrompt(
 
   return `Write the area-page copy for ${suburb.name}, which this ${facts.city} branch serves.
 ${opsBlock(facts)}
-NAMED DEVELOPMENTS AND NEIGHBORHOODS in ${suburb.name}. Use at least ${nameCount} of these by name. Use only these — never add one:
+NAMED DEVELOPMENTS AND NEIGHBORHOODS in ${suburb.name}. Use at least ${nameCount} of these by name. Use only these. Never add one:
 ${suburb.subdivisions.map((s) => `- ${s}`).join('\n')}${housingSection}${conditionsSection}
 
 OTHER AREAS this branch serves, each with its own page. Do NOT write anything that would sit equally well on one of theirs:
@@ -345,16 +350,16 @@ ${siblings}
 
 Produce three paragraphs.
 
-1. intro — 60 to 90 words. That we clean homes in ${suburb.name}, and one concrete thing about the place that shapes the work. Do not open with the area name followed by a comma. Do not open with a question.
+1. intro: 60 to 90 words. That we clean homes in ${suburb.name}, and one concrete thing about the place that shapes the work. Do not open with the area name followed by a comma. Do not open with a question.
 
-2. homes — 90 to 130 words. What the houses in ${suburb.name} are actually like, naming at least three of the developments above, and what that means for cleaning them: the size of the rooms, the flooring, the age of the fittings, whether these are newer builds or older streets. A reader who lives there should recognise their own house.
+2. homes: 90 to 130 words. What the houses in ${suburb.name} are actually like, naming at least three of the developments above, and what that means for cleaning them: the size of the rooms, the flooring, the age of the fittings, whether these are newer builds or older streets. A reader who lives there should recognise their own house.
 
-3. local — 90 to 130 words. The conditions above, turned into cleaning. What gets into these homes, where it settles, and what we do about it. Lead with what is specific to ${suburb.name} before anything that is true of ${facts.city} generally.
+3. local: 90 to 130 words. The conditions above, turned into cleaning. What gets into these homes, where it settles, and what we do about it. Lead with what is specific to ${suburb.name} before anything that is true of ${facts.city} generally.
 
-   STRUCTURAL EXAMPLE — note only the movement, condition to what it does indoors to the cleaning. Write entirely different sentences and carry over no Houston detail:
+   STRUCTURAL EXAMPLE: note only the movement, condition to what it does indoors to the cleaning. Write entirely different sentences and carry over no Houston detail:
    ${EXEMPLAR_LOCAL}
 
-4. links — up to three phrases you have ALREADY WRITTEN in the three paragraphs above that naturally describe a service this branch offers. For each, give the paragraph it sits in (intro, homes or local), the phrase word for word as it appears there, and the service it belongs to, one of: ${SERVICE_SLUGS.join(', ')}. At least three words, at most sixty characters, and it must read as something a reader would click. Do not write a phrase in order to link it — if nothing fits, return an empty list.`
+4. links: up to three phrases you have ALREADY WRITTEN in the three paragraphs above that naturally describe a service this branch offers. For each, give the paragraph it sits in (intro, homes or local), the phrase word for word as it appears there, and the service it belongs to, one of: ${SERVICE_SLUGS.join(', ')}. At least three words, at most sixty characters, and it must read as something a reader would click. Do not write a phrase in order to link it. If nothing fits, return an empty list.`
 }
 
 /** Prompts read as prose to the model, so a small count is spelled out. */
@@ -378,7 +383,7 @@ export function buildServiceLocalPrompt(
 
   const conditionLines = research.conditions
     .filter((c) => c.copySafe)
-    .map((c) => `- ${c.condition} — ${c.implication}`)
+    .map((c) => `- ${c.condition}: ${c.implication}`)
     .join('\n')
 
   // omit an empty section: a bare header invites invention
@@ -399,13 +404,13 @@ The page already explains what ${entry.name} is, what is included, and how it is
 
 Your section answers one question: what is different about ${entry.name} in ${facts.city} specifically, because of the homes here, the climate, or how people live?${conditionsSection}${areasSection}
 
-90 to 130 words. Use AT MOST TWO of the conditions above — the two that change THIS job most — and ignore the rest. Lead with the more specific of the two.
+90 to 130 words. Use AT MOST TWO of the conditions above, the two that change THIS job most, and ignore the rest. Lead with the more specific of the two.
 
 Working through every condition on the list is what makes six service pages read the same: they all get the same list, and only the service is different. The reader came for one service, not a weather report.
 
-If none of the conditions genuinely change how this service is done here, say so plainly in two sentences rather than padding — "a move-out clean in ${facts.city} is the same job as anywhere; what changes is…" is an honest and useful paragraph, and a better one than three sentences of filler.
+If none of the conditions genuinely change how this service is done here, say so plainly in two sentences rather than padding. "A move-out clean in ${facts.city} is the same job as anywhere; what changes is…" is an honest and useful paragraph, and a better one than three sentences of filler.
 
-links — up to two phrases you have already written above that name one of the areas listed, each with that area's name exactly as listed. The phrase must appear word for word in your paragraph and contain the area name. If none, return an empty list.`
+links: up to two phrases you have already written above that name one of the areas listed, each with that area's name exactly as listed. The phrase must appear word for word in your paragraph and contain the area name. If none, return an empty list.`
 }
 
 /** One area's (or the city-wide) claims with the quoted lines of each claim's sources. */

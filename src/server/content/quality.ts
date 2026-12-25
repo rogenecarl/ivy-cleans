@@ -3,7 +3,7 @@
 // similarity.ts covers duplication. Takes only the document: it runs at publish, after the sidecar is gone.
 // Not checked here: reading level, once-per-page phrases, cross-page convergence (needs a rubric call).
 import { SERVICE_SLUGS, serviceBySlug } from '@/site/data/services/registry'
-import type { CityContent, MarketOps, Suburb } from './types'
+import type { CityContent, Suburb } from './types'
 
 // Defined here, not in pipeline/stages/, to avoid a content -> pipeline cycle; stages/prompts.ts imports it.
 // `peace of mind` / `exceptional` are allowed once per page, which this module can't express.
@@ -24,12 +24,22 @@ export const BANNED_PHRASES: readonly string[] = [
   'assertively declare',
   'put our skills to the test',
   'unmatched',
+  'thrilled to be',
+  'epitome of excellence',
+  'top most',
+  'supersede',
+  'janitorial',
+  'workplace',
+  'office upkeep',
+  'commercial cleaning',
+  'office cleaning',
+  'home or business',
 ]
 
 // subdivisions a page must name: three, capped at what the area has
 export const SUBDIVISIONS_REQUIRED = 3
 
-export type QualityRule = 'entity-coverage' | 'banned-phrase' | 'area-code' | 'unknown-place'
+export type QualityRule = 'entity-coverage' | 'banned-phrase' | 'slop-pattern' | 'area-code' | 'unknown-place'
 
 export interface QualityFinding {
   /** The slot, or the area prefix when the finding spans an area's three slots. */
@@ -139,6 +149,27 @@ function bannedPhrases(sections: CityContent['sections']): QualityFinding[] {
   return out
 }
 
+// Kept off BANNED_PHRASES: Minneapolis clone copy still uses "not just", and the
+// template sweeps read the shared list. Warn only, same as a banned phrase.
+const SLOP_PATTERNS: ReadonlyArray<{ re: RegExp; detail: string }> = [
+  { re: /[—–]/, detail: 'contains an em dash or en dash' },
+  { re: /\bnot just\b/i, detail: 'contains a "not just" frame' },
+  { re: /\bmore than just\b/i, detail: 'contains a "more than just" frame' },
+]
+
+function slopPatterns(sections: CityContent['sections']): QualityFinding[] {
+  const out: QualityFinding[] = []
+  for (const [slot, value] of Object.entries(sections)) {
+    const text = Array.isArray(value) ? value.join(' ') : value
+    for (const pattern of SLOP_PATTERNS) {
+      if (pattern.re.test(text)) {
+        out.push({ slot, rule: 'slop-pattern', detail: pattern.detail, blocking: false })
+      }
+    }
+  }
+  return out
+}
+
 /** Capitalised phrases the copy may use that are not research places. */
 export const PLACE_ALLOW: readonly string[] = ['Ivy Cleans']
 
@@ -178,6 +209,7 @@ export function checkQuality(doc: CityContent): QualityFinding[] {
   const findings = [
     ...entityCoverage(doc.research.suburbs, doc.sections),
     ...bannedPhrases(doc.sections),
+    ...slopPatterns(doc.sections),
     ...areaCode(doc),
     ...unknownPlaces(doc),
   ]
