@@ -18,7 +18,7 @@ import { mapSrc } from "@/site/data/maps";
 import BlogPreview from "@/site/components/BlogPreview";
 import { cityBits } from "@/server/content/store";
 import { listPosts } from "@/server/blog/store";
-import { cityKeyOf } from "@/server/content/interpolate";
+import { cityHref, cityKeyOf } from "@/server/content/interpolate";
 import { cityFromParams, type CityParams } from "@/site/city-param";
 import { siteData } from "@/site/data/site";
 import { servicesData } from "@/site/data/services";
@@ -56,7 +56,12 @@ export default async function Home({ params }: { params: CityParams }) {
       <Intro serviceIntro={serviceIntro} serviceIntroLinks={serviceIntroLinks} bits={bits} />
       <ServiceTypes services={services} />
       <CtaBand site={site} bits={bits} />
-      <Packages packagesIntro={packagesIntro} packages={packages} site={site} />
+      <Packages
+        packagesIntro={packagesIntro}
+        packages={packages}
+        site={site}
+        compareHref={cityHref(c, "/cleaning-services")}
+      />
       {/* id="areas": the target of every area page's "Service Areas" crumb */}
       <ServiceArea
         id="areas"

@@ -7,6 +7,7 @@ import { contactData } from '@/site/data/contact'
 import { faqPageMeta } from '@/site/data/faq-page'
 import { bookData } from '@/site/data/book'
 import { blogMeta } from '@/site/data/blog'
+import { frontPageMeta } from '@/site/data/meta'
 import { siteData } from '@/site/data/site'
 
 const noindex = { robots: { index: false, follow: false } }
@@ -124,7 +125,7 @@ describe('inner page titles name the city', () => {
   }
 
   it('gives every page a different title', () => {
-    const titles = Object.values(metas).map((m) => m.title)
+    const titles = [...Object.values(metas).map((m) => m.title), frontPageMeta(c).title]
     expect(new Set(titles).size).toBe(titles.length)
   })
 })

@@ -62,7 +62,12 @@ describe('item 13 · seven cards, seven pages', () => {
   it('renders each title as a link', () => {
     const { packagesIntro, packages } = packagesData(minneapolis)
     const html = renderToStaticMarkup(
-      <Packages packagesIntro={packagesIntro} packages={packages} site={siteData(minneapolis).site} />,
+      <Packages
+        packagesIntro={packagesIntro}
+        packages={packages}
+        site={siteData(minneapolis).site}
+        compareHref="/cleaning-services"
+      />,
     )
     for (const p of packages) {
       expect(html).toMatch(new RegExp(`<h3[^>]*><a [^>]*href="${p.href}"[^>]*>${p.title.replace(/&/g, '&amp;')}</a></h3>`))
