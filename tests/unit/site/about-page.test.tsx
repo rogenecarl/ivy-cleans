@@ -40,7 +40,7 @@ describe('about page data', () => {
 
   it('prints only what the operator typed, plus the researched area list', () => {
     const about = aboutData(withAbout)
-    expect(about.h1).toBe('About Ivy Cleans in Houston, TX')
+    expect(about.h1).toBe('About Houston House Cleaning')
     expect(about.facts).toEqual([
       { label: 'Serving Houston since', value: 'March 2024' },
       { label: 'Crew', value: '4 people' },
@@ -51,7 +51,7 @@ describe('about page data', () => {
     expect(about.photos).toEqual([ops.photos![1]])
     expect(about.story).toHaveLength(2)
     expect(about.reviews).toHaveLength(1)
-    expect(about.meta.title).toBe('About Ivy Cleans | House Cleaning in Houston, TX')
+    expect(about.meta.title).toBe('About Houston House Cleaning | Ivy Cleans')
     expect(about.meta.description).toContain('serving since March 2024')
   })
 

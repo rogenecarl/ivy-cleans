@@ -8,14 +8,7 @@ import { sOpt, suburbSlots } from '@/server/content/slots'
 import { suburbMetaDescription } from './meta'
 import { pickOtherServices } from './other-services'
 import { serviceBySlug } from './services/registry'
-import {
-  austinAreaMoneyLinks,
-  austinSuburbH1,
-  austinSuburbHeadings,
-  austinSuburbMeta,
-  austinSuburbTitle,
-  isAustin,
-} from './austin-pages'
+import { fitTitle, isMinneapolis, shortAreaName } from './clone-city'
 
 export type SuburbRef = { name: string; slug: string }
 
@@ -32,6 +25,54 @@ export type SuburbData = {
 
 const CTA_LABEL = 'Set an appointment 👈' // dump lines 21, 34, 42
 
+const APARTMENT_ANCHORS = [
+  (n: string) => `Apartment cleaning in ${n}`,
+  (n: string) => `Condo cleaning for ${n} homes`,
+  (n: string) => `Apartment and condo cleaning in ${n}`,
+]
+const AIRBNB_ANCHORS = [
+  (n: string) => `Airbnb cleaning in ${n}`,
+  (n: string) => `Short-term rental cleaning in ${n}`,
+  (n: string) => `Vacation rental cleaning in ${n}`,
+]
+const PACKAGE_ANCHORS = [
+  (n: string) => `Compare ${n} cleaning packages`,
+  (n: string) => `House cleaning packages for ${n}`,
+  (n: string) => `${n} cleaning packages`,
+]
+const PRELISTING_ANCHORS = [
+  (n: string) => `Pre-listing cleaning in ${n}`,
+  (n: string) => `Listing prep cleaning for ${n} homes`,
+  (n: string) => `Real estate cleaning in ${n}`,
+]
+
+function areaIndex(c: CityContent, slug: string): number {
+  const i = c.research.suburbs.findIndex((s) => s.slug === slug)
+  return i < 0 ? 0 : i
+}
+
+/** Extra body links so apartment, Airbnb, and packages pages clear 3 contextual inbound links. */
+export function areaMoneyLinks(c: CityContent, name: string, slug: string): { label: string; href: string }[] {
+  const short = shortAreaName(name)
+  const i = areaIndex(c, slug)
+  return [
+    { label: APARTMENT_ANCHORS[i % APARTMENT_ANCHORS.length](short), href: cityHref(c, '/services/apartment-cleaning') },
+    { label: AIRBNB_ANCHORS[i % AIRBNB_ANCHORS.length](short), href: cityHref(c, '/services/airbnb-cleaning') },
+    { label: PACKAGE_ANCHORS[i % PACKAGE_ANCHORS.length](short), href: cityHref(c, '/cleaning-services') },
+    { label: PRELISTING_ANCHORS[i % PRELISTING_ANCHORS.length](short), href: cityHref(c, '/services/pre-listing-cleaning') },
+  ]
+}
+
+function suburbTitle(c: CityContent, name: string): string {
+  if (isMinneapolis(c)) return `House Cleaning Service in ${name}, ${c.state} | Ivy Cleans`
+  return fitTitle(`House Cleaning in ${shortAreaName(name)}, ${c.state}`)
+}
+
+function suburbH1(c: CityContent, name: string): [string, string] {
+  if (isMinneapolis(c)) return ['House Cleaning in', `${name}, ${c.state}`]
+  return ['House Cleaning in', `${shortAreaName(name)}, ${c.state}`]
+}
+
 // the homes copy describes housing, not the service, so the snippet sells house cleaning in that suburb
 function areaHook(c: CityContent, slug: string): string | undefined {
   const suburb = c.research.suburbs.find((s) => s.slug === slug)
@@ -42,6 +83,8 @@ function areaHook(c: CityContent, slug: string): string | undefined {
 
 export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
   const { name } = suburb
+  const short = shortAreaName(name)
+  const clone = isMinneapolis(c)
   const [introSlot, homesSlot, localSlot] = suburbSlots(suburb.slug)
   const intro = sOpt(c, introSlot)
   const homes = sOpt(c, homesSlot)
@@ -50,16 +93,14 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
   return {
     // description from suburb-savage.html; the title gained the brand in the 2026-11 title pass
     suburbMeta: {
-      title: isAustin(c) ? austinSuburbTitle(name) : `House Cleaning Service in ${name}, ${c.state} | Ivy Cleans`,
-      description: isAustin(c)
-        ? austinSuburbMeta(name)
-        : suburbMetaDescription(name, c.state, areaHook(c, suburb.slug)),
+      title: suburbTitle(c, name),
+      description: suburbMetaDescription(clone ? name : short, c.state, areaHook(c, suburb.slug)),
     },
 
     // dump lines 17-21. `intro` (suburb.<slug>.intro) is Task 16's generated
     // per-area hero copy; falls back to the Savage template when absent.
     hero: {
-      titleLines: isAustin(c) ? austinSuburbH1(name) : ['House Cleaning in', `${name}, ${c.state}`],
+      titleLines: suburbH1(c, name),
       paragraphs:
         intro !== undefined
           ? [intro]
@@ -76,7 +117,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
 
     // dump lines 22-23; generated homes slot when present
     houseCleaning: {
-      heading: isAustin(c) ? austinSuburbHeadings(name).homes : `House Cleaning ${name} ${c.state}`,
+      heading: clone ? `House Cleaning ${name} ${c.state}` : `What does house cleaning in ${short} cover?`,
       links: slotLinks(c, homesSlot),
       paragraph:
         homes !== undefined
@@ -89,7 +130,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
 
     // dump lines 24-33; generated local slot when present
     benefits: {
-      heading: isAustin(c) ? austinSuburbHeadings(name).local : `Benefits of House Cleaning ${name}`,
+      heading: clone ? `Benefits of House Cleaning ${name}` : `Why book house cleaning in ${short}?`,
       links: slotLinks(c, localSlot),
       paragraphs:
         local !== undefined
@@ -104,15 +145,13 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
     // dump lines 35-38
     // the areas next to this one, linked only when their pages exist
     nearby: {
-      heading: isAustin(c) ? austinSuburbHeadings(name).nearby : 'Nearby areas we also serve',
+      heading: clone ? 'Nearby areas we also serve' : 'Which nearby areas do we also serve?',
       links: c.hasSuburbPages
         ? (c.research.suburbs.find((s) => s.slug === suburb.slug)?.neighbors ?? [])
             .map((slug) => c.research.suburbs.find((s) => s.slug === slug))
             .filter((s): s is Suburb => s !== undefined)
             .map((s) => ({
-              label: isAustin(c)
-                ? `${name} neighbors ${s.name === 'South Congress (SoCo)' ? 'South Congress' : s.name}`
-                : s.name,
+              label: clone ? s.name : `${short} neighbors ${shortAreaName(s.name)}`,
               href: cityHref(c, `/${s.slug}`),
             }))
         : [],
@@ -120,18 +159,16 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
 
     // three services chosen from this area's research, so sibling pages differ
     otherServices: {
-      heading: isAustin(c) ? austinSuburbHeadings(name).other : 'Our Different Services',
-      intro: isAustin(c)
-        ? `These house cleaning services are available in ${name}.`
-        : `Other Services Offered In ${name} Include:`,
+      heading: clone ? 'Our Different Services' : `Which other cleaning services are available in ${short}?`,
+      intro: clone ? `Other Services Offered In ${name} Include:` : `These house cleaning services are available in ${short}.`,
       links: [
         ...pickOtherServices(c.research.suburbs.find((s) => s.slug === suburb.slug)).map((slug) => ({
-          label: isAustin(c)
-            ? `${serviceBySlug(slug)?.name ?? slug} in ${name}`
-            : `${serviceBySlug(slug)?.name ?? slug} ${name}`,
+          label: clone
+            ? `${serviceBySlug(slug)?.name ?? slug} ${name}`
+            : `${serviceBySlug(slug)?.name ?? slug} in ${short}`,
           href: cityHref(c, `/services/${slug}`),
         })),
-        ...(isAustin(c) ? austinAreaMoneyLinks(c, name, suburb.slug) : []),
+        ...(clone ? [] : areaMoneyLinks(c, name, suburb.slug)),
       ],
     },
 

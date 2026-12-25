@@ -36,9 +36,11 @@ describe('Orlando title, H1, and snippet alignment', () => {
     expect(cityGuide(orlando)!.h1).toBe(cityGuide(orlando)!.meta.title)
     expect(faqPageH1(orlando)).toBe('House Cleaning FAQ in Orlando, FL')
     expect(faqPageMeta(orlando).title).toContain(faqPageH1(orlando))
-    expect(contactData(orlando).contactHeader.h2a).toBe('Contact Ivy Cleans in Orlando, FL')
-    expect(frontPageMeta(orlando).title.length).toBeGreaterThanOrEqual(45)
+    expect(contactData(orlando).contactHeader.h2a).toBe('House Cleaning Contact in Orlando, FL')
+    expect(contactData(orlando).contactMeta.title).toBe('House Cleaning Contact in Orlando, FL | Ivy Cleans')
+    expect(frontPageMeta(orlando).title).toBe('House Cleaning in Orlando, FL | Ivy Cleans')
     expect(frontPageMeta(orlando).title.length).toBeLessThanOrEqual(60)
+    expect(frontPageMeta(minneapolis).title).toBe('House Cleaning Services in Minneapolis, MN | Ivy Cleans')
   })
 
   it('keeps hub and booking snippets complete and in range', () => {

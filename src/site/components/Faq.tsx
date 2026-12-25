@@ -1,10 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { faqs } from "@/site/data/faqs";
+import { faqs, type Faq as FaqItem } from "@/site/data/faqs";
 
 // Front page only; /home uses HomeFaqStatic.
-export default function Faq({ heading }: { heading?: string }) {
+export default function Faq({ heading, items = faqs }: { heading?: string; items?: FaqItem[] }) {
   // live opens item 0 on load
   const [openIdx, setOpenIdx] = useState<number | null>(0);
   return (
@@ -25,7 +25,7 @@ export default function Faq({ heading }: { heading?: string }) {
             If you need further assistance, please do not hesitate to contact us.
           </p>
           <div>
-            {faqs.map((f, i) => {
+            {items.map((f, i) => {
               const open = openIdx === i;
               const panelId = `front-faq-answer-${i}`;
               return (

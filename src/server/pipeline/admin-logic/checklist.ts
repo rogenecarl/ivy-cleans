@@ -2,14 +2,34 @@
 import { ADMIN_BASE } from '@/server/auth/admin-routes'
 import { realAddress } from '@/server/content/interpolate'
 import type { CityContent } from '@/server/content/types'
+import { contextualLinkGraph } from '@/site/data/contextual-links'
 
 export type CheckItem = {
-  id: 'phone' | 'address' | 'facts' | 'duplication' | 'quality' | 'inbox' | 'about'
+  id: 'phone' | 'address' | 'facts' | 'duplication' | 'quality' | 'inbox' | 'about' | 'inbound'
   state: 'ok' | 'fail' | 'todo'
   required: boolean
   label: string
   detail: string
   action?: { label: string; href: string }
+}
+
+function inboundWarning(doc: CityContent): CheckItem | null {
+  if (!doc.research?.suburbs) return null
+  try {
+    const weak = contextualLinkGraph(doc).orphanMoneyPages
+    if (weak.length === 0) {
+      return { id: 'inbound', state: 'ok', required: false, label: 'Money pages have contextual inbound links', detail: 'each money page has at least 3 body links' }
+    }
+    return {
+      id: 'inbound',
+      state: 'todo',
+      required: false,
+      label: 'Money pages need more contextual links',
+      detail: `${weak.join(', ')} ${weak.length === 1 ? 'has' : 'have'} fewer than 3 contextual inbound links`,
+    }
+  } catch {
+    return { id: 'inbound', state: 'todo', required: false, label: 'Contextual inbound links', detail: 'could not be checked' }
+  }
 }
 
 export function publishChecklist(input: {
@@ -59,5 +79,7 @@ export function publishChecklist(input: {
       ? { id: 'about', state: 'ok', required: false, label: 'About Us page', detail: 'on' }
       : { id: 'about', state: 'todo', required: false, label: 'About Us page', detail: `optional · needs ${input.aboutMissing.join(' and ')}`, action: { label: 'Set up', href: `${settings}#about` } },
   ]
+  const inbound = inboundWarning(input.doc)
+  if (inbound) items.push(inbound)
   return { items, canPublish: items.every((i) => !i.required || i.state === 'ok') }
 }
