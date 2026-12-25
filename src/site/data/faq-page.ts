@@ -50,3 +50,42 @@ export const faqPageItems: FaqPageItem[] = [
     a: "Unfortunately, we only offer house cleaning services and no niche type services such as carpet cleaning and window cleaning.",
   },
 ];
+
+const austinFaqPageItems: FaqPageItem[] = [
+  {
+    q: "How do free quotes work?",
+    a: "Quotes are free. We price each home from the bedroom and bathroom count, the home type, the current condition, whether pets live there, and the visit you want. We do not publish a fixed price list. Send the booking form or call (512) 273-3392 and we will reply with a quote.",
+  },
+  {
+    q: "Should the first visit be a standard clean or a deep clean?",
+    a: "A standard cleaning keeps kitchens, baths, floors, and reachable surfaces in shape. If baseboards, vents, grout, or shower glass have been left for months, book a deep cleaning as the first visit so the house is reset. After that, recurring standard visits are usually enough.",
+  },
+  {
+    q: "Do you clean homes with pets?",
+    a: "Yes. Tell us about dogs, cats, or other pets when you request a quote so we can plan time for hair, tracked-in grit, and the rooms the animals use. We clean homes, condos, and rentals.",
+  },
+  {
+    q: "Do I need to be home during the cleaning?",
+    a: "You can be home or away. If you will be out, tell us how the crew should get in when you book. If someone will be home, we work around occupied rooms as we go.",
+  },
+  {
+    q: "Do you bring supplies and equipment?",
+    a: "Yes. Our cleaners bring the vacuums, cloths, and products needed for a house cleaning visit. If you want a specific product used on a surface, tell us before the visit and have it ready.",
+  },
+  {
+    q: "When do I pay, and do you take cash?",
+    a: "Payment is by debit or credit card after the visit. We do not take cash or checks. The card details collected at booking are charged after the cleaning is finished.",
+  },
+  {
+    q: "Do you offer carpet cleaning or window cleaning?",
+    a: "We offer house cleaning only. Standalone carpet cleaning and standalone window cleaning are not part of the visit. Reachable interior glass is wiped as part of a house clean.",
+  },
+  {
+    q: "Which Austin areas do you serve?",
+    a: "We clean homes in Austin and nearby towns, including Mueller, Round Rock, Georgetown, Cedar Park, Leander, Pflugerville, Hyde Park, Travis Heights, South Congress, and Tarrytown. Open the areas we serve page for each neighborhood.",
+  },
+];
+
+export function faqPageItemsFor(c: CityContent): FaqPageItem[] {
+  return isAustin(c) ? austinFaqPageItems : faqPageItems;
+}

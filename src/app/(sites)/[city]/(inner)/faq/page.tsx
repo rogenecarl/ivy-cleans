@@ -4,7 +4,8 @@ import Link from "next/link";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { Source_Serif_4 } from "next/font/google";
-import { faqPageMeta, faqPageHeader, faqPageH1, faqPageItems } from "@/site/data/faq-page";
+import { faqPageMeta, faqPageHeader, faqPageH1, faqPageItemsFor } from "@/site/data/faq-page";
+import { isAustin } from "@/site/data/austin-pages";
 import JsonLd from "@/site/components/JsonLd";
 import { faqPageJsonLd } from "@/site/data/structured-data";
 import FaqAccordion from "@/site/components/faq-page/FaqAccordion";
@@ -26,6 +27,7 @@ export default async function FaqPage({ params }: { params: CityParams }) {
   // Copy on this page is entirely static; the city is only needed so the
   // "Contact Us" button stays inside a draft city's preview tree.
   const c = await cityFromParams(params);
+  const items = faqPageItemsFor(c);
   return (
     <>
       <Breadcrumbs city={c} trail={breadcrumbs(c, { kind: "page", label: "FAQ", path: "/faq" })} />
@@ -42,7 +44,24 @@ export default async function FaqPage({ params }: { params: CityParams }) {
       <section className="bg-[linear-gradient(180deg,#EEF7F4_20%,#FFFFFF_20%)] px-[1rem] pb-[3rem] md:pb-[4rem] lg:px-0 lg:pb-[9.6rem]">
         <div className="mx-auto max-w-[119rem]">
           <div className="rounded-[4px] border border-[#86C6B0] bg-white pt-[1rem] pr-[2rem] pb-[2rem] pl-[2rem] md:pt-[2rem] md:pr-[3rem] md:pb-[3rem] md:pl-[3rem] lg:pt-[2.8rem] lg:pr-[4.8rem] lg:pb-[4.8rem] lg:pl-[4.8rem]">
-            <FaqAccordion answerClassName={sourceSerif.className} />
+            <FaqAccordion answerClassName={sourceSerif.className} items={items} />
+            {isAustin(c) && (
+              <p className="mt-[3rem] text-[1.7rem] leading-[1.5] text-[#333]">
+                Compare{" "}
+                <Link href={cityHref(c, "/cleaning-services")} className="text-rust underline">
+                  Austin house cleaning packages
+                </Link>
+                , see{" "}
+                <Link href={cityHref(c, "/areas-we-serve")} className="text-rust underline">
+                  Austin neighborhoods we serve
+                </Link>
+                , or{" "}
+                <Link href={cityHref(c, "/book-now")} className="text-rust underline">
+                  request a free Austin cleaning quote
+                </Link>
+                .
+              </p>
+            )}
             <div className="mt-[4rem] text-center">
               <Link
                 href={cityHref(c, "/contact")}
@@ -54,7 +73,7 @@ export default async function FaqPage({ params }: { params: CityParams }) {
           </div>
         </div>
       </section>
-      <JsonLd data={faqPageJsonLd(faqPageItems)} />
+      <JsonLd data={faqPageJsonLd(items)} />
     </>
   );
 }

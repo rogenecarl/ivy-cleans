@@ -32,6 +32,15 @@ export type SuburbData = {
 
 const CTA_LABEL = 'Set an appointment 👈' // dump lines 21, 34, 42
 
+function uniqueAreaLinks(links: { label: string; href: string }[]): { label: string; href: string }[] {
+  const seen = new Set<string>()
+  return links.filter((link) => {
+    if (seen.has(link.href)) return false
+    seen.add(link.href)
+    return true
+  })
+}
+
 // the homes copy describes housing, not the service, so the snippet sells house cleaning in that suburb
 function areaHook(c: CityContent, slug: string): string | undefined {
   const suburb = c.research.suburbs.find((s) => s.slug === slug)
@@ -124,7 +133,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
       intro: isAustin(c)
         ? `These house cleaning services are available in ${name}.`
         : `Other Services Offered In ${name} Include:`,
-      links: [
+      links: uniqueAreaLinks([
         ...pickOtherServices(c.research.suburbs.find((s) => s.slug === suburb.slug)).map((slug) => ({
           label: isAustin(c)
             ? `${serviceBySlug(slug)?.name ?? slug} in ${name}`
@@ -132,7 +141,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
           href: cityHref(c, `/services/${slug}`),
         })),
         ...(isAustin(c) ? austinAreaMoneyLinks(c, name, suburb.slug) : []),
-      ],
+      ]),
     },
 
     // the operator's own photos, or nothing

@@ -2,6 +2,7 @@
 
 exports[`bookData(minneapolis) is stable > book 1`] = `
 {
+  "afterQuote": null,
   "bookFields": [
     {
       "id": "form-field-email",

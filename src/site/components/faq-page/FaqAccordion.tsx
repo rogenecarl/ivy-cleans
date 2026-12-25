@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { faqPageItems } from "@/site/data/faq-page";
+import { faqPageItems, type FaqPageItem } from "@/site/data/faq-page";
 import { ChevronRightIcon } from "@/site/components/Icons";
 
 // /faq accordion (not the front page's Faq.tsx). Opens on item 0 like live. Chevron at 1.5rem stands in for the
@@ -9,14 +9,16 @@ import { ChevronRightIcon } from "@/site/components/Icons";
 // 1.8rem/1.5em Source Serif; 1px #E5E7EB rules.
 export default function FaqAccordion({
   answerClassName = "",
+  items = faqPageItems,
 }: {
   answerClassName?: string;
+  items?: FaqPageItem[];
 }) {
   const [openIdx, setOpenIdx] = useState<number | null>(0);
 
   return (
     <div>
-      {faqPageItems.map((item, i) => {
+      {items.map((item, i) => {
         const open = openIdx === i;
         const panelId = `faq-answer-${i}`;
         return (

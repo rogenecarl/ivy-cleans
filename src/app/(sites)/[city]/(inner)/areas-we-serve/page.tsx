@@ -63,7 +63,7 @@ export default async function AreasWeServePage({ params }: { params: CityParams 
             {guide && (
               <>
                 {" "}
-                For oak pollen, humidity, and hard water, read our{" "}
+                {guide.hubLead}, read our{" "}
                 <Link href={cityHref(c, guide.path)} className="text-rust underline">
                   {guide.h1}
                 </Link>

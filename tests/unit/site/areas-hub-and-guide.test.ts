@@ -12,6 +12,7 @@ import { linkGraph } from '@/site/data/link-graph'
 
 const orlando = await getCity('orlando')
 const minneapolis = await getCity('minneapolis')
+const austin = await getCity('austin')
 
 describe('Orlando suburbs', () => {
   it('includes Winter Garden and Oviedo with the same three generated slots as the other areas', () => {
@@ -62,13 +63,15 @@ describe('areas we serve hub', () => {
 })
 
 describe('Orlando climate guide', () => {
-  it('exists only for Orlando and is linked from the blog and the sitemap', () => {
+  it('exists for Orlando and Austin, and is linked from the blog and the sitemap', () => {
     const guide = cityGuide(orlando)
     expect(guide).not.toBeNull()
     expect(guide!.meta.title.length).toBeLessThanOrEqual(60)
     expect(cityGuide(minneapolis)).toBeNull()
+    expect(cityGuide(austin)).not.toBeNull()
     expect(sitePaths(orlando)).toContain('/cleaning-tips')
     expect(sitemapPaths(orlando)).toContain('/cleaning-tips')
+    expect(sitePaths(austin)).toContain('/cleaning-tips')
     expect(sitePaths(minneapolis)).not.toContain('/cleaning-tips')
     expect(siteData(orlando).innerSite.footerLinks.map((l) => l.href)).toContain(cityHref(orlando, '/cleaning-tips'))
     const graph = linkGraph(orlando)

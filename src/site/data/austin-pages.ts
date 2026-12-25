@@ -83,10 +83,10 @@ export function austinAreasMeta(): { title: string; description: string; h1: str
   return {
     title: 'House Cleaning Areas in Austin, TX | Ivy Cleans',
     description:
-      'Find house cleaning across Austin, TX and nearby towns, including Round Rock, Cedar Park, and Georgetown. Open an area page or book a visit.',
+      'Find house cleaning across Austin, TX and nearby towns, including Mueller, Round Rock, Cedar Park, and Georgetown. Open an area page or book a visit.',
     h1: 'House Cleaning Areas in Austin, TX',
     intro:
-      'Ivy Cleans cleans homes across Austin and nearby towns, including Round Rock, Georgetown, Cedar Park, Leander, Pflugerville, Hyde Park, Travis Heights, South Congress, and Tarrytown. Each area page covers the housing and local conditions our crews work with. Pick a neighborhood below, compare house cleaning packages, or book a visit.',
+      'Ivy Cleans cleans homes across Austin and nearby towns, including Mueller, Round Rock, Georgetown, Cedar Park, Leander, Pflugerville, Hyde Park, Travis Heights, South Congress, and Tarrytown. Each area page covers the housing and local conditions our crews work with. Pick a neighborhood below, compare house cleaning packages, or book a visit.',
   }
 }
 
@@ -140,6 +140,7 @@ export function austinAreaMoneyLinks(c: CityContent, name: string, slug: string)
     'travis-heights': 'Apartment cleaning in Travis Heights',
     'south-congress-soco': 'Condo cleaning off South Congress',
     tarrytown: 'Apartment cleaning near Tarrytown homes',
+    mueller: 'Apartment and condo cleaning in Mueller',
   }
   const airbnbAnchors: Record<string, string> = {
     'round-rock': 'Airbnb turnover cleaning in Round Rock',
@@ -151,6 +152,7 @@ export function austinAreaMoneyLinks(c: CityContent, name: string, slug: string)
     'travis-heights': 'Airbnb cleaning in Travis Heights',
     'south-congress-soco': 'Rental turnover cleaning in South Congress',
     tarrytown: 'Short-term rental cleaning in Tarrytown',
+    mueller: 'Townhome turnover cleaning in Mueller',
   }
   const packageAnchors: Record<string, string> = {
     'round-rock': 'Compare Round Rock cleaning packages',
@@ -162,6 +164,7 @@ export function austinAreaMoneyLinks(c: CityContent, name: string, slug: string)
     'travis-heights': 'Compare Travis Heights cleaning packages',
     'south-congress-soco': 'Compare South Congress cleaning packages',
     tarrytown: 'Compare Tarrytown cleaning packages',
+    mueller: 'Compare Mueller cleaning packages',
   }
   return [
     { label: apartmentAnchors[slug] ?? `Apartment cleaning in ${short}`, href: cityHref(c, '/services/apartment-cleaning') },

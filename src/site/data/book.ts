@@ -4,7 +4,7 @@
 // so `required` refuses it).
 
 import type { CityContent } from "@/server/content/types";
-import { t } from "@/server/content/interpolate";
+import { cityHref, t } from "@/server/content/interpolate";
 import { allServices } from "./services/registry";
 import { austinBookMeta, isAustin } from "./austin-pages";
 import { BOOKING_FIELDS, browserLimits, type BrowserLimits } from "@/server/leads/schema";
@@ -29,6 +29,15 @@ export type BookField =
       placeholder: string;
     };
 
+export type BookAfterQuote = {
+  heading: string;
+  body: string;
+  faqHref: string;
+  faqLabel: string;
+  contactHref: string;
+  contactLabel: string;
+};
+
 export type BookData = {
   bookNowMeta: { title: string; description: string };
   bookLeadIn: {
@@ -41,6 +50,7 @@ export type BookData = {
   };
   bookFields: BookField[];
   bookSubmitLabel: string;
+  afterQuote: BookAfterQuote | null;
   comingSoon: {
     heading: string;
     body: string;
@@ -55,6 +65,7 @@ export type BookData = {
 };
 
 export function bookData(c: CityContent): BookData {
+  const austin = isAustin(c);
   return {
     // our SEO copy, not the live pages' ("Book Now - Ivy Cleans" with no description, "Book - Ivy Cleans")
     bookNowMeta: isAustin(c)
@@ -80,7 +91,7 @@ export function bookData(c: CityContent): BookData {
     bookFields: withLimits([
       {
         kind: "select",
-        label: "What Type of Service Are Your Looking For?",
+        label: austin ? "What type of service are you looking for?" : "What Type of Service Are Your Looking For?",
         id: "form-field-email",
         name: "form_fields[email]",
         required: true,
@@ -95,7 +106,7 @@ export function bookData(c: CityContent): BookData {
       },
       {
         kind: "select",
-        label: "How Would Your Describe Your Home Right Now?",
+        label: austin ? "How would you describe your home right now?" : "How Would Your Describe Your Home Right Now?",
         id: "form-field-field_22aa910",
         name: "form_fields[field_22aa910]",
         required: true,
@@ -110,7 +121,7 @@ export function bookData(c: CityContent): BookData {
               "Pretty Dirty (It’s been awhile since we cleaned, it’s pretty dirty)",
           },
           {
-            value: "Very Diry",
+            value: austin ? "Very Dirty" : "Very Diry",
             label: "Very Dirty (It’s a nightmare, please save me)",
           },
         ],
@@ -133,7 +144,7 @@ export function bookData(c: CityContent): BookData {
       },
       {
         kind: "select",
-        label: "How Soon Are You Looking To Have This Cleaned?",
+        label: austin ? "How soon are you looking to have this cleaned?" : "How Soon Are You Looking To Have This Cleaned?",
         id: "form-field-message",
         name: "form_fields[message]",
         required: true,
@@ -151,11 +162,11 @@ export function bookData(c: CityContent): BookData {
       },
       {
         kind: "text",
-        label: "What’s the Address of the Property?",
+        label: austin ? "What is the address of the property?" : "What’s the Address of the Property?",
         id: "form-field-field_1872bc3",
         name: "form_fields[field_1872bc3]",
         required: true,
-        placeholder: "Message",
+        placeholder: austin ? "Street address" : "Message",
       },
       {
         kind: "text",
@@ -183,7 +194,7 @@ export function bookData(c: CityContent): BookData {
       },
       {
         kind: "select",
-        label: "How Would You Prefer To Be Contacted?",
+        label: austin ? "How would you prefer to be contacted?" : "How Would You Prefer To Be Contacted?",
         id: "form-field-field_1abcd81",
         name: "form_fields[field_1abcd81]",
         required: true,
@@ -197,7 +208,18 @@ export function bookData(c: CityContent): BookData {
     ]),
 
     // live: `<span class="elementor-button-text">Claim </span>`, trailing space dropped
-    bookSubmitLabel: "Claim",
+    bookSubmitLabel: austin ? "Request a quote" : "Claim",
+
+    afterQuote: austin
+      ? {
+          heading: "What happens after you request a quote",
+          body: "The form asks for bedrooms, bathrooms, home type, current condition, pets, and the visit you want. We send a free quote. You can be home or away for the cleaning. Payment is by card after the visit.",
+          faqHref: cityHref(c, "/faq"),
+          faqLabel: "Read the Austin house cleaning FAQ",
+          contactHref: cityHref(c, "/contact"),
+          contactLabel: "Call or message Ivy Cleans Austin",
+        }
+      : null,
 
     // our copy for the post-submit state
     comingSoon: {
