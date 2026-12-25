@@ -7,7 +7,7 @@ import { cityHref } from '@/server/content/interpolate'
 import { jobPath, partnerPath, payLine, recruitingFor, type AreaJobPage, type Recruiting } from '@/server/recruiting/config'
 import { applicationFields, fieldLimits, type FieldLimits } from '@/server/recruiting/schema'
 import type { ApplicationKind } from '@/server/recruiting/types'
-import { austinJobTitle, austinPartnerTitle, isAustin } from '@/site/data/austin-pages'
+import { fitTitle, isMinneapolis, shortAreaName } from './clone-city'
 
 export const PROVIDER_LINK_LABEL = 'Become a Cleaning Provider'
 
@@ -68,9 +68,11 @@ export function recruitingPaths(c: CityContent): string[] {
 
 const TITLE_MAX = 60
 
-// the pay is what a job seeker compares in the results, so it leads the title when it fits; else the brand does
-function jobTitle(place: string, s: Recruiting['settings']): string {
-  const base = `House Cleaning Jobs in ${place}`
+// Minneapolis keeps pay in the title when it fits. Other cities drop the pay range so the title stays short.
+function jobTitle(place: string, s: Recruiting['settings'], clone: boolean): string {
+  const shortPlace = clone ? place : place.replace(/^(.*?),\s*/, (_, name: string) => `${shortAreaName(name)}, `)
+  const base = `House Cleaning Jobs in ${shortPlace}`
+  if (!clone) return fitTitle(base.length <= TITLE_MAX ? base : `Cleaning Jobs in ${shortPlace}`)
   const pay = s.payModel === 'per_job' ? `$${s.payPerJobLow}-$${s.payPerJobHigh} per Job` : `${s.payPercent}% of Each Job`
   const withPay = `${base}: ${pay}`
   return withPay.length <= TITLE_MAX ? withPay : `${base} | Ivy Cleans`
@@ -141,9 +143,7 @@ export function jobPageData(c: CityContent, r: Recruiting, page?: AreaJobPage): 
         ],
         links: [
           ...nearbyPages(r, page).map((p, i) => ({
-            label: isAustin(c)
-              ? `${name === 'South Congress (SoCo)' ? 'South Congress' : name} jobs near ${p.area.name === 'South Congress (SoCo)' ? 'South Congress' : p.area.name}`
-              : nearbyAnchor(p.area.name, i + 2 * r.areaPages.indexOf(page)),
+            label: nearbyAnchor(isMinneapolis(c) ? p.area.name : shortAreaName(p.area.name), i + 2 * r.areaPages.indexOf(page)),
             href: cityHref(c, jobPath(p.slug)),
           })),
           { label: hubAnchor(c.city, r.areaPages.indexOf(page)), href: cityHref(c, jobPath(r.slug)) },
@@ -216,7 +216,7 @@ export function jobPageData(c: CityContent, r: Recruiting, page?: AreaJobPage): 
 
   return {
     meta: {
-      title: isAustin(c) ? austinJobTitle(place) : jobTitle(place, s),
+      title: jobTitle(place, s, isMinneapolis(c)),
       description: `Independent contractor house cleaning jobs in ${place}. Earn ${pay}, choose your jobs and set your own availability.`.slice(0, 160),
     },
     h1: `House Cleaning Jobs in ${place} for Independent Contractors`,
@@ -228,9 +228,9 @@ export function jobPageData(c: CityContent, r: Recruiting, page?: AreaJobPage): 
     open: r.open,
     related: r.partner
       ? [{
-          label: isAustin(c)
-            ? `Austin subcontract work from ${name === 'South Congress (SoCo)' ? 'South Congress' : name}`
-            : 'Run a cleaning business? See subcontract work',
+          label: isMinneapolis(c)
+            ? 'Run a cleaning business? See subcontract work'
+            : `${c.city} subcontract work from ${shortAreaName(name)}`,
           href: cityHref(c, partnerPath(r.slug)),
         }]
       : [],
@@ -258,7 +258,7 @@ export function partnerPageData(c: CityContent, r: Recruiting): PartnerPageData 
 
   return {
     meta: {
-      title: isAustin(c) ? austinPartnerTitle() : `Cleaning Subcontract Work in ${place} | Ivy Cleans`,
+      title: `Cleaning Subcontract Work in ${place} | Ivy Cleans`,
       description: `Residential cleaning subcontract work in the ${c.city} area for cleaning companies and crews with room for more jobs.`,
     },
     h1: `Residential Cleaning Subcontract Work in ${place}`,

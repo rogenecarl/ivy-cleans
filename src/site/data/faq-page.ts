@@ -3,19 +3,21 @@
 
 import type { CityContent } from "@/server/content/types";
 import { t } from "@/server/content/interpolate";
-import { austinFaqMeta, isAustin } from "./austin-pages";
+import { isMinneapolis } from "./clone-city";
 
 // our SEO copy, not the live page's (live: "FAQ - Ivy Cleans" / "Do you accept online bookings?")
-export const faqPageMeta = (c: CityContent) =>
-  isAustin(c)
-    ? austinFaqMeta()
-    : {
-        title: t("House Cleaning FAQ in {city}, {state} | Ivy Cleans", c),
-        description: t(
-          "Answers about booking, payment, equipment, and carpet or window cleaning with Ivy Cleans house cleaning in {city}, {state}. See the FAQ, then book.",
-          c,
-        ),
-      };
+export const faqPageMeta = (c: CityContent) => ({
+  title: t("House Cleaning FAQ in {city}, {state} | Ivy Cleans", c),
+  description: isMinneapolis(c)
+    ? t(
+        "Answers about booking, payment, equipment, and carpet or window cleaning with Ivy Cleans house cleaning in {city}, {state}. See the FAQ, then book.",
+        c,
+      )
+    : t(
+        "Answers about booking, payment, equipment, and what a house cleaning visit covers in {city}, {state}. Read the FAQ, then request a quote from Ivy Cleans.",
+        c,
+      ),
+});
 
 export const faqPageHeader = {
   overline: "QUESTIONS", // faq dump line 30

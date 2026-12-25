@@ -1,27 +1,33 @@
 import type { CityContent } from "@/server/content/types";
 import { cityHref, t } from "@/server/content/interpolate";
 import { allServices } from "./services/registry";
-import { austinPackagesH1, austinPackagesMeta, isAustin } from "./austin-pages";
+import { isMinneapolis } from "./clone-city";
 
 // our SEO copy, not the live page's: live had a city-less title and a description scraped from the page text
-export const csMeta = (c: CityContent) =>
-  isAustin(c)
-    ? austinPackagesMeta()
-    : {
-        title: t("House Cleaning Packages in {city}, {state} | Ivy Cleans", c),
-        description: t(
-          "Compare house cleaning services in {city}, {state}: Basic, Deep, and Moving packages from Ivy Cleans, with a room-by-room list of what each visit covers.",
-          c,
-        ),
-      };
+export const csMeta = (c: CityContent) => ({
+  title: t("House Cleaning Packages in {city}, {state} | Ivy Cleans", c),
+  description: isMinneapolis(c)
+    ? t(
+        "Compare house cleaning services in {city}, {state}: Basic, Deep, and Moving packages from Ivy Cleans, with a room-by-room list of what each visit covers.",
+        c,
+      )
+    : t(
+        "Compare house cleaning packages in {city}, {state}: Basic, Deep, and Moving visits from Ivy Cleans, with a room-by-room list of what each visit covers.",
+        c,
+      ),
+});
 
 export const csH1 = (c: CityContent) =>
-  isAustin(c) ? austinPackagesH1() : t("House Cleaning Services in {city}, {state}", c);
+  isMinneapolis(c)
+    ? t("House Cleaning Services in {city}, {state}", c)
+    : t("House Cleaning Packages in {city}, {state}", c);
 
 export const tiers = ["Basic", "Deep", "Moving"] as const;
 
 export const csServicesSection = (c: CityContent) => ({
-  heading: t("House cleaning services in {city}", c),
+  heading: isMinneapolis(c)
+    ? t("House cleaning services in {city}", c)
+    : t("Which house cleaning services are available in {city}?", c),
   intro: t("Each {city} cleaning service has its own page with what that visit covers.", c),
 });
 

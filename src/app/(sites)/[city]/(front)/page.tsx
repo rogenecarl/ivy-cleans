@@ -13,7 +13,7 @@ import Reviews from "@/site/components/Reviews";
 import Faq from "@/site/components/Faq";
 import JsonLd from "@/site/components/JsonLd";
 import { faqPageJsonLd, localBusinessJsonLd } from "@/site/data/structured-data";
-import { faqs } from "@/site/data/faqs";
+import { faqsFor } from "@/site/data/faqs";
 import { mapSrc } from "@/site/data/maps";
 import BlogPreview from "@/site/components/BlogPreview";
 import { cityBits } from "@/server/content/store";
@@ -27,7 +27,7 @@ import { packagesData } from "@/site/data/packages";
 import RecruitBand from "@/site/components/recruiting/RecruitBand";
 import { homeRecruitBand } from "@/site/data/recruiting";
 import { areasData } from "@/site/data/areas";
-import { austinFrontH1, austinHomeHeadings, isAustin } from "@/site/data/austin-pages";
+import { isMinneapolis } from "@/site/data/clone-city";
 
 // title verbatim from ivycleans.html (page 2035). Lives here, not on the root layout, so /book-now doesn't inherit it.
 export async function generateMetadata({
@@ -50,7 +50,8 @@ export default async function Home({ params }: { params: CityParams }) {
   const { packagesIntro, packages } = packagesData(c);
   const { areas } = areasData(c);
   const recruit = homeRecruitBand(c);
-  const austin = isAustin(c) ? austinHomeHeadings() : undefined;
+  const clone = isMinneapolis(c);
+  const faqs = faqsFor(c);
   return (
     <main>
       <Hero
@@ -58,15 +59,15 @@ export default async function Home({ params }: { params: CityParams }) {
         heroParagraphs={heroParagraphs}
         heroLinks={heroLinks}
         bits={bits}
-        heading={austin ? austinFrontH1() : undefined}
+        heading={clone ? undefined : `House Cleaning in ${c.city}, ${c.state}`}
       />
       <FeaturedIn />
       <Intro
         serviceIntro={serviceIntro}
         serviceIntroLinks={serviceIntroLinks}
         bits={bits}
-        heading={austin?.intro}
-        priorityHeading={austin ? "How Ivy Cleans works in Austin" : undefined}
+        heading={clone ? undefined : `What house cleaning in ${c.city} covers`}
+        priorityHeading={clone ? undefined : `How Ivy Cleans works in ${c.city}`}
       />
       <ServiceTypes services={services} />
       <CtaBand site={site} bits={bits} />
@@ -75,7 +76,7 @@ export default async function Home({ params }: { params: CityParams }) {
         packages={packages}
         site={site}
         compareHref={cityHref(c, "/cleaning-services")}
-        heading={austin?.packages}
+        heading={clone ? undefined : "Which house cleaning package fits your home?"}
       />
       {/* id="areas": the target of every area page's "Service Areas" crumb */}
       <ServiceArea
@@ -84,13 +85,13 @@ export default async function Home({ params }: { params: CityParams }) {
         bits={bits}
         mapSrc={mapSrc(c, "front")}
         hasSuburbPages={c.hasSuburbPages}
-        areaHeading={austin?.areas}
+        areaHeading={clone ? undefined : `Where does Ivy Cleans clean in ${c.city}?`}
       />
       <Values bits={bits} />
       <CtaBand site={site} bits={bits} />
       <BeforeAfter site={site} />
       <Reviews reviews={c.ops?.reviews ?? []} />
-      <Faq heading={austin?.faq} />
+      <Faq heading={clone ? undefined : `What do ${c.city} customers ask before booking?`} items={faqs} />
       <CtaBand site={site} bits={bits} />
       <BlogPreview c={c} posts={posts} />
       {recruit && <RecruitBand band={recruit} />}

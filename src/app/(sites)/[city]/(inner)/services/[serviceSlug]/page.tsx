@@ -27,7 +27,7 @@ import { localBusinessJsonLd, serviceJsonLd } from "@/site/data/structured-data"
 import JsonLd from "@/site/components/JsonLd";
 import { cityBits } from "@/server/content/store";
 import type { ServiceEntry } from "@/site/data/services/registry";
-import { isAustin } from "@/site/data/austin-pages";
+import { isMinneapolis, shortAreaName } from "@/site/data/clone-city";
 
 // Shared home for all seven services; an unregistered slug 404s via resolveService(). The [slug] route still owns
 // suburb slugs and redirects the two old service URLs here.
@@ -85,17 +85,27 @@ export default async function ServicePage({ params }: { params: ServiceParams })
   );
 }
 
+function serviceBuyerHeadings(searchName: string, city: string) {
+  const topic = searchName.toLowerCase();
+  return {
+    whatIs: `What is ${topic} in ${city}?`,
+    benefits: `What are the benefits of ${topic} in ${city}?`,
+    services: `What does ${topic} in ${city} include?`,
+    whyChoose: `Why book ${topic} with Ivy Cleans in ${city}?`,
+  };
+}
+
 // every service page links every area: same block, map and hasSuburbPages rule as the front page
 function WhereWeDoIt({ c, entry }: { c: CityContent; entry: ServiceEntry }) {
   return (
     <ServiceArea
       areas={
-        isAustin(c)
-          ? areasData(c).areas.map((area) => ({
+        isMinneapolis(c)
+          ? areasData(c).areas
+          : areasData(c).areas.map((area) => ({
               ...area,
-              label: `${entry.searchName} in ${area.name === "South Congress (SoCo)" ? "South Congress" : area.name}`,
+              label: `${entry.searchName} in ${shortAreaName(area.name)}`,
             }))
-          : areasData(c).areas
       }
       bits={cityBits(c)}
       mapSrc={mapSrc(c, "front")}
@@ -127,18 +137,11 @@ function TemplateService({
     whyChoose,
   } = content(c);
   const alignedHero = { ...hero, h1: serviceH1(entry, c) };
-  const austinHeadings = isAustin(c)
-    ? {
-        whatIs: `What is ${entry.searchName.toLowerCase()} in Austin?`,
-        benefits: `What are the benefits of ${entry.searchName.toLowerCase()} in Austin?`,
-        services: `What does ${entry.searchName.toLowerCase()} in Austin include?`,
-        whyChoose: `Why book ${entry.searchName.toLowerCase()} with Ivy Cleans in Austin?`,
-      }
-    : undefined;
-  const pageWhatIs = austinHeadings ? { ...whatIs, h2: austinHeadings.whatIs } : whatIs;
-  const pageBenefits = austinHeadings ? { ...benefits, h2: austinHeadings.benefits } : benefits;
-  const pageServices = austinHeadings ? { ...services, h2: austinHeadings.services } : services;
-  const pageWhyChoose = austinHeadings ? { ...whyChoose, h2: austinHeadings.whyChoose } : whyChoose;
+  const headings = isMinneapolis(c) ? undefined : serviceBuyerHeadings(entry.searchName, c.city);
+  const pageWhatIs = headings ? { ...whatIs, h2: headings.whatIs, h2BreakAfter: undefined } : whatIs;
+  const pageBenefits = headings ? { ...benefits, h2: headings.benefits } : benefits;
+  const pageServices = headings ? { ...services, h2: headings.services } : services;
+  const pageWhyChoose = headings ? { ...whyChoose, h2: headings.whyChoose } : whyChoose;
   // The four "Set an appointment" CTAs used to hardcode "/book"; sourcing them
   // from innerSite keeps a draft city's preview inside its own tree.
   const { innerSite } = siteData(c);
@@ -167,29 +170,18 @@ function TemplateService({
 function MoveOutPage({ c, entry }: { c: CityContent; entry: ServiceEntry }) {
   const { moveHero, whyMoveOut, included, whyIvy, cost } = moveOutData(c);
   const { innerSite } = siteData(c);
+  const clone = isMinneapolis(c);
   return (
     <>
       <MoveHero moveHero={{ ...moveHero, h1: serviceH1(entry, c) }} bookHref={innerSite.bookUrl} />
       <WhyMoveOut
         whyMoveOut={
-          isAustin(c)
-            ? { ...whyMoveOut, h2: "What does move out cleaning in Austin cover?" }
-            : whyMoveOut
+          clone ? whyMoveOut : { ...whyMoveOut, h2: `What does move out cleaning in ${c.city} cover?` }
         }
         bookHref={innerSite.bookUrl}
       />
-      <IncludedServices
-        included={
-          isAustin(c)
-            ? { ...included, h2: "What services are included in a move-out cleaning?" }
-            : included
-        }
-      />
-      <WhyIvy
-        whyIvy={
-          isAustin(c) ? { ...whyIvy, h2: "Why book move out cleaning in Austin?" } : whyIvy
-        }
-      />
+      <IncludedServices included={included} />
+      <WhyIvy whyIvy={clone ? whyIvy : { ...whyIvy, h2: `Why book move out cleaning in ${c.city}?` }} />
       <Cost cost={cost} bookHref={innerSite.bookUrl} />
     </>
   );

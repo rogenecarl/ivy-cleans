@@ -2,7 +2,7 @@ import type { CityContent, MarketPhoto, MarketReview } from '@/server/content/ty
 import { cityHref, realAddress } from '@/server/content/interpolate'
 import { ABOUT_STORY_SLOT, aboutReady, sinceLabel } from '@/server/pipeline/about'
 import { metaDescription } from './meta'
-import { austinAboutMeta, isAustin } from './austin-pages'
+import { isMinneapolis } from './clone-city'
 
 export { aboutReady }
 
@@ -32,22 +32,22 @@ export function aboutData(c: CityContent): AboutData {
   const crewPhoto = photos.find((p) => /\bcrew\b/i.test(p.alt))
 
   return {
-    meta: isAustin(c)
-      ? austinAboutMeta()
-      : {
-          title: `About Ivy Cleans | House Cleaning in ${c.city}, ${c.state}`,
-          description: metaDescription(
-            [
-              `Ivy Cleans in ${c.city}`,
-              ops.servingSince ? `serving since ${sinceLabel(ops.servingSince)}` : '',
-              ops.crewLead ? `led by ${ops.crewLead}` : '',
-            ]
-              .filter(Boolean)
-              .join(', ')
-              .concat('. Who we are, how the crew works, and what local house cleaning customers say.'),
-          ),
-        },
-    h1: isAustin(c) ? 'About Austin House Cleaning' : `About Ivy Cleans in ${c.city}, ${c.state}`,
+    meta: {
+      title: isMinneapolis(c)
+        ? `About Ivy Cleans | House Cleaning in ${c.city}, ${c.state}`
+        : `About ${c.city} House Cleaning | Ivy Cleans`,
+      description: metaDescription(
+        [
+          `Ivy Cleans in ${c.city}`,
+          ops.servingSince ? `serving since ${sinceLabel(ops.servingSince)}` : '',
+          ops.crewLead ? `led by ${ops.crewLead}` : '',
+        ]
+          .filter(Boolean)
+          .join(', ')
+          .concat('. Who we are, how the crew works, and what local house cleaning customers say.'),
+      ),
+    },
+    h1: isMinneapolis(c) ? `About Ivy Cleans in ${c.city}, ${c.state}` : `About ${c.city} House Cleaning`,
     facts,
     story,
     crew: { lead: ops.crewLead, photo: crewPhoto },

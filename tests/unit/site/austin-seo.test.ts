@@ -34,6 +34,7 @@ describe('Austin SEO roast fixes', () => {
   it('gives the homepage and packages page different titles', () => {
     expect(frontPageMeta(austin).title).toBe('House Cleaning in Austin, TX | Ivy Cleans')
     expect(csMeta(austin).title).toBe('House Cleaning Packages in Austin, TX | Ivy Cleans')
+    expect(csMeta(austin).title).not.toBe(frontPageMeta(austin).title)
   })
 
   it('keeps homepage and package copy residential', () => {
