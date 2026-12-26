@@ -65,7 +65,7 @@ export default async function JobPage({ params }: { params: Params }) {
             kind="provider"
             cityKey={citySlug(c.city)}
             pageSlug={slug}
-            fields={recruitFormFields("provider")}
+            fields={recruitFormFields("provider", c)}
             copy={{ ...RECRUIT_FORM_COPY, ...RECRUIT_FORM_COPY.provider }}
             phone={site.phone}
             phoneHref={site.phoneHref}

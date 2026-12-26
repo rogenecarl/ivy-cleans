@@ -106,6 +106,14 @@ export function localBusinessJsonLd(c: CityContent): JsonLd {
   }
   const geo = geoFromMaps(c)
   if (geo) node.geo = { '@type': 'GeoCoordinates', latitude: geo.latitude, longitude: geo.longitude }
+  node.openingHoursSpecification = [
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      opens: '08:00',
+      closes: '17:00',
+    },
+  ]
   if (c.ops?.servingSince) node.foundingDate = c.ops.servingSince
   const profiles = c.ops?.profiles?.map((p) => p.url) ?? []
   node.sameAs = profiles.length > 0 ? profiles : BUSINESS_SOCIALS

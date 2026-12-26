@@ -6,7 +6,7 @@
 import type { CityContent } from "@/server/content/types";
 import { cityHref, t } from "@/server/content/interpolate";
 import { allServices } from "./services/registry";
-import { isAustin } from "./clone-city";
+import { isAustin, isMinneapolis } from "./clone-city";
 import { BOOKING_FIELDS, browserLimits, type BrowserLimits } from "@/server/leads/schema";
 
 export type BookField =
@@ -66,6 +66,7 @@ export type BookData = {
 
 export function bookData(c: CityContent): BookData {
   const austin = isAustin(c);
+  const clone = isMinneapolis(c);
   return {
     // our SEO copy, not the live pages' ("Book Now - Ivy Cleans" with no description, "Book - Ivy Cleans")
     bookNowMeta: {
@@ -80,7 +81,7 @@ export function bookData(c: CityContent): BookData {
       heading: "A Couple of Questions For Your FREE Quote!",
       intro: "You’re just 3 steps away from a clean house!",
       callPrompt: "Prefer To Call? Sure!",
-      hours: "We’re Available Monday-Friday 7 am-7 pm",
+      hours: clone ? "We’re Available Monday-Friday 7 am-7 pm" : "We’re available 8:00 AM to 5:00 PM daily",
       phone: c.phoneDisplay,
       phoneHref: c.phoneHref,
     },
@@ -89,7 +90,7 @@ export function bookData(c: CityContent): BookData {
     bookFields: withLimits([
       {
         kind: "select",
-        label: austin ? "What type of service are you looking for?" : "What Type of Service Are Your Looking For?",
+        label: clone ? "What Type of Service Are Your Looking For?" : "What type of service are you looking for?",
         id: "form-field-email",
         name: "form_fields[email]",
         required: true,
@@ -104,7 +105,7 @@ export function bookData(c: CityContent): BookData {
       },
       {
         kind: "select",
-        label: austin ? "How would you describe your home right now?" : "How Would Your Describe Your Home Right Now?",
+        label: clone ? "How Would Your Describe Your Home Right Now?" : "How would you describe your home right now?",
         id: "form-field-field_22aa910",
         name: "form_fields[field_22aa910]",
         required: true,

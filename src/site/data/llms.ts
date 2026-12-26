@@ -105,6 +105,7 @@ function corePages(c: CityContent): { path: string; label: string; detail: strin
     { path: '/', label: 'Home', detail: `House cleaning overview for ${c.city}.` },
     { path: '/cleaning-services', label: 'Cleaning services', detail: 'Packages and what each visit covers.' },
     { path: '/blog', label: 'Blog', detail: `House cleaning tips for ${c.city} homes.` },
+    { path: '/faq', label: 'FAQ', detail: `Answers about booking, quotes, and what a house cleaning visit covers in ${c.city}.` },
     { path: '/contact', label: 'Contact', detail: `Phone and contact form for Ivy Cleans ${c.city}.` },
     { path: '/book-now', label: 'Book now', detail: 'Request a free quote and a cleaning time.' },
   ]
