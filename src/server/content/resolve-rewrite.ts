@@ -73,8 +73,8 @@ export function isMappedHost(
   return Boolean(domains.hosts[normalizeHost(host)]);
 }
 
-// paths never rewritten into a city tree: Next internals, assets, route handlers, anything with an extension
-const INTERNAL = /^\/(_next|images|icons|favicon|icon|api)\b|\.\w+$/;
+// paths never rewritten into a city tree: Next internals, assets, route handlers, the PostHog proxy, anything with an extension
+const INTERNAL = /^\/(_next|images|icons|favicon|icon|api|ingest)\b|\.\w+$/;
 
 // internal pathname to rewrite to, or null: internal path -> null; mapped host -> /<city><path> (a city-key path is
 // left alone when previewAllowed); default host -> /<default><path> unless the first segment is a city key or `admin`

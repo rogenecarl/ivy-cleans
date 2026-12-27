@@ -4,6 +4,7 @@ import { useState } from "react";
 import type { BookData } from "@/site/data/book";
 import SubmitResultPanel from "./ComingSoonPanel";
 import { submitLeadAction } from "@/app/(sites)/[city]/actions";
+import { captureFormSubmitted } from "@/lib/posthog";
 
 // The 10-field form on /book-now (a295442), two fields a row from md up, in live order.
 // No method/action: submit is intercepted client-side. Live is a 3-step wizard; this is flat.
@@ -57,6 +58,7 @@ export default function BookingForm({
         const data = new FormData(e.currentTarget);
         const outcome = await submitLeadAction("booking", cityKey, data);
         if (outcome.ok) {
+          captureFormSubmitted("quote_form_submitted", "booking");
           setResult("success");
           return;
         }
