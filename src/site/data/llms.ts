@@ -50,9 +50,6 @@ export function llmsTxt(c: CityContent, posts: LlmsPost[] = []): string {
 
   if (c.hasSuburbPages && c.research.suburbs.length > 0) {
     lines.push('', '## Service areas')
-    if (areasHubReady(c)) {
-      lines.push(`- [Areas we serve](${href(AREAS_HUB_PATH)}): Neighborhoods Ivy Cleans covers around ${c.city}.`)
-    }
     for (const suburb of c.research.suburbs) {
       lines.push(`- [${suburb.name}](${href(`/${suburb.slug}`)})`)
     }

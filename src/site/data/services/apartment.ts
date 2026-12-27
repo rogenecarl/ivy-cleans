@@ -5,13 +5,13 @@ import { sOpt, serviceSlots } from '@/server/content/slots'
 import { slotLinks } from '@/server/content/links'
 import { t } from '@/server/content/interpolate'
 import type { ServiceContent } from '@/site/data/service-types'
-import { isAlexandria } from '@/site/data/clone-city'
+import { isAlexandria, isBowie } from '@/site/data/clone-city'
 
 export function apartmentCleaningData(c: CityContent): ServiceContent {
   return {
     meta: {
       title: t("Apartment & Condo Cleaning {city}", c),
-      description: isAlexandria(c)
+      description: isAlexandria(c) || isBowie(c)
         ? t(
             "Apartment and condo cleaning in {city}, {state} for rentals and smaller homes. We clean kitchens, baths, and floors inside your unit. Request a quote.",
             c,
