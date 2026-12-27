@@ -8,6 +8,7 @@ import { cityFromParams, type CityParams } from "@/site/city-param";
 import { areasHubReady, areasWeServeData, AREAS_HUB_PATH } from "@/site/data/areas-we-serve";
 import { cityGuide } from "@/site/data/cleaning-tips";
 import { cityHref } from "@/server/content/interpolate";
+import { isBowie } from "@/site/data/clone-city";
 
 export const dynamicParams = true;
 
@@ -38,6 +39,23 @@ export default async function AreasWeServePage({ params }: { params: CityParams 
       <section className="bg-white px-[1rem] py-[3rem] lg:px-0 lg:py-[6rem]">
         <div className="ec">
           <p className="mb-[3rem] max-w-[80rem] text-[1.8rem] leading-[1.5] text-[#333]">{data.intro}</p>
+          {isBowie(c) && (
+            <p className="mb-[3rem] max-w-[80rem] text-[1.8rem] leading-[1.5] text-[#333]">
+              Learn{" "}
+              <Link href={cityHref(c, "/about")} className="text-rust underline">
+                about Ivy Cleans in Bowie
+              </Link>
+              , read the{" "}
+              <Link href={cityHref(c, "/faq")} className="text-rust underline">
+                Bowie house cleaning FAQ
+              </Link>
+              , or see local notes on the{" "}
+              <Link href={cityHref(c, "/blog")} className="text-rust underline">
+                Bowie cleaning blog
+              </Link>
+              .
+            </p>
+          )}
           <ul className="grid gap-[2rem] md:grid-cols-2">
             {data.areas.map((area) => (
               <li key={area.href} className="rounded-[4px] border border-[#86C6B0] bg-white p-[2rem]">

@@ -149,6 +149,57 @@ function alexandriaGuide(c: CityContent): CityGuide {
   }
 }
 
+const BOWIE_FAQS: GuideFaq[] = [
+  {
+    q: 'When does spring pollen coat Bowie homes?',
+    a: 'Oak and pine pollen usually builds through April. It settles on decks, sills, and window tracks, then rides indoors on shoes. Houses under mature trees in Belair at Bowie, Glenn Dale, and Pointer Ridge see more of it than a tightly sealed newer townhome.',
+  },
+  {
+    q: 'Why do Bowie bathrooms stay damp in summer?',
+    a: 'Summers here are hot and humid, so a shower that would dry quickly in cooler months can leave grout and glass wet for hours. Hall baths with small fans hold that damp longest. Running the fan and wiping standing water helps between visits.',
+  },
+  {
+    q: 'Why does Bowie tap water leave spots on glass and fixtures?',
+    a: 'The municipal supply comes from local aquifers and is moderately hard. Minerals dry as a light film on shower glass, faucets, and stainless sinks. Ordinary glass cleaner often smears that film. A remover made for mineral deposits is what lifts it.',
+  },
+  {
+    q: 'How does rain and winter salt affect Bowie floors?',
+    a: 'Clay soil turns to mud after rain, and that grit comes in on shoes most of the year. Winter adds salt and de-icer from treated streets. Entry floors, runners, and the first few feet of hallway take the wear.',
+  },
+  {
+    q: 'What should I know before cleaning an older Bowie house?',
+    a: 'Many Belair at Bowie and Old Town Bowie homes still have original tile, wood trim, and older fixtures. Those surfaces want gentle products and a damp cloth. Newer Fairwood and Mitchellville houses can take a firmer hand on tile and quartz.',
+  },
+  {
+    q: 'Which Ivy Cleans visit helps with pollen, humidity, and tracked-in grit?',
+    a: 'A standard cleaning keeps pollen, grit, and bathroom film from building week to week. A deep cleaning is the better first visit when grout, tracks, vents, and mineral film have sat for months. Move-in or move-out cleaning covers the same local conditions in an empty house. We clean homes only, and every visit is quoted.',
+  },
+]
+
+function bowieGuide(c: CityContent): CityGuide {
+  return {
+    path: CLEANING_TIPS_PATH,
+    navLabel: 'Cleaning Tips',
+    meta: {
+      title: 'Bowie Cleaning Tips for Pollen and Humidity',
+      description:
+        'How spring pollen, summer humidity, moderately hard water, and tracked-in mud affect Bowie homes, and which house cleaning visit helps. Read the guide.',
+    },
+    h1: 'Bowie Cleaning Tips for Pollen, Humidity, Hard Water',
+    eyebrow: 'LOCAL GUIDE',
+    intro:
+      'Bowie houses deal with April pollen, humid summers, moderately hard tap water, and mud that tracks indoors after rain. Older Belair at Bowie and Old Town Bowie homes add original tile and trim that need a gentler hand. This guide answers the questions we hear from local households, then points you to the residential visit that matches the problem.',
+    hubLead: 'For pollen, humidity, hard water, and older-home care',
+    faqs: BOWIE_FAQS,
+    links: [
+      { label: 'Standard cleaning for weekly pollen and dust', href: cityHref(c, '/services/standard-cleaning') },
+      { label: 'Deep cleaning for grout, tracks, and mineral film', href: cityHref(c, '/services/deep-cleaning') },
+      { label: 'Compare Bowie house cleaning packages', href: cityHref(c, '/cleaning-services') },
+      { label: 'Request a Bowie cleaning quote', href: cityHref(c, '/book-now') },
+    ],
+  }
+}
+
 function austinGuide(c: CityContent): CityGuide {
   return {
     path: CLEANING_TIPS_PATH,
@@ -178,6 +229,7 @@ export function cityGuide(c: CityContent): CityGuide | null {
   if (key === 'orlando') return orlandoGuide(c)
   if (key === 'austin') return austinGuide(c)
   if (key === 'alexandria') return alexandriaGuide(c)
+  if (key === 'bowie') return bowieGuide(c)
   return null
 }
 

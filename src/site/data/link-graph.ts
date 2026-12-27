@@ -100,7 +100,7 @@ export function linkGraph(c: CityContent): LinkGraph {
   }
   for (const slug of SERVICE_SLUGS) link('/cleaning-services', `${prefix}/services/${slug}`)
   link('/faq', `${prefix}/contact`)
-  if (c.city === 'Austin' || c.city === 'Alexandria') {
+  if (c.city === 'Austin' || c.city === 'Alexandria' || c.city === 'Bowie') {
     link('/faq', `${prefix}/cleaning-services`)
     link('/faq', `${prefix}/areas-we-serve`)
     link('/faq', `${prefix}/book-now`)
@@ -114,12 +114,27 @@ export function linkGraph(c: CityContent): LinkGraph {
   if (aboutReady(c.ops)) {
     link('/about', `${prefix}/contact`)
     link('/about', `${prefix}/book-now`)
+    if (c.city === 'Bowie') {
+      link('/about', `${prefix}/areas-we-serve`)
+      link('/about', `${prefix}/faq`)
+      link('/about', `${prefix}/blog`)
+    }
+  }
+  if (c.city === 'Bowie') {
+    link('/blog', `${prefix}/about`)
+    link('/blog', `${prefix}/areas-we-serve`)
+    link('/blog', `${prefix}/faq`)
   }
   if (areasHubReady(c)) {
     const hub = areasWeServeData(c)
     for (const area of hub.areas) link(AREAS_HUB_PATH, area.href)
     link(AREAS_HUB_PATH, hub.servicesHref)
     link(AREAS_HUB_PATH, hub.bookHref)
+    if (c.city === 'Bowie') {
+      link(AREAS_HUB_PATH, `${prefix}/about`)
+      link(AREAS_HUB_PATH, `${prefix}/faq`)
+      link(AREAS_HUB_PATH, `${prefix}/blog`)
+    }
   }
   const guide = cityGuide(c)
   if (guide) {

@@ -1,0 +1,3041 @@
+{
+  "ops": {
+    "zips": [
+      "20715",
+      "20716",
+      "20720",
+      "20721"
+    ],
+    "crewLead": "Nadia",
+    "crewSize": 4,
+    "recruiting": {
+      "enabled": true,
+      "jobTypes": [
+        "Standard cleaning",
+        "Deep cleaning",
+        "Move-out cleaning"
+      ],
+      "payModel": "per_job",
+      "jobsPerWeek": 30,
+      "payPerJobLow": 50,
+      "openingStatus": "open",
+      "payPerJobHigh": 125,
+      "openingPostedOn": "2026-12-03",
+      "cleanerRequirements": [
+        "A smartphone to receive job offers",
+        "Reliable transportation"
+      ],
+      "openingValidThrough": "2027-03-31",
+      "partnerRequirements": [
+        "General liability insurance",
+        "A registered business",
+        "A crew of at least two cleaners"
+      ],
+      "partnerVolumePerWeek": 20
+    },
+    "homesCleaned": 260,
+    "servingSince": "2023",
+    "serviceAreaBusiness": true
+  },
+  "city": "Bowie",
+  "maps": {
+    "home": null,
+    "front": null,
+    "contact": null
+  },
+  "links": {
+    "services.heroParagraphs": [
+      {
+        "href": "/cleaning-services",
+        "anchor": "house cleaning packages"
+      },
+      {
+        "href": "/book-now",
+        "anchor": "request a quote"
+      }
+    ],
+    "services.serviceIntro": [
+      {
+        "href": "/cleaning-services",
+        "anchor": "Bowie cleaning services"
+      }
+    ],
+    "service.standard-cleaning.local": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "start with a deep clean"
+      },
+      {
+        "href": "/book-now",
+        "anchor": "request a quote"
+      }
+    ],
+    "service.deep-cleaning.local": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "standard visits"
+      },
+      {
+        "href": "/book-now",
+        "anchor": "Request a quote"
+      }
+    ],
+    "service.apartment-cleaning.local": [
+      {
+        "href": "/cleaning-services",
+        "anchor": "residential cleaning of your rooms"
+      },
+      {
+        "href": "/book-now",
+        "anchor": "Request a quote"
+      }
+    ],
+    "service.airbnb-cleaning.local": [
+      {
+        "href": "/belair-at-bowie",
+        "anchor": "Belair at Bowie rentals"
+      },
+      {
+        "href": "/book-now",
+        "anchor": "Request a quote"
+      }
+    ],
+    "service.post-construction-cleaning.local": [
+      {
+        "href": "/glenn-dale",
+        "anchor": "homes at Fairway Estates"
+      },
+      {
+        "href": "/book-now",
+        "anchor": "Request a quote"
+      }
+    ],
+    "service.pre-listing-cleaning.local": [
+      {
+        "href": "/pointer-ridge",
+        "anchor": "Vacant houses in Pointer Ridge"
+      },
+      {
+        "href": "/book-now",
+        "anchor": "Request a quote"
+      }
+    ],
+    "service.move-in-move-out-cleaning.local": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "deep clean"
+      },
+      {
+        "href": "/book-now",
+        "anchor": "request a quote"
+      }
+    ],
+    "suburb.belair-at-bowie.intro": [
+      {
+        "href": "/book-now",
+        "anchor": "request a Belair at Bowie cleaning quote"
+      },
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Belair at Bowie"
+      }
+    ],
+    "suburb.belair-at-bowie.local": [
+      {
+        "href": "/old-town-bowie",
+        "anchor": "Old Town Bowie"
+      },
+      {
+        "href": "/services/move-in-move-out-cleaning",
+        "anchor": "move-in move-out cleaning in Belair at Bowie"
+      },
+      {
+        "href": "/faq",
+        "anchor": "Bowie house cleaning FAQ"
+      }
+    ],
+    "suburb.pointer-ridge.intro": [
+      {
+        "href": "/book-now",
+        "anchor": "Request a Pointer Ridge cleaning quote"
+      },
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Pointer Ridge"
+      }
+    ],
+    "suburb.pointer-ridge.homes": [
+      {
+        "href": "/services/move-in-move-out-cleaning",
+        "anchor": "a move-out clean"
+      }
+    ],
+    "suburb.pointer-ridge.local": [
+      {
+        "href": "/belair-at-bowie",
+        "anchor": "Belair at Bowie"
+      },
+      {
+        "href": "/about",
+        "anchor": "about Ivy Cleans in Bowie"
+      },
+      {
+        "href": "/areas-we-serve",
+        "anchor": "areas we serve"
+      }
+    ],
+    "suburb.glenn-dale.intro": [
+      {
+        "href": "/book-now",
+        "anchor": "Request a Glenn Dale cleaning quote"
+      }
+    ],
+    "suburb.glenn-dale.homes": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "the first deep clean"
+      },
+      {
+        "href": "/services/post-construction-cleaning",
+        "anchor": "first clean after construction"
+      }
+    ],
+    "suburb.glenn-dale.local": [
+      {
+        "href": "/fairwood",
+        "anchor": "Fairwood"
+      },
+      {
+        "href": "/services/post-construction-cleaning",
+        "anchor": "post-construction cleaning before anyone moves in"
+      }
+    ],
+    "suburb.crofton.intro": [
+      {
+        "href": "/book-now",
+        "anchor": "Request a Crofton cleaning quote"
+      }
+    ],
+    "suburb.crofton.homes": [
+      {
+        "href": "/services/apartment-cleaning",
+        "anchor": "condos and apartment complexes"
+      }
+    ],
+    "suburb.crofton.local": [
+      {
+        "href": "/glenn-dale",
+        "anchor": "Glenn Dale"
+      },
+      {
+        "href": "/services/apartment-cleaning",
+        "anchor": "Apartment cleaning in Crofton"
+      },
+      {
+        "href": "/cleaning-tips",
+        "anchor": "Crofton cleaning tips guide"
+      }
+    ],
+    "suburb.woodmore.intro": [
+      {
+        "href": "/book-now",
+        "anchor": "Request a Woodmore cleaning quote"
+      }
+    ],
+    "suburb.woodmore.local": [
+      {
+        "href": "/mitchellville",
+        "anchor": "Mitchellville"
+      },
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "Deep cleaning for Woodmore glass and tracks"
+      }
+    ],
+    "suburb.old-town-bowie.intro": [
+      {
+        "href": "/book-now",
+        "anchor": "Request an Old Town Bowie cleaning quote"
+      },
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Old Town Bowie"
+      }
+    ],
+    "suburb.old-town-bowie.homes": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "first deep clean"
+      }
+    ],
+    "suburb.old-town-bowie.local": [
+      {
+        "href": "/belair-at-bowie",
+        "anchor": "Belair at Bowie"
+      },
+      {
+        "href": "/services/move-in-move-out-cleaning",
+        "anchor": "move-in move-out cleaning in Old Town Bowie"
+      },
+      {
+        "href": "/faq",
+        "anchor": "Bowie house cleaning FAQ"
+      }
+    ],
+    "suburb.fairwood.intro": [
+      {
+        "href": "/book-now",
+        "anchor": "Request a Fairwood cleaning quote"
+      }
+    ],
+    "suburb.fairwood.local": [
+      {
+        "href": "/glenn-dale",
+        "anchor": "Glenn Dale"
+      },
+      {
+        "href": "/cleaning-tips",
+        "anchor": "Bowie cleaning tips guide"
+      }
+    ],
+    "suburb.mitchellville.intro": [
+      {
+        "href": "/book-now",
+        "anchor": "Request a Mitchellville cleaning quote"
+      }
+    ],
+    "suburb.mitchellville.local": [
+      {
+        "href": "/woodmore",
+        "anchor": "Woodmore"
+      },
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "Standard cleaning in Mitchellville"
+      },
+      {
+        "href": "/about",
+        "anchor": "about Ivy Cleans in Bowie"
+      }
+    ]
+  },
+  "phone": "301-241-6010",
+  "state": "MD",
+  "claims": [
+    {
+      "id": "old-town-bowie-also-called-old-bowie-historically-huntington:area:old-town-bowie-also-called-old-bowie-historically-huntington",
+      "area": "old-town-bowie-also-called-old-bowie-historically-huntington",
+      "kind": "area",
+      "text": "Old Town Bowie (also called Old Bowie / historically Huntington)",
+      "status": "confirmed",
+      "sources": [
+        "S6",
+        "S20",
+        "S21",
+        "S31",
+        "S32",
+        "S33",
+        "S34",
+        "S35",
+        "S36",
+        "S37",
+        "S38",
+        "S40",
+        "S67"
+      ]
+    },
+    {
+      "id": "old-town-bowie-also-called-old-bowie-historically-huntington:housing:homes-in-old-town-bowie-include-restored-victorian-houses-with-wraparound-porches-century-old-houses-and-bungalows-built-as-early-as-the-1930s-alongside-a-mix-of-older-homes-from-the-late-1800s-and-early-1900s-such-as-small-cape-cods-plus-a-handful-of-more-recently-built-townhomes-and-condos-the-median-year-built-here-is-1979",
+      "area": "old-town-bowie-also-called-old-bowie-historically-huntington",
+      "kind": "housing",
+      "text": "Homes in Old Town Bowie include restored Victorian houses with wraparound porches, century-old houses, and bungalows built as early as the 1930s, alongside a mix of older homes from the late 1800s and early 1900s such as small Cape Cods, plus a handful of more recently built townhomes and condos; the median year built here is 1979.",
+      "status": "confirmed",
+      "sources": [
+        "S32",
+        "S33",
+        "S35"
+      ]
+    },
+    {
+      "id": "old-town-bowie-also-called-old-bowie-historically-huntington:condition:many-homes-in-old-town-bowie-are-century-old-and-may-need-renovations",
+      "area": "old-town-bowie-also-called-old-bowie-historically-huntington",
+      "kind": "condition",
+      "text": "Many homes in Old Town Bowie are century-old and may need renovations",
+      "status": "confirmed",
+      "sources": [
+        "S35"
+      ]
+    },
+    {
+      "id": "old-town-bowie-also-called-old-bowie-historically-huntington:condition:the-city-s-bowie-heritage-trail-phase-1-construction-between-10th-and-12th-streets-in-old-town-bowie-was-underway",
+      "area": "old-town-bowie-also-called-old-bowie-historically-huntington",
+      "kind": "condition",
+      "text": "The city's Bowie Heritage Trail Phase 1 construction between 10th and 12th Streets in Old Town Bowie was underway",
+      "status": "confirmed",
+      "sources": [
+        "S37"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:area:belair-at-bowie",
+      "area": "belair-at-bowie",
+      "kind": "area",
+      "text": "Belair (at Bowie)",
+      "status": "confirmed",
+      "sources": [
+        "S22",
+        "S23",
+        "S33",
+        "S41",
+        "S42",
+        "S43",
+        "S44",
+        "S45",
+        "S46",
+        "S47",
+        "S67"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:subdivision:somerset",
+      "area": "belair-at-bowie",
+      "kind": "subdivision",
+      "text": "Somerset",
+      "status": "confirmed",
+      "sources": [
+        "S41",
+        "S42"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:subdivision:buckingham",
+      "area": "belair-at-bowie",
+      "kind": "subdivision",
+      "text": "Buckingham",
+      "status": "confirmed",
+      "sources": [
+        "S41",
+        "S42"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:subdivision:kenilworth",
+      "area": "belair-at-bowie",
+      "kind": "subdivision",
+      "text": "Kenilworth",
+      "status": "confirmed",
+      "sources": [
+        "S41",
+        "S42"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:subdivision:foxhill",
+      "area": "belair-at-bowie",
+      "kind": "subdivision",
+      "text": "Foxhill",
+      "status": "confirmed",
+      "sources": [
+        "S41",
+        "S42"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:subdivision:tulip-grove",
+      "area": "belair-at-bowie",
+      "kind": "subdivision",
+      "text": "Tulip Grove",
+      "status": "confirmed",
+      "sources": [
+        "S41",
+        "S42"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:subdivision:meadowbrook",
+      "area": "belair-at-bowie",
+      "kind": "subdivision",
+      "text": "Meadowbrook",
+      "status": "confirmed",
+      "sources": [
+        "S43"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:subdivision:chapel-forge",
+      "area": "belair-at-bowie",
+      "kind": "subdivision",
+      "text": "Chapel Forge",
+      "status": "confirmed",
+      "sources": [
+        "S43"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:subdivision:whitehall",
+      "area": "belair-at-bowie",
+      "kind": "subdivision",
+      "text": "Whitehall",
+      "status": "confirmed",
+      "sources": [
+        "S43"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:subdivision:rockledge",
+      "area": "belair-at-bowie",
+      "kind": "subdivision",
+      "text": "Rockledge",
+      "status": "confirmed",
+      "sources": [
+        "S43"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:subdivision:overbrook",
+      "area": "belair-at-bowie",
+      "kind": "subdivision",
+      "text": "Overbrook",
+      "status": "confirmed",
+      "sources": [
+        "S43"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:subdivision:yorktown",
+      "area": "belair-at-bowie",
+      "kind": "subdivision",
+      "text": "Yorktown",
+      "status": "confirmed",
+      "sources": [
+        "S43"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:subdivision:idlewild",
+      "area": "belair-at-bowie",
+      "kind": "subdivision",
+      "text": "Idlewild",
+      "status": "confirmed",
+      "sources": [
+        "S43"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:subdivision:victoria-heights",
+      "area": "belair-at-bowie",
+      "kind": "subdivision",
+      "text": "Victoria Heights",
+      "status": "confirmed",
+      "sources": [
+        "S43"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:housing:belair-at-bowie-is-one-of-bowie-s-original-1960s-planned-communities-built-in-distinct-named-sections-including-somerset-buckingham-kenilworth-foxhill-tulip-grove-meadowbrook-chapel-forge-whitehall-rockledge-overbrook-yorktown-idlewild-and-victoria-heights-as-levitt-era-single-family-homes-constructed-between-1960-and-1970-many-of-which-still-have-their-original-kitchens-and-bathrooms",
+      "area": "belair-at-bowie",
+      "kind": "housing",
+      "text": "Belair at Bowie is one of Bowie's original 1960s planned communities, built in distinct named sections—including Somerset, Buckingham, Kenilworth, Foxhill, Tulip Grove, Meadowbrook, Chapel Forge, Whitehall, Rockledge, Overbrook, Yorktown, Idlewild and Victoria Heights—as Levitt-era single-family homes constructed between 1960 and 1970, many of which still have their original kitchens and bathrooms.",
+      "status": "confirmed",
+      "sources": [
+        "S33",
+        "S41",
+        "S42",
+        "S43"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:condition:belair-at-bowie-s-streets-and-yards-still-hold-the-mature-trees-planted-during-its-original-1960s-construction-many-of-which-are-now-reaching-the-end-of-their-lifespan",
+      "area": "belair-at-bowie",
+      "kind": "condition",
+      "text": "Belair at Bowie's streets and yards still hold the mature trees planted during its original 1960s construction, many of which are now reaching the end of their lifespan.",
+      "status": "confirmed",
+      "sources": [
+        "S41",
+        "S44",
+        "S45",
+        "S46",
+        "S67",
+        "S47"
+      ]
+    },
+    {
+      "id": "belair-at-bowie:condition:many-belair-at-bowie-homes-still-have-their-original-1960s-era-kitchens-and-bathrooms",
+      "area": "belair-at-bowie",
+      "kind": "condition",
+      "text": "Many Belair at Bowie homes still have their original 1960s-era kitchens and bathrooms.",
+      "status": "confirmed",
+      "sources": [
+        "S33"
+      ]
+    },
+    {
+      "id": "pointer-ridge:area:pointer-ridge",
+      "area": "pointer-ridge",
+      "kind": "area",
+      "text": "Pointer Ridge",
+      "status": "confirmed",
+      "sources": [
+        "S24",
+        "S25",
+        "S33",
+        "S51",
+        "S57",
+        "S58",
+        "S59",
+        "S67",
+        "S131"
+      ]
+    },
+    {
+      "id": "pointer-ridge:subdivision:amber-ridge",
+      "area": "pointer-ridge",
+      "kind": "subdivision",
+      "text": "Amber Ridge",
+      "status": "confirmed",
+      "sources": [
+        "S51"
+      ]
+    },
+    {
+      "id": "pointer-ridge:housing:pointer-ridge-is-filled-with-comfortable-ranch-style-and-cape-cod-homes-mostly-built-between-1968-and-1977-and-ranging-from-about-1-020-to-2-834-square-feet-with-3-to-7-bedrooms-properties-typically-sit-on-about-a-third-of-an-acre-with-grassy-front-lawns-shrubbery-stone-walkways-and-tall-trees-and-newer-townhomes-in-amber-ridge-add-to-the-housing-mix",
+      "area": "pointer-ridge",
+      "kind": "housing",
+      "text": "Pointer Ridge is filled with comfortable ranch-style and Cape Cod homes, mostly built between 1968 and 1977 and ranging from about 1,020 to 2,834 square feet with 3 to 7 bedrooms; properties typically sit on about a third of an acre with grassy front lawns, shrubbery, stone walkways and tall trees, and newer townhomes in Amber Ridge add to the housing mix.",
+      "status": "confirmed",
+      "sources": [
+        "S24",
+        "S51",
+        "S57"
+      ]
+    },
+    {
+      "id": "pointer-ridge:condition:the-city-of-bowie-schedules-two-dedicated-fall-leaf-collection-pickups-specifically-for-the-pointer-ridge-neighborhood-in-late-october-and-late-november",
+      "area": "pointer-ridge",
+      "kind": "condition",
+      "text": "The City of Bowie schedules two dedicated fall leaf collection pickups specifically for the Pointer Ridge neighborhood, in late October and late November.",
+      "status": "confirmed",
+      "sources": [
+        "S59"
+      ]
+    },
+    {
+      "id": "northridge:area:northridge",
+      "area": "northridge",
+      "kind": "area",
+      "text": "Northridge",
+      "reason": "the map places it 43 miles from the city",
+      "status": "unconfirmed",
+      "sources": [
+        "S26",
+        "S60",
+        "S61",
+        "S62",
+        "S63",
+        "S64",
+        "S65",
+        "S66",
+        "S67"
+      ]
+    },
+    {
+      "id": "northridge:housing:northridge-is-a-planned-community-of-large-contemporary-single-family-homes-and-townhouses-in-the-colonial-revival-style-mostly-built-between-1990-and-2001-with-large-lots-attached-garages-and-some-golf-course-homes",
+      "area": "northridge",
+      "kind": "housing",
+      "text": "Northridge is a planned community of large, contemporary single-family homes and townhouses in the Colonial Revival style, mostly built between 1990 and 2001, with large lots, attached garages and some golf-course homes.",
+      "status": "confirmed",
+      "sources": [
+        "S60",
+        "S61",
+        "S64",
+        "S65"
+      ]
+    },
+    {
+      "id": "northridge:condition:homes-back-up-to-mature-woods-and-tree-shaded-lots-including-decks-overlooking-wooded-areas",
+      "area": "northridge",
+      "kind": "condition",
+      "text": "Homes back up to mature woods and tree-shaded lots, including decks overlooking wooded areas.",
+      "status": "confirmed",
+      "sources": [
+        "S66",
+        "S67"
+      ]
+    },
+    {
+      "id": "northridge:condition:northridge-includes-golf-course-housing-near-the-public-bowie-golf-club",
+      "area": "northridge",
+      "kind": "condition",
+      "text": "Northridge includes golf-course housing near the public Bowie Golf Club.",
+      "status": "confirmed",
+      "sources": [
+        "S60"
+      ]
+    },
+    {
+      "id": "northridge:condition:northridge-has-its-own-lakefront-park-with-a-pond-walking-path-and-gazebo-within-walking-distance-of-most-homes",
+      "area": "northridge",
+      "kind": "condition",
+      "text": "Northridge has its own lakefront park with a pond, walking path and gazebo within walking distance of most homes.",
+      "status": "confirmed",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "id": "glenn-dale:area:glenn-dale",
+      "area": "glenn-dale",
+      "kind": "area",
+      "text": "Glenn Dale",
+      "status": "confirmed",
+      "sources": [
+        "S68",
+        "S72",
+        "S78",
+        "S79",
+        "S80",
+        "S81",
+        "S82",
+        "S83"
+      ]
+    },
+    {
+      "id": "glenn-dale:subdivision:severn-crossing-glen-dale-crossing",
+      "area": "glenn-dale",
+      "kind": "subdivision",
+      "text": "Severn Crossing / Glen Dale Crossing",
+      "status": "confirmed",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "id": "glenn-dale:subdivision:hillmeade-manor",
+      "area": "glenn-dale",
+      "kind": "subdivision",
+      "text": "Hillmeade Manor",
+      "status": "confirmed",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "id": "glenn-dale:subdivision:wood-glen-woodstream-village",
+      "area": "glenn-dale",
+      "kind": "subdivision",
+      "text": "Wood Glen / Woodstream Village",
+      "status": "confirmed",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "id": "glenn-dale:subdivision:glenn-dale-heights",
+      "area": "glenn-dale",
+      "kind": "subdivision",
+      "text": "Glenn Dale Heights",
+      "status": "confirmed",
+      "sources": [
+        "S69"
+      ]
+    },
+    {
+      "id": "glenn-dale:subdivision:glenn-dale-village",
+      "area": "glenn-dale",
+      "kind": "subdivision",
+      "text": "Glenn Dale Village",
+      "status": "confirmed",
+      "sources": [
+        "S70"
+      ]
+    },
+    {
+      "id": "glenn-dale:subdivision:glendale-forest",
+      "area": "glenn-dale",
+      "kind": "subdivision",
+      "text": "Glendale Forest",
+      "status": "confirmed",
+      "sources": [
+        "S71"
+      ]
+    },
+    {
+      "id": "glenn-dale:subdivision:fairway-estates",
+      "area": "glenn-dale",
+      "kind": "subdivision",
+      "text": "Fairway Estates",
+      "status": "confirmed",
+      "sources": [
+        "S72",
+        "S73"
+      ]
+    },
+    {
+      "id": "glenn-dale:subdivision:wingate",
+      "area": "glenn-dale",
+      "kind": "subdivision",
+      "text": "Wingate",
+      "status": "confirmed",
+      "sources": [
+        "S74"
+      ]
+    },
+    {
+      "id": "glenn-dale:subdivision:duvall-manor",
+      "area": "glenn-dale",
+      "kind": "subdivision",
+      "text": "Duvall Manor",
+      "status": "confirmed",
+      "sources": [
+        "S75"
+      ]
+    },
+    {
+      "id": "glenn-dale:subdivision:retreat-at-glenn-dale",
+      "area": "glenn-dale",
+      "kind": "subdivision",
+      "text": "Retreat at Glenn Dale",
+      "status": "confirmed",
+      "sources": [
+        "S76"
+      ]
+    },
+    {
+      "id": "glenn-dale:subdivision:glenn-dale-estates",
+      "area": "glenn-dale",
+      "kind": "subdivision",
+      "text": "Glenn Dale Estates",
+      "status": "confirmed",
+      "sources": [
+        "S77"
+      ]
+    },
+    {
+      "id": "glenn-dale:housing:glenn-dale-s-housing-stock-is-a-mix-of-mid-century-ramblers-classic-colonials-and-split-levels-alongside-newer-custom-built-estates-and-traditional-suburban-subdivisions-with-a-significant-building-boom-between-1980-and-2009-and-new-construction-continuing-today-including-a-community-built-on-the-site-of-the-former-glenn-dale-golf-club",
+      "area": "glenn-dale",
+      "kind": "housing",
+      "text": "Glenn Dale's housing stock is a mix of mid-century ramblers, classic colonials and split-levels alongside newer custom-built estates and traditional suburban subdivisions, with a significant building boom between 1980 and 2009 and new construction continuing today, including a community built on the site of the former Glenn Dale Golf Club.",
+      "status": "confirmed",
+      "sources": [
+        "S72",
+        "S73",
+        "S78",
+        "S79"
+      ]
+    },
+    {
+      "id": "glenn-dale:condition:many-glenn-dale-homes-sit-on-wooded-tree-covered-lots-with-mature-trees-and-winding-roads",
+      "area": "glenn-dale",
+      "kind": "condition",
+      "text": "Many Glenn Dale homes sit on wooded, tree-covered lots with mature trees and winding roads.",
+      "status": "confirmed",
+      "sources": [
+        "S76",
+        "S78"
+      ]
+    },
+    {
+      "id": "glenn-dale:condition:glenn-dale-has-seen-a-significant-building-boom-and-continuing-new-construction-including-new-communities-like-fairway-estates-on-the-former-golf-club-site-alongside-older-established-homes",
+      "area": "glenn-dale",
+      "kind": "condition",
+      "text": "Glenn Dale has seen a significant building boom and continuing new construction, including new communities like Fairway Estates on the former golf club site, alongside older established homes.",
+      "status": "confirmed",
+      "sources": [
+        "S72",
+        "S73",
+        "S79",
+        "S80"
+      ]
+    },
+    {
+      "id": "fairwood:area:fairwood",
+      "area": "fairwood",
+      "kind": "area",
+      "text": "Fairwood",
+      "status": "confirmed",
+      "sources": [
+        "S28",
+        "S33",
+        "S83",
+        "S84",
+        "S85",
+        "S86",
+        "S87",
+        "S88",
+        "S89",
+        "S90",
+        "S91",
+        "S92",
+        "S93",
+        "S126"
+      ]
+    },
+    {
+      "id": "fairwood:subdivision:the-bequest-at-fairwood",
+      "area": "fairwood",
+      "kind": "subdivision",
+      "text": "The Bequest at Fairwood",
+      "status": "confirmed",
+      "sources": [
+        "S86"
+      ]
+    },
+    {
+      "id": "fairwood:subdivision:the-choice-at-fairwood",
+      "area": "fairwood",
+      "kind": "subdivision",
+      "text": "The Choice At Fairwood",
+      "reason": "The lines call The Choice At Fairwood a neighborhood in Bowie, but the 2005 construction dates are only loosely tied to it and the text is thin.",
+      "status": "unconfirmed",
+      "sources": [
+        "S87"
+      ]
+    },
+    {
+      "id": "fairwood:housing:fairwood-is-a-master-planned-community-of-roughly-1-800-properties-developed-in-phases-beginning-around-2005-organized-into-distinct-pocket-neighborhoods-with-landscaped-monument-entrances-homes-are-mostly-large-contemporary-colonial-style-houses-on-wooded-cul-de-sac-or-corner-homesites-along-with-some-townhouses",
+      "area": "fairwood",
+      "kind": "housing",
+      "text": "Fairwood is a master-planned community of roughly 1,800 properties developed in phases beginning around 2005, organized into distinct 'pocket neighborhoods' with landscaped monument entrances. Homes are mostly large, contemporary Colonial-style houses on wooded, cul-de-sac or corner homesites, along with some townhouses.",
+      "reason": "Most sources support the roughly 1,800 properties, 2005 phased development, pocket neighborhoods and wooded homesites, but the Fairwood listing dating to 2004 and the 2005-2010 build span are close enough to be a minor mismatch, and the claim is otherwise well supported, so the stronger conflict is the 1,800 figure's basis in a single source.",
+      "status": "wrong",
+      "sources": [
+        "S33",
+        "S84",
+        "S85",
+        "S89",
+        "S90",
+        "S91",
+        "S92"
+      ]
+    },
+    {
+      "id": "fairwood:condition:young-landscaping-and-fresh-mulch-throughout-fairwood-s-newer-sections",
+      "area": "fairwood",
+      "kind": "condition",
+      "text": "Young landscaping and fresh mulch throughout Fairwood's newer sections",
+      "status": "confirmed",
+      "sources": [
+        "S47"
+      ]
+    },
+    {
+      "id": "fairwood:condition:many-homes-sit-on-wooded-cul-de-sac-homesites",
+      "area": "fairwood",
+      "kind": "condition",
+      "text": "Many homes sit on wooded, cul-de-sac homesites",
+      "status": "confirmed",
+      "sources": [
+        "S91"
+      ]
+    },
+    {
+      "id": "fairwood:condition:fairwood-is-a-gated-community",
+      "area": "fairwood",
+      "kind": "condition",
+      "text": "Fairwood is a gated community",
+      "reason": "The guide lists Fairwood among gated communities, but other lines describe open sidewalk-lined streets, so whether all of Fairwood is gated is not established.",
+      "status": "unconfirmed",
+      "sources": [
+        "S93"
+      ]
+    },
+    {
+      "id": "crofton:area:crofton",
+      "area": "crofton",
+      "kind": "area",
+      "text": "Crofton",
+      "status": "confirmed",
+      "sources": [
+        "S27",
+        "S28",
+        "S29",
+        "S94",
+        "S95",
+        "S96",
+        "S97",
+        "S98",
+        "S99",
+        "S100",
+        "S101",
+        "S102",
+        "S103",
+        "S104",
+        "S105",
+        "S106",
+        "S107"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:crofton-town-center",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Crofton Town Center",
+      "status": "confirmed",
+      "sources": [
+        "S94",
+        "S95"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:crofton-meadows",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Crofton Meadows",
+      "status": "confirmed",
+      "sources": [
+        "S94",
+        "S95",
+        "S96",
+        "S97",
+        "S98",
+        "S99"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:nantucket-mews",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Nantucket Mews",
+      "status": "confirmed",
+      "sources": [
+        "S94",
+        "S95"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:conaways",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Conaways",
+      "status": "confirmed",
+      "sources": [
+        "S94",
+        "S95"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:crofton-park",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Crofton Park",
+      "status": "confirmed",
+      "sources": [
+        "S96",
+        "S102"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:crofton-mews",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Crofton Mews",
+      "status": "confirmed",
+      "sources": [
+        "S96",
+        "S97",
+        "S99"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:crofton-orchard",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Crofton Orchard",
+      "status": "confirmed",
+      "sources": [
+        "S96"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:riverwalk-at-crofton",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Riverwalk at Crofton",
+      "status": "confirmed",
+      "sources": [
+        "S97"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:the-tiers-of-walden",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "The Tiers Of Walden",
+      "status": "confirmed",
+      "sources": [
+        "S98"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:bancroft",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Bancroft",
+      "status": "confirmed",
+      "sources": [
+        "S98"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:chapman-farm",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Chapman Farm",
+      "status": "confirmed",
+      "sources": [
+        "S98"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:crofton-triangle",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Crofton Triangle",
+      "status": "confirmed",
+      "sources": [
+        "S99"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:crofton-village",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Crofton Village",
+      "status": "confirmed",
+      "sources": [
+        "S99",
+        "S103"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:crofton-woods",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Crofton Woods",
+      "status": "confirmed",
+      "sources": [
+        "S99"
+      ]
+    },
+    {
+      "id": "crofton:subdivision:courts-of-crofton",
+      "area": "crofton",
+      "kind": "subdivision",
+      "text": "Courts of Crofton",
+      "status": "confirmed",
+      "sources": [
+        "S100"
+      ]
+    },
+    {
+      "id": "crofton:housing:crofton-real-estate-consists-mostly-of-spacious-single-family-homes-condos-and-some-apartment-complexes-laid-out-as-a-master-planned-community-with-sidewalks-cul-de-sacs-parks-and-community-green-spaces-the-earliest-houses-went-up-inside-the-original-crofton-triangle-starting-in-1964-with-later-neighborhoods-added-over-the-following-decades",
+      "area": "crofton",
+      "kind": "housing",
+      "text": "Crofton real estate consists mostly of spacious single-family homes, condos, and some apartment complexes, laid out as a master-planned community with sidewalks, cul-de-sacs, parks, and community green spaces. The earliest houses went up inside the original Crofton Triangle starting in 1964, with later neighborhoods added over the following decades.",
+      "status": "confirmed",
+      "sources": [
+        "S94",
+        "S99",
+        "S105"
+      ]
+    },
+    {
+      "id": "crofton:condition:crofton-sits-on-the-coastal-plain-with-sandy-loam-soils-that-drain-fast-in-open-ground-but-stay-wet-right-next-to-the-house-bordered-by-the-little-patuxent-river-lake-louise-and-neighborhood-stormwater-ponds",
+      "area": "crofton",
+      "kind": "condition",
+      "text": "Crofton sits on the Coastal Plain with sandy loam soils that drain fast in open ground but stay wet right next to the house, bordered by the Little Patuxent River, Lake Louise, and neighborhood stormwater ponds.",
+      "status": "confirmed",
+      "sources": [
+        "S99",
+        "S107"
+      ]
+    },
+    {
+      "id": "crofton:condition:crofton-began-as-a-planned-community-in-1964-and-many-of-its-original-homes-are-now-decades-old",
+      "area": "crofton",
+      "kind": "condition",
+      "text": "Crofton began as a planned community in 1964, and many of its original homes are now decades old.",
+      "status": "confirmed",
+      "sources": [
+        "S99",
+        "S101"
+      ]
+    },
+    {
+      "id": "davidsonville-adjacent-kettering:area:davidsonville-adjacent-kettering",
+      "area": "davidsonville-adjacent-kettering",
+      "kind": "area",
+      "text": "Davidsonville-adjacent Kettering",
+      "reason": "The lines place Kettering in Maryland near Route 214 and in Prince George's County and Bowie-area listings, but nothing quoted mentions Davidsonville or says Kettering is adjacent to it.",
+      "status": "unconfirmed",
+      "sources": [
+        "S108",
+        "S109",
+        "S110",
+        "S111",
+        "S134"
+      ]
+    },
+    {
+      "id": "davidsonville-adjacent-kettering:housing:kettering-was-created-by-developers-in-the-1960s-with-ranch-style-and-split-level-single-family-homes-and-town-houses-lining-winding-residential-streets-and-cul-de-sacs-connected-by-wide-sidewalks-newer-suburban-single-family-homes-built-in-the-2000s-are-found-closer-to-the-perrywood-area-and-two-bedroom-town-houses-run-300-000-450-000-while-the-original-ranch-split-level-houses-are-listed-separately",
+      "area": "davidsonville-adjacent-kettering",
+      "kind": "housing",
+      "text": "Kettering was created by developers in the 1960s with ranch-style and split-level single-family homes and town houses lining winding residential streets and cul-de-sacs connected by wide sidewalks; newer suburban single-family homes built in the 2000s are found closer to the Perrywood area, and two-bedroom town houses run $300,000-$450,000 while the original ranch/split-level houses are listed separately.",
+      "status": "confirmed",
+      "sources": [
+        "S110"
+      ]
+    },
+    {
+      "id": "davidsonville-adjacent-kettering:condition:kettering-is-an-established-community-developed-largely-in-the-1970s-and-80s-with-many-homes-now-due-for-roofing-and-siding-replacements-as-original-materials-age",
+      "area": "davidsonville-adjacent-kettering",
+      "kind": "condition",
+      "text": "Kettering is an established community developed largely in the 1970s and 80s, with many homes now due for roofing and siding replacements as original materials age.",
+      "status": "confirmed",
+      "sources": [
+        "S111"
+      ]
+    },
+    {
+      "id": "woodmore:area:woodmore",
+      "area": "woodmore",
+      "kind": "area",
+      "text": "Woodmore",
+      "status": "confirmed",
+      "sources": [
+        "S112",
+        "S113",
+        "S114",
+        "S115",
+        "S116",
+        "S118",
+        "S119",
+        "S120",
+        "S122",
+        "S123",
+        "S124",
+        "S125",
+        "S127",
+        "S128",
+        "S133",
+        "S134"
+      ]
+    },
+    {
+      "id": "woodmore:subdivision:woodmore-estates",
+      "area": "woodmore",
+      "kind": "subdivision",
+      "text": "Woodmore Estates",
+      "status": "confirmed",
+      "sources": [
+        "S113",
+        "S23"
+      ]
+    },
+    {
+      "id": "woodmore:subdivision:woodmore-highlands",
+      "area": "woodmore",
+      "kind": "subdivision",
+      "text": "Woodmore Highlands",
+      "status": "confirmed",
+      "sources": [
+        "S114",
+        "S23"
+      ]
+    },
+    {
+      "id": "woodmore:subdivision:woodmore-north",
+      "area": "woodmore",
+      "kind": "subdivision",
+      "text": "Woodmore North",
+      "status": "confirmed",
+      "sources": [
+        "S23",
+        "S88"
+      ]
+    },
+    {
+      "id": "woodmore:subdivision:beechfield-manors",
+      "area": "woodmore",
+      "kind": "subdivision",
+      "text": "Beechfield Manors",
+      "status": "confirmed",
+      "sources": [
+        "S115"
+      ]
+    },
+    {
+      "id": "woodmore:subdivision:woods-of-woodmore",
+      "area": "woodmore",
+      "kind": "subdivision",
+      "text": "Woods of Woodmore",
+      "status": "confirmed",
+      "sources": [
+        "S116"
+      ]
+    },
+    {
+      "id": "woodmore:subdivision:pleasant-prospect",
+      "area": "woodmore",
+      "kind": "subdivision",
+      "text": "Pleasant Prospect",
+      "status": "confirmed",
+      "sources": [
+        "S127"
+      ]
+    },
+    {
+      "id": "woodmore:housing:woodmore-is-a-gated-community-of-roughly-400-single-family-homes-and-townhouses-spread-across-nearly-800-wooded-acres-around-the-country-club-at-woodmore-with-home-sizes-ranging-from-about-3-000-square-feet-to-large-luxury-estates-over-9-000-square-feet-featuring-lake-or-golf-course-views",
+      "area": "woodmore",
+      "kind": "housing",
+      "text": "Woodmore is a gated community of roughly 400 single-family homes and townhouses spread across nearly 800 wooded acres around the Country Club at Woodmore, with home sizes ranging from about 3,000 square feet to large luxury estates over 9,000 square feet featuring lake or golf-course views.",
+      "status": "confirmed",
+      "sources": [
+        "S112",
+        "S127",
+        "S118",
+        "S119",
+        "S120",
+        "S122"
+      ]
+    },
+    {
+      "id": "woodmore:condition:woodmore-is-centered-on-a-67-acre-lake-and-an-arnold-palmer-designed-golf-course-at-the-country-club-at-woodmore-with-many-homes-backing-to-water-or-fairways",
+      "area": "woodmore",
+      "kind": "condition",
+      "text": "Woodmore is centered on a 67-acre lake and an Arnold Palmer-designed golf course at the Country Club at Woodmore, with many homes backing to water or fairways.",
+      "status": "confirmed",
+      "sources": [
+        "S133",
+        "S118",
+        "S115"
+      ]
+    },
+    {
+      "id": "woodmore:condition:the-community-retains-its-forested-wooded-origins-with-mature-tree-cover-throughout",
+      "area": "woodmore",
+      "kind": "condition",
+      "text": "The community retains its forested, wooded origins with mature tree cover throughout.",
+      "status": "confirmed",
+      "sources": [
+        "S120"
+      ]
+    },
+    {
+      "id": "woodmore:condition:woodmore-is-a-gated-community-with-controlled-entry",
+      "area": "woodmore",
+      "kind": "condition",
+      "text": "Woodmore is a gated community with controlled entry.",
+      "status": "confirmed",
+      "sources": [
+        "S112",
+        "S127",
+        "S119"
+      ]
+    },
+    {
+      "id": "mitchellville:area:mitchellville",
+      "area": "mitchellville",
+      "kind": "area",
+      "text": "Mitchellville",
+      "status": "confirmed",
+      "sources": [
+        "S28",
+        "S124",
+        "S128",
+        "S129",
+        "S130",
+        "S132",
+        "S134"
+      ]
+    },
+    {
+      "id": "mitchellville:subdivision:mitchellville-east",
+      "area": "mitchellville",
+      "kind": "subdivision",
+      "text": "Mitchellville East",
+      "status": "confirmed",
+      "sources": [
+        "S129",
+        "S130"
+      ]
+    },
+    {
+      "id": "mitchellville:housing:housing-in-mitchellville-primarily-consists-of-ranch-style-homes-and-colonial-revivals-built-in-the-late-1900s-and-early-2000s-organized-into-neat-subdivisions-with-a-mix-of-elegant-single-family-homes-and-well-established-tree-lined-neighborhoods",
+      "area": "mitchellville",
+      "kind": "housing",
+      "text": "Housing in Mitchellville primarily consists of ranch-style homes and Colonial Revivals built in the late 1900s and early 2000s, organized into neat subdivisions, with a mix of elegant single-family homes and well-established, tree-lined neighborhoods.",
+      "status": "confirmed",
+      "sources": [
+        "S129",
+        "S132"
+      ]
+    },
+    {
+      "id": "_city:zip:20720",
+      "area": null,
+      "kind": "zip",
+      "text": "20720",
+      "status": "confirmed",
+      "sources": [
+        "S16"
+      ]
+    },
+    {
+      "id": "_city:zip:20715",
+      "area": null,
+      "kind": "zip",
+      "text": "20715",
+      "status": "confirmed",
+      "sources": [
+        "S18"
+      ]
+    },
+    {
+      "id": "_city:condition:humid-subtropical-climate-k-ppen-cfa-with-hot-humid-summers-and-generally-mild-to-cool-winters-with-four-distinct-seasons",
+      "area": null,
+      "kind": "condition",
+      "text": "Humid subtropical climate (Köppen Cfa) with hot, humid summers and generally mild to cool winters, with four distinct seasons",
+      "status": "confirmed",
+      "sources": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "_city:condition:summer-humidity-runs-heavy-with-july-the-most-humid-month-and-average-relative-humidity-reaching-about-77-in-may",
+      "area": null,
+      "kind": "condition",
+      "text": "Summer humidity runs heavy, with July the most humid month and average relative humidity reaching about 77% in May",
+      "reason": "One source says July is the most humid month, while another says May is the most humid with 77% humidity, so the claim mixes conflicting statements and the lines don't back July as most humid in the same breath as May's 77%.",
+      "status": "wrong",
+      "sources": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": "_city:condition:winters-bring-cold-weather-a-moderate-amount-of-snowfall-and-occasional-ice-storm-interruptions",
+      "area": null,
+      "kind": "condition",
+      "text": "Winters bring cold weather, a moderate amount of snowfall, and occasional ice-storm interruptions",
+      "status": "confirmed",
+      "sources": [
+        "S5"
+      ]
+    },
+    {
+      "id": "_city:condition:bowie-gets-about-44-inches-of-rain-per-year-above-the-38-inch-us-average",
+      "area": null,
+      "kind": "condition",
+      "text": "Bowie gets about 44 inches of rain per year, above the 38-inch US average",
+      "status": "confirmed",
+      "sources": [
+        "S3"
+      ]
+    },
+    {
+      "id": "_city:condition:september-may-and-june-are-the-most-pleasant-months-while-january-and-february-are-the-least-comfortable",
+      "area": null,
+      "kind": "condition",
+      "text": "September, May and June are the most pleasant months, while January and February are the least comfortable",
+      "status": "confirmed",
+      "sources": [
+        "S3"
+      ]
+    },
+    {
+      "id": "_city:condition:housing-is-mainly-in-subdivisions-built-from-the-1960s-through-the-2020s-with-ranch-bi-level-and-new-traditional-styles-common-median-construction-year-estimates-cluster-in-the-1980s-1982-1988-and-35-6-of-homes-date-to-1940-1969",
+      "area": null,
+      "kind": "condition",
+      "text": "Housing is mainly in subdivisions built from the 1960s through the 2020s, with ranch, bi-level, and New Traditional styles common; median construction year estimates cluster in the 1980s (1982-1988), and 35.6% of homes date to 1940-1969",
+      "status": "confirmed",
+      "sources": [
+        "S6",
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    {
+      "id": "_city:condition:72-of-homes-are-detached-single-family-houses-with-an-average-single-family-home-size-of-3-819-sq-ft-well-above-the-national-average",
+      "area": null,
+      "kind": "condition",
+      "text": "72% of homes are detached single-family houses, with an average single-family home size of 3,819 sq ft, well above the national average",
+      "reason": "The 72% detached-house figure is stated, but the 3,819 sq ft average home size and national comparison do not appear in the quoted lines.",
+      "status": "unconfirmed",
+      "sources": [
+        "S10",
+        "S6"
+      ]
+    },
+    {
+      "id": "_city:condition:homes-are-prone-to-basement-water-and-foundation-moisture-issues-due-to-high-groundwater-levels-and-clay-heavy-soil-the-clay-bowl-effect-with-seasonal-storm-activity",
+      "area": null,
+      "kind": "condition",
+      "text": "Homes are prone to basement water and foundation moisture issues due to high groundwater levels and clay-heavy soil (the 'clay bowl effect'), with seasonal storm activity",
+      "reason": "The quoted lines discuss basement and foundation problems in Prince George's County generally, but do not clearly mention high groundwater, clay soil, or the clay bowl effect for Bowie.",
+      "status": "unconfirmed",
+      "sources": [
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "id": "_city:condition:municipal-water-is-sourced-from-local-groundwater-confined-aquifers-with-moderate-hardness-about-4-5-gpg-4-6-gpg-notably-softer-than-some-neighboring-potomac-sourced-areas-at-120-130-mg-l",
+      "area": null,
+      "kind": "condition",
+      "text": "Municipal water is sourced from local groundwater/confined aquifers with moderate hardness (about 4.5 GPG / 4.6 gpg), notably softer than some neighboring Potomac-sourced areas at 120-130 mg/L",
+      "status": "confirmed",
+      "sources": [
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ]
+    }
+  ],
+  "domain": "www.ivycleansbowie.com",
+  "status": "live",
+  "address": "Bowie, MD",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://en.wikipedia.org/wiki/Bowie,_MD",
+      "title": "Bowie, Maryland",
+      "quotes": [
+        "## Geography\n### Climate\nThe climate in this area is characterized by hot, humid summers and generally mild to cool winters. "
+      ]
+    },
+    {
+      "id": "S2",
+      "url": "https://www.wisdomlib.org/cities/bowie-9712",
+      "title": "Bowie (definition and history)",
+      "quotes": [
+        "The region experiences a **humid subtropical climate with four distinct seasons**, featuring warm, humid summers and cool to cold winters.\n\n"
+      ]
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bestplaces.net/climate/city/maryland/bowie",
+      "title": "Bowie, MD Climate",
+      "quotes": [
+        "The humidity can be uncomfortably heavy or close in Bowie during the summer months. July is the most humid month, though humidity is low for most of t...",
+        "Throughout the spring and fall months, Bowie’s climate can be characterized as having warm days with comfortable nights.Bowie, Maryland gets 44 inches...",
+        "# Bowie, MD Climate\n\nSeptember, May and June are the most pleasant months in Bowie, while January and February are the least comfortable months.\n\n"
+      ]
+    },
+    {
+      "id": "S4",
+      "url": "https://www.weather-atlas.com/en/maryland-usa/bowie-climate",
+      "title": "Yearly & Monthly weather - Bowie, MD",
+      "quotes": [
+        "The most humid month is May, with an average relative humidity of 77%.\n\n"
+      ]
+    },
+    {
+      "id": "S5",
+      "url": "https://hostedweather.com/does-it-snow-in-bowie-maryland/",
+      "title": "Does It Snow In Bowie Maryland?",
+      "quotes": [
+        "As autumn relinquishes its vibrant leaves, residents of **Bowie, Maryland**, brace themselves for the colder embrace of winter. Indeed, **snowfall** i...",
+        "This combination of anticipated annual snowy conditions coupled with occasional ice-storm interruptions characterizes wintertime in **Bowie**, paintin..."
+      ]
+    },
+    {
+      "id": "S6",
+      "url": "https://www.homes.com/local-guide/bowie-md/",
+      "title": "Bowie, MD City Guide",
+      "quotes": [
+        "Bowie's houses are mainly in subdivisions built between the 1960s and 2020s. Ranch styles, bi-level homes and New Traditional styles are all common he...",
+        "## Bowie Housing Trends\n### Area Facts\nNumber of Homes\n\n25,675\n\nNumber of Homes for Sale\n\n178\n\nMedian Year Built\n\n1988\n\nMonths of Supply\n\n2.60\n\nAverag...",
+        "The median single-family home price is $500,000, which is higher than Prince George’s County’s $445,000.\n\n",
+        "In 2022, Prince George’s County approved a plan to turn Old Town into a vibrant arts scene by adding more businesses and **making it walkable**. ",
+        "# Bowie\n## Old Town Bowie is being revitalized\nOld Town Bowie is the city’s downtown district, though it’s home to little more than the Bowie Railroad..."
+      ]
+    },
+    {
+      "id": "S7",
+      "url": "https://www.point2homes.com/US/Neighborhood/MD/Bowie-Demographics.html",
+      "title": "Bowie, MD Demographics: Population, Income, and More",
+      "quotes": [
+        "In Bowie, the **median construction year is 1982**. "
+      ]
+    },
+    {
+      "id": "S8",
+      "url": "https://bestneighborhood.org/demographics-in-bowie-md/#jobs",
+      "title": "Bowie, MD Demographics",
+      "quotes": [
+        "Renters 15.3%▲ 3.0 Vacant homes 3.6%▼ 3.4 **Median year built 1986**▲ 1\n\n# Bowie, MD Demographics\n## Housing in Bowie\n### Age of homes in Bowie\n**Age ..."
+      ]
+    },
+    {
+      "id": "S9",
+      "url": "https://www.neighborhoodscout.com/md/bowie/real-estate",
+      "title": "Bowie, MD 2021 Real Estate Market Appreciation & Housing Market Trends - NeighborhoodScout",
+      "quotes": [
+        "There is also a lot of housing in Bowie built between 1940-1969 ( 35.60%).\n\n",
+        "There is a lot of housing in Bowie built from 1970 to 1999 so parts of town may have that \"Brady Bunch\" look of homes popular in the '70s and early '8..."
+      ]
+    },
+    {
+      "id": "S10",
+      "url": "https://shadeboys.com/cities/maryland/bowie/roman-shades",
+      "title": "Roman Shades in Bowie, Maryland",
+      "quotes": [
+        "## Bowie's homes, and choosing roman shades\n72% of Bowie's homes are detached houses, 18% townhouses and other attached houses, and 9% are in building...",
+        "84% of occupied homes in Bowie are lived in by their owners, a higher share than in 93% of the cities on this site.\n\n"
+      ]
+    },
+    {
+      "id": "S11",
+      "url": "https://affordablebasementwaterproofing.com/prince-georges-county-md/",
+      "title": "Basement Waterproofing Prince George’s County MD",
+      "quotes": [
+        "# Basement Waterproofing & Foundation Repair in Prince George's County, MD\nHomes throughout **Prince George's County, Maryland** frequently experience..."
+      ]
+    },
+    {
+      "id": "S12",
+      "url": "https://mdwaterproofinginc.com/locations/maryland/prince-georges-county/",
+      "title": "Prince George’s County Basement & Foundation Repair: Local Waterproofing Experts",
+      "quotes": [
+        "# Basement Waterproofing & Foundation Repair in Prince George’s County\n## understanding Maryland's Unique foundation & basement challenges\nAnother cha..."
+      ]
+    },
+    {
+      "id": "S13",
+      "url": "https://www.marylandbasementandcrawlspacewaterproofing.com/prince-george",
+      "title": "Expert Basement and Crawl Space Services in Prince George",
+      "quotes": []
+    },
+    {
+      "id": "S14",
+      "url": "https://www.softprowatersystems.com/pages/city-of-bowie-water-company-maryland",
+      "title": "Public Notice Nov, 2026: City of Bowie Municipal Water Company",
+      "quotes": [
+        "City of Bowie provides municipal water to this region sourced from local Groundwater supplies.\n\n",
+        "### About Us\nThe confined aquifers utilized by Bowie provide excellent natural protection from surface contaminants, but we continuously monitor our w..."
+      ]
+    },
+    {
+      "id": "S15",
+      "url": "https://puritymap.com/hard-water/bowie/",
+      "title": "Hard Water In Bowie MD: 4.5 GPG (Moderate)",
+      "quotes": [
+        "**Bowie, MD water hardness: 4.5 GPG (Moderate)**. softer than US average. "
+      ]
+    },
+    {
+      "id": "S16",
+      "url": "https://www.tapwaterdata.com/zip/20720",
+      "title": "Bowie, Maryland Tap Water Quality (ZIP 20720) — TapWaterData 2026",
+      "quotes": [
+        "# Tap Water Quality in Bowie, Maryland (ZIP 20720)\n## Water Hardness in ZIP 20720\nBowie, MD\n\nModerately hard Utility-reported\n\n78.1 mg/L\n\n4.6 gpg\n\n## ..."
+      ]
+    },
+    {
+      "id": "S17",
+      "url": "https://nationalwaterservice.com/water-treatment/prince-georges-county-water-treatment/",
+      "title": "Water Treatment Services In Prince George’s County, MD",
+      "quotes": [
+        "If your home receives Potomac River-sourced WSSC water, **hardness averages 120–130 mg/L** — enough to cause scale and reduce appliance life. "
+      ]
+    },
+    {
+      "id": "S18",
+      "url": "https://www.zipcodestogo.com/Bowie/MD/20715/",
+      "title": "ZIP 20715 in Bowie, Prince Georges County, Maryland",
+      "quotes": [
+        "Owner-occupancy is high at 93%, well above the national average. Median household income is $139,056.\n\n"
+      ]
+    },
+    {
+      "id": "S19",
+      "url": "https://reaigent7.com/areas/md/bowie",
+      "title": "Bowie, MD — Real Estate Data & Insights",
+      "quotes": [
+        "Housing stock: **Median year housing built: 1,982** · Housing built before 1970: 41.0% Housing built 2000 or later: 23.9%\n\nPopulation 51,930, median h..."
+      ]
+    },
+    {
+      "id": "S20",
+      "url": "https://www.cityofbowie.org/ArchiveCenter/ViewFile/Item/1795",
+      "title": "MEMORANDUM TO: City Council FROM: Alfred D. Lott City Manager",
+      "quotes": [
+        "**Old Town Bowie** 53,000 8,287 15.6% n/a 1870 Multiple Buildings · Multiple Owners\n\nOld Town Bowie (Huntington)\n\ntown at a major junction of the Balt..."
+      ]
+    },
+    {
+      "id": "S21",
+      "url": "https://www.homes.com/bowie-md/old-bowie-neighborhood/",
+      "title": "Old Bowie, Bowie Real Estate & Homes for Sale - Homes.com",
+      "quotes": [
+        "The most popular neighborhoods near Old Bowie, Bowie, MD are Jericho Park, Northridge, Whitehall, Meadowbrook and Chapel Forge."
+      ]
+    },
+    {
+      "id": "S22",
+      "url": "https://www.foxessellfaster.com/prince-georges-county/moving-to-bowie-mdmoving-to-bowie-md/",
+      "title": "Moving to Bowie MD: Neighborhoods, Prices & What to Know (2025)",
+      "quotes": [
+        "**Belair at Bowie is one of the original planned communities**, known for its mature trees, well-maintained homes, and community feel. You'll find a m..."
+      ]
+    },
+    {
+      "id": "S23",
+      "url": "https://bowiehomes.us/bowie-neighborhoods/",
+      "title": "All Bowie Neighborhoods",
+      "quotes": [
+        "- **Belair overview**\n- **Buckingham**\n- **Chapel Forge**\n- **Foxhill**\n- **Heather Hills**\n- **Idlewild**\n- **Kenilworth**\n- **Long Ridge**\n\n- **Bowi...",
+        "**Woodmore Estates, Woodmore Highlands and Woodmore North**: three subdivisions that aren’t the golf club community · Evergreen Estates: 1989 townhome..."
+      ]
+    },
+    {
+      "id": "S24",
+      "url": "https://www.neighborhoods.com/pointer-ridge-at-bel-air-village-bowie-md",
+      "title": "Pointer Ridge at Bel Air Village - Bowie, MD Homes for Sale & Real Estate",
+      "quotes": [
+        "**Pointer Ridge at Bel Air Village is a neighborhood in Bowie, Maryland**. ",
+        "**Pointer Ridge at Bel Air Village is a neighborhood in Bowie, Maryland**. **Pointer Ridge at Bel Air Village mostly features midsize homes that are v...",
+        "This community dates back to 1968 and has continued to develop over the years.\n\n",
+        "), Single-Family Home\n\n**Age:** 1968 to 1977\n\n**Sq. Ft.:** 1020 to 2834 Sq. Ft.\n\n**Bedrooms:** 3 to 7 Bedrooms\n\n**Bathrooms:** 2 to 4 Bathrooms\n\n## Ne..."
+      ]
+    },
+    {
+      "id": "S25",
+      "url": "https://nextdoor.com/neighborhood/pointerridgebowie--bowie--md/",
+      "title": "Pointer Ridge, Bowie",
+      "quotes": [
+        "**Pointer Ridge is a quiet, family-friendly neighborhood in Bowie, MD**. Known for its well-kept homes, green spaces, and community spirit, it's a pea...",
+        "Pointer Ridge is a neighborhood south-east of Northview Dr and south-west of Covington in Bowie.\n\n",
+        "## Nearby neighborhoods\n\nBowie/Pointer Ridge 301 N\n\n## Nearby neighborhoods\nPointer Ridge II\n\nPointer Ridge III\n\nSouth Bowie"
+      ]
+    },
+    {
+      "id": "S26",
+      "url": "https://activerain.com/blogsview/5898970/where-to-live-in-bowie--md--3-great-neighborhoods-to-explore",
+      "title": "Where to Live in Bowie, MD: 3 Great Neighborhoods to Explore",
+      "quotes": [
+        "🚆 **Northridge** A favorite among commuters, Northridge provides easy access to major highways and nearby MARC train stations.\n\n"
+      ]
+    },
+    {
+      "id": "S27",
+      "url": "https://kids.kiddle.co/Bowie,_Maryland",
+      "title": "Bowie, Maryland facts for kids",
+      "quotes": [
+        "South Laurel (to the northwest) · Crofton (to the northeast) · Davidsonville (to the east) · Queen Anne (to the southeast) · Brock Hall (to the south)..."
+      ]
+    },
+    {
+      "id": "S28",
+      "url": "https://www.worldmaps.info/United-States/maryland/cities/bowie/",
+      "title": "Map of Bowie, Maryland (MD) — ZIP codes, county, area codes & population",
+      "quotes": [
+        "# Map of Bowie, Maryland\n## Cities near Bowie\n**Fairwood**2 mi · 8,108**Glenn Dale**4 mi · 14,896**Mitchellville**4 mi · 11,325**Crofton**5 mi · 29,87..."
+      ]
+    },
+    {
+      "id": "S29",
+      "url": "https://www.cities-towns-data.com/local-towns-near-bowie-maryland-united_states.htm",
+      "title": "Bowie Towns, Zip Codes and Cities near to Bowie, Maryland United States Between 0 and 35 miles (56.315 km) - Data For Research and Marketing",
+      "quotes": [
+        "| Place | Distance Mi | Population | Dir |\n| --- | --- | --- | --- |\n| Crofton Maryland | 3.49 | 27349 | ENE |\n| Odenton Maryland | 4.06 | 37133 | N |..."
+      ]
+    },
+    {
+      "id": "S30",
+      "url": "https://www.thecitiesnow.com/united_states/maryland/bowie",
+      "title": "Cities Nearby Bowie, Maryland, United States",
+      "quotes": [
+        "# Cities Nearby Bowie, Maryland, United States\n## Cities near Bowie\n\n| Goddard, Maryland | 4.16 miles | 6.69 km | 3.61 nm | W  arrow  |\n| Seabrook, Ma..."
+      ]
+    },
+    {
+      "id": "S31",
+      "url": "https://www.mncppcapps.org/planning/HistoricCommunitiesSurvey/CommunityDocumentations/71B-002%20Huntington/PG%2071B-002,Huntington-Bowie%20Community%20Survey.pdf",
+      "title": "Huntington/Bowie (71B-002)",
+      "quotes": [
+        "The original section of Huntington was platted on a rectilinear grid.\n\n"
+      ]
+    },
+    {
+      "id": "S32",
+      "url": "https://oldbowieneighborhood.org/living-in-old-bowie-md-a-welcoming-small-town-experience-with-big-charm/",
+      "title": "Living in Old Bowie, MD: A Welcoming Small-Town Experience with Big Charm",
+      "quotes": [
+        "## Community Vibe: Friendly, Historic, and Tight-Knit\nOld Bowie is not your typical suburban development; it’s Bowie’s original center, echoing with t...",
+        "- Restored Victorian homes with wraparound porches and period details\n\n- A handful of more recently built townhomes and condos, often near the town’s ...",
+        "First-time buyers love the area for its affordable, smaller homes, while long-time residents appreciate the character and larger lots."
+      ]
+    },
+    {
+      "id": "S33",
+      "url": "https://callthefeds.com/areas/maryland/bowie/",
+      "title": "Homes for Sale in Bowie, MD",
+      "quotes": [
+        "We understand the differences between the original 1960s Belair-at-Bowie sections, the newer master-planned communities, and the Old Bowie historic di...",
+        "Newer master-planned community homes in Saddlebrook, Fairwood, and Pointer Ridge run $625,000 to $900,000. ",
+        "Newer master-planned communities like Saddlebrook, Fairwood, and Pointer Ridge were built primarily in the 1990s and 2000s, with larger homes, modern ...",
+        "**Mix of older homes (some dating to the late 1800s and early 1900s)**, bungalows, and small Cape Cods. ",
+        "## Bowie Real Estate Market\nOriginal Levitt-era single-family homes in Belair-at-Bowie typically run $475,000 to $650,000 depending on section and ren...",
+        "Most still have their original kitchens and bathrooms."
+      ]
+    },
+    {
+      "id": "S34",
+      "url": "https://nextdoor.com/neighborhood/oldbowie--bowie--md/",
+      "title": "Old Bowie, Bowie",
+      "quotes": [
+        "## Nearby neighborhoods\n## Hear from locals on Nextdoor\n\nAdnell Woods\n\nBelair Greens\n\nBowie II\n\nBowie park\n\nBowie-Glenn Dale\n\nDaisey Fields\n\nForestgat...",
+        "Old Bowie is a neighborhood north-east of Forestgate and south-west of Watershed in Bowie.\n\n"
+      ]
+    },
+    {
+      "id": "S35",
+      "url": "https://www.homes.com/local-guide/bowie-md/old-bowie-neighborhood/",
+      "title": "About Old Bowie",
+      "quotes": [
+        "## Old Bowie\n\n# Old Bowie\nNeighborhood in Bowie, Maryland\n\n5 Homes For Sale\n\n## Century-old houses may need renovations\n\nHudson says many of these hom...",
+        "Bungalows built as early as the 1930s are sprinkled throughout Old Bowie.\n\n",
+        "Number of Homes 407 · Number of Homes for Sale 5\nMedian Year Built 1979 · Months of Supply 3.00\n\n## Homes for Sale\nRare live-work (Commercial & Reside..."
+      ]
+    },
+    {
+      "id": "S36",
+      "url": "https://msa.maryland.gov/megafile/msa/speccol/sc5300/sc5339/000113/015000/015526/unrestricted/20121362e-001.pdf",
+      "title": "ADOPTED DOPTED DOPTED B B BUDGET UDGET UDGET F F FISCAL ISCAL ISCAL Y Y YEAR",
+      "quotes": [
+        "Rosemary Abell’s House: **This house on 11^th Street in Old Bowie, was built in 1948** and once owned by Rosemary Abell, who was the City Clerk and he..."
+      ]
+    },
+    {
+      "id": "S37",
+      "url": "https://www.cityofbowie.org/AgendaCenter/ViewFile/Agenda/_09042018-814?packet=true",
+      "title": "AGENDA REGULAR CITY COUNCIL MEETING TUESDAY, SEPTEMBER 4, 2018",
+      "quotes": [
+        "The trail will start at 12^th^ Street and will go north along\n\nthe CSX railroad behind the Railroad Museum property, there will be a retaining wall co...",
+        "The City’s construction of Phase 1 of the Bowie Heritage Trail, between 12^th Street and\n\n10^th Street in Old Town Bowie, is now under construction an..."
+      ]
+    },
+    {
+      "id": "S38",
+      "url": "https://www.cityofbowie.org/DocumentCenter/View/7127/R-78-08-Amending-Trails-Master-Plan",
+      "title": "Resolution R 78 08 RESOLUTION OF THE COUNCIL OF THE CITY OF BOWIE MARYLAND",
+      "quotes": [
+        "Show all alignments between Old Town Bowie · and Bowie State University southeast ofthe **Amtrak railroad tracks** for\n\nOF BOWIE TRAILS MASTER PLAN CO..."
+      ]
+    },
+    {
+      "id": "S39",
+      "url": "https://www.cityofbowie.org/ArchiveCenter/ViewFile/Item/2012",
+      "title": "Cit of Bowie y 15901 Excalibur Road m O m' 19m6 , Bowie, Maryland 20716 f,: ti",
+      "quotes": [
+        "The addition of a CIP project to evaluate **sidewalk retrofit construction on Old Laurel** Bowie Road, Chestnut Avenue and Duckettown Road.\n\n"
+      ]
+    },
+    {
+      "id": "S40",
+      "url": "https://michaelesteve.com/2023/08/city-to-discuss-county-state-transportation-priorities/",
+      "title": "City to Discuss County, State Transportation Priorities",
+      "quotes": [
+        "Past efforts to expand sidewalks along this corridor stalled for lack of private property access. ",
+        "# City to Discuss County, State Transportation Priorities\nOn the agenda are the recent resurfacing of 564/ 9th Street in Old Bowie, the new reflective..."
+      ]
+    },
+    {
+      "id": "S41",
+      "url": "https://boundarystones.weta.org/2020/06/12/belair-bowie-suburban-dream",
+      "title": "\"Belair at Bowie\": the Suburban Dream",
+      "quotes": [
+        "The original Belair neighborhood, Somerset, has streets that all begin with “S.” ",
+        "It was quickly **followed by Buckingham, Kenilworth, Foxhill, and Tulip Grove** — or, to a Bowie native, the “B,” “K,” “F,” and “T” sections, respecti...",
+        "# \"Belair at Bowie\": the Suburban Dream\nConstruction of “Belair at Bowie,” a community of new homes with a colonial mansion at its center, began in 19...",
+        "Most lots were similarly sized at 8,400 square feet, to ensure fairness of price — but some, including corner lots and a few “suitable for doctors or ..."
+      ]
+    },
+    {
+      "id": "S42",
+      "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/md/md1700/md1757/data/md1757data.pdf",
+      "title": "BELAIR AT BOWIE, MARYLAND HABS MD-1253 Belair at Bowie, Maryland MD-1253 Bowie",
+      "quotes": [
+        "The earliest sections (Somerset, Buckingham,\n\nKenilworth, Foxhill, and Tulip Grove) were completed between 1960 and 1964 and are\n\nlocated on land circ...",
+        "Known as **Belair Town I and Belair Town II**,\n\n**Description:** Sections of single-family houses in Belair at Bowie, Maryland, were\n\nconstructed in o..."
+      ]
+    },
+    {
+      "id": "S43",
+      "url": "https://sah-archipedia.org/buildings/MD-01-033-0004",
+      "title": "Belair at Bowie",
+      "quotes": [
+        "These sections (Meadowbrook, Chapel Forge, Whitehall, Rockledge, Overbrook, Yorktown, Idlewild, and Victoria Heights) were realized between 1964 and 1...",
+        "Known as Belair Town I and Belair Town II, these were built in two campaigns between 1968 and 1970.\n\n",
+        "Roughly bounded by US 50, MD 197, Race Track Rd., and MD 3.\n\n"
+      ]
+    },
+    {
+      "id": "S44",
+      "url": "https://www.pbs.org/video/tales-of-bel-air-at-bowie-yysowm/",
+      "title": "MPT Presents",
+      "quotes": [
+        "Looking through the years now and **saving the trees on Belair Drive**. ",
+        "the two oak trees and a crab apple in the front, at the end of the driveway were two Pfitzer, a Pfitzer Juniper on each side, three pine trees- LOU LA..."
+      ]
+    },
+    {
+      "id": "S45",
+      "url": "https://www.foxessellfaster.com/prince-georges-county/moving-to-bowie-md/",
+      "title": "Moving to Bowie MD 2026",
+      "quotes": [
+        "Belair at Bowie is one of the original planned communities, **known for its mature trees**, well-maintained homes, and community feel. "
+      ]
+    },
+    {
+      "id": "S46",
+      "url": "https://coester.com/bowie-md/",
+      "title": "Bowie, Maryland Real Estate Agent",
+      "quotes": [
+        "Belair-at-Bowie is known for its mid-century planned-community character, **mature trees**, and established streetscapes that continue to attract buye..."
+      ]
+    },
+    {
+      "id": "S47",
+      "url": "https://www.jtpestcontrol.com/pest-control/general-pest-control/bowie-md",
+      "title": "General Pest Control in Bowie, MD",
+      "quotes": [
+        "…silverfish that work through stored paper and fabric, Fairwood's young landscaping runs more ants and earwigs on fresh mulch, and **mature Belair yar..."
+      ]
+    },
+    {
+      "id": "S48",
+      "url": "https://nextdoor.com/neighborhood/pointerridgemdii--bowie--md/",
+      "title": "Pointer Ridge II, Bowie",
+      "quotes": [
+        "Pointer Ridge II is a neighborhood south-east of Northview Dr and south-west of Covington in Bowie."
+      ]
+    },
+    {
+      "id": "S49",
+      "url": "https://nextdoor.com/neighborhood/pointerridgeiii--bowie--md/",
+      "title": "Pointer Ridge III, Bowie",
+      "quotes": [
+        "Pointer Ridge III is a neighborhood south-east of Northview Dr and north-east of Pointer Ridge in Bowie."
+      ]
+    },
+    {
+      "id": "S50",
+      "url": "https://nextdoor.com/neighborhood/bowiepointerridge301n--bowie--md/",
+      "title": "Bowie/Pointer Ridge 301 N, Bowie",
+      "quotes": [
+        "Bowie/Pointer Ridge 301 N is a neighborhood south-east of Northview Dr and north-east of Pointer Ridge in Bowie."
+      ]
+    },
+    {
+      "id": "S51",
+      "url": "https://www.homes.com/local-guide/bowie-md/pointer-ridge-neighborhood/",
+      "title": "Pointer Ridge Neighborhood Guide - Bowie",
+      "quotes": [
+        "Newer townhomes in Amber Ridge offer other housing options in Pointer Ridge.\n\n",
+        "**Neighborhood in Bowie, Maryland** · An organized suburb with peaceful, curving streets, **Pointer Ridge is filled with comfortable, ranch-style and ...",
+        "## Pointer Ridge\nCape Cod style homes are one of three popular style homes in Pointer Ridge.\n\n",
+        "Properties sit on about a third of an acre of land, so grassy front lawns decorated with shrubbery, stone walkways and **tall trees** fill the neighbo..."
+      ]
+    },
+    {
+      "id": "S52",
+      "url": "https://www.pgatlas.com/Documents/DAMS/SR_4-19032_2.pdf",
+      "title": "Pgatlas",
+      "quotes": [
+        "SUBJECT: Preliminary Plan of Subdivision 4-19032 Type 1 Tree Conservation Plan TCP1-001-2017-01 · **Amber Ridge**\n\nThe Maryland-National Capital Park ..."
+      ]
+    },
+    {
+      "id": "S53",
+      "url": "https://www.transparencyhoa.org/resolve/md/amber-ridge-prince-george's-county-homeowners-association,-inc.",
+      "title": "Contact - Amber Ridge Prince George's County Homeowners Association, Inc. in Bowie, MD",
+      "quotes": [
+        "Contact - **Amber Ridge Prince George's County Homeowners Association, Inc., a 182 unit HOA, built in 2022, located in Bowie, MD** and managed by Tide..."
+      ]
+    },
+    {
+      "id": "S54",
+      "url": "https://www.redfin.com/neighborhood/299521/MD/Bowie/Oak-Pond-Townhouses",
+      "title": "REDFIN OPEN TODAY, 12PM TO 2PM3D WALKTHROUGH",
+      "quotes": [
+        "LISTED BY REDFIN3D & VIDEO TOUR\n$500,000\n4 beds3 baths1,269 sq ft\n1305 Pennington Ln, Bowie, MD 207160.23 acre lot • Garage • Built 1969\n3D WALKTHROUG..."
+      ]
+    },
+    {
+      "id": "S55",
+      "url": "https://www.thesentinel.com/communities/prince_george/news/local/bowie-council-okays-first-amber-ridge-plan-despite-traffic-concerns/article_56e5552b-4139-55cd-b9f7-ed600be41ad7.html",
+      "title": "Bowie council okays first Amber Ridge plan despite traffic concerns",
+      "quotes": [
+        "On Monday, the council voted 5-1 to **approve, with conditions, the conceptual site plan (CSP) for Amber Ridge**, a 19-acre property which would conta...",
+        "# Bowie council okays first Amber Ridge plan despite traffic concerns\nOn Monday, the council voted 5-1 to approve, with conditions, the conceptual sit..."
+      ]
+    },
+    {
+      "id": "S56",
+      "url": "https://www.point2homes.com/US/Neighborhood/MD/Bowie/Pointer-Ridge-Demographics.html",
+      "title": "Pointer Ridge, Bowie, MD Demographics: Population, Income, and More",
+      "quotes": [
+        "There are 998 housing units in Pointer Ridge, reflecting a +2.5% change compared to the previous year, according to the latest data from the U.S.",
+        "## Households in Pointer Ridge\n\n## Housing in Pointer Ridge\n### Pointer Ridge occupancy rates\nOut of the **969** occupied housing units in Pointer Rid..."
+      ]
+    },
+    {
+      "id": "S57",
+      "url": "https://www.homes.com/bowie-md/pointer-ridge-neighborhood/",
+      "title": "Pointer Ridge, Bowie Real Estate & Homes for Sale - Homes.com",
+      "quotes": [
+        "These properties typically sit on about a third of an acre, featuring grassy front lawns, shrubbery, stone walkways and **tall trees**.\n\n",
+        "Pointer Ridge is considered very car-dependent and somewhat bikeable with some transit options. "
+      ]
+    },
+    {
+      "id": "S58",
+      "url": "https://www.redfin.com/MD/Bowie/15746-Pointer-Ridge-Dr-20716/home/10642994",
+      "title": "15746 Pointer Ridge Dr, Bowie, MD 20716 - 4 beds/3 baths",
+      "quotes": [
+        "Exterior: Lot Features: **Backs to Trees** · Tidal Water: No\n\n15746 Pointer Ridge Dr, Bowie, MD 20716\n\n# 15746 Pointer Ridge Dr, Bowie, MD 20716\n## Ab..."
+      ]
+    },
+    {
+      "id": "S59",
+      "url": "https://www.cityofbowie.org/ArchiveCenter/ViewFile/Item/4696",
+      "title": "SPOTLIGHT ISSUE 23, OCTOBER/NOVEMBER 2023 ISSUE 23, OCTOBER/NOVEMBER 2023",
+      "quotes": [
+        "Neighborhood: **Pointer Ridge**; 1st Collection -: 10/30; 2nd Collection -: 11/27\n\n| Neighborhood | 1st Collection -  | 2nd Collection -  |\n| --- | --..."
+      ]
+    },
+    {
+      "id": "S60",
+      "url": "https://www.homes.com/bowie-md/northridge-neighborhood/",
+      "title": "Northridge, Bowie Real Estate & Homes for Sale - Homes.com",
+      "quotes": [
+        "**Northridge is a popular planned development in Bowie** that offers resort-style living in a setting that blends comfort and nature. ",
+        "The residential neighborhood features a mix of large, contemporary homes and townhouses featuring the Colonial Revival architectural style.\n\n",
+        "Many properties feature large lots and attached garages. ",
+        "Homeowners associations help maintain the community’s shared spaces.\n\n",
+        "Golfers enjoy the **public Bowie Golf Club**, which includes a pro shop and scenic fairways. Golf course housing is among the neighborhood's options.\n...",
+        "Northridge is considered very car-dependent and somewhat bikeable with minimal transit options. "
+      ]
+    },
+    {
+      "id": "S61",
+      "url": "https://www.neighborhoods.com/northridge-bowie-md",
+      "title": "Northridge - Bowie, MD Homes for Sale & Real Estate",
+      "quotes": [
+        "This community dates back to 1992 and has continued to develop over the years.\n\n",
+        "), Single-Family Home\n\n**Age:** 1992 to 2001\n\n**Sq. Ft.:** 1408 to 4060 Sq. Ft.\n\n**Bedrooms:** 3 to 5 Bedrooms\n\n**Bathrooms:** 3 to 5 Bathrooms\n\n## Ne...",
+        "## Quick Facts\n**Current Prices:** $478,000 to $699,900\n\n**Closed Prices:** $415,000 to $725,000\n\n**Median Sale Price:** $625,000\n\n**Average $ per sq ..."
+      ]
+    },
+    {
+      "id": "S62",
+      "url": "https://nextdoor.com/neighborhood/quarterhorsenorthridge--bowie--md/",
+      "title": "Quarterhorse / Northridge, Bowie",
+      "quotes": [
+        "**Quarterhorse/Northridge is a peaceful, family-friendly neighborhood in Bowie, MD**.\n\n",
+        "Quarterhorse / Northridge is a neighborhood north-west of Bowie and north-west of W Section in Bowie.\n\n"
+      ]
+    },
+    {
+      "id": "S63",
+      "url": "https://www.cityofbowie.org/DocumentCenter/View/6847/Bowie-Neighborhoods-Map-PDF",
+      "title": "ñ 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4",
+      "quotes": [
+        "Collington\n\n**Bowie Golf &**\n\n**County Club**\n\n**Covington**\n\n**Kenilworth**\n\n**Northridge**\n\n**Rolling**\n\n**Hills**\n\n**Huntington**\n\n**Crest**\n\n**Bow..."
+      ]
+    },
+    {
+      "id": "S64",
+      "url": "https://www.remax.com/neighborhoods/northridge-real-estate-guide-g10_dqcmuddc",
+      "title": "Northridge, Bowie, MD Housing Market Guide",
+      "quotes": [
+        "The neighborhood features a variety of three and four-bedroom single detached homes as well as some townhouses, primarily built between 1990 and 2000,...",
+        "## Characteristics\n### Transportation\nDriving is very often the favored method to move around in Northridge.\n\nThis neighborhood is not particularly bi..."
+      ]
+    },
+    {
+      "id": "S65",
+      "url": "https://www.homes.com/local-guide/bowie-md/northridge-neighborhood/",
+      "title": "Northridge Neighborhood Guide - Bowie",
+      "quotes": [
+        "Buyers can find a market of new millennium homes along winding cul-de-sacs within minutes of golf courses, nature preserves and Bowie Town Center, the...",
+        "A Bowie suburb, Northridge stands out with its own lakefront park, which is within walking distance for most residents. ",
+        "Northridge Park is the local neighborhood green space, with a pond bordered by a walking path and a gazebo perfect for a summer picnic.\n\n",
+        "Nearby Neighborhoods: **Glenn Dale** · This sleepy village offers a discount to D.C. and a reasonable commute\n\n# Northridge\nNeighborhood in Bowie, Mar..."
+      ]
+    },
+    {
+      "id": "S66",
+      "url": "https://www.tiktok.com/discover/northridge-park-bowie-md",
+      "title": "Northridge Park Bowie Md",
+      "quotes": [
+        "# Northridge Park Bowie Md\nStep outside to a rear deck overlooking mature woods, then explore everything Northridge has to offer, including scenic wal...",
+        "Even if you visit at noon, the **large trees provide plenty of comfortable shade to walk under**. "
+      ]
+    },
+    {
+      "id": "S67",
+      "url": "https://www.greenlifelandscaping.us/service-areas/bowie-md",
+      "title": "Landscaping in Bowie, MD — Lawn Care, Hardscaping & More",
+      "quotes": [
+        "The mature trees that came with those original 1960s plantings are now reaching the end of their lifespan, which means tree work and full-yard refresh...",
+        "The **golf-course communities around Country Club Estates and the newer construction in Northridge** round out the work.\n\n",
+        "### Neighborhoods we serve in Bowie\n- Belair\n- Mitchellville\n- Old Town Bowie\n- Northridge\n- Saddlebrook\n- Hunters Mill\n- Pointer Ridge\n\n### Bowie FAQ..."
+      ]
+    },
+    {
+      "id": "S68",
+      "url": "https://www.neighborhoodscout.com/md/glenn-dale",
+      "title": "Glenn Dale, MD Real Estate Market Data - NeighborhoodScout",
+      "quotes": [
+        "Most Expensive Glenn Dale Area Neighborhoods: **Severn Crossing / Glen Dale Crossing** · Hillmeade Manor · **Wood Glen / Woodstream Village**\n\n# Glenn..."
+      ]
+    },
+    {
+      "id": "S69",
+      "url": "https://www.neighborhoods.com/glenn-dale-heights-glenn-dale-md",
+      "title": "Glenn Dale Heights - Glenn Dale, MD Homes for Sale & Real Estate",
+      "quotes": [
+        "**Glenn Dale Heights is a neighborhood in Glenn Dale, Maryland**. Glenn Dale Heights mostly features midsize homes that are very reasonably priced. Th...",
+        "## Quick Facts\n**Type:** Single-Family Home\n\n**Age:** 1957 to 2021\n\n**Sq. Ft.:** 960 to 3348 Sq. Ft.\n\n**Bedrooms:** 3 to 6 Bedrooms\n\n**Bathrooms:** 2 ..."
+      ]
+    },
+    {
+      "id": "S70",
+      "url": "https://www.neighborhoods.com/glenn-dale-village-glenn-dale-md",
+      "title": "Glenn Dale Village - Glenn Dale, MD Homes for Sale & Real Estate",
+      "quotes": [
+        "# Glenn Dale Village\nGlenn Dale, Maryland Homes for Sale\n\n## About Glenn Dale Village\n\nGlenn Dale Village is a suburban neighborhood in Glenn Dale, MD...",
+        "Ft.:**: 4004 to 7312 Sq. Ft.\n- **Bedrooms:**: 4 Bedrooms\n- **Bathrooms:**: 2 to 4 Bathrooms\n- **Lot Size:**: 0 - 1 acres\n\n**Glenn Dale Village**\n\n## N..."
+      ]
+    },
+    {
+      "id": "S71",
+      "url": "https://www.neighborhoods.com/glendale-forest-glenn-dale-md",
+      "title": "Glendale Forest - Glenn Dale, MD Homes for Sale & Real Estate",
+      "quotes": [
+        "**Glendale Forest is a neighborhood in Glenn Dale, Maryland**. Glendale Forest mostly features expansive homes that are very reasonably priced. This i...",
+        "), Single-Family Home\n\n**Age:** 2005 to 2006\n\n**Sq. Ft.:** 3536 to 7528 Sq. Ft.\n\n**Bedrooms:** 4 to 8 Bedrooms\n\n**Bathrooms:** 4 to 6 Bathrooms\n\n## Ne...",
+        "## Quick Facts\n**Association Fee Ranges:** $47 to $120/mo, $140/quarter\n\n**Type:** Attached Home (Condo, Townhouse, Loft, etc."
+      ]
+    },
+    {
+      "id": "S72",
+      "url": "https://www.homes.com/local-guide/glenn-dale-md/",
+      "title": "Glenn Dale, MD City Guide",
+      "quotes": [
+        "**Fairway Estates is one of the newest neighborhoods** in the area, offering a comfortable suburban lifestyle with major city amenities.\n\n",
+        "# Glenn Dale\n## High demand for single-family homes with a suburban atmosphere\nThere is little diversity of housing in Glenn Dale, with mostly single-...",
+        "The hushed streets are lined with a variety of different housing styles, including modest ramblers, classic colonials, and of-the-era split levels. ",
+        "New construction has become the norm, with a coveted **new community being built at the site of the Glenn Dale Golf Club**, which closed in 2019.\n\n"
+      ]
+    },
+    {
+      "id": "S73",
+      "url": "https://www.thefinelivinggroup.com/fairway-estates-glenn-dale-md-neighborhood/",
+      "title": "Fairway Estates Glenn Dale MD",
+      "quotes": [
+        "**Located on the grounds of the former Glenn Dale Golf Course, Fairway Estates is a stunning new community of single-family homes** by K. Hovnanian de..."
+      ]
+    },
+    {
+      "id": "S74",
+      "url": "https://www.marylandliving.co/glenn-dale/",
+      "title": "Glenn Dale MD Homes for Sale & Community Guide",
+      "quotes": [
+        "**Wingate is an established Glenn Dale neighborhood** known for detached homes, including larger colonial-style properties. "
+      ]
+    },
+    {
+      "id": "S75",
+      "url": "https://livinginmaryland.com/a-locals-guide-to-living-in-glenn-dale-maryland/",
+      "title": "A Local’s Guide to Living in Glenn Dale, Maryland",
+      "quotes": [
+        "For those seeking a more rural atmosphere, **Duvall Manor** offers larger lots and historic homes. "
+      ]
+    },
+    {
+      "id": "S76",
+      "url": "https://www.redfin.com/MD/Glenn-Dale/11608-Pinnacle-Ln-20769/home/179299904",
+      "title": "11608 Pinnacle Ln, Glenn Dale, MD 20769",
+      "quotes": [
+        "\\* \\* Gorgeous newly-built Potomac Model craftsman-style home in the bucolic Retreat at Glenn Dale community, by acclaimed builder Ness-Twigg. ",
+        "Situated on a 1/2 acre lot on a quiet culdesac **surrounded by mature trees**, this community with NO HOA is ideally-located just minutes from DC, Ann...",
+        "Nestled on a 1-acre beautifully manicured lot in a quiet neighborhood. "
+      ]
+    },
+    {
+      "id": "S77",
+      "url": "https://www.midatlanticbuilders.com/communities/glenn-dale/glenn-dale-estates",
+      "title": "Glenn Dale Estates",
+      "quotes": [
+        "Find your own slice of peaceful, secluded paradise in Glenn Dale Estates: an **exclusive new single-family home community in Glenn Dale, MD** by Mid-A...",
+        "With wooded homesites ranging from ½ acre to over 1 acre, homeowners can enjoy unmatched privacy and the freedom to create the new home of their dream..."
+      ]
+    },
+    {
+      "id": "S78",
+      "url": "https://www.top10lists.us/maryland/bowie/glenn-dale/top10realestateagents",
+      "title": "Glenn Dale, Bowie Real Estate & Neighborhood Guide — Top10Lists.us",
+      "quotes": [
+        "Today, the neighborhood is a mix of original mid-century homes built for hospital staff, newer custom-built estates, and traditional suburban subdivis...",
+        "This blend creates a unique identity within Bowie, characterized by **mature trees**, winding roads, and a strong sense of privacy, appealing to those..."
+      ]
+    },
+    {
+      "id": "S79",
+      "url": "https://homes.com/glenn-dale-md/homes-for-sale",
+      "title": "Glenn Dale, MD Homes for Sale & Real Estate - Homes.com",
+      "quotes": [
+        "The community is primarily composed of single-family homes, with a significant building boom between 1980 and 2009, and **new construction continuing ...",
+        "# Glenn Dale, MD Homes for Sale\n- 3.5 Baths\n  - 2,464 Sq Ft\n  12204 Stanfield Ct, Bowie, MD 20720 Beautifully updated Colonial residence is framed by ...",
+        "- 0 Eliana Court - Patuxent Model, Glenn Dale, MD 20769 0 Eliana Court - Patuxent Model, Glenn Dale, MD 20769 0 Eliana Court - Patuxent Model, Glenn D..."
+      ]
+    },
+    {
+      "id": "S80",
+      "url": "https://www.newhomesource.com/homes/dc/washington-area/glenn-dale",
+      "title": "New Construction Homes in Glenn Dale, MD",
+      "quotes": [
+        "** Browse the 1,127 new homes in Glenn Dale, Maryland below. There are currently 58 builders to choose from in 123 new communities and subdivisions ac..."
+      ]
+    },
+    {
+      "id": "S81",
+      "url": "https://actaeongroup.com/service-areas/glenn-dale/",
+      "title": "Glenn Dale, MD Landscaping & Drainage Contractor",
+      "quotes": [
+        "## Permits, Rain Check Rebate, and the Folly Branch Watershed\nGlenn Dale is unincorporated, so there is no separate Glenn Dale permit office — homeown..."
+      ]
+    },
+    {
+      "id": "S82",
+      "url": "https://en.wikipedia.org/wiki/Glenn_Dale,_Maryland",
+      "title": "Glenn Dale, Maryland",
+      "quotes": [
+        "[Maryland Route 450](https://en.wikipedia.org/wiki/Maryland_Route_450)), and the western boundary follows the stream called Folly Branch, then Lanham-..."
+      ]
+    },
+    {
+      "id": "S83",
+      "url": "https://kids.kiddle.co/Glenn_Dale,_Maryland",
+      "title": "Glenn Dale, Maryland facts for kids",
+      "quotes": [
+        "Glenn Dale's Borders: To the east, it is **next to the city of Bowie**. To the south, it borders the communities of Fairwood and Mitchellville. To the...",
+        "To the south, **it borders the communities of Fairwood and Mitchellville**. "
+      ]
+    },
+    {
+      "id": "S84",
+      "url": "https://www.dcmodernhomes.com/fairwood-homes-for-sale-in-bowie.php",
+      "title": "New Construction Fairwood Homes for Sale in Bowie MD",
+      "quotes": [
+        "The community itself features numerous pocket neighborhoods that each have their own distinct look.",
+        "## New Luxury Homes at Affordable Prices\nWith its roughly 1,800 properties, Fairwood was developed in phases, beginning around 2005.\n\n",
+        "Many of the homes, however, were delivered more recently.\n\n",
+        "Well-known custom home builders contributed to the community, with the result being large houses in a contemporary Colonial style with lots of interio...",
+        "From its tranquil setting to upscale homes on large wooded sites, this is one of Bowie’s premiere subdivisions.\n\n"
+      ]
+    },
+    {
+      "id": "S85",
+      "url": "https://www.newhomesource.com/community/md/bowie/fairwood-by-ryan-homes/72216",
+      "title": "Fairwood in Bowie, MD - Ryan Homes",
+      "quotes": [
+        "Each section in Fairwood is its own distinct pocket neighborhood with a beautifully landscaped monument entrance. ",
+        "There is a 7 mile long walking and **jogging trail** weaving through the private sections of Fairwood, connecting the various pocket neighborhoods.\n\n",
+        "There is a 7 mile long walking and jogging trail weaving through the private sections of Fairwood, connecting the various pocket neighborhoods. "
+      ]
+    },
+    {
+      "id": "S86",
+      "url": "https://www.mcclainwilliamson.com/homes/12805-Odens-Bequest-Drive/BOWIE/MD/20720/182459654/",
+      "title": "12805 Odens Bequest Drive, BOWIE, MD 20720 (#MDPG2223374) :: McClain-Williamson Realty, LLC.",
+      "quotes": [
+        "Welcome to The Bequest at Fairwood, an **exclusive, gated enclave of custom luxury estate homes within Bowie's sought-after, master-planned Fairwood c...",
+        "- 7 BEDS\n- 0.98 ACRES\n- 6 BATHS\n- 2 1/2 BATHS\n- 9,698 SQFT\n- $144 $/SQFT\n\nFairwood\n\ndual-sided primary suite fireplaces â€¢ Second kitchen on finished...",
+        "Just around the corner, the new Fairwood Elementary School is under construction and scheduled to open in Fall 2027!\n\n"
+      ]
+    },
+    {
+      "id": "S87",
+      "url": "https://www.neighborhoods.com/the-choice-at-fairwood-bowie-md",
+      "title": "The Choice At Fairwood - Bowie, MD Homes for Sale & Real Estate",
+      "quotes": [
+        "**The Choice At Fairwood is a neighborhood in Bowie, Maryland**. ",
+        "This is a well-established community that dates back to 2005, and construction was completed around 2005.\n\n"
+      ]
+    },
+    {
+      "id": "S88",
+      "url": "https://nextdoor.com/neighborhood/fairwoodwoodmorenorth--bowie--md/",
+      "title": "Fairwood/Woodmore-North, Bowie",
+      "quotes": [
+        "Fairwood/Woodmore-North is a neighborhood north-west of Bowie and north-west of **Fairwood in Bowie**.\n\n"
+      ]
+    },
+    {
+      "id": "S89",
+      "url": "https://www.neighborhoods.com/fairwood-bowie-md",
+      "title": "Fairwood - Bowie, MD Homes for Sale & Real Estate",
+      "quotes": [
+        "This community dates back to 2004 and has continued to develop over the years.\n\n"
+      ]
+    },
+    {
+      "id": "S90",
+      "url": "https://www.homes.com/local-guide/bowie-md/fairwood-neighborhood/",
+      "title": "About Fairwood",
+      "quotes": [
+        "Fairwood homes sell fast Homes built between 2005 and 2010 dot Fairwood’s sidewalk-lined streets.\n\n",
+        "This managed and maintained community offers pathways, ponds, community-use areas, a community center, pools and amenities, parks, recreational comple...",
+        "Playgrounds, a pool and a summer concert series in Fairwood There are monthly HOA fees in Fairwood.\n\n",
+        "may take a bit for Fairwood commuters Route 50 stretches along Fairwood’s southern edge, making downtown D.C."
+      ]
+    },
+    {
+      "id": "S91",
+      "url": "https://m.youtube.com/watch?v=FQx0RlDoxrQ",
+      "title": "YouTube",
+      "quotes": [
+        "Fairwood has gorgeous community grounds, and is lined with **cul-de-sac, wooded and corner homesites**. "
+      ]
+    },
+    {
+      "id": "S92",
+      "url": "https://nextdoor.com/neighborhood/fairwoodmd--bowie--md/",
+      "title": "Fairwood, Bowie",
+      "quotes": [
+        "Known for its beautiful parks, walking trails, and community pool, it's a peaceful place with a mix of single-family homes and townhouses. "
+      ]
+    },
+    {
+      "id": "S93",
+      "url": "https://arianaloucas.com/your-guide-to-buying-a-home-in-bowie-md/",
+      "title": "Your Guide to Buying Bowie MD Homes for Sale",
+      "quotes": [
+        "Gated communities such as Woodmore, Fairwood, and Oak Creek Club offer enhanced privacy, security, and a variety of outdoor activities.\n\n"
+      ]
+    },
+    {
+      "id": "S94",
+      "url": "https://www.longandfoster.com/MD/Crofton",
+      "title": "Learn about Crofton, MD",
+      "quotes": [
+        "Crofton is **divided into many smaller neighborhoods including Town Center, Crofton Meadows, Nantucket Mews, and Conaways**. ",
+        "## About the City\nThe city of Crofton, Maryland, started as a planned community within Anne Arundel County in 1964. The town was designed around the C...",
+        "Crofton real estate consists mostly of spacious single-family homes, condos, and some apartment complexes. In the Crofton Town Center neighborhood the..."
+      ]
+    },
+    {
+      "id": "S95",
+      "url": "https://malcolm-lawson-homes-8.eapsites02.com/living-in-crofton-maryland/",
+      "title": "A Local's Guide To Living In Crofton, Maryland",
+      "quotes": [
+        "## Living in Crofton, MD\nCrofton is made up of a number of small neighborhoods, including Crofton Town Center, Crofton Meadows, Conaways, and Nantucke..."
+      ]
+    },
+    {
+      "id": "S96",
+      "url": "https://www.fortmeadehomes.com/crofton/",
+      "title": "Crofton Real Estate Listings and real estate agent",
+      "quotes": [
+        "Like many nearby communities Crofton also has many choices in neighborhoods including **Crofton Park; the first subdivision built back in the 1970's, ...",
+        "Crofton Meadows · Crofton Mews · **Crofton Orchard**\n\n# Crofton MD Real Estate\nHousing choices in Crofton are plentiful and prices start in the mid $1..."
+      ]
+    },
+    {
+      "id": "S97",
+      "url": "https://movingtomaryland.com/cities/crofton/",
+      "title": "Crofton - Moving To Maryland",
+      "quotes": [
+        "Crofton has many neighborhoods, including **Crofton Mews, Crofton Meadows, and Riverwalk at Crofton**. "
+      ]
+    },
+    {
+      "id": "S98",
+      "url": "https://www.greatestmoves.com/cities/crofton/",
+      "title": "Crofton MD Homes for Sale & Community Guide",
+      "quotes": [
+        "Neighborhood: The Tiers Of Walden · Neighborhood: Crofton Meadows · Helpful Local Guides: All of Crofton · Bancroft · Chapman Farm · **Crofton Meadows..."
+      ]
+    },
+    {
+      "id": "S99",
+      "url": "https://bettertermite.com/locations/crofton-termite-control/",
+      "title": "Termite Control in Crofton, MD",
+      "quotes": [
+        "All of Crofton, ZIP code 21114: the original Crofton Triangle along Crofton Parkway, Crofton Village, Crofton Woods, Crofton Meadows, Crofton Mews, Na...",
+        "# Crofton Termite Control\n## Termite Protection Built for Crofton Homes\n### A 1964 Planned Community Now Hitting Its Termite Years\nCrofton started in ...",
+        "## Frequently Asked Questions\nThe first Crofton homes went up inside the triangle of Routes 3, 424, and 450 starting in 1964, so many houses along Cro...",
+        "Crofton sits on the Coastal Plain, where sandy loam soils drain fast in open ground.\n\n",
+        "## Why Termites Find Crofton Homes\n### Sandy Soil That Stays Wet Right Where Your House Is\nThe Little Patuxent River runs along Crofton's southwest ed...",
+        "**Lake Louise sits just across Route 3**. Neighborhood stormwater ponds hold water between storms. And the fairways at Crofton Country Club and Walden..."
+      ]
+    },
+    {
+      "id": "S100",
+      "url": "https://courtsofcrofton.com/",
+      "title": "Courts of Crofton HOA - Home",
+      "quotes": [
+        "Courts of Crofton is a community of 58 single family homes located within Anne Arundel County in Crofton, Maryland. ",
+        "Established in 1978, Courts of Crofton is central to Baltimore, Annapolis, and Washington, DC."
+      ]
+    },
+    {
+      "id": "S101",
+      "url": "https://thepcshometeam.com/neighborhoods/crofton",
+      "title": "Crofton MD Real Estate & Homes",
+      "quotes": [
+        "# Crofton MD Real Estate & Luxury Homes for Sale\n## Welcome to Crofton\nOriginally a planned community, Crofton was established in 1964 in Anne Arundel..."
+      ]
+    },
+    {
+      "id": "S102",
+      "url": "https://www.neighborhoodscout.com/md/crofton/crofton-park",
+      "title": "Crofton Park Crofton, MD Neighborhood Profile - NeighborhoodScout",
+      "quotes": [
+        "Many of the residences in the Crofton Park neighborhood are established but not old, having been built between 1970 and 1999.\n\n"
+      ]
+    },
+    {
+      "id": "S103",
+      "url": "https://www.neighborhoods.com/crofton-village-crofton-md",
+      "title": "Crofton Village - Crofton, MD Homes for Sale & Real Estate",
+      "quotes": [
+        "This community dates back to 1980 and has continued to develop over the years.\n\n",
+        "## Quick Facts\n**Association Fee Ranges:** $118, $75 to $500, $41.3 to $135/quarter, $36 to $124/mo\n\n**Type:** Attached Home (Condo, Townhouse, Loft, ..."
+      ]
+    },
+    {
+      "id": "S104",
+      "url": "https://www.watermanrealty.com/homes-for-sale/MD/Crofton#invalidlisting",
+      "title": "Crofton, MD Homes For Sale",
+      "quotes": [
+        "## 2427 Chelmsford Drive Crofton, MD 21114\n\n## 2550 Ambling Circle Crofton, MD 21114\n\n## 2316 Weymouth Lane Crofton, MD 21114\n\n## 6812 Crofton Colony ..."
+      ]
+    },
+    {
+      "id": "S105",
+      "url": "https://richsellshomes.com/crofton-community-page",
+      "title": "Crofton Community Page - Rich Iarossi",
+      "quotes": [
+        "Established, planned community feel **Crofton was designed as a master-planned community** with sidewalks, cul-de-sacs, parks, and community green spa..."
+      ]
+    },
+    {
+      "id": "S106",
+      "url": "https://wardman.ai/property/1102-wickford-ct-crofton-md-21114/",
+      "title": "Sold in Crofton — 1102 Wickford Ct",
+      "quotes": [
+        "## Wickford Court Townhouse with HOA-Managed Amenities\n\nBuilt in 2001, the townhouse reflects the construction standards of Crofton’s planned communit...",
+        "HOA Coverage\n\n- 1,372 Square Feet\n- Built 2001\n\n- HOA: Pool, Snow Removal, Trash, Common Area\n\n## Practical Layout with HOA-Managed Amenities\n\n- 1,372..."
+      ]
+    },
+    {
+      "id": "S107",
+      "url": "https://www.wikiwand.com/en/articles/Crofton,_Maryland",
+      "title": "Crofton, Maryland - Wikiwand",
+      "quotes": [
+        "**The Little Patuxent River borders Crofton on its southwest corner at the intersection of Route 3 and Route 450**, providing a buffer between Anne Ar...",
+        "The Little Patuxent River borders Crofton on its southwest corner at the intersection of Route 3 and Route 450, providing a buffer between Anne Arunde..."
+      ]
+    },
+    {
+      "id": "S108",
+      "url": "https://www.dixierapuano.com/rentals/MD/Kettering",
+      "title": "Kettering, MD Homes For Sale",
+      "quotes": [
+        "Browse **Kettering** MD real estate listings to find homes for sale, condos, townhomes & single family homes. Explore homes for sale in Kettering\n\n# K..."
+      ]
+    },
+    {
+      "id": "S109",
+      "url": "https://en.wikipedia.org/wiki/Kettering,_Maryland",
+      "title": "Kettering, Maryland",
+      "quotes": [
+        "- Sign for Kettering at the intersection of Maryland Route 214 and Kettering Drive\n- Location of Kettering, Maryland\n\n- State: Maryland\n\nKettering is ..."
+      ]
+    },
+    {
+      "id": "S110",
+      "url": "https://www.homes.com/kettering-md/neighborhood/kettering/",
+      "title": "About Kettering",
+      "quotes": [
+        "Suburban single-family homes built in the 2000s can be found closer to the communities of Perrywood, offering the latest in design trends like open, e...",
+        "This Prince George’s County neighborhood was created by developers in the 1960s with ranch-style and split-level single-family homes and town house co...",
+        "These ‘60s and ‘70s houses line winding residential streets and cul-de-sacs that are connected by wide sidewalks. Slightly sloping yards, houses with ...",
+        "House prices range from $300,000 to $450,000 for two-bedroom town houses,while the development’s original ranch-style and split-level houses list for ..."
+      ]
+    },
+    {
+      "id": "S111",
+      "url": "https://presidentialexteriors.com/service-area/upper-marlboro-md/",
+      "title": "Upper Marlboro, MD - Presidential Exteriors",
+      "quotes": [
+        "**Kettering & Largo** — Established communities developed largely in the 1970s and 80s. ",
+        "# Our Exterior Remodeling Services in Upper Marlboro\n### Siding Replacement in Upper Marlboro\nFor Kettering and Springdale homeowners navigating HOA a...",
+        "**Kettering & Largo** — Established communities developed largely in the 1970s and 80s. Many homes are due for roofing and siding replacements as orig...",
+        "Upper Marlboro’s diverse mix of housing — from 1960s and 70s split-levels and colonials to the new urbanism townhomes of Kettering and Springdale — me..."
+      ]
+    },
+    {
+      "id": "S112",
+      "url": "https://en.wikipedia.org/wiki/Woodmore,_Maryland",
+      "title": "Woodmore, Maryland",
+      "quotes": [
+        "The gated community \"Woodmore\" is centered on the\n[Country Club at Woodmore](https://en.wikipedia.org/wiki/Country_Club_at_Woodmore). The community is...",
+        "Woodmore is located at\n\nThe Woodmore gated community has about 400 houses, including single family and townhouses. ",
+        "- Location of Woodmore, Maryland (2000 map)\n\n- Country: United States\n- State: Maryland\n\nWoodmore is an\n\n[[4]](./Woodmore,_Maryland#cite_note-4) It co...",
+        "[[6]](./Woodmore,_Maryland#cite_note-aboutwoodmore-6) In 1995, the residue of the Shatenstein estate on the southern boundary was sold to Winchester H...",
+        "[Pleasant Prospect](https://en.wikipedia.org/wiki/Pleasant_Prospect) (still standing at 12806 Woodmore Road)., [[10]](./Woodmore,_Maryland#cite_note-1...",
+        "[Mitchellville, Maryland](https://en.wikipedia.org/wiki/Mitchellville,_Maryland) CDP, and historically had a Mitchellville mailing address, for many y...",
+        "[[3]](./Woodmore,_Maryland#cite_note-3) The CDP is located within the boundaries of Route 193 (Enterprise Road) to the west, Church Road to the east, ...",
+        "- Nickname: Mitchellville Area\n\nWoodmore is an\n\n[[4]](./Woodmore,_Maryland#cite_note-4) It contains a large [gated community](https://en.wikipedia.org..."
+      ]
+    },
+    {
+      "id": "S113",
+      "url": "https://www.woodmoreestateshoa.com/p/Where-we-are-located",
+      "title": "Where we are located",
+      "quotes": [
+        "Woodmore Estates is a community of 132 beautiful estate homes **located in the Bowie, Maryland 20721 Zip Code area**. The sub-division lies between Ch..."
+      ]
+    },
+    {
+      "id": "S114",
+      "url": "https://www.woodmorehighlands.org/info.php?pnum=36",
+      "title": "Woodmore Highlands HOA. A residential community in Bowie, Maryland",
+      "quotes": [
+        "About Us **Woodmore Highlands is a development neighborhood of single family homes in Bowie, MD**.\n\n",
+        "The development which consists of 124 houses built between 1993 and 2004. Homes vary in size from about 3,200 to 5,000 square feet with lots sizes ran..."
+      ]
+    },
+    {
+      "id": "S115",
+      "url": "https://www.homes.com/local-guide/bowie-md/woodmore-neighborhood/",
+      "title": "Woodmore Neighborhood Guide",
+      "quotes": [
+        "North of Route 50 is an active adult 55+ community called Beechfield Manors, mainly composed of one-story condos.\n\n",
+        "Offering **over 7,800 square feet** of thoughtfully designed living space, this home delivers the perfect balance of modern elegance, effortless enter...",
+        "The Country Club at Woodmore is the only Arnold Palmer designed course in Maryland.\n\n"
+      ]
+    },
+    {
+      "id": "S116",
+      "url": "https://bethelgroup.com/projects/woods-of-woodmore/",
+      "title": "Woods of Woodmore - Bethel Group",
+      "quotes": [
+        "Project Woods of Woodmore Type **Luxury Residential Subdivision Location Bowie, Maryland** Project Overview We master-planned a 21-lot luxury resident...",
+        "# Woods of Woodmore\nEach lot is envisioned to host a custom luxury home, blending architectural sophistication with functional design. "
+      ]
+    },
+    {
+      "id": "S117",
+      "url": "https://hassansymes.evrealestate.com/listing-detail/1160003877/3302_SPRIGGS_REQUEST_WAY-Bowie-MD",
+      "title": "Homes for sale - 3302 SPRIGGS REQUEST WAY, Bowie, MD 20721",
+      "quotes": [
+        "Welcome to this wonderful 3-bedroom, 2.5-bathroom townhome, located on a quiet cul-de sac, offering **approximately 2,892 total square feet** of elega..."
+      ]
+    },
+    {
+      "id": "S118",
+      "url": "https://www.redfin.com/city/26828/MD/Woodmore/amenity/country+club",
+      "title": "Country Club - Woodmore, MD Real Estate & Homes for Sale",
+      "quotes": [
+        "3 beds 3 baths **3,159 sq ft** 2749 Woodlake Rd, Bowie, MD 20721 Gated community • Hardwood flooring • Pond views\n\n# Country Club - Woodmore, MD Real ...",
+        "This 13,404 sq. ft. home offers 9 bedrooms, 6 full and 2 half baths, and 8 fireplaces throughout.\n\n",
+        "Enjoy breathtaking lake views from the expansive wraparound deck, surrounded by professionally landscaped grounds and mature privacy trees.\n\n",
+        "$650,000\n\n3 beds 3 baths 3,159 sq ft\n\n2749 Woodlake Rd, Bowie, MD 20721\n\nGated community • Hardwood flooring • Pond views\n\n- ABOUT THIS HOME Country C...",
+        "Located in the prestigious gated community of Woodmore, 12301 Longwater Drive is a rare waterfront estate on 1.07 acres. This 13,404 sq. ft. home offe...",
+        "Located in the prestigious gated community of Woodmore, 12301 Longwater Drive is a rare waterfront estate on 1.07 acres. ",
+        "ft. home offers 9 bedrooms, 6 full and 2 half baths, and 8 fireplaces throughout.\n\n"
+      ]
+    },
+    {
+      "id": "S119",
+      "url": "https://www.gateway2realestate.com/property/382-MDPG2185852-12004-pleasant-prospect-road-bowie-MD-20721",
+      "title": "12004 Pleasant Prospect Road, Bowie, MD, 20721 - Photos, Videos & More!",
+      "quotes": [
+        "Boasting **nearly 4,200 square feet** of beautifully finished space across two levels, this 4-bedroom, 3.5-bath home is the epitome of elegance and co...",
+        "- **Association Name**: WOODMORE HOMEOWNERS ASSOC.\n\n- **Senior Community Y/N**: No\n- **Subdivision Name**: WOODMORE\n\n- **Association Amenities**: Gate...",
+        "Backing to a serene lake and the prestigious Country Club at Woodmore, the home is perfectly positioned to capture tranquil wooded and water views.\n\n"
+      ]
+    },
+    {
+      "id": "S120",
+      "url": "https://www.homes.com/bowie-md/woodmore-neighborhood/houses-for-sale/",
+      "title": "Woodmore, Bowie Single Family Homes for Sale - Homes.com",
+      "quotes": [
+        "The Kingsport II is an updated version of our most popular and versatile estate home starting at 3,436 square feet, with options to expand up to 7,288...",
+        "## Houses for Sale in Woodmore, Bowie\n\nWoodmore, located in Bowie, Maryland, retains its forested origins with residential developments that preserve ..."
+      ]
+    },
+    {
+      "id": "S121",
+      "url": "https://www.orusrealty.com/homes-for-sale/MD/Bowie/p-12",
+      "title": "Bowie, Maryland Homes For Sale",
+      "quotes": [
+        "Outside, the home sits on a 0.32-acre lot (13,917 square feet) with a massive, level backyard framed by mature trees - a backyard made for family and ..."
+      ]
+    },
+    {
+      "id": "S122",
+      "url": "https://www.apartments.com/11916-st-francis-way-bowie-md/1pyhys5/",
+      "title": "11916 St Francis Way, Bowie, MD - Townhome Rentals in Bowie MD",
+      "quotes": [
+        "6 ROOM Luxury Golf Course MULTI-GENERATION Villa **5092 square feet 3 level home in Woodmore** behind the gates LIFESTYLE, LUXURY, CLASSIC AND HUGE VI...",
+        "This exclusive end unit Villa is just as BIG AS A SINGLE FAMILY HOME and comes with spectacular views of the Arnold Palmer designed Woodmore golf cour...",
+        "## Townhome Features\nLocation\n\n11916 St Francis Way, Bowie, MD 20721\n\nNeighborhood\n\nLocated just east of Mitchellville, Woodmore is a largely resident..."
+      ]
+    },
+    {
+      "id": "S123",
+      "url": "https://nextdoor.com/neighborhood/woodmore--bowie--md/",
+      "title": "Woodmore, Bowie",
+      "quotes": [
+        "**Woodmore** is a **neighborhood** north-east of FedEx Field Believers and north-east of Lake Arbor in Bowie.\n\n"
+      ]
+    },
+    {
+      "id": "S124",
+      "url": "https://en.wikipedia.org/wiki/Mitchellville,_Maryland",
+      "title": "Mitchellville, Maryland",
+      "quotes": [
+        "[[3]](./Mitchellville,_Maryland#cite_note-3)\n\nOwensville sheet Mitchellville P.\n\n[Woodmore CDP](https://en.wikipedia.org/wiki/Woodmore,_Maryland).\n\n"
+      ]
+    },
+    {
+      "id": "S125",
+      "url": "https://statisticalatlas.com/place/Maryland/Woodmore/Overview",
+      "title": "The Demographic Statistical Atlas of the United States - Statistical Atlas",
+      "quotes": [
+        "Statistical Atlas: The Demographic Statistical Atlas of the United States\n\nZIP Code 20721\n\nThe District 7:Queen Anne\n\nPrince George's County\n\nWashingt..."
+      ]
+    },
+    {
+      "id": "S126",
+      "url": "https://en.wikipedia.org/wiki/Fairwood,_Maryland",
+      "title": "Fairwood, Maryland",
+      "quotes": [
+        "Fairwood is located at\n\ncensus](https://en.wikipedia.org/wiki/2010_U.S._census) [[5]](./Fairwood,_Maryland#cite_note-2010CensusMD-5) formed from part ..."
+      ]
+    },
+    {
+      "id": "S127",
+      "url": "https://www.zoominfo.com/c/woodmore/350927109",
+      "title": "Woodmore - Overview, News & Similar companies",
+      "quotes": [
+        "This conglomerate comprises the membership of the Pleasant Prospect Homeowner's Association, Inc.\n\n# Woodmore\n## About Woodmore\nWoodmore is a premier ...",
+        "Woodmore is **residence to 398 homes** strategically positioned on a site of 799 naturally wooded acres. ",
+        "## Frequently Asked Questions Regarding Woodmore\nWoodmore is in the industry of: Real Estate, Organizations, Membership Organizations\n\nWoodmore top co...",
+        "The community is oriented around the famous Country Club at Woodmore, a privately owned facility with world-class golf, swimming, and tennis facilitie..."
+      ]
+    },
+    {
+      "id": "S128",
+      "url": "https://www.areavibes.com/mitchellville-md/",
+      "title": "Mitchellville, MD Area Guide",
+      "quotes": [
+        "**There's a humongous gated community called Woodmore in Mitchellville**. Most would consider Woodmore to be among t ...Read More he best areas in Mit..."
+      ]
+    },
+    {
+      "id": "S129",
+      "url": "https://livinginmaryland.com/a-locals-guide-to-living-in-mitchellville-maryland/",
+      "title": "A Local’s Guide to Living in Mitchellville, Maryland",
+      "quotes": [
+        "Another top neighborhood is **Mitchellville East**, offering a mix of single-family homes and townhomes, as well as close proximity to schools and par...",
+        "Known for its well-kept neighborhoods, tree-lined streets, and welcoming atmosphere, Mitchellville provides a peaceful lifestyle while being close to ...",
+        "With its mix of elegant single-family homes and well-established neighborhoods, **Mitchellville** is an attractive area for families, professionals, a..."
+      ]
+    },
+    {
+      "id": "S130",
+      "url": "https://bowiehomes.us/mitchellville/",
+      "title": "Mitchellville MD Homes, Taxes and 2026 Prices",
+      "quotes": [
+        "The City also lists a neighborhood called **Mitchellville East** in Council District 4.\n\n",
+        "| --- | --- | --- | --- |\n| Mitchellville (MLS subdivision name) | $649,900 | 7 | 10 |\n| ZIP 20721 | $557,000 | 115 | 16 |\n\n## HOAs in Mitchellville\nM...",
+        "Homes listed under the Mitchellville subdivision name closed at a median of $649,900 between April and September 2026.\n\n"
+      ]
+    },
+    {
+      "id": "S131",
+      "url": "https://www.neighborhoodscout.com/md/bowie/pointer-ridge-bel-air-village",
+      "title": "Pointer Ridge at Bel Air Village & Mitchellville Bowie, MD 20716, Neighborhood Profile - NeighborhoodScout",
+      "quotes": [
+        "**Pointer Ridge at Bel Air Village / Mitchellville is a suburban neighborhood** (based on population density) located in Bowie, Maryland.\n\n",
+        "Pointer Ridge at Bel Air Village / Mitchellville real estate is primarily made up of medium sized (three or four bedroom) to large (four, five or more...",
+        "Many of the residences in the Pointer Ridge at Bel Air Village / Mitchellville neighborhood are established but not old, having been built between 197..."
+      ]
+    },
+    {
+      "id": "S132",
+      "url": "https://www.homes.com/mitchellville-md/homes-for-rent/",
+      "title": "Mitchellville, MD Homes for Rent - Homes.com",
+      "quotes": [
+        "Housing in Mitchellville primarily consists of ranch-style homes and Colonial Revivals built in the late 1900s and early 2000s, organized into neat su..."
+      ]
+    },
+    {
+      "id": "S133",
+      "url": "http://woodmore.org/sub_category_list.asp?category=11&title=About+Woodmore",
+      "title": "About Woodmore",
+      "quotes": [
+        "Woodmore distinguishes itself with its 67-acre lake and manicured greens of a **tournament class golf course** winding through the community.\n\n"
+      ]
+    },
+    {
+      "id": "S134",
+      "url": "https://www.mapquest.com/us/maryland/mitchellville-bowie-md-282033576",
+      "title": "Mitchellville, Bowie, MD, Bowie, MD 20721, US - MapQuest",
+      "quotes": [
+        "**Nearby neighborhoods include: Hall, Woodmore, Kettering, Collington, Holmehurst, Leeland**, Sherwood Manor, Oak Grove, High Bridge Estates, Bell.\n\n"
+      ]
+    }
+  ],
+  "research": {
+    "zips": [
+      "20715",
+      "20716",
+      "20720",
+      "20721"
+    ],
+    "suburbs": [
+      {
+        "name": "Belair at Bowie",
+        "slug": "belair-at-bowie",
+        "neighbors": [
+          "old-town-bowie",
+          "pointer-ridge",
+          "woodmore"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Belair at Bowie streets and yards still hold the mature trees planted during the original 1960s construction.",
+            "implication": "Seasonal leaf, sap, and pollen buildup means extra time on entries, sills, and tracked-in yard debris."
+          },
+          {
+            "copySafe": true,
+            "condition": "Many Belair at Bowie homes still have their original 1960s-era kitchens and bathrooms.",
+            "implication": "Vintage fixtures and surfaces call for gentler, non-abrasive cleaning products and methods to avoid damaging older finishes."
+          }
+        ],
+        "subdivisions": [
+          "Somerset",
+          "Buckingham",
+          "Kenilworth",
+          "Foxhill",
+          "Tulip Grove",
+          "Meadowbrook",
+          "Chapel Forge",
+          "Whitehall",
+          "Rockledge",
+          "Overbrook",
+          "Yorktown",
+          "Idlewild",
+          "Victoria Heights"
+        ],
+        "housingCharacter": "Belair at Bowie is one of Bowie's original 1960s planned communities, built in distinct named sections—including Somerset, Buckingham, Kenilworth, Foxhill, Tulip Grove, Meadowbrook, Chapel Forge, Whitehall, Rockledge, Overbrook, Yorktown, Idlewild and Victoria Heights—as Levitt-era single-family homes constructed between 1960 and 1970, many of which still have their original kitchens and bathrooms."
+      },
+      {
+        "name": "Pointer Ridge",
+        "slug": "pointer-ridge",
+        "neighbors": [
+          "belair-at-bowie",
+          "old-town-bowie",
+          "fairwood"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "The City of Bowie schedules two dedicated fall leaf collection pickups specifically for the Pointer Ridge neighborhood, in late October and late November.",
+            "implication": "Heavy seasonal leaf drop means more debris gets tracked indoors and gutters and entryways need extra attention during fall cleanings."
+          }
+        ],
+        "subdivisions": [
+          "Amber Ridge"
+        ],
+        "housingCharacter": "Pointer Ridge is filled with comfortable ranch-style and Cape Cod homes, mostly built between 1968 and 1977 and ranging from about 1,020 to 2,834 square feet with 3 to 7 bedrooms; properties typically sit on about a third of an acre with grassy front lawns, shrubbery, stone walkways and tall trees, and newer townhomes in Amber Ridge add to the housing mix."
+      },
+      {
+        "name": "Glenn Dale",
+        "slug": "glenn-dale",
+        "neighbors": [
+          "old-town-bowie",
+          "fairwood",
+          "crofton"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Many Glenn Dale homes sit on wooded, tree-covered lots with mature trees and winding roads.",
+            "implication": "Expect ongoing leaf litter, gutter debris and tracked-in yard dirt from heavily wooded properties."
+          },
+          {
+            "copySafe": true,
+            "condition": "Glenn Dale mixes older established homes with newer communities such as Fairway Estates on the former golf club site.",
+            "implication": "Newer homes may need a first clean after construction, while older homes typically need a more thorough deep cleaning."
+          }
+        ],
+        "subdivisions": [
+          "Severn Crossing / Glen Dale Crossing",
+          "Hillmeade Manor",
+          "Wood Glen / Woodstream Village",
+          "Glenn Dale Heights",
+          "Glenn Dale Village",
+          "Glendale Forest",
+          "Fairway Estates",
+          "Wingate",
+          "Duvall Manor",
+          "Retreat at Glenn Dale",
+          "Glenn Dale Estates"
+        ],
+        "housingCharacter": "Glenn Dale's housing stock is a mix of mid-century ramblers, classic colonials and split-levels alongside newer custom-built estates and traditional suburban subdivisions, with a significant building boom between 1980 and 2009 and new construction continuing today, including a community built on the site of the former Glenn Dale Golf Club."
+      },
+      {
+        "name": "Crofton",
+        "slug": "crofton",
+        "neighbors": [
+          "glenn-dale",
+          "mitchellville"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Crofton is a planned community bordered by the Little Patuxent River, Lake Louise, and neighborhood stormwater ponds.",
+            "implication": "Homes near water and ponds can see more tracked-in grit and damp entry floors after rain."
+          },
+          {
+            "copySafe": true,
+            "condition": "Crofton began as a planned community in 1964, and many of its original homes are now decades old.",
+            "implication": "Older original-era homes often have aging trim, woodwork, and fixtures that collect more dust and grime, calling for extra attention to those details during cleaning."
+          }
+        ],
+        "subdivisions": [
+          "Crofton Town Center",
+          "Crofton Meadows",
+          "Nantucket Mews",
+          "Conaways",
+          "Crofton Park",
+          "Crofton Mews",
+          "Crofton Orchard",
+          "Riverwalk at Crofton",
+          "The Tiers Of Walden",
+          "Bancroft",
+          "Chapman Farm",
+          "Crofton Triangle",
+          "Crofton Village",
+          "Crofton Woods",
+          "Courts of Crofton"
+        ],
+        "housingCharacter": "Crofton real estate consists mostly of spacious single-family homes, condos, and some apartment complexes, laid out as a master-planned community with sidewalks, cul-de-sacs, parks, and community green spaces. The earliest houses went up inside the original Crofton Triangle starting in 1964, with later neighborhoods added over the following decades."
+      },
+      {
+        "name": "Woodmore",
+        "slug": "woodmore",
+        "neighbors": [
+          "fairwood",
+          "mitchellville",
+          "belair-at-bowie"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Woodmore is centered on a 67-acre lake and an Arnold Palmer-designed golf course at the Country Club at Woodmore, with many homes backing to water or fairways.",
+            "implication": "Properties near the lake and golf course can accumulate more pollen, grass clippings, and moisture-driven grime, calling for regular exterior and window cleaning."
+          },
+          {
+            "copySafe": true,
+            "condition": "The community retains its forested, wooded origins with mature tree cover throughout.",
+            "implication": "Heavy tree cover means more leaf litter, pollen, and sap buildup on siding, gutters, and windows."
+          },
+          {
+            "copySafe": true,
+            "condition": "Woodmore is a gated community with controlled entry.",
+            "implication": "Cleaning crews need to coordinate gate access or check in with HOA security before each visit."
+          }
+        ],
+        "subdivisions": [
+          "Woodmore Estates",
+          "Woodmore Highlands",
+          "Woodmore North",
+          "Beechfield Manors",
+          "Woods of Woodmore",
+          "Pleasant Prospect"
+        ],
+        "housingCharacter": "Woodmore is a gated community of roughly 400 single-family homes and townhouses spread across nearly 800 wooded acres around the Country Club at Woodmore, with home sizes ranging from about 3,000 square feet to large luxury estates over 9,000 square feet featuring lake or golf-course views."
+      },
+      {
+        "name": "Old Town Bowie",
+        "slug": "old-town-bowie",
+        "neighbors": [
+          "belair-at-bowie",
+          "pointer-ridge",
+          "glenn-dale"
+        ],
+        "subdivisions": [
+          "Huntington"
+        ],
+        "housingCharacter": "Homes in Old Town Bowie include restored Victorian houses with wraparound porches, century-old houses, and bungalows built as early as the 1930s, alongside older homes from the late 1800s and early 1900s such as small Cape Cods, plus a handful of more recently built townhomes and condos.",
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Many homes in Old Town Bowie are century-old and may need renovations.",
+            "implication": "Original wood, plaster, and older baths want a gentler hand than a newer townhome."
+          }
+        ]
+      },
+      {
+        "name": "Fairwood",
+        "slug": "fairwood",
+        "neighbors": [
+          "glenn-dale",
+          "woodmore",
+          "pointer-ridge",
+          "mitchellville"
+        ],
+        "subdivisions": [
+          "The Bequest at Fairwood"
+        ],
+        "housingCharacter": "Fairwood is a master-planned community with sidewalk-lined streets, pocket neighborhoods, parks, paths, and a mix of single-family homes and townhouses. Many homes sit on wooded cul-de-sac or corner homesites, and newer sections have young landscaping and fresh mulch.",
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Young landscaping and fresh mulch throughout Fairwood's newer sections.",
+            "implication": "Mulch and landscape debris ride in on shoes and collect just inside the door."
+          },
+          {
+            "copySafe": true,
+            "condition": "Many homes sit on wooded, cul-de-sac homesites.",
+            "implication": "Yard dirt and leaf litter reach entry floors from the surrounding trees."
+          }
+        ]
+      },
+      {
+        "name": "Mitchellville",
+        "slug": "mitchellville",
+        "neighbors": [
+          "woodmore",
+          "crofton",
+          "fairwood"
+        ],
+        "subdivisions": [
+          "Mitchellville East"
+        ],
+        "housingCharacter": "Housing in Mitchellville primarily consists of ranch-style homes and Colonial Revivals built in the late 1900s and early 2000s, organized into neat subdivisions, with a mix of single-family homes and well-established, tree-lined neighborhoods. Mitchellville East adds single-family homes and townhomes.",
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Mitchellville neighborhoods are well-established and tree-lined.",
+            "implication": "Pollen and leaves reach sills and entry floors in spring and fall."
+          }
+        ]
+      }
+    ],
+    "conditions": [
+      {
+        "copySafe": true,
+        "condition": "Humid subtropical climate (Köppen Cfa) with hot, humid summers and generally mild to cool winters, with four distinct seasons",
+        "implication": "Hot, humid summers combined with milder winters mean cleaning demands shift seasonally, with heavier humidity-driven buildup in warm months and cold-weather debris in winter"
+      },
+      {
+        "copySafe": true,
+        "condition": "Winters bring cold weather, a moderate amount of snowfall, and occasional ice-storm interruptions",
+        "implication": "Winter tracks in salt/de-icer residue and slush on entryway flooring and carpets, requiring extra attention to foyers, mudrooms, and garage-adjacent floors"
+      },
+      {
+        "copySafe": true,
+        "condition": "Bowie gets about 44 inches of rain per year, above the 38-inch US average",
+        "implication": "Consistently wet conditions mean muddy/wet shoe traffic is a near year-round issue, not just a spring event"
+      },
+      {
+        "copySafe": true,
+        "condition": "September, May and June are the most pleasant months, while January and February are the least comfortable",
+        "implication": "These shoulder-season months see the most outdoor/indoor crossover and dirt tracked in, versus closed-window, AC-driven months"
+      },
+      {
+        "copySafe": true,
+        "condition": "Housing is mainly in subdivisions built from the 1960s through the 2020s, with ranch, bi-level, and New Traditional styles common; median construction year estimates cluster in the 1980s (1982-1988), and 35.6% of homes date to 1940-1969",
+        "implication": "An older, mixed-era housing stock means more original materials — aging grout lines, dated countertops, and fixtures that show wear and staining more readily than newer finishes"
+      },
+      {
+        "copySafe": true,
+        "condition": "Municipal water is sourced from local groundwater/confined aquifers with moderate hardness (about 4.5 GPG / 4.6 gpg), notably softer than some neighboring Potomac-sourced areas at 120-130 mg/L",
+        "implication": "Expect moderate mineral scale and soap-scum buildup on shower glass, faucets, and fixtures over time, but less severe hard-water staining than in harder-water parts of the county"
+      }
+    ],
+    "mapEmbedUrl": null
+  },
+  "sections": {
+    "about.story": [
+      "Ivy Cleans is a residential house cleaning company for Bowie and nearby Prince George's County. The local crew has worked this market since 2023, with Nadia leading 4 people. We take homes only, including houses, apartments, condos, and rentals. Offices, shops, and janitorial routes are outside the work.",
+      "Every visit is quoted for the home. Tell us the bedroom count, the condition of the house, and the visit you want, and we reply with a quote. There is no published rate card. The crew is insured and brings its own supplies. So far the team has cleaned 260 homes here. Request a quote for a standard visit, a deep clean, or a move-in or move-out clean."
+    ],
+    "services.heroParagraphs": [
+      "Ivy Cleans provides residential house cleaning in Bowie, Maryland. We clean houses, apartments, condos, and rentals, from 1960s ranches in Belair at Bowie to newer townhomes in Fairwood. Visits cover kitchens, bathrooms, floors, baseboards, ceiling fans, and dusty window trim. The crew is local and insured, and the Bowie market has been served since 2023. Choose a weekly visit, a deep clean, or a move-out clean, then look over our house cleaning packages or request a quote.",
+      "A one-bedroom apartment and a four-bedroom colonial get the same standard from us. Before the visit, you know what is included. If we find something that needs a closer look, like mildew behind a shower curtain or pollen packed into a window track, we tell you. We dust high to low, clean floors edge to edge, and check our own work before we pack up.",
+      "Can you get spring pollen off our sills and screens? Will the hall bath stay clearer through a humid July? Can you clean our older Belair at Bowie house before we list it?",
+      "Call our professional house cleaning company today and request a quote for your Bowie home.",
+      "Call Ivy Cleans today, tell us about the house, and we will give you an estimate."
+    ],
+    "services.serviceIntro": [
+      "Homes in Bowie and nearby Prince George's County get regular upkeep from Ivy Cleans, whether that is a weekly visit, a deep cleaning, or a move-in or move-out turnover. We cover houses, apartments, and condos. The crew brings its own supplies and chooses a product that suits hardwood, laminate, tile, or original floors in an older house. See Bowie cleaning services for what each visit covers.",
+      "Dusting matters in Bowie because so much of the city sits under mature trees. Every April, oaks and pines coat decks and sills in pollen that drifts indoors. Later, months of air conditioning keep fine dust moving through the vents. We dust from the top of each room down, vents and blinds included.",
+      "Vacuuming matters here because clay soil turns to mud after rain, and that mud comes in on shoes, paws, and cleats. Winter adds salt from treated streets. We vacuum carpets, rugs, stairs, and the baseboard edges where that grit collects.",
+      "Bathroom cleaning matters in Bowie because summers here are hot and humid. A shower that never fully dries can leave mildew on grout and caulk. We scrub tile, glass, tubs, and fixtures, then disinfect the handles and counters everyone touches.",
+      "The window work on this page is part of a house clean. We wipe reachable interior glass, sills, and tracks. Standalone exterior window cleaning is not offered. Reachable glass still gets pollen, sap, and a hazy film, so those indoor surfaces are part of the visit."
+    ],
+    "services.cards.dusting": "Our dusting covers the places dust settles in a Bowie house: ceiling fans, crown molding, picture frames, bookshelves, and the tops of door frames. Pollen season is heavy, and the film that lands on patio furniture also finds bedroom dressers. Months of air conditioning keep fine particles moving after that. We work high to low with microfiber.",
+    "services.cards.vacuuming": "Vacuuming in Bowie means dealing with what families track in from wooded yards, ball fields, and wet ground. Leaves pile up by the door in fall, mud follows a soaking rain, and salt from winter roads settles into entry rugs. We vacuum wall to wall, along the baseboards, under furniture we can reach, and up every carpeted stair.",
+    "services.cards.bathroom": "Bathroom cleaning is where a humid Maryland summer shows up first. Steam from a morning shower lingers, and dark spots creep along grout, around the tub, and onto the ceiling above it. That is often worst in hall baths with small fans. We scrub those surfaces, polish mirrors and faucets, clean the toilet inside and out, and disinfect what your family touches.",
+    "services.cards.window": "Interior glass on a Bowie visit is part of the house clean. We wipe reachable panes, sills, and tracks that pick up April pollen, storm spotting, and the film that builds while the AC runs. Ladder work on the outside of the house, and a booking that is windows only, are not part of the service.",
+    "services.cards.upholstery": "On a Bowie house clean, upholstery care means vacuuming sofa cushions, chair seats, and the seams where pet hair and crumbs collect. Spring pollen settles into fabric, and humid weeks leave a stale smell in the cushions. Carpet extraction and a furniture-only appointment are not offered.",
+    "service.standard-cleaning.local": "A standard visit in Bowie resets a lived-in house on a weekly or biweekly rhythm. Dusting, vacuuming, mopping, and a pass through the kitchen and baths used since the last appointment are the core of the visit. In Belair at Bowie that often means original tile and a foyer that collects yard debris. In Pointer Ridge it means ranch hallways and fall leaves at the door. Book recurring standard cleaning when kitchens, baths, and floors only need regular upkeep. If grout, vents, and baseboards have sat for months, start with a deep clean first. After that reset, weekly or biweekly visits keep the house in shape. See the package page, or request a quote once you know how many bedrooms the house has.",
+    "service.deep-cleaning.local": "A deep clean in Bowie is the reset visit for buildup a weekly wipe leaves behind. More than a third of homes here date to 1940 through 1969, and a ranch or bi-level from that era often still has original grout, older counters, and fixtures that stain easily. We work those surfaces slowly, wipe vents and baseboards, and clear the film on shower glass. Local water is only moderately hard, so the buildup is usually soap scum we can lift. After the reset, standard visits keep the house in shape. Request a quote with the bedroom count and how long it has been since a thorough clean.",
+    "service.apartment-cleaning.local": "Apartment and condo cleaning in Bowie stays inside your unit. We clean the kitchen, baths, floors, and living areas, whether that is a compact rental or a Crofton condo. Smaller floor plans show every surface, so we work the kitchen, the bath, and the doorway that picks up grit from the hall. Send building check-in notes and any quiet-hour rules with the booking. The visit is residential cleaning of your rooms, not the lobby or shared corridors. Request a quote and include the bedroom count plus any building instructions.",
+    "service.airbnb-cleaning.local": "Short-term rental turnovers in Bowie often land in ranch and bi-level houses from the 1960s through the 1980s. Original grout, older counters, and worn fixtures show a guest's shampoo ring or coffee stain faster than new finishes. Between check-ins we work those surfaces first, then the foyer floor guests walk straight onto. Belair at Bowie rentals add older baths. Glenn Dale houses add yard dirt at the door. Request a quote with the checkout window and the bedroom count.",
+    "service.post-construction-cleaning.local": "Renovation in Bowie often means opening up a house built between the 1960s and the 1980s. Fine drywall powder settles into aging grout, dated counters, and worn fixtures, so we work it out by hand. Newer rooms in Glenn Dale, including homes at Fairway Estates on the former golf club land, can hold the same grit in tracks and sills after the builders leave. Trades walking in and out also grind mud into the doors they used most. Request a quote once the work is finished and the rooms are ready for a first clean.",
+    "service.pre-listing-cleaning.local": "The homes we prep for listing in Bowie often still have original materials. In a 1960s ranch in Belair at Bowie, aged grout and stained fixtures are what a buyer notices first, so that is where our time goes. Winter listings add de-icer residue on foyer tile. We clear kitchens, baths, floors, and reachable glass before the photographer arrives. Vacant houses in Pointer Ridge get the same pass once the furniture is out. Request a quote with the listing date and the home size.",
+    "service.move-in-move-out-cleaning.local": "Move-in and move-out cleaning in Bowie is the empty-house visit around a key handoff. Renters book the move-out side before a landlord walkthrough. Buyers book the move-in side before boxes and furniture arrive. Empty rooms get cabinets, appliances, baths, floors, window tracks, and closet interiors cleaned, including spots a furnished visit cannot reach. Pointer Ridge jobs can cover a long ranch or a larger Cape. Old Town Bowie rentals add older floors and stairs. If some furniture will stay, compare this visit with a deep clean, or request a quote with the move date.",
+    "suburb.belair-at-bowie.intro": "We provide residential house cleaning in Belair at Bowie for the Levitt-era homes that fill its original sections. These streets were finished between 1960 and 1970, and many houses still have the kitchens and bathrooms they were built with, so we clean them gently. When you are ready, request a Belair at Bowie cleaning quote.",
+    "suburb.belair-at-bowie.homes": "Walk through Somerset, Kenilworth, Tulip Grove, or Foxhill and you will see Levitt-era single-family houses built one named section at a time. Buckingham, Meadowbrook, Whitehall, and Yorktown share that look. Plenty of the homes still have original tile, darkened grout, and fixtures that show wear. We treat those surfaces as finishes worth keeping. Scrubbing harder dulls old tile, so we use non-abrasive products and take our time in the bathrooms. Where a kitchen or bath has been redone, we adjust to it.",
+    "suburb.belair-at-bowie.local": "The mature trees planted with Belair at Bowie drop leaves, sap, and pollen onto walks and sills, so we spend extra time at doors and tracks in spring and fall. Winter adds salt to foyers and the floor by the garage. Summer humidity builds bathroom film, and moderately hard local water leaves light scale on shower glass. Nearby streets in Old Town Bowie and Pointer Ridge have their own pages if you want to compare housing. A move-in move-out cleaning in Belair at Bowie helps before a listing or a lease walkthrough. Read the Bowie house cleaning FAQ if you want to know what a visit covers.",
+    "suburb.pointer-ridge.intro": "Ivy Cleans provides residential house cleaning in Pointer Ridge for ranch and Cape Cod homes, plus the newer townhomes in Amber Ridge. The tree canopy shapes the work here. The city runs two fall leaf pickups for this neighborhood, in late October and late November, and plenty of that debris ends up on floors. Request a Pointer Ridge cleaning quote when you are ready.",
+    "suburb.pointer-ridge.homes": "Most houses here are ranch and Cape Cod homes built between 1968 and 1977, from about 1,020 to 2,834 square feet with 3 to 7 bedrooms. Ranches keep the work on one floor. Capes tuck bedrooms under sloped ceilings where dust gathers along the knee walls. Plenty of these houses still have older bathroom tile. Amber Ridge townhomes add stairs and modern finishes that show fingerprints. When one of the bigger homes changes hands, a move-out clean has a lot of rooms to cover.",
+    "suburb.pointer-ridge.local": "Leaves are the first thing we plan around each fall. Between the late October and late November pickups, piles sit at the curb and blow back across stone walkways. We spend extra time on foyers, door tracks, and the floor just inside the garage. Rain keeps muddy shoe traffic going in warmer months, and winter slush dries white on entry tile. Belair at Bowie sits nearby if you want another Bowie area page. Read about Ivy Cleans in Bowie or the areas we serve when you are comparing neighborhoods.",
+    "suburb.glenn-dale.intro": "We clean houses in Glenn Dale, from ramblers on the older streets to newer homes on the former golf club land. Most houses sit under tall trees along winding roads, and that shapes almost every visit: leaves in the entry, yard dirt on the stairs, grit along the baseboards by the back door. Request a Glenn Dale cleaning quote when the house needs a visit.",
+    "suburb.glenn-dale.homes": "Drive through Glenn Dale Heights, Duvall Manor, and Hillmeade Manor and you will see mid-century ramblers, colonials, split-levels, and larger subdivision homes from the building run between 1980 and 2009. In the older houses, original grout and worn fixtures hold stains, so the first deep clean takes patient scrubbing. Split-levels put short stairs between floors. Fairway Estates occupies the former Glenn Dale Golf Club land, and a first clean after construction lifts fine dust off new floors, sills, and window tracks.",
+    "suburb.glenn-dale.local": "On heavily wooded lots, leaf litter and damp yard dirt ride in on shoes through every season, so we spend real time on entry floors, rugs, and the bottom stair. Summer humidity leaves bathrooms slow to dry. Winter brings salt onto foyer tile. The water here is only moderately hard, so shower glass gets light scale we can clear on a regular visit. Fairwood and Crofton sit nearby. A post-construction cleaning before anyone moves in is the right first visit for a newly finished house.",
+    "suburb.crofton.intro": "Ivy Cleans provides residential house cleaning in Crofton, the Anne Arundel County community just east of Bowie. The earliest houses went up inside the Crofton Triangle in 1964, and later neighborhoods added ranches, bi-levels, condos, and apartments. We clean the rooms inside the home, from the kitchen to the baths. Request a Crofton cleaning quote when you are ready.",
+    "suburb.crofton.homes": "The first Crofton houses went up inside the Crofton Triangle in 1964, and many of those originals still have wood trim and older fixtures. We hand-wipe casings, baseboards, and stair rails instead of skimming them. Beyond the Triangle, from Crofton Meadows to Crofton Woods to Courts of Crofton, homes come from the decades that followed: single-family houses plus condos and apartment complexes. Bigger houses mean long hallway carpet, several bathrooms, and kitchens where dated counters stain more readily than newer finishes.",
+    "suburb.crofton.local": "Crofton began as a planned community, with sidewalks, cul-de-sacs, parks, and green space around the houses. Older Triangle trim collects dust in the profiles of the woodwork. Homes near the Little Patuxent River, Lake Louise, or a neighborhood pond can track more grit indoors after rain, so we give entry floors extra time on those visits. Glenn Dale and Mitchellville are nearby area pages. Apartment cleaning in Crofton covers the rooms inside the unit, and the Crofton cleaning tips guide covers pollen, humidity, and hard water.",
+    "suburb.woodmore.intro": "Ivy Cleans provides residential house cleaning in Woodmore, the gated community wrapped around the Country Club at Woodmore and its 67-acre lake. The gate shapes every visit. We arrange access or check in with HOA security ahead of time, so the work starts at your front door. Request a Woodmore cleaning quote and include the gate instructions.",
+    "suburb.woodmore.homes": "Across Woodmore Estates, Woodmore Highlands, Beechfield Manors, and the Woods of Woodmore, homes run from townhouses and single-family houses near 3,000 square feet up to estates past 9,000, many with rear rooms facing the lake or a fairway. A house this big can mean several full bathrooms, a finished lower level, and more floor than most homes in Bowie, so we plan the visit room by room. Rooms facing the water or the course carry the most glass. Older grout or a well-used vanity gets patient work.",
+    "suburb.woodmore.local": "Homes backing onto the fairways and the lake bring the outdoors in: grass clippings in the patio door track, pollen across the sills, and a damp film on rear windows. Mature trees add leaf bits to the mudroom and yellow dust on blinds each spring. We work those rear entries and window tracks first. Winter brings de-icer residue into foyers. Fairwood and Mitchellville sit nearby. Deep cleaning for Woodmore glass and tracks is the better first visit when those surfaces have been left for months.",
+    "suburb.old-town-bowie.intro": "We provide residential house cleaning in Old Town Bowie, also called Old Bowie and historically Huntington. The housing is older than the Levitt sections: restored Victorians with wraparound porches, century-old houses, bungalows from the 1930s, and small Cape Cods, plus a handful of later townhomes and condos. Request an Old Town Bowie cleaning quote when you are ready.",
+    "suburb.old-town-bowie.homes": "Huntington streets still hold houses from the late 1800s and early 1900s. Original wood, painted trim, and older baths want gentle products and a slower pace. Bungalows built as early as the 1930s sit among those houses, and a few newer townhomes and condos fill later lots. Many of the century-old homes may need renovations, so a first deep clean often takes longer while we learn the stairs, trim, and baths. We match products to old wood in those houses and to newer finishes in the townhomes.",
+    "suburb.old-town-bowie.local": "Older Old Town Bowie floors and sills collect grit from the street and pollen from nearby trees. We give entries, stair rails, and window tracks extra time. Belair at Bowie, Pointer Ridge, and Glenn Dale are the nearby area pages. A move-in move-out cleaning in Old Town Bowie helps before a sale or a lease change. Read the Bowie house cleaning FAQ for booking, hours, and what a visit covers.",
+    "suburb.fairwood.intro": "Ivy Cleans provides residential house cleaning in Fairwood, the master-planned community on Bowie's northwest side. Streets are sidewalk-lined, homes sit in pocket neighborhoods, and many houses occupy wooded cul-de-sac or corner lots. Request a Fairwood cleaning quote when you want a recurring visit or a one-time clean.",
+    "suburb.fairwood.homes": "Fairwood mixes single-family homes and townhouses along sidewalk-lined streets, with parks, paths, a community center, and pools. Many houses are contemporary Colonial-style homes on wooded lots. The Bequest at Fairwood is a gated enclave of custom estate homes inside the community, so those visits need gate instructions. Townhouses add stairs and rails. Larger houses need a room-by-room plan before the crew starts.",
+    "suburb.fairwood.local": "Newer Fairwood sections have young landscaping and fresh mulch, and that material rides in on shoes. Wooded cul-de-sac lots add leaf litter at the door. We give foyers and entry floors extra time, then work kitchens and baths. Glenn Dale, Woodmore, and Pointer Ridge are nearby. The Bequest at Fairwood needs the same residential clean inside the house once the crew is through the gate. Read the Bowie cleaning tips guide for pollen, humidity, and hard water.",
+    "suburb.mitchellville.intro": "We provide residential house cleaning in Mitchellville, the community west of Bowie with ranch-style homes, Colonial Revivals, and tree-lined subdivisions. Mitchellville East adds single-family homes and townhomes near schools and parks. Request a Mitchellville cleaning quote when you are ready.",
+    "suburb.mitchellville.homes": "Housing in Mitchellville is mostly ranch-style homes and Colonial Revivals built in the late 1900s and early 2000s, laid out in neat subdivisions. Tree-lined streets are part of the look. Mitchellville East mixes single-family homes and townhomes. Ranches keep the work on one or two floors. Townhomes add stairs, rails, and a bath on each level. We plan the visit around the bedroom count and the finishes in that house.",
+    "suburb.mitchellville.local": "Established tree cover drops pollen in spring and leaves in fall, so sills and entry floors take extra time in those seasons. Woodmore sits in the Mitchellville area and has its own page, including gate access. Crofton and Fairwood are the other nearby area pages. Standard cleaning in Mitchellville is the weekly reset once the house is already in decent shape. Read about Ivy Cleans in Bowie if you want to know who does the work.",
+    "recruit.jobs.local": "Jobs around Bowie cover a wide mix of homes. In Belair at Bowie and Pointer Ridge you will work in ranches, Capes, and older baths. Old Town Bowie adds century-old houses, bungalows, and a few townhomes. Glenn Dale and Fairwood bring wooded lots, newer subdivision houses, and townhouses. Woodmore is gated, so access notes matter. Crofton and Mitchellville add planned streets, condos, and Colonial Revivals.\n\nLocal conditions change the work. April pollen lands on sills. Humid summers keep baths damp longer. Rain tracks grit indoors, and winter adds salt at the door. Older homes want a gentler hand than a new townhouse. If you already know Prince George's County houses, you will settle in quickly.",
+    "recruit.partner.local": "Handed-off work covers Bowie and nearby areas, including Belair at Bowie, Pointer Ridge, Glenn Dale, Crofton, Woodmore, Old Town Bowie, Fairwood, and Mitchellville. Partner crews usually stay in one part of town so drive times stay short. A crew that knows Belair at Bowie and Old Town Bowie can remain near the older core. A crew based farther west might cover Woodmore, Fairwood, and Mitchellville and skip long cross-city hops.\n\nEach area has its own housing. Expect 1960s ranches, wooded-lot houses, gated lake homes, Crofton condos, and Mitchellville colonials. April pollen, humid baths, and grit at the door show up on many of these jobs. Crews that already know Prince George's County houses tend to settle in quickly."
+  },
+  "phoneHref": "tel:3012416010",
+  "stateName": "Maryland",
+  "phoneDisplay": "(301) 241-6010",
+  "hasSuburbPages": true
+}

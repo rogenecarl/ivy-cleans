@@ -8,8 +8,9 @@ import { sOpt, suburbSlots } from '@/server/content/slots'
 import { suburbMetaDescription } from './meta'
 import { pickOtherServices } from './other-services'
 import { serviceBySlug } from './services/registry'
-import { fitTitle, isAlexandria, isMinneapolis, shortAreaName } from './clone-city'
+import { fitTitle, isAlexandria, isBowie, isMinneapolis, shortAreaName } from './clone-city'
 import { alexandriaAreaSeo } from './alexandria-areas'
+import { bowieAreaSeo } from './bowie-areas'
 import type { Faq } from './faqs'
 
 export type SuburbRef = { name: string; slug: string }
@@ -77,14 +78,15 @@ function uniqueAreaLinks(links: { label: string; href: string }[]): { label: str
 
 function suburbTitle(c: CityContent, name: string, slug: string): string {
   if (isMinneapolis(c)) return `House Cleaning Service in ${name}, ${c.state} | Ivy Cleans`
-  const local = isAlexandria(c) ? alexandriaAreaSeo(slug) : undefined
+  const local = isAlexandria(c) ? alexandriaAreaSeo(slug) : isBowie(c) ? bowieAreaSeo(slug) : undefined
   if (local) return fitTitle(local.titleLead)
   return fitTitle(`House Cleaning in ${shortAreaName(name)}, ${c.state}`)
 }
 
-function suburbH1(c: CityContent, name: string): [string, string] {
+function suburbH1(c: CityContent, name: string, slug: string): [string, string] {
   if (isMinneapolis(c)) return ['House Cleaning in', `${name}, ${c.state}`]
   if (isAlexandria(c)) return ['House Cleaning in', `${shortAreaName(name)} Alexandria`]
+  if (isBowie(c)) return ['House Cleaning in', bowieAreaSeo(slug)?.h1Place ?? `${shortAreaName(name)}, ${c.state}`]
   return ['House Cleaning in', `${shortAreaName(name)}, ${c.state}`]
 }
 
@@ -111,13 +113,14 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
       title: suburbTitle(c, name, suburb.slug),
       description:
         (isAlexandria(c) ? alexandriaAreaSeo(suburb.slug)?.description : undefined) ??
+        (isBowie(c) ? bowieAreaSeo(suburb.slug)?.description : undefined) ??
         suburbMetaDescription(clone ? name : short, c.state, areaHook(c, suburb.slug)),
     },
 
     // dump lines 17-21. `intro` (suburb.<slug>.intro) is Task 16's generated
     // per-area hero copy; falls back to the Savage template when absent.
     hero: {
-      titleLines: suburbH1(c, name),
+      titleLines: suburbH1(c, name, suburb.slug),
       paragraphs:
         intro !== undefined
           ? [intro]
@@ -170,7 +173,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
             .map((s) => ({
               label: clone
                 ? s.name
-                : isAlexandria(c)
+                : isAlexandria(c) || isBowie(c)
                   ? `House cleaning in ${shortAreaName(s.name)}`
                   : `${short} neighbors ${shortAreaName(s.name)}`,
               href: cityHref(c, `/${s.slug}`),
@@ -207,6 +210,10 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
       ctaLabel: CTA_LABEL,
     },
 
-    faqs: isAlexandria(c) ? (alexandriaAreaSeo(suburb.slug)?.faqs ?? []) : [],
+    faqs: isAlexandria(c)
+      ? (alexandriaAreaSeo(suburb.slug)?.faqs ?? [])
+      : isBowie(c)
+        ? (bowieAreaSeo(suburb.slug)?.faqs ?? [])
+        : [],
   }
 }

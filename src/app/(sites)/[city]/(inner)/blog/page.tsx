@@ -12,6 +12,7 @@ import BlogCardGrid from "@/site/components/blog/BlogCardGrid";
 import Pagination from "@/site/components/blog/Pagination";
 import { cityGuide } from "@/site/data/cleaning-tips";
 import Link from "next/link";
+import { isBowie } from "@/site/data/clone-city";
 
 type BlogSearchParams = Promise<{ page?: string | string[] }>;
 
@@ -85,6 +86,24 @@ export default async function BlogPage({
                 book a visit
               </Link>
               .
+              {isBowie(c) && (
+                <>
+                  {" "}
+                  Learn{" "}
+                  <Link href={cityHref(c, "/about")} className="text-rust underline">
+                    about Ivy Cleans in Bowie
+                  </Link>
+                  , see the{" "}
+                  <Link href={cityHref(c, "/areas-we-serve")} className="text-rust underline">
+                    Bowie neighborhoods we serve
+                  </Link>
+                  , or read the{" "}
+                  <Link href={cityHref(c, "/faq")} className="text-rust underline">
+                    Bowie house cleaning FAQ
+                  </Link>
+                  .
+                </>
+              )}
             </p>
           )}
           {cards.length > 0 ? (
