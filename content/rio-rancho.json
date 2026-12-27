@@ -1,0 +1,3482 @@
+{
+  "ops": {
+    "zips": [
+      "87124",
+      "87144"
+    ],
+    "crewLead": "Sofia",
+    "crewSize": 4,
+    "recruiting": {
+      "enabled": true,
+      "jobTypes": [
+        "Standard cleaning",
+        "Deep cleaning",
+        "Move-out cleaning"
+      ],
+      "payModel": "per_job",
+      "jobsPerWeek": 30,
+      "payPerJobLow": 50,
+      "openingStatus": "open",
+      "payPerJobHigh": 125,
+      "openingPostedOn": "2026-12-03",
+      "cleanerRequirements": [
+        "A smartphone to receive job offers",
+        "Reliable transportation"
+      ],
+      "openingValidThrough": "2027-03-31",
+      "partnerRequirements": [
+        "General liability insurance",
+        "A registered business",
+        "A crew of at least two cleaners"
+      ],
+      "partnerVolumePerWeek": 20
+    },
+    "homesCleaned": 240,
+    "servingSince": "2023",
+    "serviceAreaBusiness": true
+  },
+  "city": "Rio Rancho",
+  "maps": {
+    "home": null,
+    "front": null,
+    "contact": null
+  },
+  "links": {
+    "suburb.cabezon.homes": [
+      {
+        "href": "/services/post-construction-cleaning",
+        "anchor": "a proper post-construction cleaning"
+      }
+    ],
+    "suburb.corrales.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "every Corrales visit"
+      }
+    ],
+    "suburb.mariposa.homes": [
+      {
+        "href": "/services/post-construction-cleaning",
+        "anchor": "a post-construction clean"
+      }
+    ],
+    "suburb.mariposa.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Mariposa"
+      }
+    ],
+    "suburb.mariposa.local": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "a deep clean earns its keep"
+      }
+    ],
+    "suburb.placitas.local": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "work that grit out of the grout"
+      }
+    ],
+    "suburb.bernalillo.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Bernalillo"
+      }
+    ],
+    "suburb.albuquerque.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning"
+      }
+    ],
+    "suburb.albuquerque.local": [
+      {
+        "href": "/services/post-construction-cleaning",
+        "anchor": "a fine construction dust"
+      }
+    ],
+    "suburb.loma-colorado.local": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "weekly cleaning visits"
+      }
+    ],
+    "service.deep-cleaning.local": [
+      {
+        "href": "/northern-meadows",
+        "anchor": "In Northern Meadows"
+      },
+      {
+        "href": "/cabezon",
+        "anchor": "and Cabezon"
+      }
+    ],
+    "suburb.northern-meadows.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Northern Meadows"
+      }
+    ],
+    "suburb.northern-meadows.local": [
+      {
+        "href": "/services/post-construction-cleaning",
+        "anchor": "our post-construction cleaning"
+      }
+    ],
+    "service.standard-cleaning.local": [
+      {
+        "href": "/cabezon",
+        "anchor": "from Cabezon"
+      },
+      {
+        "href": "/northern-meadows",
+        "anchor": "to Northern Meadows"
+      }
+    ],
+    "service.apartment-cleaning.local": [
+      {
+        "href": "/loma-colorado",
+        "anchor": "near Loma Colorado"
+      },
+      {
+        "href": "/northern-meadows",
+        "anchor": "out by Northern Meadows"
+      }
+    ],
+    "service.pre-listing-cleaning.local": [
+      {
+        "href": "/loma-colorado",
+        "anchor": "from Loma Colorado"
+      },
+      {
+        "href": "/northern-meadows",
+        "anchor": "to Northern Meadows"
+      }
+    ],
+    "suburb.los-ranchos-de-albuquerque.local": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "regular house cleaning"
+      }
+    ],
+    "service.post-construction-cleaning.local": [
+      {
+        "href": "/loma-colorado",
+        "anchor": "from Loma Colorado"
+      },
+      {
+        "href": "/northern-meadows",
+        "anchor": "to Northern Meadows"
+      }
+    ],
+    "service.airbnb-cleaning.local": [
+      {
+        "href": "/loma-colorado",
+        "anchor": "from Loma Colorado"
+      },
+      {
+        "href": "/northern-meadows",
+        "anchor": "to Northern Meadows"
+      }
+    ]
+  },
+  "phone": "505-370-3855",
+  "state": "NM",
+  "claims": [
+    {
+      "id": "enchanted-hills:area:enchanted-hills",
+      "area": "enchanted-hills",
+      "kind": "area",
+      "text": "Enchanted Hills",
+      "status": "confirmed",
+      "sources": [
+        "S20"
+      ]
+    },
+    {
+      "id": "enchanted-hills:subdivision:enchanted-hills-5",
+      "area": "enchanted-hills",
+      "kind": "subdivision",
+      "text": "Enchanted Hills 5",
+      "status": "confirmed",
+      "sources": [
+        "S30"
+      ]
+    },
+    {
+      "id": "enchanted-hills:subdivision:enchanted-hills-6",
+      "area": "enchanted-hills",
+      "kind": "subdivision",
+      "text": "Enchanted Hills 6",
+      "status": "confirmed",
+      "sources": [
+        "S30"
+      ]
+    },
+    {
+      "id": "enchanted-hills:subdivision:enchanted-hills-14a",
+      "area": "enchanted-hills",
+      "kind": "subdivision",
+      "text": "Enchanted Hills 14a",
+      "status": "confirmed",
+      "sources": [
+        "S31"
+      ]
+    },
+    {
+      "id": "enchanted-hills:housing:development-began-in-the-late-1990s-and-continues-into-the-2020s-with-various-homebuilders-each-bringing-their-own-hoa-homes-range-from-about-1-100-to-nearly-3-900-square-feet-median-roughly-1-878-sq-ft-on-lots-of-about-11-to-5-acres-including-some-large-residential-lots-on-varied-terrain-architecture-shows-variety-mixing-flat-roofed-pueblo-style-homes-with-shingled-roof-contemporaries-set-amid-eco-friendly-landscaped-yards-elevated-mountain-views-and-walking-paths",
+      "area": "enchanted-hills",
+      "kind": "housing",
+      "text": "Development began in the late 1990s and continues into the 2020s, with various homebuilders each bringing their own HOA; homes range from about 1,100 to nearly 3,900 square feet (median roughly 1,878 sq ft) on lots of about .11 to .5 acres, including some large residential lots on varied terrain. Architecture shows variety, mixing flat-roofed Pueblo-style homes with shingled-roof contemporaries, set amid eco-friendly landscaped yards, elevated mountain views, and walking paths.",
+      "reason": "Most details (late-1990s start, HOAs, lot sizes, architecture, yards, views, walking paths) are supported, but the home size range is inconsistent across sources: one says 780 to 3,872 sq ft, another says 1,100 to over 3,400, and a third says 1,300 to almost 3,000, so the claimed 1,100 minimum is not what the main quoted range states.",
+      "status": "unconfirmed",
+      "sources": [
+        "S35",
+        "S36",
+        "S38",
+        "S30",
+        "S43",
+        "S41"
+      ]
+    },
+    {
+      "id": "cabezon:area:cabezon",
+      "area": "cabezon",
+      "kind": "area",
+      "text": "Cabezon",
+      "status": "confirmed",
+      "sources": [
+        "S21",
+        "S45",
+        "S47",
+        "S48",
+        "S49",
+        "S50",
+        "S51",
+        "S52",
+        "S66"
+      ]
+    },
+    {
+      "id": "cabezon:subdivision:astante-at-cabezon",
+      "area": "cabezon",
+      "kind": "subdivision",
+      "text": "Astante at Cabezon",
+      "status": "confirmed",
+      "sources": [
+        "S45"
+      ]
+    },
+    {
+      "id": "cabezon:subdivision:toscana-at-cabezon",
+      "area": "cabezon",
+      "kind": "subdivision",
+      "text": "Toscana at Cabezon",
+      "status": "confirmed",
+      "sources": [
+        "S45"
+      ]
+    },
+    {
+      "id": "cabezon:subdivision:corazon-at-cabezon",
+      "area": "cabezon",
+      "kind": "subdivision",
+      "text": "Corazon at Cabezon",
+      "status": "confirmed",
+      "sources": [
+        "S45",
+        "S46"
+      ]
+    },
+    {
+      "id": "cabezon:subdivision:yucatan-at-cabezon",
+      "area": "cabezon",
+      "kind": "subdivision",
+      "text": "Yucatan at Cabezon",
+      "status": "confirmed",
+      "sources": [
+        "S45"
+      ]
+    },
+    {
+      "id": "cabezon:subdivision:yucatan-del-este",
+      "area": "cabezon",
+      "kind": "subdivision",
+      "text": "Yucatan Del Este",
+      "status": "confirmed",
+      "sources": [
+        "S45"
+      ]
+    },
+    {
+      "id": "cabezon:subdivision:villa-corazon",
+      "area": "cabezon",
+      "kind": "subdivision",
+      "text": "Villa Corazon",
+      "status": "confirmed",
+      "sources": [
+        "S46"
+      ]
+    },
+    {
+      "id": "cabezon:subdivision:hacienda-corazon",
+      "area": "cabezon",
+      "kind": "subdivision",
+      "text": "Hacienda Corazon",
+      "status": "confirmed",
+      "sources": [
+        "S46"
+      ]
+    },
+    {
+      "id": "cabezon:subdivision:arbolera-de-cabezon",
+      "area": "cabezon",
+      "kind": "subdivision",
+      "text": "Arbolera de Cabezon",
+      "status": "confirmed",
+      "sources": [
+        "S47"
+      ]
+    },
+    {
+      "id": "cabezon:subdivision:arbolera-de-este",
+      "area": "cabezon",
+      "kind": "subdivision",
+      "text": "Arbolera de Este",
+      "status": "confirmed",
+      "sources": [
+        "S47"
+      ]
+    },
+    {
+      "id": "cabezon:subdivision:astant-villas",
+      "area": "cabezon",
+      "kind": "subdivision",
+      "text": "Astanté Villas",
+      "status": "confirmed",
+      "sources": [
+        "S47"
+      ]
+    },
+    {
+      "id": "cabezon:housing:cabezon-is-a-master-planned-community-that-began-construction-around-2004-with-dr-horton-and-other-builders-featuring-southwestern-and-pueblo-influenced-and-some-mediterranean-style-single-family-homes-that-typically-run-about-2-000-to-4-000-square-feet-with-an-average-size-near-2-205-sq-ft-and-small-lots",
+      "area": "cabezon",
+      "kind": "housing",
+      "text": "Cabezon is a master-planned community that began construction around 2004 with DR Horton and other builders, featuring Southwestern and Pueblo-influenced (and some Mediterranean-style) single-family homes that typically run about 2,000 to 4,000 square feet, with an average size near 2,205 sq ft and small lots.",
+      "status": "confirmed",
+      "sources": [
+        "S45",
+        "S47",
+        "S48",
+        "S49",
+        "S50",
+        "S51"
+      ]
+    },
+    {
+      "id": "cabezon:condition:all-of-cabezon-is-hoa-covenant-protected-with-most-housing-governed-by-homeowners-associations",
+      "area": "cabezon",
+      "kind": "condition",
+      "text": "All of Cabezon is HOA covenant-protected, with most housing governed by homeowners associations.",
+      "status": "confirmed",
+      "sources": [
+        "S48",
+        "S51"
+      ]
+    },
+    {
+      "id": "cabezon:condition:cabezon-sits-fully-exposed-to-prevailing-afternoon-westerlies-on-the-edge-of-rio-rancho",
+      "area": "cabezon",
+      "kind": "condition",
+      "text": "Cabezon sits fully exposed to prevailing afternoon westerlies on the edge of Rio Rancho.",
+      "status": "confirmed",
+      "sources": [
+        "S52"
+      ]
+    },
+    {
+      "id": "cabezon:condition:some-of-the-newest-construction-in-cabezon-built-in-the-2020s-is-concentrated-in-the-northeast-section",
+      "area": "cabezon",
+      "kind": "condition",
+      "text": "Some of the newest construction in Cabezon, built in the 2020s, is concentrated in the northeast section.",
+      "status": "confirmed",
+      "sources": [
+        "S47"
+      ]
+    },
+    {
+      "id": "loma-colorado:area:loma-colorado",
+      "area": "loma-colorado",
+      "kind": "area",
+      "text": "Loma Colorado",
+      "status": "confirmed",
+      "sources": [
+        "S22",
+        "S37",
+        "S52",
+        "S56",
+        "S57",
+        "S59",
+        "S60",
+        "S61",
+        "S64",
+        "S66"
+      ]
+    },
+    {
+      "id": "loma-colorado:subdivision:tres-colinas",
+      "area": "loma-colorado",
+      "kind": "subdivision",
+      "text": "Tres Colinas",
+      "status": "confirmed",
+      "sources": [
+        "S59"
+      ]
+    },
+    {
+      "id": "loma-colorado:subdivision:meridian",
+      "area": "loma-colorado",
+      "kind": "subdivision",
+      "text": "Meridian",
+      "status": "confirmed",
+      "sources": [
+        "S60"
+      ]
+    },
+    {
+      "id": "loma-colorado:subdivision:loma-colorado-east-unit-4",
+      "area": "loma-colorado",
+      "kind": "subdivision",
+      "text": "Loma Colorado East Unit 4",
+      "status": "confirmed",
+      "sources": [
+        "S57"
+      ]
+    },
+    {
+      "id": "loma-colorado:housing:loma-colorado-is-an-upscale-master-planned-area-built-primarily-by-pulte-beginning-in-the-early-2000s-offering-mediterranean-and-pueblo-style-homes-across-nine-distinct-neighborhoods-from-early-starter-homes-to-larger-houses-in-gated-subdivisions-like-tres-colinas-often-over-3-000-sq-ft-and-the-luxury-gated-meridian",
+      "area": "loma-colorado",
+      "kind": "housing",
+      "text": "Loma Colorado is an upscale, master-planned area built primarily by Pulte beginning in the early 2000s, offering Mediterranean and pueblo-style homes across nine distinct neighborhoods, from early starter homes to larger houses in gated subdivisions like Tres Colinas (often over 3,000 sq ft) and the luxury gated Meridian.",
+      "status": "confirmed",
+      "sources": [
+        "S22",
+        "S56",
+        "S59",
+        "S60",
+        "S61",
+        "S62"
+      ]
+    },
+    {
+      "id": "loma-colorado:condition:mature-landscaping-throughout-this-established-community-introduces-pollen-and-organic-debris-onto-homes-and-windows",
+      "area": "loma-colorado",
+      "kind": "condition",
+      "text": "Mature landscaping throughout this established community introduces pollen and organic debris onto homes and windows.",
+      "status": "confirmed",
+      "sources": [
+        "S52"
+      ]
+    },
+    {
+      "id": "northern-meadows:area:northern-meadows",
+      "area": "northern-meadows",
+      "kind": "area",
+      "text": "Northern Meadows",
+      "status": "confirmed",
+      "sources": [
+        "S67",
+        "S68",
+        "S37",
+        "S78"
+      ]
+    },
+    {
+      "id": "northern-meadows:subdivision:northern-meadows-phase-1-unit-11",
+      "area": "northern-meadows",
+      "kind": "subdivision",
+      "text": "Northern Meadows Phase 1 Unit 11",
+      "status": "confirmed",
+      "sources": [
+        "S69"
+      ]
+    },
+    {
+      "id": "northern-meadows:subdivision:northview-at-northern-meadows",
+      "area": "northern-meadows",
+      "kind": "subdivision",
+      "text": "Northview at Northern Meadows",
+      "status": "confirmed",
+      "sources": [
+        "S70"
+      ]
+    },
+    {
+      "id": "northern-meadows:subdivision:sunrise-village-at-northern-meadows",
+      "area": "northern-meadows",
+      "kind": "subdivision",
+      "text": "Sunrise Village at Northern Meadows",
+      "status": "confirmed",
+      "sources": [
+        "S70"
+      ]
+    },
+    {
+      "id": "northern-meadows:subdivision:park-west-village",
+      "area": "northern-meadows",
+      "kind": "subdivision",
+      "text": "Park West Village",
+      "status": "confirmed",
+      "sources": [
+        "S71"
+      ]
+    },
+    {
+      "id": "northern-meadows:subdivision:northern-meadows-east",
+      "area": "northern-meadows",
+      "kind": "subdivision",
+      "text": "Northern Meadows East",
+      "status": "confirmed",
+      "sources": [
+        "S74"
+      ]
+    },
+    {
+      "id": "northern-meadows:housing:most-homes-in-northern-meadows-were-built-in-the-2000s-and-the-neighborhood-is-largely-built-out-homes-range-from-about-893-to-2-570-square-feet-with-two-to-four-bedrooms-and-the-northern-meadows-east-section-features-medium-to-large-single-family-homes-built-in-2000-or-later",
+      "area": "northern-meadows",
+      "kind": "housing",
+      "text": "Most homes in Northern Meadows were built in the 2000s and the neighborhood is largely built out; homes range from about 893 to 2,570 square feet with two to four bedrooms, and the Northern Meadows East section features medium to large single-family homes built in 2000 or later.",
+      "status": "confirmed",
+      "sources": [
+        "S67",
+        "S70",
+        "S74"
+      ]
+    },
+    {
+      "id": "northern-meadows:condition:northern-meadows-has-an-hoa-that-maintains-front-yard-landscaping-in-many-phases",
+      "area": "northern-meadows",
+      "kind": "condition",
+      "text": "Northern Meadows has an HOA that maintains front-yard landscaping in many phases.",
+      "status": "confirmed",
+      "sources": [
+        "S67",
+        "S69"
+      ]
+    },
+    {
+      "id": "northern-meadows:condition:new-construction-in-northern-meadows-is-ongoing-with-some-sections-expected-to-finish-in-late-2025",
+      "area": "northern-meadows",
+      "kind": "condition",
+      "text": "New construction in Northern Meadows is ongoing, with some sections expected to finish in late 2025.",
+      "status": "confirmed",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "id": "northern-meadows:condition:some-northern-meadows-homes-have-dirt-backyards-rather-than-landscaped-yards",
+      "area": "northern-meadows",
+      "kind": "condition",
+      "text": "Some Northern Meadows homes have dirt backyards rather than landscaped yards.",
+      "reason": "One listing mentions a dirt backyard, but that is a single home and the quoted lines do not say that some homes generally have dirt rather than landscaped yards.",
+      "status": "unconfirmed",
+      "sources": [
+        "S75"
+      ]
+    },
+    {
+      "id": "northern-meadows:condition:the-northern-meadows-hoa-enforces-rules-on-construction-debris-and-temporary-containers-on-public-rights-of-way",
+      "area": "northern-meadows",
+      "kind": "condition",
+      "text": "The Northern Meadows HOA enforces rules on construction debris and temporary containers on public rights-of-way.",
+      "reason": "The quoted text says the neighborhood is HOA-governed with rules about construction debris and containers, but does not name the Northern Meadows HOA or say it enforces them.",
+      "status": "unconfirmed",
+      "sources": [
+        "S77"
+      ]
+    },
+    {
+      "id": "mariposa:area:mariposa",
+      "area": "mariposa",
+      "kind": "area",
+      "text": "Mariposa",
+      "status": "confirmed",
+      "sources": [
+        "S24",
+        "S25",
+        "S79",
+        "S80",
+        "S82",
+        "S83",
+        "S84",
+        "S86",
+        "S88",
+        "S90",
+        "S91"
+      ]
+    },
+    {
+      "id": "mariposa:subdivision:mariposa-estates",
+      "area": "mariposa",
+      "kind": "subdivision",
+      "text": "Mariposa Estates",
+      "status": "confirmed",
+      "sources": [
+        "S79",
+        "S87"
+      ]
+    },
+    {
+      "id": "mariposa:subdivision:monarch-at-mariposa",
+      "area": "mariposa",
+      "kind": "subdivision",
+      "text": "Monarch at Mariposa",
+      "reason": "The lines mention an overview of Monarch at Mariposa lot footprints but do not clearly state it as a subdivision within Mariposa beyond that heading.",
+      "status": "unconfirmed",
+      "sources": [
+        "S81"
+      ]
+    },
+    {
+      "id": "mariposa:subdivision:seasons-at-monarch",
+      "area": "mariposa",
+      "kind": "subdivision",
+      "text": "Seasons at Monarch",
+      "status": "confirmed",
+      "sources": [
+        "S82"
+      ]
+    },
+    {
+      "id": "mariposa:subdivision:terra-alto",
+      "area": "mariposa",
+      "kind": "subdivision",
+      "text": "Terra Alto",
+      "status": "confirmed",
+      "sources": [
+        "S83"
+      ]
+    },
+    {
+      "id": "mariposa:subdivision:mariposa-east",
+      "area": "mariposa",
+      "kind": "subdivision",
+      "text": "Mariposa East",
+      "reason": "the map places it 60 miles from the city",
+      "status": "unconfirmed",
+      "sources": [
+        "S84"
+      ]
+    },
+    {
+      "id": "mariposa:housing:homes-in-mariposa-generally-run-from-about-1-790-to-3-012-square-feet-with-prices-starting-in-the-high-300-000s-the-community-includes-homesites-up-to-one-acre-and-some-gated-sections-with-community-centers-and-pools",
+      "area": "mariposa",
+      "kind": "housing",
+      "text": "Homes in Mariposa generally run from about 1,790 to 3,012 square feet, with prices starting in the high $300,000s; the community includes homesites up to one acre and some gated sections with community centers and pools.",
+      "status": "confirmed",
+      "sources": [
+        "S85",
+        "S79",
+        "S90",
+        "S87"
+      ]
+    },
+    {
+      "id": "mariposa:condition:mariposa-sits-on-open-mesa-northwest-of-the-city-with-nothing-between-it-and-the-jemez-country-to-block-the-wind-and-spring-winds-are-described-as-relentless-able-to-scour-blowing-sand-across-graded-lots",
+      "area": "mariposa",
+      "kind": "condition",
+      "text": "Mariposa sits on open mesa northwest of the city with nothing between it and the Jemez country to block the wind, and spring winds are described as relentless, able to scour blowing sand across graded lots.",
+      "status": "confirmed",
+      "sources": [
+        "S91"
+      ]
+    },
+    {
+      "id": "mariposa:condition:mariposa-in-2026-is-simultaneously-an-established-community-working-out-the-kinks-in-its-decade-old-amenities-and-a-construction-zone-still-adding-new-sections-like-seasons-at-monarch",
+      "area": "mariposa",
+      "kind": "condition",
+      "text": "Mariposa in 2026 is simultaneously an established community working out the kinks in its decade-old amenities and a construction zone still adding new sections like Seasons at Monarch.",
+      "status": "confirmed",
+      "sources": [
+        "S82"
+      ]
+    },
+    {
+      "id": "corrales:area:corrales",
+      "area": "corrales",
+      "kind": "area",
+      "text": "Corrales",
+      "status": "confirmed",
+      "sources": [
+        "S26",
+        "S27",
+        "S92",
+        "S93",
+        "S94",
+        "S95",
+        "S96",
+        "S98",
+        "S99",
+        "S101",
+        "S102",
+        "S103",
+        "S104",
+        "S105",
+        "S106",
+        "S107",
+        "S121",
+        "S146",
+        "S149"
+      ]
+    },
+    {
+      "id": "corrales:subdivision:cleveland-heights",
+      "area": "corrales",
+      "kind": "subdivision",
+      "text": "Cleveland Heights",
+      "status": "confirmed",
+      "sources": [
+        "S92"
+      ]
+    },
+    {
+      "id": "corrales:subdivision:broadmoor",
+      "area": "corrales",
+      "kind": "subdivision",
+      "text": "Broadmoor",
+      "status": "confirmed",
+      "sources": [
+        "S92"
+      ]
+    },
+    {
+      "id": "corrales:subdivision:sagebrush-subdivision",
+      "area": "corrales",
+      "kind": "subdivision",
+      "text": "Sagebrush Subdivision",
+      "status": "confirmed",
+      "sources": [
+        "S92"
+      ]
+    },
+    {
+      "id": "corrales:subdivision:old-corrales",
+      "area": "corrales",
+      "kind": "subdivision",
+      "text": "Old Corrales",
+      "status": "confirmed",
+      "sources": [
+        "S93"
+      ]
+    },
+    {
+      "id": "corrales:subdivision:corrales-ranch",
+      "area": "corrales",
+      "kind": "subdivision",
+      "text": "Corrales Ranch",
+      "reason": "the map places it 42 miles from the city",
+      "status": "unconfirmed",
+      "sources": [
+        "S93"
+      ]
+    },
+    {
+      "id": "corrales:subdivision:bosque-oculto",
+      "area": "corrales",
+      "kind": "subdivision",
+      "text": "Bosque Oculto",
+      "reason": "The quoted line only says 'Welcome to Bosque Oculto, the hidden forest' and does not state where it is.",
+      "status": "unconfirmed",
+      "sources": [
+        "S94"
+      ]
+    },
+    {
+      "id": "corrales:subdivision:casa-los-cerros",
+      "area": "corrales",
+      "kind": "subdivision",
+      "text": "Casa Los Cerros",
+      "status": "confirmed",
+      "sources": [
+        "S95"
+      ]
+    },
+    {
+      "id": "corrales:subdivision:lands-of-perea",
+      "area": "corrales",
+      "kind": "subdivision",
+      "text": "Lands of Perea",
+      "status": "confirmed",
+      "sources": [
+        "S96"
+      ]
+    },
+    {
+      "id": "corrales:subdivision:central-corrales",
+      "area": "corrales",
+      "kind": "subdivision",
+      "text": "Central Corrales",
+      "status": "confirmed",
+      "sources": [
+        "S98"
+      ]
+    },
+    {
+      "id": "corrales:subdivision:south-corrales",
+      "area": "corrales",
+      "kind": "subdivision",
+      "text": "South Corrales",
+      "status": "confirmed",
+      "sources": [
+        "S98"
+      ]
+    },
+    {
+      "id": "corrales:housing:corrales-homes-tend-to-sit-on-large-lots-of-an-acre-or-more-ranging-from-historic-and-custom-adobes-to-contemporary-estates-with-horse-facilities-irrigated-acreage-and-mature-cottonwood-trees-while-south-corrales-homes-typically-run-2-000-to-4-000-square-feet-much-of-the-village-still-lacks-curbs-or-sidewalks-with-winding-roads-connecting-farms-and-studios",
+      "area": "corrales",
+      "kind": "housing",
+      "text": "Corrales homes tend to sit on large lots of an acre or more, ranging from historic and custom adobes to contemporary estates with horse facilities, irrigated acreage, and mature cottonwood trees, while South Corrales homes typically run 2,000 to 4,000 square feet; much of the village still lacks curbs or sidewalks, with winding roads connecting farms and studios.",
+      "status": "confirmed",
+      "sources": [
+        "S98",
+        "S101",
+        "S102",
+        "S103",
+        "S104",
+        "S105",
+        "S107"
+      ]
+    },
+    {
+      "id": "corrales:condition:unpaved-lanes-riding-arenas-and-working-agricultural-ground-create-a-dust-source-not-found-elsewhere-in-the-metro",
+      "area": "corrales",
+      "kind": "condition",
+      "text": "Unpaved lanes, riding arenas, and working agricultural ground create a dust source not found elsewhere in the metro.",
+      "status": "confirmed",
+      "sources": [
+        "S106"
+      ]
+    },
+    {
+      "id": "corrales:condition:bosque-cottonwoods-line-the-rio-grande-here-kept-alive-by-the-centuries-old-acequia-irrigation-system",
+      "area": "corrales",
+      "kind": "condition",
+      "text": "Bosque cottonwoods line the Rio Grande here, kept alive by the centuries-old acequia irrigation system.",
+      "status": "confirmed",
+      "sources": [
+        "S105",
+        "S106"
+      ]
+    },
+    {
+      "id": "corrales:condition:much-of-the-village-has-no-curbs-or-sidewalks-just-winding-roads-cottonwoods-farms-and-studios",
+      "area": "corrales",
+      "kind": "condition",
+      "text": "Much of the village has no curbs or sidewalks, just winding roads, cottonwoods, farms and studios.",
+      "status": "confirmed",
+      "sources": [
+        "S104"
+      ]
+    },
+    {
+      "id": "corrales:condition:many-corrales-properties-feature-private-horse-facilities-and-irrigation-ditches-along-the-cottonwood-forest-edge",
+      "area": "corrales",
+      "kind": "condition",
+      "text": "Many Corrales properties feature private horse facilities and irrigation ditches along the cottonwood forest edge.",
+      "status": "confirmed",
+      "sources": [
+        "S107"
+      ]
+    },
+    {
+      "id": "bernalillo:area:bernalillo",
+      "area": "bernalillo",
+      "kind": "area",
+      "text": "Bernalillo",
+      "status": "confirmed",
+      "sources": [
+        "S27",
+        "S28",
+        "S118",
+        "S120",
+        "S121",
+        "S123",
+        "S133",
+        "S134"
+      ]
+    },
+    {
+      "id": "bernalillo:subdivision:the-orchards",
+      "area": "bernalillo",
+      "kind": "subdivision",
+      "text": "The Orchards",
+      "status": "confirmed",
+      "sources": [
+        "S109"
+      ]
+    },
+    {
+      "id": "bernalillo:subdivision:del-webb-alegria",
+      "area": "bernalillo",
+      "kind": "subdivision",
+      "text": "Del Webb Alegria",
+      "status": "confirmed",
+      "sources": [
+        "S109"
+      ]
+    },
+    {
+      "id": "bernalillo:housing:homes-in-bernalillo-span-a-wide-range-of-ages-from-older-adobe-style-houses-with-vigas-and-brick-floors-to-homes-built-as-recently-as-the-mid-2010s-with-average-year-built-figures-across-sources-running-from-about-1993-to-2001-typical-house-sizes-run-roughly-1-100-to-2-700-square-feet",
+      "area": "bernalillo",
+      "kind": "housing",
+      "text": "Homes in Bernalillo span a wide range of ages, from older adobe-style houses with vigas and brick floors to homes built as recently as the mid-2010s, with average year-built figures across sources running from about 1993 to 2001; typical house sizes run roughly 1,100 to 2,700 square feet.",
+      "status": "confirmed",
+      "sources": [
+        "S109",
+        "S110",
+        "S111",
+        "S112",
+        "S113",
+        "S114",
+        "S115",
+        "S116"
+      ]
+    },
+    {
+      "id": "bernalillo:condition:the-rio-grande-runs-through-and-splits-the-town-with-the-rio-grande-bosque-along-its-course",
+      "area": "bernalillo",
+      "kind": "condition",
+      "text": "The Rio Grande runs through and splits the town, with the Rio Grande Bosque along its course",
+      "status": "unchecked",
+      "sources": [
+        "S117",
+        "S118"
+      ]
+    },
+    {
+      "id": "bernalillo:condition:the-town-sits-between-sandia-pueblo-and-santa-ana-pueblo-leaving-little-room-for-expansion",
+      "area": "bernalillo",
+      "kind": "condition",
+      "text": "The town sits between Sandia Pueblo and Santa Ana Pueblo, leaving little room for expansion",
+      "status": "unchecked",
+      "sources": [
+        "S118"
+      ]
+    },
+    {
+      "id": "placitas:area:placitas",
+      "area": "placitas",
+      "kind": "area",
+      "text": "Placitas",
+      "status": "confirmed",
+      "sources": [
+        "S28",
+        "S29",
+        "S122",
+        "S123",
+        "S124",
+        "S125",
+        "S126",
+        "S127",
+        "S128",
+        "S129",
+        "S130",
+        "S131",
+        "S132",
+        "S133",
+        "S134"
+      ]
+    },
+    {
+      "id": "placitas:subdivision:los-pastores",
+      "area": "placitas",
+      "kind": "subdivision",
+      "text": "Los Pastores",
+      "status": "confirmed",
+      "sources": [
+        "S122"
+      ]
+    },
+    {
+      "id": "placitas:subdivision:diamond-tails",
+      "area": "placitas",
+      "kind": "subdivision",
+      "text": "Diamond Tails",
+      "status": "confirmed",
+      "sources": [
+        "S122"
+      ]
+    },
+    {
+      "id": "placitas:subdivision:anasazi-trails",
+      "area": "placitas",
+      "kind": "subdivision",
+      "text": "Anasazi Trails",
+      "status": "confirmed",
+      "sources": [
+        "S124",
+        "S127"
+      ]
+    },
+    {
+      "id": "placitas:subdivision:anasazi-meadows",
+      "area": "placitas",
+      "kind": "subdivision",
+      "text": "Anasazi Meadows",
+      "status": "confirmed",
+      "sources": [
+        "S125",
+        "S127"
+      ]
+    },
+    {
+      "id": "placitas:subdivision:la-mesa",
+      "area": "placitas",
+      "kind": "subdivision",
+      "text": "La Mesa",
+      "status": "confirmed",
+      "sources": [
+        "S125"
+      ]
+    },
+    {
+      "id": "placitas:subdivision:ranchos-de-placitas",
+      "area": "placitas",
+      "kind": "subdivision",
+      "text": "Ranchos de Placitas",
+      "status": "confirmed",
+      "sources": [
+        "S126",
+        "S131"
+      ]
+    },
+    {
+      "id": "placitas:subdivision:placitas-north",
+      "area": "placitas",
+      "kind": "subdivision",
+      "text": "Placitas North",
+      "status": "confirmed",
+      "sources": [
+        "S128"
+      ]
+    },
+    {
+      "id": "placitas:subdivision:the-overlook",
+      "area": "placitas",
+      "kind": "subdivision",
+      "text": "The Overlook",
+      "status": "confirmed",
+      "sources": [
+        "S131"
+      ]
+    },
+    {
+      "id": "placitas:subdivision:placitas-trails",
+      "area": "placitas",
+      "kind": "subdivision",
+      "text": "Placitas Trails",
+      "status": "confirmed",
+      "sources": [
+        "S131"
+      ]
+    },
+    {
+      "id": "placitas:subdivision:apache-mesa",
+      "area": "placitas",
+      "kind": "subdivision",
+      "text": "Apache Mesa",
+      "status": "confirmed",
+      "sources": [
+        "S127"
+      ]
+    },
+    {
+      "id": "placitas:subdivision:cedar-creek",
+      "area": "placitas",
+      "kind": "subdivision",
+      "text": "Cedar Creek",
+      "reason": "the map places it in KS, not NM",
+      "status": "unconfirmed",
+      "sources": [
+        "S127"
+      ]
+    },
+    {
+      "id": "placitas:subdivision:cuervo-heights",
+      "area": "placitas",
+      "kind": "subdivision",
+      "text": "Cuervo Heights",
+      "status": "confirmed",
+      "sources": [
+        "S127"
+      ]
+    },
+    {
+      "id": "placitas:housing:homes-in-placitas-are-mostly-single-family-site-built-houses-on-large-lots-often-three-quarter-acre-to-several-acres-reflecting-southwest-architectural-styles-with-many-properties-relying-on-private-wells-and-septic-systems-rather-than-municipal-utilities",
+      "area": "placitas",
+      "kind": "housing",
+      "text": "Homes in Placitas are mostly single-family, site-built houses on large lots — often three-quarter acre to several acres — reflecting southwest architectural styles, with many properties relying on private wells and septic systems rather than municipal utilities.",
+      "status": "confirmed",
+      "sources": [
+        "S122",
+        "S123",
+        "S130",
+        "S131"
+      ]
+    },
+    {
+      "id": "placitas:condition:placitas-sits-at-roughly-6-000-feet-elevation-giving-it-a-mild-climate-with-four-distinct-seasons-rather-than-the-flatter-desert-climate-of-the-valley-below",
+      "area": "placitas",
+      "kind": "condition",
+      "text": "Placitas sits at roughly 6,000 feet elevation, giving it a mild climate with four distinct seasons rather than the flatter desert climate of the valley below.",
+      "status": "confirmed",
+      "sources": [
+        "S133"
+      ]
+    },
+    {
+      "id": "albuquerque:area:albuquerque",
+      "area": "albuquerque",
+      "kind": "area",
+      "text": "Albuquerque",
+      "status": "confirmed",
+      "sources": [
+        "S119",
+        "S135",
+        "S136",
+        "S137",
+        "S138",
+        "S139",
+        "S140",
+        "S141",
+        "S142",
+        "S143",
+        "S144",
+        "S145",
+        "S146"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:high-desert",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "High Desert",
+      "status": "confirmed",
+      "sources": [
+        "S135"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:tanoan",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "Tanoan",
+      "status": "confirmed",
+      "sources": [
+        "S135"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:four-hills",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "Four Hills",
+      "status": "confirmed",
+      "sources": [
+        "S135"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:taylor-ranch",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "Taylor Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S135"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:sandia-heights",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "Sandia Heights",
+      "status": "confirmed",
+      "sources": [
+        "S135"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:paradise-hills",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "Paradise Hills",
+      "status": "confirmed",
+      "sources": [
+        "S135"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:nob-hill",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "Nob Hill",
+      "status": "confirmed",
+      "sources": [
+        "S136"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:monte-vista",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "Monte Vista",
+      "status": "confirmed",
+      "sources": [
+        "S136"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:college-view",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "College View",
+      "reason": "the map places it 209 miles from the city",
+      "status": "unconfirmed",
+      "sources": [
+        "S136"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:cottonwood-height",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "Cottonwood Height",
+      "status": "confirmed",
+      "sources": [
+        "S137"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:el-rancho-grande",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "El Rancho Grande",
+      "status": "confirmed",
+      "sources": [
+        "S137"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:ladera-west",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "Ladera West",
+      "status": "confirmed",
+      "sources": [
+        "S137"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:rancho-sereno",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "Rancho Sereno",
+      "status": "confirmed",
+      "sources": [
+        "S137"
+      ]
+    },
+    {
+      "id": "albuquerque:subdivision:mesa-del-sol",
+      "area": "albuquerque",
+      "kind": "subdivision",
+      "text": "Mesa del Sol",
+      "status": "confirmed",
+      "sources": [
+        "S119"
+      ]
+    },
+    {
+      "id": "albuquerque:housing:albuquerque-s-housing-stock-is-older-on-average-than-in-many-newer-metro-suburbs-with-median-construction-years-cited-anywhere-from-1977-to-1991-depending-on-the-dataset-and-newer-construction-concentrated-in-the-northwest-while-the-center-holds-the-oldest-housing-the-market-is-dominated-by-detached-single-family-homes-62-with-current-listings-typically-around-1-700-2-000-square-feet-and-median-hoa-fees-where-they-exist-in-the-35-51-per-month-range",
+      "area": "albuquerque",
+      "kind": "housing",
+      "text": "Albuquerque's housing stock is older on average than in many newer metro suburbs, with median construction years cited anywhere from 1977 to 1991 depending on the dataset, and newer construction concentrated in the northwest while the center holds the oldest housing. The market is dominated by detached single-family homes (62%), with current listings typically around 1,700-2,000 square feet and median HOA fees, where they exist, in the $35-$51 per month range.",
+      "status": "confirmed",
+      "sources": [
+        "S138",
+        "S139",
+        "S140",
+        "S141",
+        "S142",
+        "S143",
+        "S144",
+        "S145"
+      ]
+    },
+    {
+      "id": "albuquerque:condition:seasonal-dust-sand-storms-in-march-and-april-with-winds-of-20-30-mph-and-afternoon-gusts-producing-blowing-sand-and-dust-subsiding-by-may",
+      "area": "albuquerque",
+      "kind": "condition",
+      "text": "Seasonal dust/sand storms in March and April with winds of 20-30 mph and afternoon gusts producing blowing sand and dust, subsiding by May",
+      "status": "confirmed",
+      "sources": [
+        "S146"
+      ]
+    },
+    {
+      "id": "albuquerque:condition:sandy-loose-soil-blow-sand-along-with-clay-and-caliche-on-the-west-mesa",
+      "area": "albuquerque",
+      "kind": "condition",
+      "text": "Sandy/loose soil (\"blow sand\") along with clay and caliche on the West Mesa",
+      "reason": "The quoted lines mention blowing sand and West Mesa geology but do not state that the West Mesa soil is sandy with clay and caliche.",
+      "status": "unconfirmed",
+      "sources": [
+        "S146"
+      ]
+    },
+    {
+      "id": "albuquerque:condition:numerous-subdivisions-with-new-homes-being-built-on-the-lower-portion-of-the-west-mesa-as-the-city-expands-west",
+      "area": "albuquerque",
+      "kind": "condition",
+      "text": "Numerous subdivisions with new homes being built on the lower portion of the West Mesa as the city expands west",
+      "status": "confirmed",
+      "sources": [
+        "S137"
+      ]
+    },
+    {
+      "id": "albuquerque:condition:bosque-riverside-cottonwood-forest-microclimate-moderates-humidity-temperature-and-wind-dust-buffering-with-cottonwood-seeds-dispersed-widely-by-wind",
+      "area": "albuquerque",
+      "kind": "condition",
+      "text": "Bosque (riverside cottonwood forest) microclimate moderates humidity, temperature, and wind/dust buffering, with cottonwood seeds dispersed widely by wind",
+      "status": "confirmed",
+      "sources": [
+        "S147",
+        "S148"
+      ]
+    },
+    {
+      "id": "albuquerque:condition:tanoan-is-a-gated-community-with-golf-courses-and-upscale-homes",
+      "area": "albuquerque",
+      "kind": "condition",
+      "text": "Tanoan is a gated community with golf courses and upscale homes",
+      "status": "confirmed",
+      "sources": [
+        "S135"
+      ]
+    },
+    {
+      "id": "los-ranchos-de-albuquerque:area:los-ranchos-de-albuquerque",
+      "area": "los-ranchos-de-albuquerque",
+      "kind": "area",
+      "text": "Los Ranchos de Albuquerque",
+      "status": "confirmed",
+      "sources": [
+        "S149",
+        "S150",
+        "S151",
+        "S153",
+        "S154",
+        "S157",
+        "S158",
+        "S159",
+        "S160",
+        "S161",
+        "S162",
+        "S163",
+        "S164",
+        "S165"
+      ]
+    },
+    {
+      "id": "los-ranchos-de-albuquerque:subdivision:caballero-ranchitos-subd",
+      "area": "los-ranchos-de-albuquerque",
+      "kind": "subdivision",
+      "text": "Caballero Ranchitos Subd",
+      "status": "confirmed",
+      "sources": [
+        "S149"
+      ]
+    },
+    {
+      "id": "los-ranchos-de-albuquerque:subdivision:tinnin-farms",
+      "area": "los-ranchos-de-albuquerque",
+      "kind": "subdivision",
+      "text": "Tinnin Farms",
+      "status": "confirmed",
+      "sources": [
+        "S151"
+      ]
+    },
+    {
+      "id": "los-ranchos-de-albuquerque:subdivision:rob-lee-meadows",
+      "area": "los-ranchos-de-albuquerque",
+      "kind": "subdivision",
+      "text": "Rob Lee Meadows",
+      "status": "confirmed",
+      "sources": [
+        "S153"
+      ]
+    },
+    {
+      "id": "los-ranchos-de-albuquerque:housing:housing-in-los-ranchos-varies-widely-from-street-to-street-ranging-from-historic-adobe-and-ranch-style-homes-some-with-exposed-vigas-kiva-fireplaces-and-adobe-walls-to-newer-custom-built-and-pueblo-style-estates-often-on-acre-plus-lots-with-irrigated-land-and-horse-facilities-new-construction-and-conventional-entry-level-inventory-are-both-limited-compared-with-developing-areas-of-rio-rancho",
+      "area": "los-ranchos-de-albuquerque",
+      "kind": "housing",
+      "text": "Housing in Los Ranchos varies widely from street to street, ranging from historic adobe and ranch-style homes — some with exposed vigas, kiva fireplaces, and adobe walls — to newer custom-built and Pueblo-style estates, often on acre-plus lots with irrigated land and horse facilities. New construction and conventional entry-level inventory are both limited compared with developing areas of Rio Rancho.",
+      "status": "confirmed",
+      "sources": [
+        "S150",
+        "S151",
+        "S158",
+        "S159",
+        "S160",
+        "S161",
+        "S165"
+      ]
+    },
+    {
+      "id": "los-ranchos-de-albuquerque:condition:agricultural-zoning-allows-residents-to-keep-horses-chickens-and-other-livestock-on-residential-properties",
+      "area": "los-ranchos-de-albuquerque",
+      "kind": "condition",
+      "text": "Agricultural zoning allows residents to keep horses, chickens, and other livestock on residential properties.",
+      "status": "confirmed",
+      "sources": [
+        "S159",
+        "S162"
+      ]
+    },
+    {
+      "id": "los-ranchos-de-albuquerque:condition:the-village-borders-the-rio-grande-bosque-with-cottonwood-forest-accessible-by-dirt-trails-and-equestrian-paths",
+      "area": "los-ranchos-de-albuquerque",
+      "kind": "condition",
+      "text": "The village borders the Rio Grande bosque, with cottonwood forest accessible by dirt trails and equestrian paths.",
+      "status": "confirmed",
+      "sources": [
+        "S164"
+      ]
+    },
+    {
+      "id": "los-ranchos-de-albuquerque:condition:many-properties-are-irrigated-via-the-historic-acequia-system",
+      "area": "los-ranchos-de-albuquerque",
+      "kind": "condition",
+      "text": "Many properties are irrigated via the historic acequia system.",
+      "status": "confirmed",
+      "sources": [
+        "S159"
+      ]
+    },
+    {
+      "id": "_city:zip:87124",
+      "area": null,
+      "kind": "zip",
+      "text": "87124",
+      "status": "confirmed",
+      "sources": [
+        "S9"
+      ]
+    },
+    {
+      "id": "_city:zip:87144",
+      "area": null,
+      "kind": "zip",
+      "text": "87144",
+      "status": "confirmed",
+      "sources": [
+        "S9"
+      ]
+    },
+    {
+      "id": "_city:condition:high-desert-climate-cold-semi-arid-bsk-climate-with-abundant-sunshine-low-humidity-and-scant-precipitation-330-days-of-sun-8-2-inches-of-rain-annually",
+      "area": null,
+      "kind": "condition",
+      "text": "High desert climate: Cold Semi-Arid (BSk) climate with abundant sunshine, low humidity, and scant precipitation (330 days of sun, 8.2 inches of rain annually)",
+      "status": "confirmed",
+      "sources": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "_city:condition:hot-dry-summers-average-july-high-90-f-and-very-cold-snowy-winters-average-january-low-23-f",
+      "area": null,
+      "kind": "condition",
+      "text": "Hot, dry summers (average July high ~90°F) and very cold, snowy winters (average January low ~23°F)",
+      "status": "confirmed",
+      "sources": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": "_city:condition:precipitation-is-concentrated-in-a-short-summer-monsoon-season-highest-in-august-lowest-in-february-with-sudden-heavy-rainfall-overwhelming-flat-or-low-slope-roofs",
+      "area": null,
+      "kind": "condition",
+      "text": "Precipitation is concentrated in a short summer monsoon season (highest in August, lowest in February), with sudden heavy rainfall overwhelming flat or low-slope roofs",
+      "status": "confirmed",
+      "sources": [
+        "S4",
+        "S5"
+      ]
+    },
+    {
+      "id": "_city:condition:homes-are-built-on-slab-foundations-over-expansive-arid-soils-with-caliche-layers-clays-and-gypsum-content",
+      "area": null,
+      "kind": "condition",
+      "text": "Homes are built on slab foundations over expansive, arid soils with caliche layers, clays, and gypsum content",
+      "reason": "The sources describe expansive soils with caliche, clays and gypsum, but nothing quoted says homes are built on slab foundations.",
+      "status": "unconfirmed",
+      "sources": [
+        "S5"
+      ]
+    },
+    {
+      "id": "_city:condition:housing-stock-is-young-and-dominated-by-single-family-detached-homes-88-4-of-units-with-a-citywide-median-construction-year-of-2000-and-strong-pueblo-revival-spanish-revival-stucco-and-tile-architectural-influence",
+      "area": null,
+      "kind": "condition",
+      "text": "Housing stock is young and dominated by single-family detached homes (88.4% of units), with a citywide median construction year of 2000 and strong Pueblo Revival/Spanish Revival stucco-and-tile architectural influence",
+      "reason": "Sources give median build year of 2000 (one says 1995) and about 90% single-family homes, but the exact 88.4% figure and the stucco-and-tile architectural claim are not clearly stated, and one source gives 1995.",
+      "status": "unconfirmed",
+      "sources": [
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ]
+    },
+    {
+      "id": "_city:condition:rio-rancho-s-position-on-the-open-west-mesa-exposes-it-to-spring-wind-events-march-through-may-carrying-desert-dust-and-wind-driven-sand",
+      "area": null,
+      "kind": "condition",
+      "text": "Rio Rancho's position on the open West Mesa exposes it to spring wind events (March through May) carrying desert dust and wind-driven sand",
+      "status": "confirmed",
+      "sources": [
+        "S11",
+        "S12",
+        "S5"
+      ]
+    },
+    {
+      "id": "_city:condition:municipal-water-comes-from-deep-groundwater-wells-with-hardness-averaging-around-14-grains-per-gallon-hard-water",
+      "area": null,
+      "kind": "condition",
+      "text": "Municipal water comes from deep groundwater wells with hardness averaging around 14 grains per gallon (hard water)",
+      "status": "confirmed",
+      "sources": [
+        "S12"
+      ]
+    },
+    {
+      "id": "_city:condition:many-homes-still-use-evaporative-coolers-swamp-coolers-that-pull-unfiltered-outside-air-directly-indoors-alongside-a-growing-share-with-refrigerated-air",
+      "area": null,
+      "kind": "condition",
+      "text": "Many homes still use evaporative coolers (swamp coolers) that pull unfiltered outside air directly indoors, alongside a growing share with refrigerated air",
+      "status": "confirmed",
+      "sources": [
+        "S5",
+        "S12",
+        "S11"
+      ]
+    },
+    {
+      "id": "_city:condition:spring-pollen-and-wind-season-overlap-increasing-particulate-levels",
+      "area": null,
+      "kind": "condition",
+      "text": "Spring pollen and wind season overlap, increasing particulate levels",
+      "status": "confirmed",
+      "sources": [
+        "S12"
+      ]
+    },
+    {
+      "id": "_city:condition:regional-wildfire-and-prescribed-fire-smoke-plumes-periodically-affect-the-area",
+      "area": null,
+      "kind": "condition",
+      "text": "Regional wildfire and prescribed-fire smoke plumes periodically affect the area",
+      "status": "confirmed",
+      "sources": [
+        "S13",
+        "S14"
+      ]
+    },
+    {
+      "id": "_city:condition:overall-air-quality-is-worse-than-80-of-new-mexico-cities-with-day-to-day-aqi-readings-in-the-moderate-range",
+      "area": null,
+      "kind": "condition",
+      "text": "Overall air quality is worse than 80% of New Mexico cities, with day-to-day AQI readings in the moderate range",
+      "status": "confirmed",
+      "sources": [
+        "S15",
+        "S16"
+      ]
+    }
+  ],
+  "domain": "www.ivycleansriorancho.com",
+  "status": "live",
+  "address": "Rio Rancho, NM",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.plantmaps.com/en/clim/f/us/new-mexico/rio-rancho/climate-data",
+      "title": "Rio Rancho, New Mexico Climate Data - Updated November 2026",
+      "quotes": [
+        "# Rio Rancho, New Mexico Climate Data\nRio Rancho, New Mexico has a **Cold Semi-Arid Climate** climate (Köppen classification: **BSk**). "
+      ]
+    },
+    {
+      "id": "S2",
+      "url": "https://www.visitriorancho.org/91/Climate",
+      "title": "Climate",
+      "quotes": [
+        "Local climate is best described as **arid with abundant sunshine, low humidity, scant precipitation, and a wide, yet tolerable, range of temperatures*...",
+        "Rio Rancho shines with 330 days of sunshine and 8.2 inches of rainfall, annually.\n\n"
+      ]
+    },
+    {
+      "id": "S3",
+      "url": "https://www.chaseday.com/rio-rancho-new-mexico-climate-and-average-weather-year-round/",
+      "title": "Rio Rancho, New Mexico",
+      "quotes": [
+        "# Rio Rancho, New Mexico – Climate and Average Weather Year Round: Seasonal Trends and Temperatures\nRio Rancho, New Mexico is known for its hot, dry s..."
+      ]
+    },
+    {
+      "id": "S4",
+      "url": "https://weatherspark.com/y/3335/Average-Weather-in-Rio-Rancho-New-Mexico-United-States-Year-Round",
+      "title": "Rio Rancho Climate, Weather By Month, Average Temperature (New Mexico, United States) - Weather Spark",
+      "quotes": [
+        "**The hottest month is July, with an average high of 90°F, and the coldest month is January, with an average low of 23°F**. ",
+        "Precipitation is highest in *August*, with an average of *1.2 in*, and lowest in *February*, with an average of *0.3 in*.\n\n"
+      ]
+    },
+    {
+      "id": "S5",
+      "url": "https://www.skytechnm.net/property-inspections-in-rio-rancho-nm/",
+      "title": "Property Inspections in Rio Rancho, NM",
+      "quotes": [
+        "Monsoon rains, when they arrive in summer, can drop a lot of water on flat or low-slope roofs in a short period and reveal drainage details that nobod...",
+        "### About Rio Rancho\nSoils are often expansive and arid, with caliche layers, clays, and gypsum content that can affect foundation performance over ti...",
+        "# Property Inspections in Rio Rancho, NM\n#### Rio Rancho property inspections built for high desert reality\nResidential inspections cover single-famil...",
+        "Wind and dust events come with the territory. ",
+        "Many homes in Rio Rancho still use **evaporative cooling, often called swamp coolers**, while a growing number have switched to refrigerated air. "
+      ]
+    },
+    {
+      "id": "S6",
+      "url": "http://www.usa.com/rio-rancho-nm-housing.htm",
+      "title": "Rio Rancho, NM Housing - USA.com™",
+      "quotes": [
+        "**The median year that a house in Rio Rancho was built is 1995**, which is newer than the median year for a house built in the state which is 1981 and..."
+      ]
+    },
+    {
+      "id": "S7",
+      "url": "https://www.point2homes.com/US/Neighborhood/NM/Rio-Rancho-Demographics.html",
+      "title": "Rio Rancho, NM Demographics: Population, Income, and More",
+      "quotes": [
+        "In Rio Rancho, the **median construction year is 2000**.\n\n",
+        "**1.9%** year-over-year change\n\n## Housing in Rio Rancho\n### The housing landscape of Rio Rancho\nRio Rancho's housing consists of **41,908** units, wi..."
+      ]
+    },
+    {
+      "id": "S8",
+      "url": "https://city-stats.com/new-mexico/rio-rancho/",
+      "title": "Rio Rancho, NM Population 106,533 — Demographics & Statistics",
+      "quotes": [
+        "**The median year homes were built is 2000**.\n\n",
+        "## Housing & Real Estate\nHomeownership is dominant here at 82.2%, and the housing stock is mostly single-family homes (90%), with a very low vacancy r...",
+        "It's a growing community with a fairly suburban character—nearly 90% of housing is single-family homes, and the median home was built around 2000, so ...",
+        "Census Bureau ACS 2023\nMedian Home Value\n\nMedian Rent\n\nTotal Housing Units\n\nThe median home value in Rio Rancho, NM is $273,300. "
+      ]
+    },
+    {
+      "id": "S9",
+      "url": "https://propcash.co/learn/new-mexico/rio-rancho-nm-housing-market-2026/",
+      "title": "Rio Rancho, NM Housing Market 2026: Prices, Days on Market, and the Sandoval County Tax Bill",
+      "quotes": [
+        "Rio Rancho's houses are young overall, with a **median year built of 2000**, but the two main ZIP codes differ sharply. In the Census Bureau's 2020-20..."
+      ]
+    },
+    {
+      "id": "S10",
+      "url": "https://www.homes.com/local-guide/rio-rancho-nm/",
+      "title": "Rio Rancho, NM City Guide",
+      "quotes": [
+        "Custom homes around Rio Rancho often typically have Pueblo Revival influence. ",
+        "One of the many styles found around Rio Rancho is the Spanish Revival with the tiled roof.\n\nCustom homes around Rio Rancho often typically have Pueblo...",
+        "# Rio Rancho\n## Low housing and land costs across Rio Rancho\nHomes in central Rio Rancho tend to sit in established suburbs from the 1980s to early 20..."
+      ]
+    },
+    {
+      "id": "S11",
+      "url": "https://sonlightwindow.com/new-mexico/rio-rancho",
+      "title": "Window Cleaning Rio Rancho NM",
+      "quotes": [
+        "# Window Cleaning in Rio Rancho, New Mexico\nRio Rancho is New Mexico's fastest-growing city, it sits fully exposed on the West Mesa, and it runs entir...",
+        "**Evaporative coolers**: near universal , the leading cause of recurring mineral streaking on New Mexico windows.\n\n"
+      ]
+    },
+    {
+      "id": "S12",
+      "url": "https://thehomeslate.com/us/new-mexico/rio-rancho/house-cleaning/",
+      "title": "House Cleaning in Rio Rancho, NM",
+      "quotes": [
+        "**Desert dust and wind-driven particulate matter.** Rio Rancho's position on the open mesa west of the Rio Grande makes it directly exposed to the spr...",
+        "**Hard water and mineral scale.** Rio Rancho's municipal water comes from deep groundwater wells tapping the Santa Fe Group aquifer, and the hardness ...",
+        "\",\"acceptedAnswer\":{\"text\":\"Rio Rancho's groundwater averages about 14 GPG, causing persistent mineral deposits on shower glass, faucets, and sinks.\n\n",
+        "Evaporative coolers pull outside air directly into the home without filtration, carrying dust, pollen, and particulate matter. Homes with swamp cooler...",
+        "Homes with pets, children, or allergy sufferers may need weekly service during peak pollen and wind season to keep particulate levels under control.\n\n",
+        "Homes with pets or allergy sufferers may need weekly service during peak wind and pollen season.",
+        "## House Cleaning Considerations in Rio Rancho\nEnchanted Hills Cabezon Loma Colorado Unit 11 / Original Rio Rancho Northern Meadows Ventana Ranch West..."
+      ]
+    },
+    {
+      "id": "S13",
+      "url": "https://www.servpro.com/locations/nm/servpro-of-rio-rancho-sandoval-county/services/fire-damage",
+      "title": "Fire Damage Restoration and Smoke Removal Services",
+      "quotes": [
+        "**Wildfires and prescribed fires in the region will cause smoke plumes in Rio Rancho and can cause smoke damage to your home**. "
+      ]
+    },
+    {
+      "id": "S14",
+      "url": "https://odorremovalnewmexico.com/wildfire-smoke-indoor-air-quality/",
+      "title": "NM Wildfire Smoke Indoor Air Quality Preparation",
+      "quotes": [
+        "What Happens When Wildfire Smoke Gets Inside Your Home: **Carpet fibers: These trap 3 to 5 times more odor molecules per square foot than hard floorin..."
+      ]
+    },
+    {
+      "id": "S15",
+      "url": "https://firststreet.org/city/Rio-Rancho/3563460_fsid/air",
+      "title": "Rio Rancho, NM Poor Air Quality Map and Forecast",
+      "quotes": [
+        "Based on the the number of poor air quality days, Rio Rancho has worse air quality than 80% of cities in New Mexico.\n\n"
+      ]
+    },
+    {
+      "id": "S16",
+      "url": "https://aqi.getambee.com/us/new-mexico/rio-rancho",
+      "title": "Real-time air quality in Rio Rancho, New Mexico today",
+      "quotes": [
+        "Rio **Rancho, New Mexico** current AQI is 67 (Moderate). "
+      ]
+    },
+    {
+      "id": "S17",
+      "url": "https://mytownview.com/new-mexico/sandoval/rio-rancho/demographics",
+      "title": "Rio Rancho, New Mexico Demographics & Population 2026",
+      "quotes": [
+        "Median household income is $90K. "
+      ]
+    },
+    {
+      "id": "S18",
+      "url": "https://www.neighborhoodscout.com/nm/rio-rancho/real-estate",
+      "title": "Rio Rancho, 87144 2021 Real Estate Market Appreciation & Housing Market Trends - NeighborhoodScout",
+      "quotes": [
+        "# Rio Rancho, NM Real Estate Market\n## Rio Rancho, NM Housing Market Trends\nWith a population of 112,524, 40,323 total housing units (homes and apartm..."
+      ]
+    },
+    {
+      "id": "S19",
+      "url": "https://en.wikipedia.org/wiki/Rio_Rancho,_New_Mexico",
+      "title": "Rio Rancho, New Mexico",
+      "quotes": [
+        "Part of the expansive [Albuquerque metropolitan area](https://en.wikipedia.org/wiki/Albuquerque_metropolitan_area), it is the [third-largest city in N...",
+        "Rio Rancho lies in the\n\nRio Rancho is bordered by\n[Albuquerque](https://en.wikipedia.org/wiki/Albuquerque,_New_Mexico) to the south, the [Santa Ana Pu..."
+      ]
+    },
+    {
+      "id": "S20",
+      "url": "https://charterbusriorancho.com/blog/rio-rancho-neighborhood-guide/",
+      "title": "Take a Tour of Rio Rancho Best Neighborhoods - Charter Bus Company Rio Rancho",
+      "quotes": [
+        "**Enchanted Hills** One of Rio Rancho’s most popular neighborhoods is Enchanted Hills, located in the southeastern part of the city. "
+      ]
+    },
+    {
+      "id": "S21",
+      "url": "https://cabezon.com/community/where-is-cabezon/",
+      "title": "Where is Cabezon?",
+      "quotes": [
+        "**Cabezon is located in the southeastern quadrant of Rio Rancho**. The community is primarily bordered between Unser Blvd., Westside Blvd., Golf Cours..."
+      ]
+    },
+    {
+      "id": "S22",
+      "url": "https://pro-movelogistics.com/blog/moving-to-living-in-rio-rancho/",
+      "title": "Moving to Rio Rancho NM Guide ☀️",
+      "quotes": [
+        "**Loma Colorado is an upscale neighborhood in the heart of Rio Rancho**, offering gorgeous Mediterranean and pueblo-style homes with a median property..."
+      ]
+    },
+    {
+      "id": "S23",
+      "url": "https://www.shiverealestategroup.com/blog/best-neighborhoods-in-rio-rancho/",
+      "title": "Best Neighborhoods in Rio Rancho:",
+      "quotes": [
+        "- Located in northwest Rio Rancho, west of Unser Boulevard at King Boulevard.\n\n"
+      ]
+    },
+    {
+      "id": "S24",
+      "url": "https://nextdoor.com/neighborhood/mariposanm--rio-rancho--nm/",
+      "title": "Mariposa, Rio Rancho",
+      "quotes": [
+        "Mariposa is a neighborhood north-east of Northern Meadows and **south-west of Golden Eagle Loop in Rio Rancho**.\n\n",
+        "Mariposa is a neighborhood north-east of Northern Meadows and south-west of Golden Eagle Loop in Rio Rancho."
+      ]
+    },
+    {
+      "id": "S25",
+      "url": "https://mariposariorancho.com/about-mariposa-rio-rancho/",
+      "title": "Mariposa, Rio Rancho: A Master-Planned Community with Modern Living and Natural Beauty",
+      "quotes": [
+        "**Located in the northwestern part of Rio Rancho**, Mariposa is easily accessible via Unser Boulevard and U.S. Highway 550.\n\n",
+        "## Location and Accessibility\nLocated in the northwestern part of Rio Rancho, Mariposa is easily accessible via Unser Boulevard and U.S. Highway 550. ..."
+      ]
+    },
+    {
+      "id": "S26",
+      "url": "https://www.whereig.com/usa/cities/corrales-location-map-nm.html",
+      "title": "Where is Corrales, NM, USA?",
+      "quotes": [
+        "## Corrales, New Mexico Quick Facts\n### Nearby Cities to Corrales, New Mexico\n- Rio Rancho, New Mexico - North - 6 mi\n- Albuquerque, New Mexico - Sout..."
+      ]
+    },
+    {
+      "id": "S27",
+      "url": "https://www.gaar.com/images/uploads/Area_Map_-_Rio_Rancho_and_Souther_Sandoval_County.pdf",
+      "title": "1",
+      "quotes": [
+        "170 | Bernalillo/Algodones | **East of Rio Rancho Blvd**., South of Rio Grande River, West of I-25, North of Sandia\n\nRio Rancho Zone Atlas\n\nCorrales\n\n..."
+      ]
+    },
+    {
+      "id": "S28",
+      "url": "https://www.city-data.com/forum/albuquerque/190595-towns-near-kirtland-albuquerque.html",
+      "title": "Towns near Kirtland and Albuquerque (Santa Fe, Rio Rancho: apartments, for rent, loans) - New Mexico (NM) - City-Data Forum",
+      "quotes": [
+        "The only other towns near Rio Rancho are Bernalillo, where the Santa Ana casino and the Hyatt resort are, and Placitas, which is across the highway fr..."
+      ]
+    },
+    {
+      "id": "S29",
+      "url": "https://propertypartnersinc.com/blog/corrales-vs-placitas-which-rural-lifestyle-fits-you",
+      "title": "Corrales vs Placitas Living: Your Ideal Rural Fit",
+      "quotes": [
+        "### Placitas commutes\nPlacitas sits northeast of Albuquerque with primary access via NM‑165 and I‑25 through Bernalillo. "
+      ]
+    },
+    {
+      "id": "S30",
+      "url": "https://myersandmyersrealestate.com/rio-rancho-homes/enchanted-hills-homes-for-sale/",
+      "title": "Enchanted Hills Rio Rancho Homes For Sale",
+      "quotes": [
+        "6921 Glen Hills Drive NE Rio Rancho, NM 87144 Enchanted Hills 6 Subdivision · 7143 Raleigh Hills Drive NE Rio Rancho, NM 87144 **Enchanted Hills 5 Sub...",
+        "**The sizes of homes range from 780 to 3872 square feet**, and the median is 1878 sq ft. Lot sizes are between .11 and .5 acres, and the median lot si..."
+      ]
+    },
+    {
+      "id": "S31",
+      "url": "https://www.cblegacy.com/rio-rancho-new-mexico-subdivisions.html",
+      "title": "Homes for Sale in Rio Rancho, NM Subdivisions - Coldwell Banker Legacy",
+      "quotes": [
+        "City: Rio Rancho; Subdivision: **Enchanted Hills 14a**; Listings: 7; Avg Asking Price: $394,186; Avg Days on Market: 79\n\n# Rio Rancho, NM Subdivisions..."
+      ]
+    },
+    {
+      "id": "S32",
+      "url": "https://riorancho.granicus.com/MetaViewer.php?view_id=2&event_id=1241&meta_id=148036",
+      "title": "AMENDED DECEMBER 2019 Prepared by: CONSENSUS PLANNING, INC. Prepared for:",
+      "quotes": [
+        "**Lomas Encantadas Master Plan ~** *December 2019*\n\nLomas Encantadas (formerly known as Enchanted Hills South) is designed as a mixed-use, predominant...",
+        "The 840-acre master plan area is bounded,\n\ngenerally, on the north by the established Enchanted Hills community, on the west by Chayote Road, on the\n\n..."
+      ]
+    },
+    {
+      "id": "S33",
+      "url": "https://abqexpert.com/2021/01/26/a-home-in-the-land-of-enchanted-hills/",
+      "title": "A Home in the Land of Enchanted Hills",
+      "quotes": [
+        "One of the bigger new construction groups in Northern Rio Rancho is D.R. Horton with their communities including Cleveland Heights and Mountain Hawk.\n..."
+      ]
+    },
+    {
+      "id": "S34",
+      "url": "https://www.neighborhoodscout.com/nm/rio-rancho/enchanted-hills",
+      "title": "Enchanted Hills Rio Rancho, NM Neighborhood Profile - NeighborhoodScout",
+      "quotes": [
+        "Comparable Neighborhoods Nearby: 100% Match ‐ **Rio Rancho, NM (Enchanted Hills East)** · 86% Match ‐ Rio Rancho, NM (Northern Meadows East)\n\n# Rio Ra..."
+      ]
+    },
+    {
+      "id": "S35",
+      "url": "https://www.homes.com/property/enchanted-hills-rio-rancho-nm/m1e32cxmxq7r0/",
+      "title": "Enchanted Hills - 4401 Safelite Blvd NE, Rio Rancho, NM",
+      "quotes": [
+        "The development of Enchanted Hills started in the late 1990s, though homes are still being added in the 2020s. ",
+        "Various homebuilders have added to Enchanted Hills, bringing homeowners associations with them. \\\"Enchanted Hills is a little bit more confined than s...",
+        "The development of Enchanted Hills started in the late 1990s, though homes are still being added in the 2020s. \\\"It's mostly filled in, and what's not..."
+      ]
+    },
+    {
+      "id": "S36",
+      "url": "https://www.nmhometeam.com/enchanted-hills-homes-for-sale/",
+      "title": "Enchanted Hills Homes For Sale: Rio Rancho Real Estate",
+      "quotes": [
+        "The houses in this scenic community are primarily newer builds completed in the mid to late 1990s.\n\n",
+        "Most Enchanted Hills homes range in **size from approximately 1,300 to almost 3,000 square feet**. ",
+        "# Enchanted Hills Homes For Sale\n## Search All Enchanted Hills Homes For Sale\n### $623,805\n#### 7317 Loire Drive Ne, Rio Rancho\n3 Beds 3 Baths 2,075 S...",
+        "Landscaping throughout the neighborhood is beautiful with eco-friendly yards, panoramic elevated mountain views, and peaceful walking paths that run a..."
+      ]
+    },
+    {
+      "id": "S37",
+      "url": "https://www.sombreronm.com/service-areas/rio-rancho",
+      "title": "Concrete Contractors Rio Rancho, NM",
+      "quotes": [
+        "**Master-planned community in northeast Rio Rancho with Pueblo-style and contemporary homes built from the late 1990s through the 2020s**. Many of the...",
+        "We understand the HOA approval processes in communities like Northern Meadows, Loma Colorado, and Enchanted Hills.\n\n",
+        "# Rio Rancho's Trusted Concrete Contractor\n## Serving Rio Rancho, NM\nRio Rancho is the third-largest city in New Mexico and one of the fastest-growing..."
+      ]
+    },
+    {
+      "id": "S38",
+      "url": "https://www.bexrealty.com/New-Mexico/Rio-Rancho/Enchanted-Hills/",
+      "title": "Enchanted Hills Homes For Sale - Rio Rancho, NM Real Estate",
+      "quotes": [
+        "Enchanted Hills Homes for sale range in **square footage from around 1,100 square feet to over 3,400 square feet** and in price from approximately $25..."
+      ]
+    },
+    {
+      "id": "S39",
+      "url": "https://sherlockhomesnm.com/rio-rancho-family-neighborhoods/",
+      "title": "Best Family Neighborhoods in Rio Rancho: Where to Buy in 2026",
+      "quotes": [
+        "Homes here run larger than Cabezon on average — **2,000–2,800 sq ft** is common — at prices in the $290,000–$380,000 range. "
+      ]
+    },
+    {
+      "id": "S40",
+      "url": "https://www.trulia.com/home/7840-enchanted-hills-blvd-ne-rio-rancho-nm-87144-305536475",
+      "title": "7840 Enchanted Hills Blvd NE, Rio Rancho, NM 87144 - See Est. Value, Schools & More",
+      "quotes": [
+        "7840 Enchanted Hills Blvd NE, Rio Rancho, NM 87144 is a **5,028 sqft home**. ",
+        "This property has a lot size of 0.98 acres and was built in 2007.\n\n"
+      ]
+    },
+    {
+      "id": "S41",
+      "url": "https://www.homes.com/local-guide/rio-rancho-nm/enchanted-hills-neighborhood/",
+      "title": "About Enchanted Hills",
+      "quotes": [
+        "There's some architectural variety in Enchanted Hills Enchanted Hills has flat-roofed Pueblo-style architecture and contemporaries, seen with shingled..."
+      ]
+    },
+    {
+      "id": "S42",
+      "url": "https://www.visioncityhomes.com/2026/05/01/buying-new-construction-in-enchanted-hills-rio-rancho-why-bringing-your-own-realtor-matters/",
+      "title": "Buying New Construction in Enchanted Hills, Rio Rancho? Why Bringing Your Own Realtor Matters - YOUR VISION, OUR EXPERTISE",
+      "quotes": [
+        "In and around the Enchanted Hills and Rio Rancho new-construction conversation, **buyers may encounter builders such as Abrazo Homes, D.R. Horton, Ven..."
+      ]
+    },
+    {
+      "id": "S43",
+      "url": "https://abqconcrete.com/concrete-contractors-in-rio-rancho-nm/",
+      "title": "Concrete Contractors in Rio Rancho NM - M&M Concrete",
+      "quotes": [
+        "- **Enchanted Hills** — Large residential lots on varied terrain.\n\n"
+      ]
+    },
+    {
+      "id": "S44",
+      "url": "https://www.epexhome.com/service-areas",
+      "title": "Service Areas",
+      "quotes": [
+        "Rio Rancho is one of New Mexico's fastest-growing cities, with new construction and established neighborhoods alike benefiting from 310+ days of sunsh..."
+      ]
+    },
+    {
+      "id": "S45",
+      "url": "https://albuquerquehomesonline.com/RioRancho/cabezon",
+      "title": "Cabezon in Rio Rancho, NM - AlbuquerqueHomesOnline",
+      "quotes": [
+        "Astante at Cabezon, Toscana at Cabezon, Corazon at Cabezon, Yucatan at Cabezon and Yucatan Del Este all sit inside it, and the developer's plan also l...",
+        "# Cabezon in Rio Rancho, NM\n87124 · Rio Rancho South · Rio Rancho, NM — by DR Horton\n\nSingle Family HOA\n\nCabezon is a master-planned community in sout..."
+      ]
+    },
+    {
+      "id": "S46",
+      "url": "https://www.city-data.com/forum/albuquerque/220511-rio-rancho-cabezon-neighborhood-thread-8.html",
+      "title": "Rio Rancho - The Cabezon Neighborhood Thread (Albuquerque, Hope: HOA fees, preschool) - New Mexico (NM) -New Mexico community board. Insights on ABQ neighborhoods (Nob Hill, NE Heights), local culture, housing costs, and NM lifestyle. - Page 8 - City-Data Forum",
+      "quotes": [
+        "\"Corazon at Cabezon includes the two communities of Villa Corazon and Hacienda Corazon.\n\nWe are a gated community located in the heart of the Cabezon ..."
+      ]
+    },
+    {
+      "id": "S47",
+      "url": "https://www.homes.com/local-guide/rio-rancho-nm/cabezon-neighborhood/",
+      "title": "Cabezon Neighborhood Guide - Rio Rancho",
+      "quotes": [
+        "Arbolera de Cabezon and Arbolera de Este are on the high end, price-wise. ",
+        "**Some of the newest construction — 2020s homes — are in the northeast section**. ",
+        "## Southwestern style and Pueblo-influenced homes in Cabezon\nCabezon's single-family homes are about 2,000 to 4,000 square feet. ",
+        "Corazon stands out as a gated community. The other gated community is Astanté Villas, which has townhomes.\n\n"
+      ]
+    },
+    {
+      "id": "S48",
+      "url": "https://www.albuquerquehomes.com/area/rio-rancho/rio-rancho-south/cabezon/",
+      "title": "Cabezon Homes for Sale",
+      "quotes": [
+        "The Master planned Cabezon community has many small neighborhoods. Each with its unique design and style of homes, ambiance, and possible amenities.  ...",
+        "A few of the area neighborhoods are gated, and **all of Cabezon is HOA covenant protected**.\n\n",
+        "The Cabezon community and development began construction in about 2004, with several national and local builders contributing to this project. DR Hort...",
+        "Cabezon Homes For Sale_Community Park\n\nThe Cabezon park is over 13 acres of lush grass and excellent amenities, including the Cabezon Cabezon Homes Fo..."
+      ]
+    },
+    {
+      "id": "S49",
+      "url": "https://www.movoto.com/neighborhoods/rio-rancho-nm/cabezon/",
+      "title": "Discover Cabezon Neighborhood, Rio Rancho, NM - Movoto",
+      "quotes": [
+        "Primarily of rural makeup, **homes in Cabezon have an average price of $432K, and size of 2,205 sqft**.\n\n",
+        "- Similar Neighborhoods:\n- Hawk Site\n- Northern Meadows\n- Solar Village-Mid-Unser\n- Paradise Hills Civic\n- Enchanted Hills\n- Mariposa Subdivision\n\nHom..."
+      ]
+    },
+    {
+      "id": "S50",
+      "url": "https://www.nmhometeam.com/cabezon-homes-for-sale/",
+      "title": "Cabezon Homes For Sale: Cabezon Rio Rancho",
+      "quotes": [
+        "Featuring elegant Mediterranean exteriors, spacious layouts, and high-end traditional interiors with grand finishes, **Cabezon homes for sale** truly ..."
+      ]
+    },
+    {
+      "id": "S51",
+      "url": "https://www.city-data.com/forum/albuquerque/2728282-places-look-hoa-questions.html",
+      "title": "Places to look - HOA questions (Albuquerque, Rio Rancho: sales, real estate, 2014) - New Mexico (NM) -New Mexico community board. Insights on ABQ neighborhoods (Nob Hill, NE Heights), local culture, housing costs, and NM lifestyle. - City-Data Forum",
+      "quotes": [
+        "I was looking in the **Cabezon community** but it seems like most of the housing there is in **HOA**'s.\n\n",
+        "Cabezon is a fairly new neighborhood, so everything looks very nice. The homes seem to have small lots.\n\n"
+      ]
+    },
+    {
+      "id": "S52",
+      "url": "https://sandiawindowcleaning.com/locations/rio-rancho/",
+      "title": "Window Cleaning Rio Rancho, NM",
+      "quotes": [
+        "Cabezon, situated on the northwestern edge of Rio Rancho, sits fully exposed to the prevailing afternoon westerlies. Homes here accumulate a visible l...",
+        "# Window Cleaning in Rio Rancho\n## Why Windows Get Dirty in Rio Rancho\nRio Rancho has grown into one of New Mexico's largest cities, stretching across...",
+        "Loma Colorado, one of the city's more established communities, has mature landscaping that introduces pollen and organic debris on top of the ever-pre..."
+      ]
+    },
+    {
+      "id": "S53",
+      "url": "https://www.kob.com/news/top-news/cabezon-public-improvement-district-responds-to-residents-walking-trail-concerns/",
+      "title": "Cabezon Public Improvement District responds to residents’ walking trail concerns - KOB 4",
+      "quotes": [
+        "Claiming that the landscaping company was **excavating dead trees and plants and not replacing them with new ones**. ",
+        "Paul Howell, the Chairman of the board, told us the drought has been tough on vegetation.\n\n"
+      ]
+    },
+    {
+      "id": "S54",
+      "url": "https://sherlockhomesnm.com/neighborhoods/cabezon/",
+      "title": "Cabezon",
+      "quotes": [
+        "Community walking trails, pocket parks, and open-space corridors weave through the subdivision, encouraging neighbors to get outside and enjoy the 300..."
+      ]
+    },
+    {
+      "id": "S55",
+      "url": "https://nextdoor.com/neighborhood/cabezon--rio-rancho--nm/",
+      "title": "Cabezon, Rio Rancho",
+      "quotes": [
+        "**Cabezon is a neighborhood north-west of Haynes Park and south-east of Rolling Hills in Rio Rancho**.\n\n"
+      ]
+    },
+    {
+      "id": "S56",
+      "url": "https://lomacolorado.com/",
+      "title": "Loma Colorado Rio Rancho",
+      "quotes": [
+        "Developed beginning in the early 2000s, Loma Colorado is **made up of nine distinct neighborhoods**, giving the community a range of home styles and s..."
+      ]
+    },
+    {
+      "id": "S57",
+      "url": "https://myersandmyersrealestate.com/rio-rancho-homes/homes-for-sale-in-loma-colorado/",
+      "title": "Loma Colorado Homes For Sale Rio Rancho NM",
+      "quotes": [
+        "42 Los Miradores Drive NE Rio Rancho, NM 87124 **Loma Colorado East Unit 4 Subdivision** · 160 La Cuesta Court NE Rio Rancho, NM 87124 Loma Colorado S..."
+      ]
+    },
+    {
+      "id": "S58",
+      "url": "https://www.trulia.com/p/nm/rio-rancho/4020-colina-roja-ln-ne-rio-rancho-nm-87124--2390065984",
+      "title": "4020 Colina Roja Ln NE, Rio Rancho, NM 87124",
+      "quotes": [
+        "# 4020 Colina Roja Ln NE Rio Rancho, NM 87124\n## Description\nLive the life you've always dreamed of in this gorgeous 5 bedroom, 4 bath home in the pri..."
+      ]
+    },
+    {
+      "id": "S59",
+      "url": "https://ryersonrealestate.com/gated-communities-in-rio-rancho-nm/",
+      "title": "Gated Communities in Rio Rancho NM - 12 Communities to Explore - Ryerson Real Estate",
+      "quotes": [
+        "Tres Colinas This gated community is one of the larger communities in popular Loma Colorado. **The average home is over 3,000 square feet** and the av...",
+        "**The average home is over 3,000 square feet** and the average sales price in 2022 is $550,000. "
+      ]
+    },
+    {
+      "id": "S60",
+      "url": "https://www.nmhometeam.com/loma-colorado/",
+      "title": "Loma Colorado",
+      "quotes": [
+        "Loma Colorado is home to several exciting sub-communities, including the **luxurious gated Meridian**. ",
+        "# Loma Colorado Rio Rancho Homes For Sale\n## Search Loma Colorado Homes For Sale In Rio Rancho\n### $438,900\n#### 412 Vista Roja Place Ne, Rio Rancho\n3..."
+      ]
+    },
+    {
+      "id": "S61",
+      "url": "https://loma.jamesshive.com/blog/loma-colorado-rr-history.html",
+      "title": "How Loma Colorado Was Built: From $179,990 Starter Homes to Rio Rancho's Flagship Neighborhood",
+      "quotes": [
+        "2017\n\nThe original master plan is largely built out, and Pulte's main construction effort transitions to newer projects — with later infill like Loma ...",
+        "At its peak, **Loma Colorado was the best-selling subdivision in the state**, accounting for more than a third of housing permits in the Albuquerque m...",
+        "## The timeline\n2006–2013\n\nThe major growth phase. At its peak, Loma Colorado was the best-selling subdivision in the state, accounting for more than ...",
+        "## Why it still works\nThe original plan called for over **90 acres of parks and open space**, more than **3 miles of walking trails**, a dog park, and..."
+      ]
+    },
+    {
+      "id": "S62",
+      "url": "https://www.homes.com/rio-rancho-nm/loma-colorado-neighborhood/",
+      "title": "Loma Colorado, Rio Rancho Real Estate & Homes for Sale - Homes.com",
+      "quotes": [
+        "Built by Pulte in 2011 and thoughtfully updated, this well-maintained 3-bedroom, 2-bath home offers a welcoming floor plan designed for seamless indoo..."
+      ]
+    },
+    {
+      "id": "S63",
+      "url": "https://www.redfin.com/NM/Rio-Rancho/4028-Colina-Roja-NE-87124/home/76631926",
+      "title": "4028 Colina Roja Ln NE, Rio Rancho, NM 87124",
+      "quotes": [
+        "$133/mo HOA Dues\n\n## Property details\n### Location\nHOA Information\n- Has Home Owners Association\n- Association Fee: $400\n- Quarterly\n- Association Fee..."
+      ]
+    },
+    {
+      "id": "S64",
+      "url": "https://www.abqjournal.com/business/from-family-friendly-options-to-luxury-living-here-are-5-neighborhoods-to-know-about-if-youre-moving-to-rio-rancho/687618",
+      "title": "From family-friendly options to luxury living, here are 5 neighborhoods to know about if you're moving to Rio Rancho",
+      "quotes": [
+        "The entrance courtyard to the Pinon model in the gated subdivision of Loma Colorado\n\nHomes line up on Meriot Drive in the Enchanted Hills subdivision ..."
+      ]
+    },
+    {
+      "id": "S65",
+      "url": "https://nmtreeremoval.com/rio-rancho/",
+      "title": "Tree Removal Rio Rancho NM",
+      "quotes": [
+        "Developments like Enchanted Hills, Southern Meadows, Cabezon, Northern Meadows, Loma Colorado, and many other planned communities typically require ar..."
+      ]
+    },
+    {
+      "id": "S66",
+      "url": "https://nextdoor.com/neighborhood/lomacolorado--rio-rancho--nm/",
+      "title": "Loma Colorado, Rio Rancho",
+      "quotes": [
+        "**Loma Colorado is a neighborhood north-east of Cabezon** and north-east of Rolling Hills in Rio Rancho.\n\n"
+      ]
+    },
+    {
+      "id": "S67",
+      "url": "https://www.nmmoves.com/rio-rancho/northern-meadows/",
+      "title": "Northern Meadows Homes for Sale in Rio Rancho",
+      "quotes": [
+        "# Northern Meadows Homes for Sale in Rio Rancho\n## Get to know Northern Meadows\nAbout Northern Meadows\n\nNorthern Meadows is one of Rio Rancho’s larges...",
+        "Most homes were built in the 2000s, and the neighborhood is essentially built out, which makes it a reliable place to find a newer home at a more appr...",
+        "**Northern Meadows has an HOA**, and recent listings show modest monthly dues that cover common areas; some phases also maintain front-yard landscapin..."
+      ]
+    },
+    {
+      "id": "S68",
+      "url": "https://www.homes.com/local-guide/rio-rancho-nm/northern-meadows-neighborhood/",
+      "title": "About Northern Meadows",
+      "quotes": [
+        "**Neighborhood in Rio Rancho, New Mexico** · Sandoval County 87144 · Northern Meadows is a master planned community in Rio Rancho, New Mexico.\n\n",
+        "New Mexico Sandoval County Rio Rancho\n\n{\"mainEntity\":{\"articleBody\":\"North Meadows is a builder-created neighborhood in Rio Rancho Rio Rancho is an Al...",
+        "These parks give residents open green space, walking paths and playgrounds just a few steps from their driveways.\n\n",
+        "Brand new construction expected to be finished Early October 2025.\n\n",
+        "A-rated education through Rio Rancho Public Schools Rio Rancho Public Schools is A-rated and is Niche’s best-rated school district in the Albuquerque ..."
+      ]
+    },
+    {
+      "id": "S69",
+      "url": "https://myersandmyersrealestate.com/best-neighborhoods-in-rio-rancho-nm-to-live-in/",
+      "title": "5 Best Neighborhoods in Rio Rancho NM to Live In - Albuquerque NM Real Estate & Homes For Sale",
+      "quotes": [
+        "672 Peaceful Meadows Drive NE Rio Rancho, NM 87144 **Northern Meadows Phase 1 Unit 11 Subdivision** · 3541 Lavender Meadows Drive NE Rio Rancho, NM 87...",
+        "### Northern Meadows Neighborhood Homes for Sale\n672 Peaceful Meadows Drive NE Rio Rancho, NM 87144 *Northern Meadows Phase 1 Unit 11 Subdivision*\n\n64...",
+        "Thanks to the Northern Meadows Homeowner’s Association, which maintains all front yards within the neighborhood, Northern Meadows remains one of Rio R..."
+      ]
+    },
+    {
+      "id": "S70",
+      "url": "https://www.nmwelcomehome.com/DRHorton-Northern-Meadows/",
+      "title": "Northern Meadows Homes by DR Horton Homes For Sale",
+      "quotes": [
+        "Northern Meadows Home Features: Subdivision Include: **Northview at Northern Meadows** · **Sunrise Village at Northern Meadows** · Western Breeze at N...",
+        "Horton's newest community in Northern Meadows. ",
+        "This master planned community is rapidly growing and popular community in Rio rancho.\n\n",
+        "## DR Horton Northern Meadows\n##### Northern Meadows Home Features\n- Sqft: 893 - 2,570 2 - 4 1 - 2.5 \\| Price Range: the high 110's\n- Subdivision Incl..."
+      ]
+    },
+    {
+      "id": "S71",
+      "url": "https://amreston.com/park-west-village/",
+      "title": "Park West Village",
+      "quotes": [
+        "Nestled in Rio Rancho’s Northern Meadows, Park West Village is conveniently located across from the dog-friendly King Meadows Park, offering basketbal..."
+      ]
+    },
+    {
+      "id": "S72",
+      "url": "https://nextdoor.com/neighborhood/northernmeadowszianm--rio-rancho--nm/",
+      "title": "Northern Meadows/Zia, Rio Rancho",
+      "quotes": [
+        "Northern Meadows/Zia is a neighborhood south-east of Northern Meadows and north-west of Hidden Valley in Rio Rancho.\n\n"
+      ]
+    },
+    {
+      "id": "S73",
+      "url": "https://www.homes.com/rio-rancho-nm/northern-meadows-neighborhood/houses-for-sale/",
+      "title": "Northern Meadows, Rio Rancho Houses for Sale - Homes.com",
+      "quotes": [
+        "With houses ranging from $282,000 to $825,000, there's something for every budget. As of October, 2025 the median home price in Northern Meadows, Rio ..."
+      ]
+    },
+    {
+      "id": "S74",
+      "url": "https://www.neighborhoodscout.com/nm/rio-rancho/northern-meadows-east",
+      "title": "Northern Meadows East Rio Rancho, NM Neighborhood Profile - NeighborhoodScout",
+      "quotes": [
+        "Northern Meadows East real estate is primarily made up of medium sized (three or four bedroom) to large (four, five or more bedroom) single-family hom...",
+        "Many of the residences in the Northern Meadows East neighborhood are newer, built in 2000 or more recently.\n\n"
+      ]
+    },
+    {
+      "id": "S75",
+      "url": "https://www.apartmentfinder.com/New-Mexico/Rio-Rancho-Apartments/Great-Home-With-Lots-Of-Space-Northern-M-Apartments-2xq2zl9",
+      "title": "Great Home with LOTS of space - Northern M... - 440 Peaceful Meadows Dr NE Rio Rancho NM 87144",
+      "quotes": [
+        "Southwest landscape front yard **maintained by HOA**.\n\n",
+        "Backyard dirt w/covered patio, 2 car garage w/remote, refrigerated A/C DIRECTIONS: North on Unser, Left onto King, Right Serene Meadows, Left on Peace...",
+        "**Northern Meadows has walking paths and parks throughout subdivision**. "
+      ]
+    },
+    {
+      "id": "S76",
+      "url": "https://www.rrobserver.com/news/mayor-hull-talks-road-improvements-in-rio-rancho/228980",
+      "title": "Mayor Hull talks road improvements in Rio Rancho",
+      "quotes": [
+        "King Road, leading to the Northern Meadows community, was transformed with new sidewalks, drainage systems, **walking paths**, bike lanes and streetli..."
+      ]
+    },
+    {
+      "id": "S77",
+      "url": "https://movefinch.com/rio-rancho-nm-moving/",
+      "title": "Moving From Rio Rancho, NM — Costs, Movers & Free Quotes",
+      "quotes": [
+        "**The neighborhood is largely HOA-governed** with specific rules about **construction debris** and temporary containers on public rights-of-way.\n\n"
+      ]
+    },
+    {
+      "id": "S78",
+      "url": "https://nextdoor.com/neighborhood/northernmeadows--rio-rancho--nm/",
+      "title": "Northern Meadows, Rio Rancho",
+      "quotes": [
+        "Northern Meadows is a neighborhood north-west of North Hills Community and south-west of Mariposa in **Rio Rancho**.\n\n"
+      ]
+    },
+    {
+      "id": "S79",
+      "url": "https://www.hakesbrothers.com/blog/hakes-brothers-releases-mariposa-estates-a-new-home-community-of-spacious-homesites-tucked-within-new-mexicos-diverse-landscape/",
+      "title": "Hakes Brothers Releases Mariposa Estates, a New Home Community",
+      "quotes": [
+        "Rio Rancho - Hakes Brothers today announced the opening of Mariposa Estates, a new home neighborhood in Mariposa, a master-planned community.\n\n# Hakes...",
+        "“With homesites up to one acre in size, families and individuals will enjoy an expanded outdoor living space along with this new luxury home product.”...",
+        "Set along 2000+ acres of the Mariposa Preserve with impressive views of the resplendent Sandia Mountains, the Mariposa master-planned community is con..."
+      ]
+    },
+    {
+      "id": "S80",
+      "url": "https://liveinmariposa.com/pre-sales-begin-on-the-m-urban-series-at-mariposa/",
+      "title": "Pre-Sales Begin on the M Urban Series at Mariposa - Mariposa",
+      "quotes": [
+        "25 Twilight Homes in Mariposa Available this Spring   Real estate investment and development company Mariposa East, LP, an affiliate of Harvard Invest..."
+      ]
+    },
+    {
+      "id": "S81",
+      "url": "https://originsrealtygroup.com/blog/new-construction-versus-resale-homes-in-rio-rancho",
+      "title": "Rio Rancho New vs Resale Homes: Compare Costs & HOAs",
+      "quotes": [
+        "The Monarch at Mariposa overview shows example lot footprints for one phase.\n\n",
+        "## Prices and lot sizes\n\n- New subdivisions: many production lots fall around 45 feet by 120 feet up to about 80 feet by 120 feet, depending on the pr...",
+        "Master‑planned communities with amenities usually operate under a master HOA that funds and maintains shared assets like trails, pools, and community ..."
+      ]
+    },
+    {
+      "id": "S82",
+      "url": "https://adrianswrealtor.com/blog/mariposa-hired-a-company-to-run-its-amenities-thats-why-the-restaurant-next-door-finally-stuck",
+      "title": "Mariposa Rio Rancho: Why the New Restaurant Finally Stuck",
+      "quotes": [
+        "Richmond American Homes has an active section called Seasons at Monarch inside Mariposa, marketed as recently as this spring as the community's newest...",
+        "That means Mariposa in 2026 is simultaneously an established place working out the kinks in its ten-year-old amenities and a **construction zone addin...",
+        "Meanwhile, the community keeps growing at its edges. ",
+        "That means Mariposa in 2026 is simultaneously an established place working out the kinks in its ten-year-old amenities and a construction zone adding ..."
+      ]
+    },
+    {
+      "id": "S83",
+      "url": "https://www.rrobserver.com/news/planning-board-approves-controversial-terra-alto-plan/2977000",
+      "title": "Planning board approves controversial 'Terra Alto' plan",
+      "quotes": [
+        "The six-member board's recommendation of a preliminary plat for Terra Alto at Mariposa (\"Mariposa East\") came after Placitas-based developer ECOterra ..."
+      ]
+    },
+    {
+      "id": "S84",
+      "url": "https://liveinmariposa.com/frequently-asked-questions/",
+      "title": "Frequently Asked Questions - Mariposa",
+      "quotes": [
+        "Mariposa East opened in 2014 and is home to hundreds of families. "
+      ]
+    },
+    {
+      "id": "S85",
+      "url": "https://momentumnm.com/blog/is-rio-rancho-the-right-fit-for-your-move-up-home",
+      "title": "Move-Up Home Rio Rancho: Is It the Right Next Step?",
+      "quotes": [
+        "In Mariposa, **homes generally run from about 1,790 to 3,012 square feet**, with prices starting in the high $300,000s.\n\n"
+      ]
+    },
+    {
+      "id": "S86",
+      "url": "https://www.abqdreamhomes.com/mariposa-homes-for-sale/",
+      "title": "Mariposa Real Estate - Mariposa Homes For Sale - Mariposa NM",
+      "quotes": [
+        "## Mariposa Home Values\nRio Rancho has a new 6500 acre master planned community developed by High Desert Investment Corp.\n\nA few custom builders have ..."
+      ]
+    },
+    {
+      "id": "S87",
+      "url": "https://www.bizjournals.com/albuquerque/news/2020/12/08/neighborhood-in-mariposa-community-set-for-opening.html",
+      "title": "Mariposa Estates by Hakes Brothers ready for opening in Rio Rancho - Albuquerque Business First",
+      "quotes": [
+        "The 23 homes in Mariposa Estates, plus an additional model, **range from 2,101 to 3,012 square feet**. "
+      ]
+    },
+    {
+      "id": "S88",
+      "url": "https://www.nmhometeam.com/mariposa-real-estate/",
+      "title": "Mariposa Subdivision: Rio Rancho NM Real Estate",
+      "quotes": [
+        "Luxurious Mariposa style house Sunny upscale house Mariposa real estate belongs to a **gorgeous master-planned community in a naturally striking quart...",
+        "**\n\n## Search Mariposa Real Estate Listings in Rio Rancho\n\nNew Open House\n\n6231 Bryce Canyon Lane Ne, Rio Rancho\n\n#### 6231 Bryce Canyon Lane Ne, Rio ..."
+      ]
+    },
+    {
+      "id": "S89",
+      "url": "https://sherlockhomesnm.com/master-planned-communities-nm/",
+      "title": "Master Planned Communities in New Mexico: ABQ & Rio Rancho",
+      "quotes": [
+        "Homes range from $280K to $600K+ depending on size and builder, with HOA fees typically running $80-$150/month depending on which sub-association you’..."
+      ]
+    },
+    {
+      "id": "S90",
+      "url": "https://www.apartmentlist.com/nm/rio-rancho/beautiful-home-in-mariposa",
+      "title": "Beautiful home in Mariposa - Rio Rancho, NM apartments for rent",
+      "quotes": [
+        "Property Description Welcome to a **gated community in the prestigious Mariposa** w/community center, indoor and outdoor pools, and walking/hiking tra..."
+      ]
+    },
+    {
+      "id": "S91",
+      "url": "https://www.rioranchoportapotty.com/mariposa-rental/",
+      "title": "Porta Potty Rental Mariposa, NM - Rio Rancho Porta Potty",
+      "quotes": [
+        "**Mariposa is a planned community out on the open mesa northwest of the city, built in phases around trails** and a long view.\n\n",
+        "## Wind, dust and the long view\nThere is nothing between Mariposa and the Jemez country to slow the wind down, and spring here is relentless. ",
+        "Blowing sand off a graded Mariposa lot will scour anything left standing in the open.\n\n"
+      ]
+    },
+    {
+      "id": "S92",
+      "url": "https://www.cblegacy.com/corrales-new-mexico-real-estate-and-homes.html",
+      "title": "Corrales Homes for Sale",
+      "quotes": [
+        "Popular Corrales Neighorhoods: **Cleveland Heights** · Broadmoor · **Sagebrush Subdivision**\n\n# Corrales, New Mexico Homes For Sale & Real Estate\n## A...",
+        "## Popular Corrales Neighorhoods\n- Cleveland Heights\n- Broadmoor\n- Sagebrush Subdivision\n\n## Corrales Home & Community Information\nCorrales is charact..."
+      ]
+    },
+    {
+      "id": "S93",
+      "url": "https://www.albuquerquenewstimes.com/how-to-discover-the-corrales-suburbs-albuquerque",
+      "title": "How to Discover the Corrales Suburbs Albuquerque - News Portal",
+      "quotes": [
+        "**Corrales Ranch: A mid-century subdivision developed** in the 1960s70s.\n\n",
+        "The primary neighborhoods include: Old Corrales: The oldest section, featuring historic adobe homes built between the 1880s and 1950s.\n\n"
+      ]
+    },
+    {
+      "id": "S94",
+      "url": "https://www.redfin.com/city/4649/NM/Corrales/land/page-2",
+      "title": "Corrales, NM Land for Sale -- Acerage, Cheap Land & Lots for Sale - Page 2",
+      "quotes": [
+        "Welcome to Bosque Oculto, the hidden forest.\n\n"
+      ]
+    },
+    {
+      "id": "S95",
+      "url": "https://thinkrealstate.com/best-areas-to-live-in-corrales/",
+      "title": "Best areas to live in Corrales?",
+      "quotes": [
+        "Another neighborhood to consider in Corrales is the **Casa Los Cerros subdivision**. This neighborhood is located on the east side of Corrales, and is..."
+      ]
+    },
+    {
+      "id": "S96",
+      "url": "https://www.homes.com/local-guide/corrales-nm/",
+      "title": "Corrales, NM City Guide",
+      "quotes": [
+        "Discover an extraordinary 3.41-acre parcel in the heart of Corrales, in the prestigious Lands of **Perea subdivision** (Lot 17, Tract 12N).\n\n"
+      ]
+    },
+    {
+      "id": "S97",
+      "url": "https://www.homes.com/local-guide/rio-rancho-nm/corrales-heights-neighborhood/",
+      "title": "Corrales Heights Neighborhood Guide",
+      "quotes": [
+        "{\"mainEntity\":{\"articleBody\":\"An older part of Rio Rancho, west of the Village of Corrales Corrales Heights, west of the Rio Grande and about 15 miles...",
+        "**Spanning an impressive 1,951 square feet**, this home boasts a highly desirable and rare split-primary floorplan featuring 4 spacious bedrooms (2 pr..."
+      ]
+    },
+    {
+      "id": "S98",
+      "url": "https://pro-movelogistics.com/blog/moving-to-living-in-corrales/",
+      "title": "Here’s Everything You’ll Love About Living in Corrales NM 🌵🌞",
+      "quotes": [
+        "# Here’s Everything You’ll Love About Living in Corrales NM 🌵🌞 \\| Moving to Corrales Guide\n## Corrales Neighborhoods \\| Where to Live in Corrales\n### ...",
+        "Most residents in this area boast beautiful properties with large lots; having over an acre isn't uncommon here.\n\n",
+        "### Central Corrales\n**Central Corrales is a congested neighborhood** with many homes for sale.\n\nCentral Corrales is located near the notable Casa San...",
+        "### South Corrales\nSouth Corrales, NM, is the more rural side of town with limited commercial activity.\n\n",
+        "Expect south Corrales homes to range from 2,000 to 4,000 square feet.\n\n"
+      ]
+    },
+    {
+      "id": "S99",
+      "url": "https://en.wikipedia.org/wiki/Corrales,_New_Mexico",
+      "title": "Corrales, New Mexico",
+      "quotes": [
+        "[[13]](./Corrales,_New_Mexico#cite_note-Census2020PL-13) The median age was 58.3 years. ",
+        "- Village of Corrales\n- Location of Corrales, New Mexico\n\n- Website: corrales-nm.org\n\nCorrales is a village in southern\n\nDespite being a part of the [..."
+      ]
+    },
+    {
+      "id": "S100",
+      "url": "https://www.zillow.com/homedetails/3871-Corrales-Rd-Rio-Rancho-NM-87048/208018260_zpid/",
+      "title": "3871 Corrales Rd, Rio Rancho, NM 87048",
+      "quotes": [
+        "This home was **built in 1960** and last sold on -- for $--. "
+      ]
+    },
+    {
+      "id": "S101",
+      "url": "https://www.redfin.com/NM/Corrales/7006-Loma-Larga-Rd-87048/home/76634281",
+      "title": "7006 Loma Larga Rd, Corrales, NM 87048",
+      "quotes": [
+        "Single-family Property Type · **1994** Year Built · 1.26 acres Lot Size · The large, gated court yard adds privacy and extra entertaining space.\n\n",
+        "ft. ∙ 7006 Loma Larga Rd, Corrales, NM 87048 ∙ $675,000 ∙ MLS# 1115120 ∙ Discover the charm of Corrales living in this gorgeous custom home, featuring..."
+      ]
+    },
+    {
+      "id": "S102",
+      "url": "https://www.movoto.com/corrales-nm/",
+      "title": "Corrales, NM Homes for Sale & Real Estate - Movoto",
+      "quotes": [
+        "A rare opportunity to own a character-rich Corrales adobe with irrigated acreage, mature grounds, an established horse setup, and the advantage of own..."
+      ]
+    },
+    {
+      "id": "S103",
+      "url": "https://www.movoto.com/corrales-nm/att-fireplace/",
+      "title": "Corrales, NM Homes with Fireplace For Sale - Movoto",
+      "quotes": [
+        "Located behind secure gates on 2.51 acres, this stunning contemporary estate offers both privacy and convenient access to the Corrales Bosque and the ...",
+        "Towering old-growth cottonwoods create shade and add character to the established landscape. "
+      ]
+    },
+    {
+      "id": "S104",
+      "url": "https://homesbytabitha.com/corrales/",
+      "title": "Homesbytabitha",
+      "quotes": [
+        "Much of the village has no curbs or sidewalks, just winding roads, cottonwoods, farms and studios.\n\n",
+        "Corrales is a small, deliberately rural village tucked along the Rio Grande between Albuquerque and Rio Rancho. "
+      ]
+    },
+    {
+      "id": "S105",
+      "url": "https://homes.com/corrales-nm/neighborhood/corrales",
+      "title": "Corrales, NM City Guide",
+      "quotes": [
+        "**Corrales has acequias, or irrigation ditches**, which divert water from the Rio Grande. Initially implemented in the early 18th century, acequias af..."
+      ]
+    },
+    {
+      "id": "S106",
+      "url": "https://sonlightwindow.com/new-mexico/corrales",
+      "title": "Window Cleaning Corrales NM",
+      "quotes": [
+        "The bosque cottonwoods that line the Rio Grande here are kept alive by the acequia system, Spanish-colonial irrigation ditches still running after thr...",
+        "The second Corrales factor is dust from a source the rest of the metro does not have: unpaved lanes, riding arenas, and working agricultural ground in..."
+      ]
+    },
+    {
+      "id": "S107",
+      "url": "https://summitgroupnm.com/neighborhoods/corrales-rio-grande",
+      "title": "Corrales NM Real Estate & Neighborhood Guide",
+      "quotes": [
+        "Lining the cottonwood forest edge, **these expansive acreage parcels feature private horse facilities, irrigation ditches, and direct trail entry into..."
+      ]
+    },
+    {
+      "id": "S108",
+      "url": "https://www.cblegacy.com/bernalillo-new-mexico-subdivisions.html",
+      "title": "Homes for Sale in Bernalillo, NM Subdivisions - Coldwell Banker Legacy",
+      "quotes": [
+        "# Bernalillo, NM Subdivisions\n| City | Subdivision | Listings | Avg Asking Price | Avg Days on Market |\n| --- | --- | --- | --- | --- |\n| Bernalillo |..."
+      ]
+    },
+    {
+      "id": "S109",
+      "url": "https://www.abqdreamhomes.com/bernalillo-real-estate/",
+      "title": "Bernalillo Real Estate Homes Land and Condos",
+      "quotes": [
+        "Welcome to this charming Bernalillo home in The Orchards! ",
+        "## Bernalillo Real Estate\nMove in Ready Home in Del Webb Alegria! Built in 2014, this impeccably kept 2357sf home has 2BR's, 2.5BA's, 2CG, Formal dini...",
+        "Built in 2010, this well maintained 3 bedroom, 2 bath residence offers 1,399 square feet of comfortable living s...\n\n- 3 Beds\n- 2 Baths\n\n1019 Desert W..."
+      ]
+    },
+    {
+      "id": "S110",
+      "url": "http://www.marydealrealty.com/homes-for-sale/NM/Bernalillo",
+      "title": "Bernalillo, NM Homes For Sale",
+      "quotes": [
+        ":\n\n2,610\n\nStatus:\n\nNEW LISTING\n\n## 304 Riesling Road Bernalillo, NM 87004\nType:\n\nSingle Family\n\nLot size:\n\n0.2 Acres\n\nYear built:\n\n2007\n\n##### View ad...",
+        ":\n\n3,392\n\nStatus:\n\nActive\n\n## 80 Calle Vista Grande Bernalillo, NM 87004\nType:\n\nSingle Family\n\nLot size:\n\n2 Acres\n\nYear built:\n\n1978"
+      ]
+    },
+    {
+      "id": "S111",
+      "url": "https://www.remaxequiptnm.com/areas/bernalillo/nm",
+      "title": "Bernalillo Real Estate - RE/MAX EQUiPT",
+      "quotes": [
+        "**Avg Year Built in Bernalillo: 1998** / County Avg 2007\n\n# Bernalillo Real Estate\n## Bernalillo - Town vs. County Stats\nAvg Sq. ",
+        "**Avg Year Built in Bernalillo: 1998** / County Avg 2007\n\n# Bernalillo Real Estate\n## Bernalillo - Town vs. County Stats\nAvg Sq. Ft. in Bernalillo: 2,..."
+      ]
+    },
+    {
+      "id": "S112",
+      "url": "https://www.remaxexclusivenm.com/areas/bernalillo/nm",
+      "title": "Bernalillo Real Estate",
+      "quotes": [
+        "**Avg Year Built in Bernalillo: 1993** / County Avg 2008\n\n# Bernalillo Real Estate\n## Bernalillo - Town vs. County Stats\nAvg Sq. ",
+        "**Avg Year Built in Bernalillo: 1993** / County Avg 2008\n\n# Bernalillo Real Estate\n## Bernalillo - Town vs. County Stats\nAvg Sq. Ft. in Bernalillo: 2,..."
+      ]
+    },
+    {
+      "id": "S113",
+      "url": "https://www.samanthaybanez.com/areas/bernalillo/nm",
+      "title": "Bernalillo Real Estate",
+      "quotes": [
+        "**Avg Year Built in Bernalillo: 2001** / County Avg 2007\n\n# Bernalillo Real Estate\n## Bernalillo - Town vs. County Stats\nAvg Sq. "
+      ]
+    },
+    {
+      "id": "S114",
+      "url": "https://www.redfin.com/city/1816/NM/www.NMLSConsumerAccess.org",
+      "title": "www.redfin.com",
+      "quotes": [
+        "$265,000\n3 beds2 baths1,188 sq ft\n1174 Calle San Lorenzo, Bernalillo, NM 87004Brick floors • Adobe walls • Vigas\n$190,000\n2 beds2 baths1,116 sq ft\n110..."
+      ]
+    },
+    {
+      "id": "S115",
+      "url": "https://www.homes.com/bernalillo-nm/",
+      "title": "Bernalillo, NM Homes for Sale & Real Estate - Homes.com",
+      "quotes": [
+        "**2,356 Sq Ft**\n\n# Bernalillo, NM Homes for Sale\n\nIt flows into the kitchen, with Jeremiah Collins Real Broker LLC 508 Avenida Los Suenos, Bernalillo,..."
+      ]
+    },
+    {
+      "id": "S116",
+      "url": "https://www.jamesedition.com/real_estate/bernalillo-nm-usa/single-family-residence-in-bernalillo-17793307",
+      "title": "Single Family Residence In Bernalillo In Bernalillo, New Mexico, United States For Sale (17793307)",
+      "quotes": [
+        "About the Property: Property type House · Floors 1 · **Year built 2007** · Price/sqft $420 · 4 Beds 4 Baths 2721 sqft · 3 Beds 2 Baths **1967 sqft** H..."
+      ]
+    },
+    {
+      "id": "S117",
+      "url": "https://www.mrcog-nm.gov/DocumentCenter/View/3125/Town-of-Bernalillo-Comprehensive-Plan-December-2004-PDF",
+      "title": "Mrcog-nm",
+      "quotes": [
+        "Rotary Park, Loretto Park, Coronado State Monument, and the **Rio Grande Bosque**.\n\n",
+        "Nestled in the Rio Grande valley, the Town of Bernalillo straddles the river\n\nBernalillo’s favorable location on the Rio\n\nThe Rio Grande bosque, the f..."
+      ]
+    },
+    {
+      "id": "S118",
+      "url": "https://www.americantowns.com/place/town-of-bernalillo-bernalillo-nm.html",
+      "title": "Town Of Bernalillo - Bernalillo, NM",
+      "quotes": [
+        "The Rio Grande splits the town from north to south and it is not unusual to watch enterprising folks rafting in the slow-motion waters. ",
+        "Since the town is located between two Pueblos, Sandia Pueblo on the south and Santa Ana Pueblo on the north, little opportunity exists for expansion b..."
+      ]
+    },
+    {
+      "id": "S119",
+      "url": "https://en.wikipedia.org/wiki/Albuquerque_metropolitan_area",
+      "title": "Albuquerque metropolitan area",
+      "quotes": [
+        "- (top-to-bottom, left-to-right) Panorama of the city of Albuquerque; San Felipe de Neri Church in Old Town Albuquerque; Downtown Albuquerque; Fred Ha...",
+        "[Mesa del Sol](https://en.wikipedia.org/wiki/Mesa_del_Sol) in [Albuquerque](https://en.wikipedia.org/wiki/Albuquerque,_New_Mexico) and Santolina on th..."
+      ]
+    },
+    {
+      "id": "S120",
+      "url": "https://www.tobnm.gov/visitors/history_of_bernalilo/index.php",
+      "title": "Bernalillo",
+      "quotes": [
+        "The Town of Bernalillo is 15 miles from Albuquerque, the largest city in the state, and **borders the state's fastest growing metropolitan area, Rio R..."
+      ]
+    },
+    {
+      "id": "S121",
+      "url": "https://kids.kiddle.co/Rio_Rancho,_New_Mexico",
+      "title": "Rio Rancho, New Mexico facts for kids",
+      "quotes": [
+        "**The town of Bernalillo and the village of Corrales are to the east**.\n\n"
+      ]
+    },
+    {
+      "id": "S122",
+      "url": "https://www.homes.com/placitas-nm/land-for-sale/",
+      "title": "Land & Lots for Sale in Placitas, NM - Homes.com",
+      "quotes": [
+        "# Placitas, NM Land & Home Lots for Sale\n- $33,613 per Acre\n  234 N Wild Primrose Ct, Placitas, NM 87043 Discover the perfect blend of tranquility and...",
+        "- $56,214 per Acre\n  0 La Entrada, Placitas, NM 87043 Welcome to Los Pastores, come build your dream home in this upscale subdivision complete with pa...",
+        "**A private well is already in place** and there's no HOA and minimal restrictions.\n\n",
+        "100 Wild Primrose Rd, Placitas, NM 87043 Build a statement home in Diamond Tails gated community.\n\n"
+      ]
+    },
+    {
+      "id": "S123",
+      "url": "https://www.sandovalcountynm.gov/wp-content/uploads/2017/06/papfinal.pdf",
+      "title": "1 Placitas Area Plan",
+      "quotes": [
+        "participating in the Placitas Area Plan expressed a desire to maintain consistency with the\n\nhousing type and lot size typical in subdivisions such as...",
+        "The typical residential unit in the Plan area is single family home on a **1 acre lot** guided by the · representative of southwest architecture on **...",
+        "example, development is currently characterized by uniformly residential, site-built homes\n\nrepresentative of southwest architecture on lots of ¾ acre...",
+        "Village of Placitas where the majority of lots are much smaller. ",
+        "New regulations for septic systems for lots smaller than 1/2 acre will impact areas such as the\n\nVillage of Placitas where the majority of lots are mu...",
+        "The Plan area is **bounded on the west by the Town of Bernalillo** and on to the east by · It is bounded on the north by the San Felipe Pueblo and on ...",
+        "The Plan area is bounded on the west by the Town of Bernalillo and on to the east by\n\nthe Crest of Montezuma. "
+      ]
+    },
+    {
+      "id": "S124",
+      "url": "https://albuquerquehomesonline.com/city/Placitas",
+      "title": "Placitas Homes for Sale",
+      "quotes": [
+        "# Placitas Homes for Sale\n\n## ANASAZI TRAILS Lot: 100, Placitas\n\nLocated at the corner of Dreamcatcher Road and Dreamcatcher Court, Anasazi Trails, Lo...",
+        "Shared well; water line is on the property.\n\n"
+      ]
+    },
+    {
+      "id": "S125",
+      "url": "https://www.movoto.com/placitas-nm/price-0-500000/",
+      "title": "Placitas, NM Homes Under $500K Price For Sale - Movoto",
+      "quotes": [
+        "# Homes Under $500K Price For Sale in Placitas, NM\nBeautiful 1.45 acre lot in the desirable Anasazi Meadows subdivision of Placitas!\n\n",
+        "Beautiful 2-acre lot in La Mesa subdivision, a premier Placitas community.\n\n",
+        "Placitas, NM Homes for Sale\n\nWith no HOA, this spacious property provides the flexibility to create your ideal New Mexico retreat.\n\n"
+      ]
+    },
+    {
+      "id": "S126",
+      "url": "https://nextdoor.com/neighborhood/ranchosdeplacitas--placitas--nm/",
+      "title": "Ranchos de Placitas, Placitas",
+      "quotes": [
+        "**Ranchos de Placitas is a peaceful, scenic neighborhood in Placitas, NM**, known for its stunning mountain views and wildlife sightings. ",
+        "Ranchos de Placitas is a neighborhood north-east of Bernalillo and south-west of Mustang Mesa in Placitas.\n\n"
+      ]
+    },
+    {
+      "id": "S127",
+      "url": "https://search.welcomehomeabq.com/i/placitas-area-homes-for-sale",
+      "title": "Placitas Area Homes for Sale",
+      "quotes": [
+        "The Placitas MLS Area includes the Neighborhoods and Subdivisions **of..Anasazi Meadows, Anasazi Trails, Apache Mesa, Cedar Creek, Cuervo Heights, Des..."
+      ]
+    },
+    {
+      "id": "S128",
+      "url": "https://myersandmyersrealestate.com/home-search/listing/SouthwestMLS/1103991/205-Camino-De-Las-Huertas-Placitas-NM-87043",
+      "title": "Home Search - Albuquerque NM Real Estate & Homes For Sale",
+      "quotes": [
+        "205 Camino De Las Huertas -- Placitas, NM 87043 | $590,000Set on 1.32 acres in Placitas North, this custom split-level home pairs high-desert mountain..."
+      ]
+    },
+    {
+      "id": "S129",
+      "url": "https://www.landsearch.com/properties/4-meadows-pl-placitas-nm-87043/5125174",
+      "title": "1.86 Acres of Land with Home for Sale in Placitas, New Mexico - LandSearch",
+      "quotes": [
+        "It has a 3,303 sq ft 4 bedroom, 2 bath house built in 2006.\n\n"
+      ]
+    },
+    {
+      "id": "S130",
+      "url": "https://www.landsearch.com/properties/10-rainbow-valley-rd-placitas-nm-87043/5018188",
+      "title": "3.24 Acres of Land with Home for Sale in Placitas, New Mexico - LandSearch",
+      "quotes": [
+        "It has a 2,741 sq ft 3 bedroom, 2 bath house built in 2026.\n\n",
+        "**Septic system** · Water well · This **3.24-acre property** is located at 10 Rainbow Valley Rd in Placitas, NM 87043. "
+      ]
+    },
+    {
+      "id": "S131",
+      "url": "https://theluxrealestategroup.com/blog/placitas-view-homes-and-lots-what-buyers-should-know",
+      "title": "Placitas View Homes Buying Guide",
+      "quotes": [
+        "### West Placitas subdivisions\nIn formal west Placitas subdivisions, the county describes site-built residential homes on lots of roughly three-quarte...",
+        "The county distinguishes between older, more informal historic areas and newer, more formal subdivisions. ",
+        "That distinction affects architecture, access, covenant rules, and even the overall feel of a property.\n\n",
+        "Publicly posted subdivision documents in places like The Overlook, Ranchos de Placitas, and Placitas Trails show that design review, setbacks, and arc...",
+        "## Water service is parcel-specific\nNew Mexico Environment Department records confirm several active Placitas-area systems, including Las Acequias de ..."
+      ]
+    },
+    {
+      "id": "S132",
+      "url": "https://www.homes.com/placitas-nm/homes-for-rent/",
+      "title": "Placitas, NM Homes for Rent - Homes.com",
+      "quotes": [
+        "The area is known for its network of dirt and rocky trails that provide panoramic views of the greater Albuquerque area and sightings of wild horses. "
+      ]
+    },
+    {
+      "id": "S133",
+      "url": "https://placitas.com/about-placitas-new-mexico/",
+      "title": "About Placitas, New Mexico",
+      "quotes": [
+        "With a mix of rolling hills, piñon and juniper woodlands, and open spaces, Placitas attracts those who appreciate a balance between natural beauty and...",
+        "The area’s elevation of approximately 6,000 feet provides a mild climate with four distinct seasons, making it a comfortable place to live year-round....",
+        "Placitas, New Mexico, is a **scenic community located between Albuquerque and Santa Fe, just north of Bernalillo**. "
+      ]
+    },
+    {
+      "id": "S134",
+      "url": "https://thelovelyhomecompany.com/neighborhoods/placitas",
+      "title": "Placitas, NM Real Estate",
+      "quotes": [
+        "It borders the northern edge of the Sandia Mountain Wilderness and the Cibola National Forest, with the village of Bernalillo just southwest and the S..."
+      ]
+    },
+    {
+      "id": "S135",
+      "url": "https://gisgeography.com/albuquerque-neighborhoods-map/",
+      "title": "Albuquerque Neighborhoods Map - GIS Geography",
+      "quotes": [
+        "|\n| High Desert | Upscale residential area with views of the Sandia Mountains. |\n| Four Hills | Residential community with golf courses and parks. ",
+        "|\n| Tanoan | Gated community with golf courses and upscale homes. ",
+        "|\n| Four Hills | Residential community with golf courses and parks. |\n| Taylor Ranch | Suburban area with parks and schools. ",
+        "|\n| Sandia Heights | Foothills community with views of the Sandia Mountains.\n\n",
+        "| Los Ranchos de Albuquerque | Rural feel with horse properties and agricultural spaces.",
+        "|\n| Paradise Hills | Family-friendly neighborhood with parks and shopping. "
+      ]
+    },
+    {
+      "id": "S136",
+      "url": "https://en.wikipedia.org/wiki/Nob_Hill,_Albuquerque,_New_Mexico",
+      "title": "Nob Hill, Albuquerque, New Mexico",
+      "quotes": [
+        "The Nob Hill neighborhood comprises six individual subdivisions.\n\n[[1]](./Nob_Hill,_Albuquerque,_New_Mexico#cite_note-gis-1) The Monte Vista and Colle..."
+      ]
+    },
+    {
+      "id": "S137",
+      "url": "https://en.wikipedia.org/wiki/West_Mesa",
+      "title": "West Mesa",
+      "quotes": [
+        "^{Includes West Mesa region only}\n\n- Cottonwood Height\n\n- El Rancho Grande\n\n- Ladera West\n\n- Rancho Sereno\n\n[Double Eagle II Airport](https://en.wikip...",
+        "There are numerous subdivisions with new homes being built on the lower portion of the West Mesa as the City of Albuquerque continues to expand furthe..."
+      ]
+    },
+    {
+      "id": "S138",
+      "url": "https://www.point2homes.com/US/Neighborhood/NM/Albuquerque-Demographics.html",
+      "title": "Albuquerque, NM Demographics: Population, Income, and More",
+      "quotes": [
+        "In Albuquerque, the **median construction year is 1982**. ",
+        "# Albuquerque, NM demographics: population, income, and more\nTotal population\n\n562,218\n\n**-0.1%** year-over-year change\n\nMedian household income\n\n$68,...",
+        "Then there are the multifamily buildings in the area, and for those seeking flexibility, non-traditional options like mobile homes account for **3.5%*..."
+      ]
+    },
+    {
+      "id": "S139",
+      "url": "https://bestneighborhood.org/demographics-in-albuquerque-nm/",
+      "title": "Albuquerque, NM Demographics",
+      "quotes": [
+        "Renters 30.9%▼ 0.8 Vacant homes 7.0%▼ 1.8 **Median year built 1986**▲ 3 · Median rent$1,356▲ $472\n\n# Albuquerque, NM Demographics\n## Housing in the Al...",
+        "Newer construction is concentrated in the northwest, while the center has the oldest housing.\n\n"
+      ]
+    },
+    {
+      "id": "S140",
+      "url": "https://www.point2homes.com/US/Neighborhood/NM/Central-New-Mexico/Greater-Albuquerque-Demographics.html",
+      "title": "Greater Albuquerque, Central New Mexico, NM Demographics: Population, Income, and More",
+      "quotes": [
+        "In Albuquerque, the **median construction year is 1991**. "
+      ]
+    },
+    {
+      "id": "S141",
+      "url": "https://build-folio.com/calculators/home-value/albuquerque/",
+      "title": "Home Value Estimator for Albuquerque, NM (2026 Update)",
+      "quotes": [
+        "**2,268 sqft** Avg Living Area · **Albuquerque’s housing stock has a median build year of 1977**, meaning many homes benefit from strategic updates.\n\n",
+        "Average living area: 2,268 sq ft.\n\n$285,000 Median Value\n\n$285,000 Median Home Value\n\nAlbuquerque Median Home Value\n\n#### TL;DR — Home Values in Albuq..."
+      ]
+    },
+    {
+      "id": "S142",
+      "url": "https://www.tophap.com/market/ALBUQUERQUE-NM/place/2687d58e371590b2f7f001c362855023",
+      "title": "Albuquerque, NM Housing Market",
+      "quotes": [
+        "Median size The middle home size here, measured in square **feet.1,707 ft²** · Albuquerque, NM contains 211,352 residential properties, with a **media..."
+      ]
+    },
+    {
+      "id": "S143",
+      "url": "https://www.ezhomesearch.com/us/nm/albuquerque/houses/",
+      "title": "Houses For Sale In Albuquerque, NM",
+      "quotes": [
+        "The median interior size is 1,948 sq ft.\n\n",
+        "The median HOA is $51 per month (where applicable)."
+      ]
+    },
+    {
+      "id": "S144",
+      "url": "https://www.ezhomesearch.com/us/nm/albuquerque/",
+      "title": "Real Estate For Sale In Albuquerque, NM",
+      "quotes": [
+        "**The median HOA is $35 per month** (where applicable).\n\n"
+      ]
+    },
+    {
+      "id": "S145",
+      "url": "https://www.buysellnewmexico.com/blog/albuquerque-nm-real-estate-market-report-december-2026/",
+      "title": "Albuquerque, NM Real Estate Market Report — December 2026",
+      "quotes": [
+        "## Albuquerque Market Snapshot (city-level data)\n| Metric | Value |\n\n| Median list price | $370,000 |\n\n| Median price per sqft | $222/sqft |\n\n| Median..."
+      ]
+    },
+    {
+      "id": "S146",
+      "url": "https://www.hellenicaworld.com/USA/Geo/en/AlbuquerqueNewMexico.html",
+      "title": "Albuquerque, New Mexico",
+      "quotes": [
+        "March and April tend to see many days with the wind blowing at 20 to 30 mph (32 to 48 km/h), and afternoon gusts can produce periods of blowing sand a...",
+        "In May, the winds tend to subside, as temperatures start to feel like summer.\n\n",
+        "The last significant area of Albuquerque geologically is the West Mesa: this is the elevated land west of the Rio Grande, including \"West Bluff\", the ...",
+        "The city proper is **bordered on the north by the city of Rio Rancho**.\n\n",
+        "The city of Albuquerque engulfs the village of Los Ranchos de Albuquerque and borders Corrales in the North Valley. "
+      ]
+    },
+    {
+      "id": "S147",
+      "url": "https://albuqhistsoc.org/aes/s1pieces.html",
+      "title": "Fitting the Pieces Together - Albuquerque's Environmental Story",
+      "quotes": [
+        "Trees in the bosque moderate climatic extremes by raising the relative humidity through evapotranspiration, lowering temperature through shading, and ..."
+      ]
+    },
+    {
+      "id": "S148",
+      "url": "https://www.cabq.gov/artsculture/biopark/biopark-connect/the-bosque",
+      "title": "The Bosque — City of Albuquerque",
+      "quotes": [
+        "Cottonwood seeds, carried by downy white tufts, are easily dispersed over long distances by wind or water. "
+      ]
+    },
+    {
+      "id": "S149",
+      "url": "https://myersandmyersrealestate.com/los-ranchos-de-albuquerque-homes-for-sale/",
+      "title": "Los Ranchos de Albuquerque Homes For Sale & Real Estate",
+      "quotes": [
+        "1129 Salamanca Street NW Los Ranchos, NM 87107 **Caballero Ranchitos Subd Subdivision** · 1100 El Alhambra Circle NW Los Ranchos, NM 87107 **El Caball...",
+        "### Los Ranchos vs Corrales vs North Valley Albuquerque\nBuyers often compare Los Ranchos with Corrales and North Valley Albuquerque, and while all thr..."
+      ]
+    },
+    {
+      "id": "S150",
+      "url": "https://www.imagerealtyabq.com/areas/homes-for-sale-in-los-ranchos-de-albuquerque",
+      "title": "Weichert, Realtors - Image - Homes for Sale in Los Ranchos De Albuquerque",
+      "quotes": [
+        "Unlike a typical master-planned subdivision, housing in Los Ranchos varies significantly from one street to the next.\n\n",
+        "## Starter Homes in Los Ranchos Under $600,000\nInventory below $600,000 can be limited because Los Ranchos contains relatively few conventional entry-...",
+        "## New Construction Homes in Los Ranchos\nNew construction in Los Ranchos is generally limited compared with developing areas of Rio Rancho, Northwest ..."
+      ]
+    },
+    {
+      "id": "S151",
+      "url": "https://www.homes.com/los-ranchos-de-albuquerque-nm/houses-for-sale/",
+      "title": "Single Family Homes for Sale in Los Ranchos De Albuquerque, NM - Homes.com",
+      "quotes": [
+        "1623 Francisca Rd NW, Los Ranchos, NM 87107 Discover unparalleled luxury and serene living in the exclusive Tinnin Farms community of Los Ranchos de A...",
+        "This original 1850s ranch, located in Los Ranchos de Albuquerque, spans over 8 acres of beautifully landscaped yards, adorned with 100-year-old trees....",
+        "Known for its spacious lots and agricultural roots, the community features homes predominantly in ranch and adobe styles, with sizes ranging from unde..."
+      ]
+    },
+    {
+      "id": "S152",
+      "url": "https://www.nmhomegirls.com/listings/region/North-Valley/",
+      "title": "North Valley Real Estate",
+      "quotes": [
+        "Nestled on 1.75 acres along prestigious Rio Grande Boulevard, backing to the beautiful Bosque, this proposed contemporary luxury residence will be loc...",
+        "This dreamy lot is at the end of a private tree-lined road from Rio Grande Blvd. "
+      ]
+    },
+    {
+      "id": "S153",
+      "url": "https://en.wikipedia.org/wiki/Los_Ranchos_de_Albuquerque,_New_Mexico",
+      "title": "Los Ranchos de Albuquerque, New Mexico",
+      "quotes": [
+        "Rob Lee Meadows was built on the site of the old Los Ranchos plaza, the farmlands belonging to the Robert Dietz family were turned into the rows of ho..."
+      ]
+    },
+    {
+      "id": "S154",
+      "url": "https://en.wikipedia.org/wiki/Los_Ranchos_de_Albuquerque",
+      "title": "Los Ranchos de Albuquerque, New Mexico",
+      "quotes": [
+        "Part of the Albuquerque metropolitan area, Los Ranchos is located on the east side of the Rio Grande, adjacent to the unincorporated North Valley area...",
+        "Los Ranchos is surrounded on three sides by the larger city of Albuquerque. "
+      ]
+    },
+    {
+      "id": "S155",
+      "url": "https://en.wikipedia.org/wiki/Refugio_Gomez_House",
+      "title": "Refugio Gomez House",
+      "quotes": [
+        "It was built around 1875 and was probably purchased by Refugio Gomez in 1911. "
+      ]
+    },
+    {
+      "id": "S156",
+      "url": "https://en.wikipedia.org/wiki/Adrian_Barela_House",
+      "title": "Adrian Barela House",
+      "quotes": [
+        "It was built around 1900, probably by Adrian Barela and his wife Jesusita Tenorio, who lived there until the early 1930s. "
+      ]
+    },
+    {
+      "id": "S157",
+      "url": "https://www.homes.com/los-ranchos-nm/p16/",
+      "title": "Los Ranchos de Albuquerque NM Real Estate & Homes for Sale - pg 16 - Homes.com",
+      "quotes": [
+        "The main home, built in 1930, features a split bedroom floor plan and has been lovingly maintained and updated. ",
+        "This uniquely elegant, multi-generational, pool home is nestled beneath mighty cottonwoods and is constructed out of 18'' thick hand-honed ''Terrone''..."
+      ]
+    },
+    {
+      "id": "S158",
+      "url": "https://albuquerquehomesonline.com/city/LosRanchos",
+      "title": "Los Ranchos Homes for Sale",
+      "quotes": [
+        "## 416 Bledsoe Road NW, Los Ranchos\nDiscover modern elegance in the heart of Los Ranchos. This newly built 3,171 sq. ft. contemporary home blends slee..."
+      ]
+    },
+    {
+      "id": "S159",
+      "url": "https://santafe101.com/los-ranchos-de-albuquerque-nm",
+      "title": "Los Ranchos de Albuquerque Real Estate",
+      "quotes": [
+        "## Los Ranchos de Albuquerque Real Estate\n### Property & Lifestyle\nHomes in Los Ranchos range from historic adobe estates to newer custom homes on lar...",
+        "Located along the Rio Grande in the North Valley, Los Ranchos is known for its **tree-lined roads, acequia-irrigated properties**, and relaxed village...",
+        "Many properties feature irrigated land, horse facilities, and mature cottonwood trees along the historic acequia system. ",
+        "The village's agricultural zoning allows residents to keep horses, chickens, and other livestock — a rarity this close to a major city center.\n\n"
+      ]
+    },
+    {
+      "id": "S160",
+      "url": "https://www.movoto.com/los-ranchos-nm/",
+      "title": "Los Ranchos, NM Homes for Sale & Real Estate - Movoto",
+      "quotes": [
+        "Step inside to discover soaring ceilings, exposed vigas, gorgeous tongue-and-groove wood accents, traditional kiva fireplaces, adobe accent walls, har..."
+      ]
+    },
+    {
+      "id": "S161",
+      "url": "https://www.prospernm.com/area/north-valley-los-ranchos/",
+      "title": "North Valley & Los Ranchos Homes for Sale",
+      "quotes": [
+        "Homes here range from classic adobes and ranch houses on an acre or more to newer custom homes and small gated communities. "
+      ]
+    },
+    {
+      "id": "S162",
+      "url": "https://360abq.com/neighborhoods/los-ranchos.html",
+      "title": "Los Ranchos de Albuquerque: a buyer and seller guide",
+      "quotes": [
+        "# Los Ranchos de Albuquerque\n### An incorporated village inside the city\nThat government has consistently used its authority to preserve low density, ...",
+        "Inside the village boundary, you are in a place that still functions as an agricultural **community with horses**, orchards, lavender, vineyards, and ..."
+      ]
+    },
+    {
+      "id": "S163",
+      "url": "https://www.newmexicomagazine.org/blog/post/los-ranchos-de-albuquerque-rooted-in-the-river/",
+      "title": "Los Ranchos de Albuquerque is Rooted in the Rio Grande",
+      "quotes": [
+        "Just north of Griegos Road, the boulevard’s asphalt narrows to two skinny lanes, the speed limit drops to 25 miles per hour, and the scenery quickly c..."
+      ]
+    },
+    {
+      "id": "S164",
+      "url": "https://sherlockhomesnm.com/neighborhoods/los-ranchos/",
+      "title": "Los Ranchos de Albuquerque",
+      "quotes": [
+        "The village’s defining feature is the bosque itself: miles of Rio Grande cottonwood forest **accessible by dirt trails and equestrian paths right** fr..."
+      ]
+    },
+    {
+      "id": "S165",
+      "url": "https://www.homes.com/local-guide/los-ranchos-de-albuquerque-nm/",
+      "title": "Los Ranchos De Albuquerque, NM City Guide",
+      "quotes": [
+        "## Homes for Sale\nThis custom gated neighborhood in Los Ranchos is a dream!\n\n",
+        "Exceptional Pueblo-style estate situated on a gated 3.6-acre property with direct Rio Grande frontage in the Heart of the North Valley."
+      ]
+    }
+  ],
+  "research": {
+    "zips": [
+      "87124",
+      "87144"
+    ],
+    "suburbs": [
+      {
+        "name": "Cabezon",
+        "slug": "cabezon",
+        "neighbors": [
+          "loma-colorado"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "All of Cabezon is HOA covenant-protected, with most housing governed by homeowners associations.",
+            "implication": "Cleaning crews should expect HOA rules on exterior appearance, equipment storage, and service vehicle parking."
+          },
+          {
+            "copySafe": true,
+            "condition": "Cabezon sits fully exposed to prevailing afternoon westerlies on the edge of Rio Rancho.",
+            "implication": "Homes accumulate wind-driven dust and grime quickly, increasing demand for window and exterior cleaning."
+          },
+          {
+            "copySafe": true,
+            "condition": "Some of the newest construction in Cabezon, built in the 2020s, is concentrated in the northeast section.",
+            "implication": "Newer homes in that section may need post-construction cleaning services."
+          }
+        ],
+        "subdivisions": [
+          "Astante at Cabezon",
+          "Toscana at Cabezon",
+          "Corazon at Cabezon",
+          "Yucatan at Cabezon",
+          "Yucatan Del Este",
+          "Villa Corazon",
+          "Hacienda Corazon",
+          "Arbolera de Cabezon",
+          "Arbolera de Este",
+          "Astanté Villas"
+        ],
+        "housingCharacter": "Cabezon is a master-planned community that began construction around 2004 with DR Horton and other builders, featuring Southwestern and Pueblo-influenced (and some Mediterranean-style) single-family homes that typically run about 2,000 to 4,000 square feet, with an average size near 2,205 sq ft and small lots."
+      },
+      {
+        "name": "Loma Colorado",
+        "slug": "loma-colorado",
+        "neighbors": [
+          "cabezon"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Mature landscaping throughout this established community introduces pollen and organic debris onto homes and windows.",
+            "implication": "Expect ongoing buildup of pollen and plant debris on windows, sills, and exterior surfaces that benefits from regular cleaning."
+          }
+        ],
+        "subdivisions": [
+          "Tres Colinas",
+          "Meridian",
+          "Loma Colorado East Unit 4"
+        ],
+        "housingCharacter": "Loma Colorado is an upscale, master-planned area built primarily by Pulte beginning in the early 2000s, offering Mediterranean and pueblo-style homes across nine distinct neighborhoods, from early starter homes to larger houses in gated subdivisions like Tres Colinas (often over 3,000 sq ft) and the luxury gated Meridian."
+      },
+      {
+        "name": "Northern Meadows",
+        "slug": "northern-meadows",
+        "neighbors": [
+          "mariposa"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Northern Meadows has an HOA that maintains front-yard landscaping in many phases.",
+            "implication": "Exterior yard upkeep is handled by the HOA, so cleaning services can focus on interior work and exterior glass rather than yard debris."
+          },
+          {
+            "copySafe": true,
+            "condition": "New construction in Northern Meadows is ongoing, with some sections expected to finish in late 2025.",
+            "implication": "Recently built or still-under-construction homes bring persistent construction dust and debris that require thorough post-construction cleaning."
+          }
+        ],
+        "subdivisions": [
+          "Northern Meadows Phase 1 Unit 11",
+          "Northview at Northern Meadows",
+          "Sunrise Village at Northern Meadows",
+          "Park West Village",
+          "Northern Meadows East"
+        ],
+        "housingCharacter": "Most homes in Northern Meadows were built in the 2000s and the neighborhood is largely built out; homes range from about 893 to 2,570 square feet with two to four bedrooms, and the Northern Meadows East section features medium to large single-family homes built in 2000 or later."
+      },
+      {
+        "name": "Mariposa",
+        "slug": "mariposa",
+        "neighbors": [
+          "northern-meadows"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Mariposa sits on open mesa northwest of the city with nothing between it and the Jemez country to block the wind, and spring winds are described as relentless, able to scour blowing sand across graded lots.",
+            "implication": "Expect heavier dust and sand infiltration on windows, sills and exterior surfaces, especially in spring, requiring more frequent dusting and window cleaning."
+          },
+          {
+            "copySafe": true,
+            "condition": "Mariposa in 2026 is simultaneously an established community working out the kinks in its decade-old amenities and a construction zone still adding new sections like Seasons at Monarch.",
+            "implication": "Homes near active construction phases may see extra construction dust and debris tracked into nearby finished homes."
+          }
+        ],
+        "subdivisions": [
+          "Mariposa Estates",
+          "Seasons at Monarch",
+          "Terra Alto"
+        ],
+        "housingCharacter": "Homes in Mariposa generally run from about 1,790 to 3,012 square feet, with prices starting in the high $300,000s; the community includes homesites up to one acre and some gated sections with community centers and pools."
+      },
+      {
+        "name": "Corrales",
+        "slug": "corrales",
+        "neighbors": [
+          "bernalillo",
+          "albuquerque"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Unpaved lanes, riding arenas, and working agricultural ground create a dust source not found elsewhere in the metro.",
+            "implication": "Homes need more frequent dusting and floor cleaning to manage dust and soil tracked in from nearby unpaved roads and farmland."
+          },
+          {
+            "copySafe": true,
+            "condition": "Bosque cottonwoods line the Rio Grande here, kept alive by the centuries-old acequia irrigation system.",
+            "implication": "Seasonal cottonwood seed fluff and organic debris call for regular window, gutter, and exterior surface cleaning."
+          },
+          {
+            "copySafe": true,
+            "condition": "Much of the village has no curbs or sidewalks, just winding roads, cottonwoods, farms and studios.",
+            "implication": "Unpaved roads increase the amount of dirt and dust tracked into entryways, raising the need for frequent floor and entry cleaning."
+          },
+          {
+            "copySafe": true,
+            "condition": "Many Corrales properties feature private horse facilities and irrigation ditches along the cottonwood forest edge.",
+            "implication": "Horse-related dust, hay, and debris require extra attention to mudrooms, entries, and floors."
+          }
+        ],
+        "subdivisions": [
+          "Cleveland Heights",
+          "Broadmoor",
+          "Sagebrush Subdivision",
+          "Old Corrales",
+          "Casa Los Cerros",
+          "Lands of Perea",
+          "Central Corrales",
+          "South Corrales"
+        ],
+        "housingCharacter": "Corrales homes tend to sit on large lots of an acre or more, ranging from historic and custom adobes to contemporary estates with horse facilities, irrigated acreage, and mature cottonwood trees, while South Corrales homes typically run 2,000 to 4,000 square feet; much of the village still lacks curbs or sidewalks, with winding roads connecting farms and studios."
+      },
+      {
+        "name": "Bernalillo",
+        "slug": "bernalillo",
+        "neighbors": [
+          "corrales",
+          "placitas"
+        ],
+        "conditions": [
+          {
+            "copySafe": false,
+            "condition": "The Rio Grande runs through and splits the town, with the Rio Grande Bosque along its course",
+            "implication": "Riverside/bosque-adjacent properties carry flood exposure that matters for deciding whether to work the area, though it is not itself a cleaning task"
+          },
+          {
+            "copySafe": false,
+            "condition": "The town sits between Sandia Pueblo and Santa Ana Pueblo, leaving little room for expansion",
+            "implication": "Limited new construction means an older, more established housing stock overall, a factor in assessing the market rather than a cleaning detail"
+          }
+        ],
+        "subdivisions": [
+          "The Orchards",
+          "Del Webb Alegria"
+        ],
+        "housingCharacter": "Homes in Bernalillo span a wide range of ages, from older adobe-style houses with vigas and brick floors to homes built as recently as the mid-2010s, with average year-built figures across sources running from about 1993 to 2001; typical house sizes run roughly 1,100 to 2,700 square feet."
+      },
+      {
+        "name": "Placitas",
+        "slug": "placitas",
+        "neighbors": [
+          "bernalillo",
+          "albuquerque"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Placitas sits at roughly 6,000 feet elevation, giving it a mild climate with four distinct seasons rather than the flatter desert climate of the valley below.",
+            "implication": "Cleaning routines should flex seasonally, accounting for dust in dry months and mud or snow tracked in during colder, wetter stretches."
+          }
+        ],
+        "subdivisions": [
+          "Los Pastores",
+          "Diamond Tails",
+          "Anasazi Trails",
+          "Anasazi Meadows",
+          "La Mesa",
+          "Ranchos de Placitas",
+          "Placitas North",
+          "The Overlook",
+          "Placitas Trails",
+          "Apache Mesa",
+          "Cuervo Heights"
+        ],
+        "housingCharacter": "Homes in Placitas are mostly single-family, site-built houses on large lots — often three-quarter acre to several acres — reflecting southwest architectural styles, with many properties relying on private wells and septic systems rather than municipal utilities."
+      },
+      {
+        "name": "Albuquerque",
+        "slug": "albuquerque",
+        "neighbors": [
+          "corrales",
+          "placitas",
+          "los-ranchos-de-albuquerque"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Seasonal dust/sand storms in March and April with winds of 20-30 mph and afternoon gusts producing blowing sand and dust, subsiding by May",
+            "implication": "Expect heavier dust accumulation on sills, blinds, and floors especially in spring, with west-facing or exposed homes needing more frequent dusting and window cleaning"
+          },
+          {
+            "copySafe": true,
+            "condition": "Numerous subdivisions with new homes being built on the lower portion of the West Mesa as the city expands west",
+            "implication": "Construction dust and debris are a live concern for newer westside homes and any adjacent to active building sites"
+          },
+          {
+            "copySafe": true,
+            "condition": "Bosque (riverside cottonwood forest) microclimate moderates humidity, temperature, and wind/dust buffering, with cottonwood seeds dispersed widely by wind",
+            "implication": "Homes near the Rio Grande bosque corridor may see less dust blow-in due to the tree buffer, but could face seasonal cottonwood seed/\"cotton\" accumulation on porches, screens, and gutters"
+          },
+          {
+            "copySafe": true,
+            "condition": "Tanoan is a gated community with golf courses and upscale homes",
+            "implication": "Crews should anticipate gate-access logistics and scheduling coordination for this type of development"
+          }
+        ],
+        "subdivisions": [
+          "High Desert",
+          "Tanoan",
+          "Four Hills",
+          "Taylor Ranch",
+          "Sandia Heights",
+          "Paradise Hills",
+          "Nob Hill",
+          "Monte Vista",
+          "Cottonwood Height",
+          "El Rancho Grande",
+          "Ladera West",
+          "Rancho Sereno",
+          "Mesa del Sol"
+        ],
+        "housingCharacter": "Albuquerque's housing stock is older on average than in many newer metro suburbs, with median construction years cited anywhere from 1977 to 1991 depending on the dataset, and newer construction concentrated in the northwest while the center holds the oldest housing. The market is dominated by detached single-family homes (62%), with current listings typically around 1,700-2,000 square feet and median HOA fees, where they exist, in the $35-$51 per month range."
+      },
+      {
+        "name": "Los Ranchos de Albuquerque",
+        "slug": "los-ranchos-de-albuquerque",
+        "neighbors": [
+          "albuquerque"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Agricultural zoning allows residents to keep horses, chickens, and other livestock on residential properties.",
+            "implication": "Homes near livestock and agricultural areas can accumulate more dirt, animal hair, and odors tracked indoors, requiring extra attention to entryways and floors."
+          },
+          {
+            "copySafe": true,
+            "condition": "The village borders the Rio Grande bosque, with cottonwood forest accessible by dirt trails and equestrian paths.",
+            "implication": "Cottonwood seed fluff and dust from nearby dirt trails can accumulate on windows, porches, and floors in bosque-adjacent homes."
+          },
+          {
+            "copySafe": true,
+            "condition": "Many properties are irrigated via the historic acequia system.",
+            "implication": "Irrigated yards and farmland near homes can increase mud and moisture tracked into entryways after watering."
+          }
+        ],
+        "subdivisions": [
+          "Caballero Ranchitos Subd",
+          "Tinnin Farms",
+          "Rob Lee Meadows"
+        ],
+        "housingCharacter": "Housing in Los Ranchos varies widely from street to street, ranging from historic adobe and ranch-style homes — some with exposed vigas, kiva fireplaces, and adobe walls — to newer custom-built and Pueblo-style estates, often on acre-plus lots with irrigated land and horse facilities. New construction and conventional entry-level inventory are both limited compared with developing areas of Rio Rancho."
+      }
+    ],
+    "conditions": [
+      {
+        "copySafe": true,
+        "condition": "High desert climate: Cold Semi-Arid (BSk) climate with abundant sunshine, low humidity, and scant precipitation (330 days of sun, 8.2 inches of rain annually)",
+        "implication": "Low humidity keeps mold/mildew risk low, but dust doesn't settle — it stays airborne and gets tracked and blown indoors continuously"
+      },
+      {
+        "copySafe": true,
+        "condition": "Hot, dry summers (average July high ~90°F) and very cold, snowy winters (average January low ~23°F)",
+        "implication": "Wide seasonal temperature swings drive heavy HVAC use and seasonal cleaning demands tied to heating/cooling systems"
+      },
+      {
+        "copySafe": true,
+        "condition": "Precipitation is concentrated in a short summer monsoon season (highest in August, lowest in February), with sudden heavy rainfall overwhelming flat or low-slope roofs",
+        "implication": "Monsoon weeks can bring water intrusion, mud tracked in from yards, and localized spotting on floors near entryways"
+      },
+      {
+        "copySafe": true,
+        "condition": "Rio Rancho's position on the open West Mesa exposes it to spring wind events (March through May) carrying desert dust and wind-driven sand",
+        "implication": "Window sills, blinds, baseboards, and HVAC returns accumulate fine grit far faster than in calmer climates, worst March through May"
+      },
+      {
+        "copySafe": true,
+        "condition": "Municipal water comes from deep groundwater wells with hardness averaging around 14 grains per gallon (hard water)",
+        "implication": "Shower glass, faucets, and sinks develop visible white mineral scale faster than expected; standard glass cleaner alone won't cut it, and this is a recurring issue for every home"
+      },
+      {
+        "copySafe": true,
+        "condition": "Many homes still use evaporative coolers (swamp coolers) that pull unfiltered outside air directly indoors, alongside a growing share with refrigerated air",
+        "implication": "Homes with swamp coolers need more frequent interior dusting and window care, and mineral streaking near roof vents/window tracks is a distinguishing local problem"
+      },
+      {
+        "copySafe": true,
+        "condition": "Spring pollen and wind season overlap, increasing particulate levels",
+        "implication": "Spring is the highest-demand season for allergy-sensitive households, who may need weekly service to keep particulate levels under control"
+      },
+      {
+        "copySafe": true,
+        "condition": "Regional wildfire and prescribed-fire smoke plumes periodically affect the area",
+        "implication": "Carpet fibers trap 3 to 5 times more odor molecules per square foot than hard flooring, so carpeted homes can hold onto smoke odor long after outside air clears, making deodorizing/carpet cleaning more relevant"
+      },
+      {
+        "copySafe": true,
+        "condition": "Overall air quality is worse than 80% of New Mexico cities, with day-to-day AQI readings in the moderate range",
+        "implication": "Interior dust accumulation is a near-constant, background-level issue rather than an occasional nuisance, reinforcing the case for routine rather than just seasonal cleaning"
+      }
+    ],
+    "mapEmbedUrl": null
+  },
+  "sections": {
+    "about.story": [
+      "Ivy Cleans is a house-cleaning company, and we have served Rio Rancho since 2023. Our Rio Rancho crew is a small team of 4 people, and it is led by Sofia. When you invite Ivy Cleans into your home, these are the people behind the work.",
+      "So far, we have cleaned 240 homes in Rio Rancho. Every one of them belonged to someone who let us through the door, and we do not take that lightly. Contact Sofia and the Rio Rancho team whenever you would like to discuss cleaning your own home."
+    ],
+    "suburb.cabezon.homes": "Most of what you'll find in Astante at Cabezon, Corazon at Cabezon, Yucatan at Cabezon, and Arbolera de Cabezon is single-family housing built since construction began around 2004, much of it by DR Horton alongside a few other builders. The styles lean Southwestern and Pueblo, with some Mediterranean touches, and most houses run between 2,000 and 4,000 square feet, averaging near 2,205. Lots are small, so the yard sits close to the patio door and whatever blows across it ends up on your floors. Original faucets and shower doors in the earliest homes carry close to two decades of mineral buildup, while the 2020s builds in the northeast section may still have gypsum dust lodged in air vents and along windows, which calls for a proper post-construction cleaning.",
+    "suburb.cabezon.intro": "We provide residential house cleaning in Cabezon, where afternoon wind shapes how our crew works. Sitting on the western edge of Rio Rancho, Cabezon faces prevailing westerlies with little shelter, so fine grit collects on window sills, slider tracks, and tile entries faster than in interior neighborhoods. Active in Rio Rancho since 2023, Sofia's four-person team plans every Cabezon appointment around that wind.",
+    "suburb.cabezon.local": "Every part of Cabezon is covered by HOA covenants, so we park where your association allows and keep our equipment inside rather than staged on the driveway. The westerlies that hit this edge of the mesa each afternoon push grit into window tracks and onto sills on the west side, and we clean those tracks out instead of wiping over them. Rio Rancho's groundwater runs around 14 grains per gallon, which coats bathroom glass and taps with minerals that a standard glass spray misses, so we bring a descaler. Homes still running swamp coolers pull outside dust straight in, and from March through May, blinds, baseboards, and HVAC returns collect fine sand fastest. We've cleaned 240 homes in this market, and those are the spots we check first.",
+    "services.cards.window": "Window cleaning keeps a Rio Rancho home from looking dusty from the inside out. Spring wind pins a fine haze onto exterior glass, monsoon rain leaves muddy streaks, and the low winter sun shows every smudge on the inside. We wash the glass, wipe the frames, and vacuum the sand out of slider tracks so doors glide smoothly and your rooms take in all that bright daylight.",
+    "services.serviceIntro": [
+      "Rio Rancho and its neighboring communities rely on Ivy Cleans to keep up with routine house cleaning, tackle built-up grime, and prepare homes when tenants or sellers move out. Sofia's team brings all the equipment it needs and selects products for Saltillo and porcelain tile, granite countertops, and stained wood cabinets. Because many residents drive to Albuquerque and return late, appointments are available each week, every other week, monthly, or as a one-time service. An apartment and a four-bedroom house get the same careful pass.",
+      "Dusting matters in Rio Rancho because the spring wind season blows fine sand and dirt across the mesa for weeks, and it finds every gap around doors and windows. Juniper pollen rides along in late winter. We dust from the ceiling fans down so that film doesn't land on furniture we've already wiped.",
+      "Vacuuming matters here because so many yards are gravel, sand, and xeriscape, and that grit comes in on shoes all year. Summer monsoon storms turn it to mud on the walk to the door. We vacuum rugs, carpeted bedrooms, and the corners of tile floors where sand collects.",
+      "Bathroom cleaning matters in Rio Rancho because the water is hard and the dry air evaporates it fast, leaving white scale on faucets, shower heads, and glass. We break down that buildup, scrub grout, and disinfect the surfaces hands touch, cutting down germs and leaving a safe, healthy space.",
+      "Window cleaning matters here because wind-driven dust coats the glass after every gusty afternoon, and sprinkler overspray dries into spots under the strong sun. Sand also packs into tracks and screens. We clean panes, sills, and tracks so the high desert light comes in clear and your home feels brighter."
+    ],
+    "suburb.corrales.homes": "Most houses here sit on an acre or more, and no two of them clean the same way. Old Corrales has the historic adobes, with thick walls, deep sills, and brick or tile floors whose grout lines and worn spots hold fine soil. In Lands of Perea, Broadmoor, and Cleveland Heights we work in everything from custom adobes to contemporary estates with high ceilings, wide rooms, and long runs of tile. South Corrales homes typically run 2,000 to 4,000 square feet. Plenty of properties include horse facilities, so there's usually a mudroom or back entry taking the brunt of every trip from the barn. Of the 240 homes we've cleaned in this market, the Corrales ones put the most demand on our floor work and entryways.",
+    "suburb.corrales.intro": "We clean houses in Corrales, and the first thing our crew checks at the door is the floor. Unpaved lanes, riding arenas, and irrigated fields sit up against the homes here, so fine soil comes in on boots, dogs, and the wind every day. Our team of 4, led by Sofia, plans every Corrales visit around that grit: entries and mudrooms first, then the rooms it drifts into. We've served Rio Rancho since 2023, and Corrales homes are a steady part of that work.",
+    "suburb.corrales.local": "Dust here starts closer to home than it does up on the mesa. Unpaved lanes, riding arenas, and worked fields send fine soil through screen doors and onto every sill, and hay and arena grit ride in on boots to the mudroom, so we spend real time on entries, floors, and baseboards. When the bosque cottonwoods drop their seed in spring, the fluff packs into window screens and tracks, and we clear it before it turns to paste on the glass. Spring wind from March through May adds desert sand to blinds and HVAC returns. Swamp coolers pull that air straight inside and leave mineral streaks near vents, and hard groundwater spots shower glass and faucets with white scale that needs a descaler, not glass cleaner.",
+    "suburb.mariposa.homes": "Houses here run from about 1,790 to 3,012 square feet, usually with an open great room, tall windows facing the mesa, and several bathrooms to work through. In the established sections, where the community centers and pools are about ten years old, faucets and shower doors have had years of hard well water, and that white scale builds in layers unless it's taken down every visit. Whether you're in Mariposa Estates or Terra Alto, homesites up to an acre put a lot of open ground between the street and your door, so entry floors and runners take the brunt of it. Seasons at Monarch is still being built, and a newly finished house there often needs a post-construction clean before the furniture comes in.",
+    "suburb.mariposa.intro": "We provide residential house cleaning in Mariposa, and Sofia's four-person crew arrives ready for open-mesa dust. Out on this edge of town, nothing blocks spring gusts sweeping off the Jemez side, driving sand from graded lots into window tracks and sills. Across 240 local home visits since 2023, we have learned to budget extra time for Mariposa glass and tracks starting in March.",
+    "suburb.mariposa.local": "Spring is the hard season out here. From March through May the wind comes across the open mesa unbroken and scours sand off the graded lots, so grit packs into window tracks, sliding door rails and the sills on the windward side of the house, and we vacuum those tracks before we ever wipe glass. Homes next to the active construction phases also get fine site dust tracked in on shoes. Swamp coolers pull outside air straight in and leave dust on blinds and mineral streaks near the vents. August monsoon storms bring mud to the entry, and carpets hold wildfire smoke long after the sky clears, which is when a deep clean earns its keep.",
+    "suburb.placitas.homes": "Homes in Los Pastores, Anasazi Trails, Ranchos de Placitas, and The Overlook are mostly site-built, single-family houses on lots from three-quarter acre to several acres, built in southwest styles with stucco walls, deep-set window sills, and wide tile or stone floors. Big lots mean long driveways and open ground right up to the patio, so entries and mudrooms collect more dirt than you'd expect. Many of these houses run on private wells and septic systems, and we choose cleaning products with that in mind, keeping heavy bleach and harsh drain chemicals out of your plumbing. Open great rooms with high ceilings, ceiling fans, and tall windows need ladder work, and that's where we spend real time.",
+    "suburb.placitas.intro": "We clean houses in Placitas, where homes sit near 6,000 feet and seasonal weather hits harder than in the valley. That elevation brings fine dust during dry stretches, followed by snow and muddy boot grit once winter arrives. With 240 local cleanings completed since 2023, Sofia and our four-person crew tailor every Placitas visit to what the season tracks through your door.",
+    "suburb.placitas.local": "Placitas sits at roughly 6,000 feet, so winter brings real snow, and the cold months leave dried mud and gritty snowmelt across the tile at back doors and laundry entries. We work that grit out of the grout instead of mopping it around. Spring is the dustiest stretch: from March through May the wind drives fine sand past window seals onto sills, blinds, baseboards, and HVAC returns, and we wipe each by hand. August monsoon storms can turn a yard to mud in an afternoon, so we watch for spotting near entryways. Swamp coolers pull outside air straight indoors, leaving extra dust and mineral streaks along window tracks. After a smoke week, carpeted rooms hold the odor longest, and we give them more time.",
+    "services.cards.dusting": "Our dusting service is built for a house on the high desert. Between March and May, gusts carry grit off open lots and new construction, and it sifts in around door sweeps and window frames until shelves, blinds, and the tops of picture frames turn gray. We work through every surface by hand with microfiber, ledges and baseboards included, so your home holds that clean look longer between visits.",
+    "services.cards.bathroom": "Our bathroom cleaning takes on the mineral deposits that hard local water leaves behind. In air this dry, every drip evaporates in minutes and leaves a chalky ring around drains, on the shower door, and at the base of the faucet. We dissolve that scale, clean the toilet inside and out, scrub the tub and grout, and polish the mirrors, giving you a bathroom that looks and feels properly clean.",
+    "services.heroParagraphs": [
+      "Ivy Cleans carries out residential house cleaning in Rio Rancho. Sofia's team cleans Rio Rancho houses, townhomes, apartments, and rental units. We work through kitchens, bathrooms, tile and carpeted floors, and the fine desert dust that settles on window sills, ceiling fans, and shutters. Our crew is local and insured, a team of 4 led by Sofia, and we've served Rio Rancho since 2023. We wipe up the grit that spring wind pushes past the door seals, take the hard water spots off faucets and shower glass, and leave your home ready to live in. For a recurring visit or a one-time deep clean, describe your Rio Rancho home and we'll send you a price.",
+      "We've cleaned 240 homes in this market, from small apartments to big stucco houses out on the mesa, and each one got the same standard. We'll let you know when to expect us and which rooms we'll clean, and we'll flag problems such as a slider track packed with sand. The work doesn't change with the size of the job. We dust from top to bottom, clear grit from the floors, and take mineral scale off fixtures. That's how we clean in Rio Rancho.",
+      "Why is dust back on my sills two days after a spring windstorm? Is that white crust on my shower head ever coming off? Can someone clear the sand from my slider tracks?",
+      "Call our professional house cleaning company today and request a quote for your Rio Rancho home.",
+      "Call Ivy Cleans today, tell us which rooms need the most work, and get an estimate."
+    ],
+    "suburb.bernalillo.homes": "Houses here run roughly 1,100 to 2,700 square feet, and average build years across the area land between about 1993 and 2001. The older adobe-style homes have brick floors and exposed vigas. Brick is porous and uneven, so we vacuum the joints before any damp mop touches it and keep the water light so it isn't pushed into the mortar. Vigas gather dust along their tops where nobody looks, and we reach them with extension dusters. The newer streets of The Orchards and Del Webb Alegria are a different job, with younger fixtures, smoother floors, and shower glass that hard water hasn't etched yet. Drying chrome and glass on every visit keeps them that way, which is far easier than restoring them later.",
+    "suburb.bernalillo.intro": "We provide residential house cleaning in Bernalillo, sending our professional house cleaners to leave your home dusted, scrubbed, and ready to live in. Sofia leads our crew of 4, and this town keeps them adaptable. One day they're working around the vigas and brick floors of an older adobe-style house, and the next they're in a home built in the mid-2010s with newer finishes. We match products and methods to each surface, because what's safe on fresh tile can strip a sealed brick floor.",
+    "suburb.bernalillo.local": "With about 330 days of sun and 8.2 inches of rain a year, Bernalillo stays dry enough that mildew is rarely our problem. Dust is. In air this dry it never really settles, so it drifts in through doors and swamp coolers and lands on sills, blinds, and baseboards within days. From March through May the wind off the open West Mesa adds fine sand to the mix, and we work window tracks and HVAC returns harder in those months. August monsoon storms bring mud onto entryway floors, and hard well water leaves white scale on shower glass, so we use a descaler rather than plain glass cleaner. We've cleaned 240 homes in this market since we started serving Rio Rancho in 2023, and that pattern shows up in nearly every one.",
+    "services.cards.vacuuming": "Vacuuming in Rio Rancho means dealing with sand. Rock landscaping, dirt road shoulders, and dogs coming in from the backyard all track fine grit onto entry tile and into bedroom carpet, where it grinds at the fibers. After a summer monsoon storm, it shows up as dried mud. We go slowly over rugs, along baseboards, and under furniture edges, so your floors feel clean underfoot again.",
+    "suburb.albuquerque.homes": "Most of what we clean in Albuquerque is a detached single-family house somewhere between 1,700 and 2,000 square feet, and a lot of them were built in the late 1970s or 1980s. The oldest stock sits in the center of the city, around Nob Hill and Monte Vista, where older fittings, worn grout, and window tracks holding decades of grit take patience. Out on the northwest side, Taylor Ranch and Ladera West run newer, with open floor plans and long runs of tile or laminate that show every track of dust. In Tanoan, the gated golf community, we sort out gate access with you before the first visit so the day itself runs smoothly.",
+    "suburb.albuquerque.intro": "Ivy Cleans provides residential house cleaning across Albuquerque, from the oldest streets near the center to the new builds on the West Mesa. We've served Rio Rancho since 2023, and our crew of 4, led by Sofia, has cleaned 240 homes in this market. The thing that shapes the work most is the spring wind. From March into April, afternoon gusts of 20 to 30 mph push sand across the city, and it ends up on your sills, blinds, and floors.",
+    "suburb.albuquerque.local": "Spring is the hardest stretch. March and April winds drive sand into west-facing and exposed homes, so we spend longer on sills, blinds, and window glass until things calm down in May. On the lower West Mesa, new subdivisions keep going up, and homes beside active building sites collect a fine construction dust that settles on baseboards and inside cabinets. Closer to the Rio Grande bosque, the cottonwoods block some of that wind, but their cotton drifts onto porches and packs into screens. Throughout the year, minerals crust onto Albuquerque shower doors and taps, and ordinary glass spray doesn't remove them, so we use a descaler. Swamp coolers pull unfiltered air indoors, which means more dusting and mineral streaks to clear from window tracks.",
+    "services.cards.upholstery": "Upholstery cleaning matters here because desert dust settles into fabric as readily as it settles on tables. It works into sofa cushions, fabric dining chairs, and headboards, and the static from dry winter air holds pet hair and lint in the weave. We vacuum seams and crevices and spot treat the marks that come with daily use, so your furniture looks fresher and the room smells cleaner.",
+    "suburb.loma-colorado.homes": "Most of Loma Colorado was built by Pulte beginning in the early 2000s, and you can see it in the Mediterranean and pueblo-style homes spread across nine neighborhoods. The early sections include starter homes, while gated Tres Colinas has many houses over 3,000 square feet and Meridian is the luxury gated section. A house in Loma Colorado East Unit 4 and one in Meridian need different plans, so we don't clean them from the same checklist. In the larger houses, the extra bathrooms and long runs of baseboard are what add time. In homes from the earliest phases, original faucets and shower doors have been taking on hard water scale for two decades, and that buildup needs patient work. We've cleaned 240 homes in this market.",
+    "suburb.loma-colorado.intro": "We clean houses throughout Loma Colorado, and the trees and shrubs planted when these neighborhoods went in during the early 2000s shape a lot of our work here. That landscaping has grown up, and it drops pollen and plant debris onto window sills, screens, and the tile just inside your front door. Sofia and three other cleaners have worked in Rio Rancho since 2023, so we know which sills and tracks fill up first.",
+    "suburb.loma-colorado.local": "The mature trees and shrubs along Loma Colorado's streets shed pollen and plant debris that collects on window sills, screens, and patio doors, and it gets carried inside on shoes and pets. In spring that pollen lands on top of the West Mesa wind season, when March through May gusts push fine desert grit into blinds, baseboards, and HVAC return grilles. For allergy-sensitive households, that stretch is when weekly cleaning visits make the most difference. Homes running swamp coolers pull unfiltered outside air straight in, so dust settles faster and window tracks pick up mineral streaks. August monsoon storms bring mud to entryway tile, and when wildfire smoke drifts through, carpet holds the odor long after the air outside clears, so we give those rooms extra attention.",
+    "service.deep-cleaning.local": "Hard water changes a deep clean in Rio Rancho more than anything else. Local deep-well tap water runs near 14 grains per gallon, leaving chalky mineral rings on shower doors, faucets, and sink rims that ordinary glass cleaner only smears. We break that scale down with a descaler before polishing fixtures. The other big job is windblown grit. Between March and May, gusts across the West Mesa pack fine sand into window tracks, blinds, and HVAC returns. In Northern Meadows and Cabezon, our crew vacuums tracks dry before wiping so sand never turns to paste. Operating locally since 2023, Sofia and her four cleaners have completed 240 residential visits here.",
+    "service.airbnb-cleaning.local": "Turning over short-term rentals in Rio Rancho since 2023 has taught us what guests spot first: hard-water haze. Because municipal wells draw water around 14 grains per gallon, a busy guest bath develops white scale on shower glass and chrome between checkouts, and glass spray alone leaves streaks. Led by Sofia, our four cleaners carry a descaler on every turnover and tackle bath glass first. Spring wind is the second challenge. Between March and May, West Mesa grit settles on sills, blinds, and tracks even when a rental sat vacant, so we wipe them every visit. Across 240 local cleanings from Loma Colorado to Northern Meadows, that routine keeps reviews strong.",
+    "suburb.northern-meadows.homes": "Most houses here went up in the 2000s, and the neighborhood is largely built out. They run from about 893 to 2,570 square feet with two to four bedrooms, so a two-bedroom in Park West Village and a four-bedroom in Northern Meadows East get different visits. The East section is medium to large single-family homes built in 2000 or later, where the faucets, shower doors, and tile have lived with hard water for close to two decades. Homes in Northview at Northern Meadows and Sunrise Village at Northern Meadows tend to share that age, with carpet in bedrooms and tile through the kitchen. We've cleaned 240 homes in this market, and in houses this age the shower glass and faucet bases are where extra time pays off.",
+    "suburb.northern-meadows.intro": "We provide residential house cleaning in Northern Meadows, and Sofia leads our crew of four through your home room by room. We've served Rio Rancho since 2023. The HOA keeps up the front-yard landscaping in many phases here, so we don't spend your visit on yard debris. Our time goes where the dust actually ends up: the sills, the baseboards, and both sides of the glass facing that open mesa wind.",
+    "suburb.northern-meadows.local": "Recent residential building around Northern Meadows still leaves open lots nearby, and fine dust from those graded stretches drifts into surrounding homes. If you just finished a remodel or moved into a newer build, our post-construction cleaning clears grit from window tracks, vents, and cabinet shelves before it settles into everything. From March through May the West Mesa wind drives sand onto sills, blinds, and HVAC returns. Homes with a swamp cooler pull that outside air straight in, and we wipe the mineral streaks that build up along window tracks and near the cooler vents. Hard water scales shower glass fast, so we bring a descaler rather than glass cleaner. August monsoon storms track mud onto entry floors.",
+    "service.standard-cleaning.local": "Our team handles Standard Cleaning across Rio Rancho with two local problems in mind. First is mineral-heavy well water averaging 14 grains per gallon: white scale builds on shower glass, faucets, and sinks between visits, and regular glass spray leaves it smeared. We treat scale in every bathroom on every visit. Second is West Mesa spring wind. From March through May, fine grit settles on sills, blinds, baseboards, and HVAC returns faster than most homeowners expect, so we dust those surfaces on each recurring pass instead of waiting for a deep clean. Sofia's 4-person crew has cleaned 240 Rio Rancho homes since 2023, from Cabezon to Northern Meadows.",
+    "service.apartment-cleaning.local": "Since 2023, our crew has cleaned apartments and condos across Rio Rancho, and shower glass is always the first surface we check. Local well water carries roughly 14 grains per gallon of dissolved minerals, coating shower doors, faucets, and sink rims faster than newcomers expect. Sofia's four-person team brings a descaler to every unit. The second issue is desert grit. Spring winds off the West Mesa push fine sand into sliding door rails and window frames from March through May, so we vacuum tracks and wipe sills on every spring pass, whether your rental sits near Loma Colorado or out by Northern Meadows. We have finished 240 home cleanings across the market.",
+    "service.pre-listing-cleaning.local": "On a Rio Rancho home going on the market, 14-grain well water shows up first in the bathrooms. Buyers open the door at a showing, and white mineral scale on shower glass or faucets reads like deferred maintenance. We run a dedicated descaling step instead of wiping over spots with glass spray. Timing matters too. Many sellers list during spring, right when March-to-May West Mesa winds pack fine grit into window tracks and blinds, so we detail those surfaces as close to photo day as possible. Since 2023, Sofia and our four-person crew have prepped and cleaned 240 local homes from Loma Colorado to Northern Meadows.",
+    "suburb.los-ranchos-de-albuquerque.homes": "From Tinnin Farms to Caballero Ranchitos Subd to Rob Lee Meadows, one street can hold a historic adobe ranch house and the next a newer Pueblo-style estate on an acre or more of irrigated land. In older homes we work around exposed vigas, which gather dust and cobwebs along every beam, and kiva fireplaces whose rounded plaster hearths want a soft brush and a light hand. Adobe walls shed a fine grit of their own onto sills and floors. Custom builds run larger, with tall ceilings, wide tile or stone floors, and more bathrooms to get through. Across our 240 local home cleanings since 2023, few neighborhoods vary as much from door to door as Los Ranchos.",
+    "suburb.los-ranchos-de-albuquerque.intro": "We clean houses in Los Ranchos de Albuquerque, and the first thing our crew checks at the door is what came in on someone's boots. Agricultural zoning here means a lot of our customers keep horses or chickens a short walk from the back door, so entryways and mudroom floors carry hay, hair, and barn dirt most days of the week. Sofia leads our four-person crew, and we plan every visit around the path from the paddock to the kitchen.",
+    "suburb.los-ranchos-de-albuquerque.local": "Homes near the bosque collect cottonwood fluff in late spring, and it drifts onto porches, packs into window screens, and rides in on shoes with dust from the dirt trails and equestrian paths. When the acequia water comes through and yards are irrigated, entryways turn muddy, so we work mats, thresholds, and tile from the door inward. Spring wind off the West Mesa adds fine grit to sills, blinds, and baseboards, and homes running swamp coolers pull that dust straight inside, often leaving mineral streaks near vents and window tracks. Local mineral deposits appear quickly on bathroom glass and taps, so we remove them on every visit. That steady dust is the case for regular house cleaning over a once-a-year spring push.",
+    "service.post-construction-cleaning.local": "Post-construction and renovation cleaning in Rio Rancho has to account for West Mesa wind. From March through May, wind-driven sand slips through every open gap during a remodel and layers over drywall dust inside window tracks, sills, and HVAC returns, so we detail those last. Hard water is the second catch. Contractors test newly installed plumbing with local 14-grain well water, leaving white mineral spots on brand-new shower glass before you even move in. We clear that scale with a descaler instead of glass cleaner. Sofia's four-person team has served local homeowners since 2023 across 240 jobs, from Loma Colorado to Northern Meadows."
+  },
+  "phoneHref": "tel:5053703855",
+  "stateName": "New Mexico",
+  "phoneDisplay": "(505) 370-3855",
+  "hasSuburbPages": true
+}

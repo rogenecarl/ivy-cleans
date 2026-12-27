@@ -1,0 +1,3909 @@
+{
+  "ops": {
+    "zips": [
+      "75069",
+      "75070",
+      "75071",
+      "75072"
+    ],
+    "crewLead": "Elena",
+    "crewSize": 4,
+    "recruiting": {
+      "enabled": true,
+      "jobTypes": [
+        "Standard cleaning",
+        "Deep cleaning",
+        "Move-out cleaning"
+      ],
+      "payModel": "per_job",
+      "jobsPerWeek": 30,
+      "payPerJobLow": 50,
+      "openingStatus": "open",
+      "payPerJobHigh": 125,
+      "openingPostedOn": "2026-12-03",
+      "cleanerRequirements": [
+        "A smartphone to receive job offers",
+        "Reliable transportation"
+      ],
+      "openingValidThrough": "2027-03-31",
+      "partnerRequirements": [
+        "General liability insurance",
+        "A registered business",
+        "A crew of at least two cleaners"
+      ],
+      "partnerVolumePerWeek": 20
+    },
+    "homesCleaned": 280,
+    "servingSince": "2023",
+    "serviceAreaBusiness": true
+  },
+  "city": "McKinney",
+  "maps": {
+    "home": null,
+    "front": null,
+    "contact": null
+  },
+  "links": {
+    "suburb.allen.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Allen"
+      }
+    ],
+    "suburb.frisco.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning"
+      }
+    ],
+    "suburb.frisco.local": [
+      {
+        "href": "/services/move-in-move-out-cleaning",
+        "anchor": "our move-in cleaning"
+      },
+      {
+        "href": "/services/post-construction-cleaning",
+        "anchor": "our post-construction cleaning"
+      },
+      {
+        "href": "/services/airbnb-cleaning",
+        "anchor": "our Airbnb cleaning"
+      }
+    ],
+    "suburb.melissa.homes": [
+      {
+        "href": "/services/move-in-move-out-cleaning",
+        "anchor": "Moving into a new build"
+      }
+    ],
+    "suburb.melissa.local": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "the easier window for a deep clean"
+      }
+    ],
+    "suburb.prosper.homes": [
+      {
+        "href": "/services/move-in-move-out-cleaning",
+        "anchor": "a move-in clean"
+      }
+    ],
+    "suburb.prosper.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Prosper"
+      }
+    ],
+    "suburb.fairview.local": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "a deep clean"
+      },
+      {
+        "href": "/services/pre-listing-cleaning",
+        "anchor": "a pre-listing clean before photos"
+      }
+    ],
+    "suburb.princeton.local": [
+      {
+        "href": "/services/move-in-move-out-cleaning",
+        "anchor": "a move-out cleaning handles the house you’re leaving"
+      }
+    ],
+    "suburb.craig-ranch.homes": [
+      {
+        "href": "/services/post-construction-cleaning",
+        "anchor": "shedding construction dust"
+      }
+    ],
+    "suburb.craig-ranch.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Craig Ranch"
+      }
+    ],
+    "suburb.craig-ranch.local": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "showers and grout lines grow mildew"
+      }
+    ],
+    "suburb.trinity-falls.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Trinity Falls"
+      }
+    ],
+    "suburb.trinity-falls.local": [
+      {
+        "href": "/services/post-construction-cleaning",
+        "anchor": "a post-construction clean"
+      }
+    ],
+    "service.deep-cleaning.local": [
+      {
+        "href": "/stonebridge-ranch",
+        "anchor": "Stonebridge Ranch"
+      },
+      {
+        "href": "/craig-ranch",
+        "anchor": "Craig Ranch"
+      },
+      {
+        "href": "/prosper",
+        "anchor": "Prosper"
+      },
+      {
+        "href": "/book-now",
+        "anchor": "request a quote"
+      }
+    ],
+    "service.airbnb-cleaning.local": [
+      {
+        "href": "/historic-downtown-mckinney",
+        "anchor": "the Historic Downtown square"
+      },
+      {
+        "href": "/craig-ranch",
+        "anchor": "in Craig Ranch"
+      },
+      {
+        "href": "/frisco",
+        "anchor": "Frisco"
+      },
+      {
+        "href": "/allen",
+        "anchor": "Allen"
+      }
+    ],
+    "suburb.stonebridge-ranch.local": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "the better time for a deep clean"
+      }
+    ],
+    "service.standard-cleaning.local": [
+      {
+        "href": "/allen",
+        "anchor": "Allen"
+      },
+      {
+        "href": "/fairview",
+        "anchor": "Fairview"
+      },
+      {
+        "href": "/historic-downtown-mckinney",
+        "anchor": "Historic Downtown McKinney"
+      }
+    ],
+    "service.apartment-cleaning.local": [
+      {
+        "href": "/craig-ranch",
+        "anchor": "apartments in Craig Ranch"
+      },
+      {
+        "href": "/frisco",
+        "anchor": "Frisco"
+      },
+      {
+        "href": "/historic-downtown-mckinney",
+        "anchor": "lofts near downtown McKinney"
+      }
+    ],
+    "service.pre-listing-cleaning.local": [
+      {
+        "href": "/stonebridge-ranch",
+        "anchor": "Stonebridge Ranch"
+      },
+      {
+        "href": "/fairview",
+        "anchor": "Fairview"
+      },
+      {
+        "href": "/prosper",
+        "anchor": "Prosper"
+      },
+      {
+        "href": "/historic-downtown-mckinney",
+        "anchor": "downtown McKinney"
+      }
+    ],
+    "suburb.historic-downtown-mckinney.homes": [
+      {
+        "href": "/services/apartment-cleaning",
+        "anchor": "downtown lofts and condos"
+      }
+    ],
+    "service.post-construction-cleaning.local": [
+      {
+        "href": "/trinity-falls",
+        "anchor": "Trinity Falls"
+      },
+      {
+        "href": "/melissa",
+        "anchor": "Melissa"
+      },
+      {
+        "href": "/princeton",
+        "anchor": "Princeton"
+      },
+      {
+        "href": "/stonebridge-ranch",
+        "anchor": "Stonebridge Ranch"
+      }
+    ],
+    "suburb.allen.local": [
+      {
+        "href": "/services/pre-listing-cleaning",
+        "anchor": "a pre-listing clean"
+      }
+    ],
+    "suburb.historic-downtown-mckinney.local": [
+      {
+        "href": "/services/airbnb-cleaning",
+        "anchor": "our Airbnb turnover cleaning"
+      }
+    ]
+  },
+  "phone": "972-435-9239",
+  "state": "TX",
+  "claims": [
+    {
+      "id": "allen:area:allen",
+      "area": "allen",
+      "kind": "area",
+      "text": "Allen",
+      "status": "confirmed",
+      "sources": [
+        "S18",
+        "S25",
+        "S32"
+      ]
+    },
+    {
+      "id": "allen:subdivision:twin-creeks",
+      "area": "allen",
+      "kind": "subdivision",
+      "text": "Twin Creeks",
+      "status": "confirmed",
+      "sources": [
+        "S25",
+        "S26"
+      ]
+    },
+    {
+      "id": "allen:subdivision:wimberly-place",
+      "area": "allen",
+      "kind": "subdivision",
+      "text": "Wimberly Place",
+      "reason": "the map places it 172 miles from the city",
+      "status": "unconfirmed",
+      "sources": [
+        "S26"
+      ]
+    },
+    {
+      "id": "allen:subdivision:montgomery-farm",
+      "area": "allen",
+      "kind": "subdivision",
+      "text": "Montgomery Farm",
+      "status": "confirmed",
+      "sources": [
+        "S26"
+      ]
+    },
+    {
+      "id": "allen:subdivision:starcreek",
+      "area": "allen",
+      "kind": "subdivision",
+      "text": "StarCreek",
+      "status": "confirmed",
+      "sources": [
+        "S28"
+      ]
+    },
+    {
+      "id": "allen:subdivision:saddleridge",
+      "area": "allen",
+      "kind": "subdivision",
+      "text": "Saddleridge",
+      "status": "confirmed",
+      "sources": [
+        "S29"
+      ]
+    },
+    {
+      "id": "allen:subdivision:shaddock-park",
+      "area": "allen",
+      "kind": "subdivision",
+      "text": "Shaddock Park",
+      "status": "confirmed",
+      "sources": [
+        "S30"
+      ]
+    },
+    {
+      "id": "allen:subdivision:lost-creek-ranch",
+      "area": "allen",
+      "kind": "subdivision",
+      "text": "Lost Creek Ranch",
+      "reason": "the map places it 41 miles from the city",
+      "status": "unconfirmed",
+      "sources": [
+        "S31"
+      ]
+    },
+    {
+      "id": "allen:subdivision:the-landings",
+      "area": "allen",
+      "kind": "subdivision",
+      "text": "The Landings",
+      "status": "confirmed",
+      "sources": [
+        "S40"
+      ]
+    },
+    {
+      "id": "allen:subdivision:upper-preston-lake",
+      "area": "allen",
+      "kind": "subdivision",
+      "text": "Upper Preston Lake",
+      "status": "confirmed",
+      "sources": [
+        "S41"
+      ]
+    },
+    {
+      "id": "allen:housing:allen-s-housing-has-a-median-construction-year-around-2003-with-older-1980s-brick-homes-concentrated-east-of-us-75-near-downtown-and-larger-master-planned-communities-with-newer-construction-built-out-to-the-west-typical-single-family-homes-run-around-2-891-square-feet-though-new-construction-floor-plans-in-allen-have-trimmed-down-to-roughly-1-986-square-feet",
+      "area": "allen",
+      "kind": "housing",
+      "text": "Allen's housing has a median construction year around 2003, with older 1980s brick homes concentrated east of US-75 near downtown and larger master-planned communities with newer construction built out to the west; typical single-family homes run around 2,891 square feet, though new-construction floor plans in Allen have trimmed down to roughly 1,986 square feet.",
+      "status": "confirmed",
+      "sources": [
+        "S33",
+        "S36",
+        "S25",
+        "S34",
+        "S35"
+      ]
+    },
+    {
+      "id": "allen:condition:allen-sits-on-blackland-prairie-with-deep-heavy-black-clay-soils-that-expand-and-contract-and-produce-fine-dark-clay-dust",
+      "area": "allen",
+      "kind": "condition",
+      "text": "Allen sits on Blackland Prairie with deep, heavy black-clay soils that expand and contract and produce fine, dark clay dust.",
+      "status": "confirmed",
+      "sources": [
+        "S38",
+        "S39",
+        "S36"
+      ]
+    },
+    {
+      "id": "allen:condition:western-allen-s-ongoing-residential-development-adds-construction-dust-cement-chalk-and-disturbed-clay-to-the-air-and-homes-near-active-construction-see-faster-particulate-buildup-than-those-in-established-central-allen",
+      "area": "allen",
+      "kind": "condition",
+      "text": "Western Allen's ongoing residential development adds construction dust — cement, chalk, and disturbed clay — to the air, and homes near active construction see faster particulate buildup than those in established central Allen.",
+      "status": "confirmed",
+      "sources": [
+        "S39"
+      ]
+    },
+    {
+      "id": "fairview:area:fairview",
+      "area": "fairview",
+      "kind": "area",
+      "text": "Fairview",
+      "status": "confirmed",
+      "sources": [
+        "S17",
+        "S19",
+        "S32",
+        "S42",
+        "S43",
+        "S44",
+        "S45",
+        "S46",
+        "S47",
+        "S48",
+        "S49",
+        "S50",
+        "S51"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:oakwood-estates",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "Oakwood Estates",
+      "reason": "the map places it 139 miles from the city",
+      "status": "unconfirmed",
+      "sources": [
+        "S42",
+        "S46"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:heritage-ranch",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "Heritage Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S42",
+        "S43"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:chamberlain-place",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "Chamberlain Place",
+      "status": "confirmed",
+      "sources": [
+        "S42",
+        "S44"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:wellington-park-estates",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "Wellington Park Estates",
+      "status": "confirmed",
+      "sources": [
+        "S42"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:stone-creek-estates",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "Stone Creek Estates",
+      "status": "confirmed",
+      "sources": [
+        "S45"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:stone-creek",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "Stone Creek",
+      "status": "confirmed",
+      "sources": [
+        "S46"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:ascot-heath",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "Ascot Heath",
+      "status": "confirmed",
+      "sources": [
+        "S46"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:the-woods-of-ascot-heath",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "The Woods of Ascot Heath",
+      "status": "confirmed",
+      "sources": [
+        "S46"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:tranquility-farms",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "Tranquility Farms",
+      "status": "confirmed",
+      "sources": [
+        "S46"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:river-oaks-one",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "River Oaks One",
+      "status": "confirmed",
+      "sources": [
+        "S46"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:river-oaks-two",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "River Oaks Two",
+      "status": "confirmed",
+      "sources": [
+        "S46"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:villas-in-the-park",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "Villas in the Park",
+      "status": "confirmed",
+      "sources": [
+        "S47"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:village-of-fairview",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "Village of Fairview",
+      "status": "confirmed",
+      "sources": [
+        "S47"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:cypress-crossing",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "Cypress Crossing",
+      "status": "confirmed",
+      "sources": [
+        "S47"
+      ]
+    },
+    {
+      "id": "fairview:subdivision:sloan-creek",
+      "area": "fairview",
+      "kind": "subdivision",
+      "text": "Sloan Creek",
+      "status": "confirmed",
+      "sources": [
+        "S47"
+      ]
+    },
+    {
+      "id": "fairview:housing:properties-in-fairview-are-often-stately-and-custom-built-from-brick-on-lots-ranging-from-a-quarter-acre-to-one-acre-or-more-with-housing-that-tends-to-be-larger-than-in-neighboring-cities-the-town-mixes-luxury-estates-on-acreage-and-newer-planned-developments-with-established-neighborhoods",
+      "area": "fairview",
+      "kind": "housing",
+      "text": "Properties in Fairview are often stately and custom-built from brick on lots ranging from a quarter acre to one acre or more, with housing that tends to be larger than in neighboring cities. The town mixes luxury estates on acreage and newer planned developments with established neighborhoods.",
+      "status": "confirmed",
+      "sources": [
+        "S42",
+        "S44",
+        "S45",
+        "S48",
+        "S50"
+      ]
+    },
+    {
+      "id": "fairview:condition:some-fairview-homes-rely-on-well-water-rather-than-city-utilities",
+      "area": "fairview",
+      "kind": "condition",
+      "text": "Some Fairview homes rely on well water rather than city utilities",
+      "status": "confirmed",
+      "sources": [
+        "S48"
+      ]
+    },
+    {
+      "id": "fairview:condition:fairview-properties-often-sit-on-large-wooded-or-acreage-lots-with-mature-trees",
+      "area": "fairview",
+      "kind": "condition",
+      "text": "Fairview properties often sit on large, wooded or acreage lots with mature trees",
+      "status": "confirmed",
+      "sources": [
+        "S42",
+        "S44"
+      ]
+    },
+    {
+      "id": "frisco:area:frisco",
+      "area": "frisco",
+      "kind": "area",
+      "text": "Frisco",
+      "status": "confirmed",
+      "sources": [
+        "S17",
+        "S52",
+        "S53",
+        "S54",
+        "S55",
+        "S56",
+        "S57",
+        "S58",
+        "S59",
+        "S60",
+        "S61",
+        "S62",
+        "S63",
+        "S64",
+        "S65",
+        "S66",
+        "S67",
+        "S68",
+        "S69",
+        "S70",
+        "S71"
+      ]
+    },
+    {
+      "id": "frisco:subdivision:phillips-creek-ranch",
+      "area": "frisco",
+      "kind": "subdivision",
+      "text": "Phillips Creek Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S52",
+        "S53"
+      ]
+    },
+    {
+      "id": "frisco:subdivision:starwood",
+      "area": "frisco",
+      "kind": "subdivision",
+      "text": "Starwood",
+      "status": "confirmed",
+      "sources": [
+        "S52",
+        "S54",
+        "S56"
+      ]
+    },
+    {
+      "id": "frisco:subdivision:hollyhock",
+      "area": "frisco",
+      "kind": "subdivision",
+      "text": "Hollyhock",
+      "status": "confirmed",
+      "sources": [
+        "S52",
+        "S57"
+      ]
+    },
+    {
+      "id": "frisco:subdivision:panther-creek",
+      "area": "frisco",
+      "kind": "subdivision",
+      "text": "Panther Creek",
+      "status": "confirmed",
+      "sources": [
+        "S52"
+      ]
+    },
+    {
+      "id": "frisco:subdivision:the-grove",
+      "area": "frisco",
+      "kind": "subdivision",
+      "text": "The Grove",
+      "status": "confirmed",
+      "sources": [
+        "S54",
+        "S55"
+      ]
+    },
+    {
+      "id": "frisco:subdivision:richwoods",
+      "area": "frisco",
+      "kind": "subdivision",
+      "text": "Richwoods",
+      "status": "confirmed",
+      "sources": [
+        "S54"
+      ]
+    },
+    {
+      "id": "frisco:subdivision:chapel-creek",
+      "area": "frisco",
+      "kind": "subdivision",
+      "text": "Chapel Creek",
+      "status": "confirmed",
+      "sources": [
+        "S54"
+      ]
+    },
+    {
+      "id": "frisco:subdivision:edgestone-at-legacy",
+      "area": "frisco",
+      "kind": "subdivision",
+      "text": "Edgestone at Legacy",
+      "status": "confirmed",
+      "sources": [
+        "S55"
+      ]
+    },
+    {
+      "id": "frisco:subdivision:newman-village",
+      "area": "frisco",
+      "kind": "subdivision",
+      "text": "Newman Village",
+      "status": "confirmed",
+      "sources": [
+        "S56",
+        "S57"
+      ]
+    },
+    {
+      "id": "frisco:subdivision:lexington-frisco",
+      "area": "frisco",
+      "kind": "subdivision",
+      "text": "Lexington Frisco",
+      "status": "confirmed",
+      "sources": [
+        "S58"
+      ]
+    },
+    {
+      "id": "frisco:subdivision:stonebriar",
+      "area": "frisco",
+      "kind": "subdivision",
+      "text": "Stonebriar",
+      "status": "confirmed",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "id": "frisco:subdivision:plantation-resort",
+      "area": "frisco",
+      "kind": "subdivision",
+      "text": "Plantation Resort",
+      "status": "confirmed",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "id": "frisco:housing:frisco-s-housing-stock-is-relatively-new-with-median-year-built-figures-across-sources-ranging-from-the-mid-2000s-to-mid-2010s-and-nearly-half-of-all-homes-built-since-2010-housing-ranges-from-master-planned-community-single-family-homes-to-gated-luxury-estates-and-custom-homes-on-large-lots",
+      "area": "frisco",
+      "kind": "housing",
+      "text": "Frisco's housing stock is relatively new, with median year-built figures across sources ranging from the mid-2000s to mid-2010s and nearly half of all homes built since 2010; housing ranges from master-planned-community single-family homes to gated luxury estates and custom homes on large lots.",
+      "status": "confirmed",
+      "sources": [
+        "S55",
+        "S59",
+        "S61",
+        "S62",
+        "S63",
+        "S64",
+        "S65"
+      ]
+    },
+    {
+      "id": "frisco:condition:frisco-was-historically-open-blackland-prairie-farmland-with-little-tree-canopy-to-shelter-homes",
+      "area": "frisco",
+      "kind": "condition",
+      "text": "Frisco was historically open blackland prairie farmland with little tree canopy to shelter homes.",
+      "status": "confirmed",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "id": "frisco:condition:hoa-communities-in-frisco-are-serious-about-exterior-appearances",
+      "area": "frisco",
+      "kind": "condition",
+      "text": "HOA communities in Frisco are serious about exterior appearances.",
+      "status": "confirmed",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "id": "frisco:condition:even-newer-gutter-systems-in-master-planned-ranch-communities-pack-with-wind-driven-dust-and-debris-within-months-without-guards",
+      "area": "frisco",
+      "kind": "condition",
+      "text": "Even newer gutter systems in master-planned ranch communities pack with wind-driven dust and debris within months without guards.",
+      "status": "confirmed",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "id": "frisco:condition:stonebriar-and-the-plantation-resort-area-have-larger-lots-with-mature-landscaping-that-collect-more-debris",
+      "area": "frisco",
+      "kind": "condition",
+      "text": "Stonebriar and the Plantation Resort area have larger lots with mature landscaping that collect more debris.",
+      "status": "confirmed",
+      "sources": [
+        "S68"
+      ]
+    },
+    {
+      "id": "frisco:condition:frisco-is-still-under-active-new-home-construction-producing-ongoing-post-construction-dust-in-new-builds",
+      "area": "frisco",
+      "kind": "condition",
+      "text": "Frisco is still under active new-home construction, producing ongoing post-construction dust in new builds.",
+      "status": "confirmed",
+      "sources": [
+        "S67",
+        "S70"
+      ]
+    },
+    {
+      "id": "frisco:condition:frisco-move-ins-are-frequently-into-recent-new-construction-where-sheetrock-dust-settles-into-vents-and-surfaces-despite-the-home-being-new",
+      "area": "frisco",
+      "kind": "condition",
+      "text": "Frisco move-ins are frequently into recent new construction, where sheetrock dust settles into vents and surfaces despite the home being new.",
+      "status": "confirmed",
+      "sources": [
+        "S71"
+      ]
+    },
+    {
+      "id": "prosper:area:prosper",
+      "area": "prosper",
+      "kind": "area",
+      "text": "Prosper",
+      "status": "confirmed",
+      "sources": [
+        "S72",
+        "S73",
+        "S74",
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S83",
+        "S84",
+        "S85"
+      ]
+    },
+    {
+      "id": "prosper:subdivision:windsong-ranch",
+      "area": "prosper",
+      "kind": "subdivision",
+      "text": "Windsong Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S72",
+        "S73"
+      ]
+    },
+    {
+      "id": "prosper:subdivision:star-trail",
+      "area": "prosper",
+      "kind": "subdivision",
+      "text": "Star Trail",
+      "status": "confirmed",
+      "sources": [
+        "S74"
+      ]
+    },
+    {
+      "id": "prosper:subdivision:whitley-place",
+      "area": "prosper",
+      "kind": "subdivision",
+      "text": "Whitley Place",
+      "status": "confirmed",
+      "sources": [
+        "S72"
+      ]
+    },
+    {
+      "id": "prosper:subdivision:gentle-creek-estates",
+      "area": "prosper",
+      "kind": "subdivision",
+      "text": "Gentle Creek Estates",
+      "status": "confirmed",
+      "sources": [
+        "S75",
+        "S77"
+      ]
+    },
+    {
+      "id": "prosper:subdivision:lakes-of-prosper",
+      "area": "prosper",
+      "kind": "subdivision",
+      "text": "Lakes of Prosper",
+      "status": "confirmed",
+      "sources": [
+        "S72",
+        "S76"
+      ]
+    },
+    {
+      "id": "prosper:subdivision:lakes-of-la-cima",
+      "area": "prosper",
+      "kind": "subdivision",
+      "text": "Lakes of La Cima",
+      "status": "confirmed",
+      "sources": [
+        "S77"
+      ]
+    },
+    {
+      "id": "prosper:subdivision:christie-farms",
+      "area": "prosper",
+      "kind": "subdivision",
+      "text": "Christie Farms",
+      "status": "confirmed",
+      "sources": [
+        "S77"
+      ]
+    },
+    {
+      "id": "prosper:subdivision:amberwood-farms",
+      "area": "prosper",
+      "kind": "subdivision",
+      "text": "Amberwood Farms",
+      "status": "confirmed",
+      "sources": [
+        "S88"
+      ]
+    },
+    {
+      "id": "prosper:subdivision:mirabella",
+      "area": "prosper",
+      "kind": "subdivision",
+      "text": "Mirabella",
+      "status": "confirmed",
+      "sources": [
+        "S87",
+        "S89"
+      ]
+    },
+    {
+      "id": "prosper:subdivision:park-place",
+      "area": "prosper",
+      "kind": "subdivision",
+      "text": "Park Place",
+      "status": "confirmed",
+      "sources": [
+        "S86"
+      ]
+    },
+    {
+      "id": "prosper:subdivision:quail-lake",
+      "area": "prosper",
+      "kind": "subdivision",
+      "text": "Quail Lake",
+      "status": "confirmed",
+      "sources": [
+        "S88"
+      ]
+    },
+    {
+      "id": "prosper:subdivision:lakes-at-legacy",
+      "area": "prosper",
+      "kind": "subdivision",
+      "text": "Lakes at Legacy",
+      "status": "confirmed",
+      "sources": [
+        "S88"
+      ]
+    },
+    {
+      "id": "prosper:housing:housing-in-prosper-is-overwhelmingly-new-construction-with-average-home-sizes-consistently-around-3-500-3-600-square-feet-and-a-typical-home-built-around-2019-development-is-concentrated-west-of-preston-road-in-large-master-planned-communities-while-areas-east-of-preston-and-around-prosper-town-center-mix-older-brick-homes-pockets-of-acreage-properties-and-mature-trees-reflecting-the-town-s-agricultural-past",
+      "area": "prosper",
+      "kind": "housing",
+      "text": "Housing in Prosper is overwhelmingly new construction, with average home sizes consistently around 3,500–3,600 square feet and a typical home built around 2019. Development is concentrated west of Preston Road in large master-planned communities, while areas east of Preston and around Prosper Town Center mix older brick homes, pockets of acreage properties, and mature trees reflecting the town's agricultural past.",
+      "reason": "West-of-Preston concentration, typical 2019 build year, and older brick homes near Town Center are stated, but \"overwhelmingly\" new and the 2015 size figure are not fully shown in the quoted lines.",
+      "status": "unconfirmed",
+      "sources": [
+        "S77",
+        "S78",
+        "S79",
+        "S80",
+        "S81",
+        "S82",
+        "S83"
+      ]
+    },
+    {
+      "id": "prosper:condition:heavy-new-construction-activity-across-a-rapidly-growing-27-square-mile-town-with-over-71-000-new-residents-added-in-the-past-decade-and-widespread-residential-construction",
+      "area": "prosper",
+      "kind": "condition",
+      "text": "Heavy new-construction activity across a rapidly growing, 27-square-mile town with over 71,000 new residents added in the past decade and widespread residential construction",
+      "reason": "The 27-square-mile size and rapid growth pattern appear, but the 71,000 new residents figure is not in the quoted lines.",
+      "status": "unconfirmed",
+      "sources": [
+        "S84",
+        "S85"
+      ]
+    },
+    {
+      "id": "prosper:condition:several-named-developments-are-explicitly-gated-park-place-mirabella-quail-lake",
+      "area": "prosper",
+      "kind": "condition",
+      "text": "Several named developments are explicitly gated (Park Place, Mirabella, Quail Lake)",
+      "status": "confirmed",
+      "sources": [
+        "S86",
+        "S87",
+        "S88"
+      ]
+    },
+    {
+      "id": "prosper:condition:numerous-subdivisions-are-built-around-lakes-ponds-and-creek-features",
+      "area": "prosper",
+      "kind": "condition",
+      "text": "Numerous subdivisions are built around lakes, ponds, and creek features",
+      "status": "confirmed",
+      "sources": [
+        "S88",
+        "S89"
+      ]
+    },
+    {
+      "id": "prosper:condition:mature-tree-canopy-in-older-established-pockets-in-contrast-to-new-builds",
+      "area": "prosper",
+      "kind": "condition",
+      "text": "Mature tree canopy in older established pockets, in contrast to new builds",
+      "status": "confirmed",
+      "sources": [
+        "S77",
+        "S88"
+      ]
+    },
+    {
+      "id": "prosper:condition:select-pockets-of-custom-homes-and-estate-properties-on-larger-lots-particularly-in-gentle-creek-estates-christie-farms-and-amberwood-farms",
+      "area": "prosper",
+      "kind": "condition",
+      "text": "Select pockets of custom homes and estate properties on larger lots, particularly in Gentle Creek Estates, Christie Farms, and Amberwood Farms",
+      "reason": "Custom homes and estates are mentioned with Gentle Creek Estates and Amberwood Farms, but Christie Farms does not appear in the quoted lines.",
+      "status": "unconfirmed",
+      "sources": [
+        "S77",
+        "S88"
+      ]
+    },
+    {
+      "id": "melissa:area:melissa",
+      "area": "melissa",
+      "kind": "area",
+      "text": "Melissa",
+      "status": "confirmed",
+      "sources": [
+        "S17",
+        "S90",
+        "S91",
+        "S92",
+        "S93",
+        "S94",
+        "S95",
+        "S96",
+        "S97",
+        "S98",
+        "S99",
+        "S100",
+        "S176"
+      ]
+    },
+    {
+      "id": "melissa:subdivision:liberty",
+      "area": "melissa",
+      "kind": "subdivision",
+      "text": "Liberty",
+      "status": "confirmed",
+      "sources": [
+        "S90",
+        "S91",
+        "S100"
+      ]
+    },
+    {
+      "id": "melissa:subdivision:legacy-ranch",
+      "area": "melissa",
+      "kind": "subdivision",
+      "text": "Legacy Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S90",
+        "S92"
+      ]
+    },
+    {
+      "id": "melissa:subdivision:hunters-ridge",
+      "area": "melissa",
+      "kind": "subdivision",
+      "text": "Hunters Ridge",
+      "status": "confirmed",
+      "sources": [
+        "S90"
+      ]
+    },
+    {
+      "id": "melissa:subdivision:riverstone-estates",
+      "area": "melissa",
+      "kind": "subdivision",
+      "text": "Riverstone Estates",
+      "status": "confirmed",
+      "sources": [
+        "S90"
+      ]
+    },
+    {
+      "id": "melissa:subdivision:north-creek",
+      "area": "melissa",
+      "kind": "subdivision",
+      "text": "North Creek",
+      "status": "confirmed",
+      "sources": [
+        "S91"
+      ]
+    },
+    {
+      "id": "melissa:subdivision:milrany-ranch",
+      "area": "melissa",
+      "kind": "subdivision",
+      "text": "Milrany Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S91"
+      ]
+    },
+    {
+      "id": "melissa:subdivision:meadow-run",
+      "area": "melissa",
+      "kind": "subdivision",
+      "text": "Meadow Run",
+      "status": "confirmed",
+      "sources": [
+        "S91",
+        "S92",
+        "S100"
+      ]
+    },
+    {
+      "id": "melissa:subdivision:meadow-park",
+      "area": "melissa",
+      "kind": "subdivision",
+      "text": "Meadow Park",
+      "status": "confirmed",
+      "sources": [
+        "S96"
+      ]
+    },
+    {
+      "id": "melissa:subdivision:country-ridge",
+      "area": "melissa",
+      "kind": "subdivision",
+      "text": "Country Ridge",
+      "status": "confirmed",
+      "sources": [
+        "S97"
+      ]
+    },
+    {
+      "id": "melissa:housing:melissa-s-housing-stock-is-dominated-by-newer-master-planned-communities-with-a-median-construction-year-of-2015-and-more-than-half-of-single-family-homes-built-in-2020-or-later-new-construction-there-averages-roughly-2-668-square-feet-while-the-older-in-town-core-near-downtown-has-more-established-homes-on-larger-lots",
+      "area": "melissa",
+      "kind": "housing",
+      "text": "Melissa's housing stock is dominated by newer master-planned communities, with a median construction year of 2015 and more than half of single-family homes built in 2020 or later; new construction there averages roughly 2,668 square feet, while the older in-town core near downtown has more established homes on larger lots.",
+      "status": "confirmed",
+      "sources": [
+        "S93",
+        "S94",
+        "S95",
+        "S98"
+      ]
+    },
+    {
+      "id": "melissa:condition:melissa-sits-on-gently-rolling-blackland-prairie-land-that-supported-cotton-corn-wheat-and-hay-farming-for-generations",
+      "area": "melissa",
+      "kind": "condition",
+      "text": "Melissa sits on gently rolling Blackland Prairie land that supported cotton, corn, wheat and hay farming for generations",
+      "status": "confirmed",
+      "sources": [
+        "S94"
+      ]
+    },
+    {
+      "id": "melissa:condition:melissa-s-rapid-growth-means-active-construction-is-underway-in-many-neighborhoods",
+      "area": "melissa",
+      "kind": "condition",
+      "text": "Melissa's rapid growth means active construction is underway in many neighborhoods",
+      "status": "confirmed",
+      "sources": [
+        "S99"
+      ]
+    },
+    {
+      "id": "princeton:area:princeton",
+      "area": "princeton",
+      "kind": "area",
+      "text": "Princeton",
+      "status": "confirmed",
+      "sources": [
+        "S94",
+        "S101",
+        "S102",
+        "S103",
+        "S104",
+        "S105",
+        "S106",
+        "S107",
+        "S108",
+        "S109",
+        "S112",
+        "S113",
+        "S114",
+        "S116",
+        "S117"
+      ]
+    },
+    {
+      "id": "princeton:subdivision:whitewing-trails",
+      "area": "princeton",
+      "kind": "subdivision",
+      "text": "Whitewing Trails",
+      "status": "confirmed",
+      "sources": [
+        "S101",
+        "S102",
+        "S103",
+        "S106"
+      ]
+    },
+    {
+      "id": "princeton:subdivision:monticello-park",
+      "area": "princeton",
+      "kind": "subdivision",
+      "text": "Monticello Park",
+      "reason": "the map places it 53 miles from the city",
+      "status": "unconfirmed",
+      "sources": [
+        "S103",
+        "S106"
+      ]
+    },
+    {
+      "id": "princeton:subdivision:simpson-crossing",
+      "area": "princeton",
+      "kind": "subdivision",
+      "text": "Simpson Crossing",
+      "status": "confirmed",
+      "sources": [
+        "S103",
+        "S106"
+      ]
+    },
+    {
+      "id": "princeton:subdivision:sicily",
+      "area": "princeton",
+      "kind": "subdivision",
+      "text": "Sicily",
+      "status": "confirmed",
+      "sources": [
+        "S104"
+      ]
+    },
+    {
+      "id": "princeton:subdivision:princeton-heights",
+      "area": "princeton",
+      "kind": "subdivision",
+      "text": "Princeton Heights",
+      "status": "confirmed",
+      "sources": [
+        "S106"
+      ]
+    },
+    {
+      "id": "princeton:subdivision:lavon-estates",
+      "area": "princeton",
+      "kind": "subdivision",
+      "text": "Lavon Estates",
+      "status": "confirmed",
+      "sources": [
+        "S107"
+      ]
+    },
+    {
+      "id": "princeton:subdivision:lakeridge-farms",
+      "area": "princeton",
+      "kind": "subdivision",
+      "text": "Lakeridge Farms",
+      "status": "confirmed",
+      "sources": [
+        "S109"
+      ]
+    },
+    {
+      "id": "princeton:housing:princeton-s-housing-stock-has-exploded-in-recent-years-with-sprawling-new-single-family-subdivisions-and-master-planned-communities-homes-range-from-older-ranch-style-properties-to-newer-new-traditional-designs-and-the-median-home-price-runs-around-325-000-345-000-well-below-nearby-mckinney-and-frisco",
+      "area": "princeton",
+      "kind": "housing",
+      "text": "Princeton's housing stock has exploded in recent years, with sprawling new single-family subdivisions and master-planned communities; homes range from older ranch-style properties to newer New Traditional designs, and the median home price runs around $325,000–$345,000, well below nearby McKinney and Frisco.",
+      "status": "confirmed",
+      "sources": [
+        "S104",
+        "S105",
+        "S108"
+      ]
+    },
+    {
+      "id": "princeton:condition:princeton-is-among-the-fastest-growing-cities-in-the-u-s-with-population-rising-from-about-17-000-in-2020-to-roughly-37-000-now-and-the-city-added-twice-as-many-homes-between-2020-and-2023-as-in-the-entire-previous-decade-producing-sprawling-new-single-family-subdivisions",
+      "area": "princeton",
+      "kind": "condition",
+      "text": "Princeton is among the fastest-growing cities in the U.S., with population rising from about 17,000 in 2020 to roughly 37,000 now, and the city added twice as many homes between 2020 and 2023 as in the entire previous decade, producing sprawling new single-family subdivisions.",
+      "status": "confirmed",
+      "sources": [
+        "S108",
+        "S113",
+        "S114",
+        "S117"
+      ]
+    },
+    {
+      "id": "princeton:condition:typical-home-values-in-princeton-around-325-000-345-000-are-notably-lower-than-in-nearby-mckinney-about-500-000-or-frisco-about-685-000",
+      "area": "princeton",
+      "kind": "condition",
+      "text": "Typical home values in Princeton (around $325,000–$345,000) are notably lower than in nearby McKinney (about $500,000) or Frisco (about $685,000).",
+      "status": "unchecked",
+      "sources": [
+        "S104",
+        "S105"
+      ]
+    },
+    {
+      "id": "historic-downtown-mckinney:area:historic-downtown-mckinney",
+      "area": "historic-downtown-mckinney",
+      "kind": "area",
+      "text": "Historic Downtown McKinney",
+      "status": "confirmed",
+      "sources": [
+        "S118",
+        "S120",
+        "S121",
+        "S122",
+        "S123",
+        "S124",
+        "S125",
+        "S126",
+        "S127",
+        "S128",
+        "S129",
+        "S130"
+      ]
+    },
+    {
+      "id": "historic-downtown-mckinney:subdivision:mill-district",
+      "area": "historic-downtown-mckinney",
+      "kind": "subdivision",
+      "text": "Mill District",
+      "status": "confirmed",
+      "sources": [
+        "S118"
+      ]
+    },
+    {
+      "id": "historic-downtown-mckinney:housing:homes-near-the-square-are-a-mix-of-victorian-era-cottages-craftsman-bungalows-and-folk-victorian-houses-many-with-large-front-porches-built-largely-between-the-1880s-and-1940s-interspersed-with-newer-infill-houses-and-downtown-lofts-and-condominiums-lot-sizes-range-from-modest-in-town-lots-to-a-quarter-acre-or-more-but-mature-shade-trees-are-a-constant-across-the-grid-of-small-city-blocks",
+      "area": "historic-downtown-mckinney",
+      "kind": "housing",
+      "text": "Homes near the square are a mix of Victorian-era cottages, Craftsman bungalows and Folk Victorian houses—many with large front porches—built largely between the 1880s and 1940s, interspersed with newer infill houses and downtown lofts and condominiums; lot sizes range from modest in-town lots to a quarter acre or more, but mature shade trees are a constant across the grid of small city blocks.",
+      "status": "confirmed",
+      "sources": [
+        "S121",
+        "S123",
+        "S124",
+        "S125",
+        "S126",
+        "S127"
+      ]
+    },
+    {
+      "id": "historic-downtown-mckinney:condition:many-blocks-around-the-downtown-square-fall-within-mckinney-s-local-historic-overlay-h-overlay-and-some-downtown-properties-carry-specific-preservation-designations",
+      "area": "historic-downtown-mckinney",
+      "kind": "condition",
+      "text": "Many blocks around the downtown square fall within McKinney's local Historic Overlay ('H' overlay), and some downtown properties carry specific preservation designations.",
+      "status": "confirmed",
+      "sources": [
+        "S118",
+        "S130"
+      ]
+    },
+    {
+      "id": "historic-downtown-mckinney:condition:house-condition-varies-block-to-block-and-house-to-house-more-than-in-any-master-planned-subdivision-since-homes-date-from-the-1880s-through-the-1940s-alongside-newer-infill",
+      "area": "historic-downtown-mckinney",
+      "kind": "condition",
+      "text": "House condition varies block to block and house to house more than in any master-planned subdivision, since homes date from the 1880s through the 1940s alongside newer infill.",
+      "status": "confirmed",
+      "sources": [
+        "S126"
+      ]
+    },
+    {
+      "id": "historic-downtown-mckinney:condition:streets-around-the-square-and-surrounding-blocks-are-shaded-by-mature-full-grown-trees-including-century-old-pecans-and-live-oaks",
+      "area": "historic-downtown-mckinney",
+      "kind": "condition",
+      "text": "Streets around the square and surrounding blocks are shaded by mature, full-grown trees, including century-old pecans and live oaks.",
+      "reason": "Some lines mention mature pecans, live oaks and shady trees, but another downtown guide says trees are not a feature, so the sources conflict.",
+      "status": "unconfirmed",
+      "sources": [
+        "S121",
+        "S126",
+        "S127",
+        "S129"
+      ]
+    },
+    {
+      "id": "historic-downtown-mckinney:condition:some-historic-downtown-structures-have-basement-utility-rooms-where-water-shut-off-valves-are-located-unlike-the-slab-on-grade-construction-typical-elsewhere-in-the-area",
+      "area": "historic-downtown-mckinney",
+      "kind": "condition",
+      "text": "Some historic downtown structures have basement utility rooms where water shut-off valves are located, unlike the slab-on-grade construction typical elsewhere in the area.",
+      "reason": "The source says valves may be in basement utility rooms for historic downtown structures, but says nothing about slab-on-grade construction elsewhere.",
+      "status": "unconfirmed",
+      "sources": [
+        "S122"
+      ]
+    },
+    {
+      "id": "stonebridge-ranch:area:stonebridge-ranch",
+      "area": "stonebridge-ranch",
+      "kind": "area",
+      "text": "Stonebridge Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S17",
+        "S21",
+        "S122",
+        "S131",
+        "S132",
+        "S133",
+        "S134",
+        "S135",
+        "S136",
+        "S137",
+        "S139",
+        "S140",
+        "S141",
+        "S142",
+        "S143",
+        "S145",
+        "S146"
+      ]
+    },
+    {
+      "id": "stonebridge-ranch:subdivision:adriatica",
+      "area": "stonebridge-ranch",
+      "kind": "subdivision",
+      "text": "Adriatica",
+      "status": "confirmed",
+      "sources": [
+        "S17"
+      ]
+    },
+    {
+      "id": "stonebridge-ranch:subdivision:kings-lake",
+      "area": "stonebridge-ranch",
+      "kind": "subdivision",
+      "text": "Kings Lake",
+      "status": "confirmed",
+      "sources": [
+        "S131",
+        "S132"
+      ]
+    },
+    {
+      "id": "stonebridge-ranch:subdivision:paradiso-valle",
+      "area": "stonebridge-ranch",
+      "kind": "subdivision",
+      "text": "Paradiso Valle",
+      "status": "confirmed",
+      "sources": [
+        "S134"
+      ]
+    },
+    {
+      "id": "stonebridge-ranch:subdivision:village-of-ballantrae",
+      "area": "stonebridge-ranch",
+      "kind": "subdivision",
+      "text": "Village of Ballantrae",
+      "status": "confirmed",
+      "sources": [
+        "S135"
+      ]
+    },
+    {
+      "id": "stonebridge-ranch:subdivision:harbor-at-adriatica",
+      "area": "stonebridge-ranch",
+      "kind": "subdivision",
+      "text": "Harbor at Adriatica",
+      "reason": "The quoted lines place Harbor at Adriatica in the heart of McKinney but do not explicitly say it is part of Stonebridge Ranch.",
+      "status": "unconfirmed",
+      "sources": [
+        "S143"
+      ]
+    },
+    {
+      "id": "stonebridge-ranch:housing:stonebridge-ranch-is-an-established-master-planned-community-of-more-than-5-000-acres-with-70-plus-residential-villages-single-family-homes-were-built-mainly-from-1990-to-2015-and-range-from-about-1-781-to-5-320-square-feet-typically-priced-from-the-400ks-to-900k-or-more-set-amid-mature-trees-and-extensive-landscaping",
+      "area": "stonebridge-ranch",
+      "kind": "housing",
+      "text": "Stonebridge Ranch is an established master-planned community of more than 5,000 acres with 70-plus residential villages; single-family homes were built mainly from 1990 to 2015 and range from about 1,781 to 5,320 square feet, typically priced from the $400Ks to $900K or more, set amid mature trees and extensive landscaping.",
+      "status": "confirmed",
+      "sources": [
+        "S17",
+        "S139",
+        "S137",
+        "S140",
+        "S141",
+        "S142"
+      ]
+    },
+    {
+      "id": "stonebridge-ranch:condition:many-homes-are-shaded-by-mature-well-established-trees-throughout-the-community-s-villages",
+      "area": "stonebridge-ranch",
+      "kind": "condition",
+      "text": "Many homes are shaded by mature, well-established trees throughout the community's villages",
+      "status": "confirmed",
+      "sources": [
+        "S141",
+        "S142"
+      ]
+    },
+    {
+      "id": "stonebridge-ranch:condition:numerous-homes-back-onto-golf-courses-ponds-or-kings-lake-s-waterfront-within-gated-sections",
+      "area": "stonebridge-ranch",
+      "kind": "condition",
+      "text": "Numerous homes back onto golf courses, ponds, or Kings Lake's waterfront within gated sections",
+      "status": "confirmed",
+      "sources": [
+        "S131",
+        "S133",
+        "S143"
+      ]
+    },
+    {
+      "id": "craig-ranch:area:craig-ranch",
+      "area": "craig-ranch",
+      "kind": "area",
+      "text": "Craig Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S17",
+        "S122",
+        "S145",
+        "S146",
+        "S150",
+        "S153",
+        "S154",
+        "S157",
+        "S158"
+      ]
+    },
+    {
+      "id": "craig-ranch:subdivision:craig-ranch-north",
+      "area": "craig-ranch",
+      "kind": "subdivision",
+      "text": "Craig Ranch North",
+      "status": "confirmed",
+      "sources": [
+        "S147"
+      ]
+    },
+    {
+      "id": "craig-ranch:subdivision:the-settlement-at-craig-ranch",
+      "area": "craig-ranch",
+      "kind": "subdivision",
+      "text": "The Settlement at Craig Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S147",
+        "S159"
+      ]
+    },
+    {
+      "id": "craig-ranch:subdivision:residences-at-17-green",
+      "area": "craig-ranch",
+      "kind": "subdivision",
+      "text": "Residences at 17 Green",
+      "status": "confirmed",
+      "sources": [
+        "S147"
+      ]
+    },
+    {
+      "id": "craig-ranch:subdivision:grove-at-craig-ranch",
+      "area": "craig-ranch",
+      "kind": "subdivision",
+      "text": "Grove At Craig Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S148",
+        "S156"
+      ]
+    },
+    {
+      "id": "craig-ranch:subdivision:spicewood-at-craig-ranch",
+      "area": "craig-ranch",
+      "kind": "subdivision",
+      "text": "Spicewood At Craig Ranch",
+      "reason": "The quoted line names Spicewood At Craig Ranch and mentions nearby neighborhoods, but the excerpt is cut off before it clearly places it in Craig Ranch.",
+      "status": "unconfirmed",
+      "sources": [
+        "S149"
+      ]
+    },
+    {
+      "id": "craig-ranch:subdivision:the-estates-at-craig-ranch",
+      "area": "craig-ranch",
+      "kind": "subdivision",
+      "text": "The Estates at Craig Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S150"
+      ]
+    },
+    {
+      "id": "craig-ranch:subdivision:fairways",
+      "area": "craig-ranch",
+      "kind": "subdivision",
+      "text": "Fairways",
+      "reason": "the map places it 117 miles from the city",
+      "status": "unconfirmed",
+      "sources": [
+        "S152"
+      ]
+    },
+    {
+      "id": "craig-ranch:subdivision:town-center",
+      "area": "craig-ranch",
+      "kind": "subdivision",
+      "text": "Town Center",
+      "reason": "the map places it 220 miles from the city",
+      "status": "unconfirmed",
+      "sources": [
+        "S152"
+      ]
+    },
+    {
+      "id": "craig-ranch:housing:craig-ranch-is-a-roughly-2-200-acre-golf-centered-master-planned-community-where-homes-began-going-up-around-2012-and-continue-with-new-construction-phases-today-with-lot-sizes-from-about-0-1-to-0-5-acre-and-square-footage-ranging-from-roughly-1-200-to-4-310-sq-ft-pricing-spans-from-new-builds-in-the-650-000s-up-to-golf-course-estate-and-gated-enclave-homes-priced-as-high-as-2-5-million",
+      "area": "craig-ranch",
+      "kind": "housing",
+      "text": "Craig Ranch is a roughly 2,200-acre, golf-centered master-planned community where homes began going up around 2012 and continue with new-construction phases today, with lot sizes from about 0.1 to 0.5 acre and square footage ranging from roughly 1,200 to 4,310 sq ft. Pricing spans from new builds in the $650,000s up to golf-course estate and gated-enclave homes priced as high as $2.5 million.",
+      "status": "confirmed",
+      "sources": [
+        "S150",
+        "S153",
+        "S154",
+        "S155",
+        "S157",
+        "S158",
+        "S162"
+      ]
+    },
+    {
+      "id": "craig-ranch:condition:tpc-craig-ranch-tournament-week-brings-closures-traffic-and-crowds",
+      "area": "craig-ranch",
+      "kind": "condition",
+      "text": "TPC Craig Ranch tournament week brings closures, traffic and crowds",
+      "status": "confirmed",
+      "sources": [
+        "S157"
+      ]
+    },
+    {
+      "id": "craig-ranch:condition:several-craig-ranch-neighborhoods-are-gated-or-have-controlled-access-such-as-the-estates-at-craig-ranch-and-communities-with-tpc-cooper-memberships",
+      "area": "craig-ranch",
+      "kind": "condition",
+      "text": "Several Craig Ranch neighborhoods are gated or have controlled access, such as The Estates at Craig Ranch and communities with TPC & Cooper memberships",
+      "status": "confirmed",
+      "sources": [
+        "S150",
+        "S162"
+      ]
+    },
+    {
+      "id": "trinity-falls:area:trinity-falls",
+      "area": "trinity-falls",
+      "kind": "area",
+      "text": "Trinity Falls",
+      "status": "confirmed",
+      "sources": [
+        "S165",
+        "S167",
+        "S168",
+        "S170",
+        "S176",
+        "S23",
+        "S24",
+        "S140",
+        "S122"
+      ]
+    },
+    {
+      "id": "trinity-falls:subdivision:del-webb-at-trinity-falls",
+      "area": "trinity-falls",
+      "kind": "subdivision",
+      "text": "Del Webb at Trinity Falls",
+      "status": "confirmed",
+      "sources": [
+        "S166",
+        "S167"
+      ]
+    },
+    {
+      "id": "trinity-falls:subdivision:the-courtyards-at-trinity-falls",
+      "area": "trinity-falls",
+      "kind": "subdivision",
+      "text": "The Courtyards at Trinity Falls",
+      "reason": "The quoted lines mention Chesmar Courtyards as a new model-home debut in Trinity Falls, but never state the name 'The Courtyards at Trinity Falls'.",
+      "status": "unconfirmed",
+      "sources": [
+        "S167"
+      ]
+    },
+    {
+      "id": "trinity-falls:housing:trinity-falls-is-a-2-000-acre-master-planned-community-developed-by-johnson-development-with-5-200-lots-planned-offering-traditional-single-family-homes-townhomes-build-to-rent-single-family-homes-and-homes-in-a-dedicated-55-del-webb-neighborhood-with-construction-ongoing-since-2014-home-sizes-range-from-roughly-1-200-to-4-100-square-feet-with-2-to-5-bedroom-options-and-1-to-2-story-layouts-and-while-most-homes-fall-under-the-community-wide-hoa-a-small-minority-of-larger-lots-sit-on-non-hoa-acreage",
+      "area": "trinity-falls",
+      "kind": "housing",
+      "text": "Trinity Falls is a 2,000-acre master-planned community developed by Johnson Development with 5,200 lots planned, offering traditional single-family homes, townhomes, build-to-rent single-family homes, and homes in a dedicated 55+ Del Webb neighborhood, with construction ongoing since 2014. Home sizes range from roughly 1,200 to 4,100 square feet with 2- to 5-bedroom options and 1- to 2-story layouts, and while most homes fall under the community-wide HOA, a small minority of larger lots sit on non-HOA acreage.",
+      "status": "confirmed",
+      "sources": [
+        "S168",
+        "S169",
+        "S167",
+        "S165",
+        "S170",
+        "S171",
+        "S166"
+      ]
+    },
+    {
+      "id": "trinity-falls:condition:ongoing-new-home-construction-across-many-builder-sections-leaves-drywall-dust-sawdust-nails-and-debris-inside-hvac-returns-and-ductwork-of-homes-built-in-the-last-several-years",
+      "area": "trinity-falls",
+      "kind": "condition",
+      "text": "Ongoing new-home construction across many builder sections leaves drywall dust, sawdust, nails and debris inside HVAC returns and ductwork of homes built in the last several years.",
+      "status": "confirmed",
+      "sources": [
+        "S172",
+        "S173"
+      ]
+    },
+    {
+      "id": "trinity-falls:condition:streets-are-still-newer-and-many-lots-remain-unfinished-as-the-community-continues-building-out-so-construction-dust-and-dirt-from-those-lots-settle-into-surfaces-nearby",
+      "area": "trinity-falls",
+      "kind": "condition",
+      "text": "Streets are still newer and many lots remain unfinished as the community continues building out, so construction dust and dirt from those lots settle into surfaces nearby.",
+      "status": "confirmed",
+      "sources": [
+        "S174"
+      ]
+    },
+    {
+      "id": "trinity-falls:condition:the-community-includes-2-000-acres-of-preserved-green-space-with-scenic-parks-winding-trails-lakes-and-nature-trails-for-fishing",
+      "area": "trinity-falls",
+      "kind": "condition",
+      "text": "The community includes 2,000 acres of preserved green space with scenic parks, winding trails, lakes, and nature trails for fishing.",
+      "status": "confirmed",
+      "sources": [
+        "S168",
+        "S169"
+      ]
+    },
+    {
+      "id": "trinity-falls:condition:trinity-falls-has-more-than-5-miles-of-hiking-and-biking-trails-and-over-450-acres-of-open-space-woven-through-the-plan",
+      "area": "trinity-falls",
+      "kind": "condition",
+      "text": "Trinity Falls has more than 5 miles of hiking and biking trails and over 450 acres of open space woven through the plan.",
+      "reason": "The lines confirm more than 5 miles of hiking and biking trails, but the quoted text about 1,700 acres does not state the 450 acres of open space figure.",
+      "status": "unconfirmed",
+      "sources": [
+        "S171",
+        "S175"
+      ]
+    },
+    {
+      "id": "trinity-falls:condition:the-del-webb-55-section-within-trinity-falls-is-a-gated-community",
+      "area": "trinity-falls",
+      "kind": "condition",
+      "text": "The Del Webb 55+ section within Trinity Falls is a gated community.",
+      "status": "confirmed",
+      "sources": [
+        "S166"
+      ]
+    },
+    {
+      "id": "trinity-falls:condition:mckinney-s-brutal-summers-and-clay-soils-reveal-new-construction-defects-within-the-first-year-of-a-home-s-life",
+      "area": "trinity-falls",
+      "kind": "condition",
+      "text": "McKinney's brutal summers and clay soils reveal new-construction defects within the first year of a home's life.",
+      "status": "confirmed",
+      "sources": [
+        "S173"
+      ]
+    },
+    {
+      "id": "_city:zip:75071",
+      "area": null,
+      "kind": "zip",
+      "text": "75071",
+      "status": "confirmed",
+      "sources": [
+        "S5"
+      ]
+    },
+    {
+      "id": "_city:condition:mckinney-has-a-humid-subtropical-climate-with-hot-humid-summers-and-mild-winters-though-record-extremes-range-from-118-f-to-7-f-showing-occasional-hard-freezes-despite-the-mild-winter-reputation",
+      "area": null,
+      "kind": "condition",
+      "text": "McKinney has a humid subtropical climate with hot, humid summers and mild winters, though record extremes range from 118°F to -7°F showing occasional hard freezes despite the mild-winter reputation",
+      "status": "confirmed",
+      "sources": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "_city:condition:a-five-month-humid-season-runs-may-through-september-with-may-averaging-about-76-relative-humidity-and-even-the-driest-month-august-still-averaging-59",
+      "area": null,
+      "kind": "condition",
+      "text": "A five-month humid season runs May through September, with May averaging about 76% relative humidity and even the driest month (August) still averaging 59%",
+      "status": "confirmed",
+      "sources": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": "_city:condition:the-city-receives-about-40-inches-of-rain-annually-with-may-the-wettest-month-5-6-in-and-august-the-driest-2-0-in-and-summer-thunderstorms-commonly-bring-heavy-rain-lightning-and-hail",
+      "area": null,
+      "kind": "condition",
+      "text": "The city receives about 40 inches of rain annually, with May the wettest month (5.6 in) and August the driest (2.0 in), and summer thunderstorms commonly bring heavy rain, lightning, and hail",
+      "status": "confirmed",
+      "sources": [
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "id": "_city:condition:housing-stock-skews-new-with-a-median-year-built-around-2006-2007-38-built-2010-or-later-and-roughly-70-5-detached-single-family-homes-with-pre-1950s-homes-making-up-only-about-2-of-stock",
+      "area": null,
+      "kind": "condition",
+      "text": "Housing stock skews new, with a median year built around 2006-2007, 38% built 2010 or later, and roughly 70.5% detached single-family homes, with pre-1950s homes making up only about 2% of stock",
+      "reason": "The median build year (2006 or 2007), the 38% built 2010 or later, and the about 2% pre-1950 share are stated, but the 70.5% detached single-family figure does not appear in the quoted lines.",
+      "status": "unconfirmed",
+      "sources": [
+        "S7",
+        "S8",
+        "S9"
+      ]
+    },
+    {
+      "id": "_city:condition:homes-sit-on-expansive-blackland-prairie-clay-that-swells-when-wet-and-shrinks-when-dry-driving-seasonal-foundation-settlement-slab-cracks-and-sticking-doors-windows-with-nearly-all-homes-built-on-concrete-slab-foundations-post-tension-reinforced-slab-or-drilled-pier-systems",
+      "area": null,
+      "kind": "condition",
+      "text": "Homes sit on expansive Blackland Prairie clay that swells when wet and shrinks when dry, driving seasonal foundation settlement, slab cracks, and sticking doors/windows, with nearly all homes built on concrete slab foundations (post-tension, reinforced slab, or drilled pier systems)",
+      "status": "confirmed",
+      "sources": [
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "id": "_city:condition:mckinney-has-a-long-overlapping-pollen-season-rather-than-a-single-spring-allergy-season-cedar-pollen-december-through-february-oak-elm-ash-through-march-april-grass-into-may-and-cedar-oak-grass-ragweed-overlapping-february-through-november-leaving-virtually-no-pollen-free-period",
+      "area": null,
+      "kind": "condition",
+      "text": "McKinney has a long, overlapping pollen season rather than a single spring allergy season—cedar pollen December through February, oak/elm/ash through March-April, grass into May, and cedar/oak/grass/ragweed overlapping February through November—leaving virtually no pollen-free period",
+      "status": "confirmed",
+      "sources": [
+        "S14",
+        "S15",
+        "S16"
+      ]
+    }
+  ],
+  "domain": "www.ivycleansmckinney.com",
+  "status": "live",
+  "address": "McKinney, TX",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://en.wikipedia.org/wiki/Mckinney,_Texas",
+      "title": "McKinney, Texas",
+      "quotes": [
+        "**McKinney is considered part of the humid subtropical region**. ",
+        "On average, the warmest month is July. The highest recorded temperature was 118 °F (48 °C) in 1936. ",
+        "- The lowest recorded temperature was −7 °F (−22 °C) in 1930.\n"
+      ]
+    },
+    {
+      "id": "S2",
+      "url": "https://texashappens.com/learning-more-about-mckinnney-texas/",
+      "title": "Why McKinney Texas Is One of the Fastest-Growing Cities in the State",
+      "quotes": [
+        "**McKinney experiences a humid subtropical climate, characterized by hot, humid summers and mild winters**. "
+      ]
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bestplaces.net/climate/city/tx/mckinney",
+      "title": "McKinney, TX Climate",
+      "quotes": [
+        "The humid season runs from May-September and the most comfortable months are October-April.\n\n",
+        "May is the wettest month in McKinney with 5.6 inches of rain, and the driest month is August with 2.0 inches.\n\n"
+      ]
+    },
+    {
+      "id": "S4",
+      "url": "https://www.weather-atlas.com/en/texas-usa/mckinney-climate",
+      "title": "Yearly & Monthly weather - McKinney, TX",
+      "quotes": [
+        "May is the most humid month, with an average relative humidity of 76%.\n\n",
+        "The least humid month in McKinney is August, with an average relative humidity of 59%.\n\n"
+      ]
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bestplaces.net/climate/zip-code/texas/mckinney/75071",
+      "title": "Zip 75071 (McKinney, TX) Climate",
+      "quotes": [
+        "The city receives an average of 40 inches (102 cm) of precipitation annually, mostly in the form of rain. "
+      ]
+    },
+    {
+      "id": "S6",
+      "url": "https://www.f5wx.com/weather/us/texas/mckinney/",
+      "title": "McKinney, TX Weather Conditions",
+      "quotes": [
+        "Thunderstorms are common in the summer, and can bring heavy rain, lightning, and hail. "
+      ]
+    },
+    {
+      "id": "S7",
+      "url": "https://usastatestats.com/places/texas/mckinney/",
+      "title": "McKinney, Texas: Income, Housing Costs & Population",
+      "quotes": [
+        "## Housing stock and costs\n| Measure | McKinney | TX | U.S. |\n| --- | --- | --- | --- |\n| Housing units | 77,617 | 12,128,515 | 143,775,355 |\n| Vacant...",
+        "**The median year homes were built is 2007**, higher than in 96% of U.S. cities and towns we profile (Texas: 1992). ",
+        "Population change since 2020 is +19.5%, higher than in 94% of U.S. cities and towns we profile (Texas: +8.5%).\n\n"
+      ]
+    },
+    {
+      "id": "S8",
+      "url": "https://ggsremodelingtx.com/service-areas/mckinney-tx/",
+      "title": "Home Remodeling in McKinney, TX, New and Historic",
+      "quotes": [
+        "By Census estimates the **median McKinney home was built in 2006**, with 38% from 2010 or later and 34% from the 2000s.\n\n",
+        "# Home Remodeling in McKinney, TX\n## Remodeling and home additions in McKinney\nMcKinney's homes run from houses built before 1950 (about 2% of the sto...",
+        "Older houses are a small share, about 8% built before 1980, but McKinney protects its historic neighborhoods with a preservation office, local histori..."
+      ]
+    },
+    {
+      "id": "S9",
+      "url": "https://www.point2homes.com/US/Neighborhood/TX/San-Augustine-County/Mckinney-Demographics.html",
+      "title": "Mckinney, TX Demographics: Population, Income, and More",
+      "quotes": [
+        "# Mckinney, TX demographics: population, income, and more\nTotal population\n\n**4.1%** year-over-year change\n\nMedian household income\n\n**3.3%** year-ove..."
+      ]
+    },
+    {
+      "id": "S10",
+      "url": "https://mckinneycommunitypulse.org/community/mckinney-summer-lawn-watering-foundation-care-2026/",
+      "title": "Watering Days, Fines, and Cracked Slabs: A McKinney Homeowner's Summer Checklist",
+      "quotes": [
+        "**McKinney sits on expansive Blackland Prairie clay**, and that soil type behaves very differently from the sandier soils found in some other parts of...",
+        "When fall rain finally arrives, the same clay re-saturates and swells back, and that repeated shrink-swell cycle is the single biggest driver of found..."
+      ]
+    },
+    {
+      "id": "S11",
+      "url": "https://www.stratumfoundationrepair.com/location/foundation-repair-mckinney-texas/",
+      "title": "Foundation Repair McKinney, TX",
+      "quotes": [
+        "It swells when it absorbs water and shrinks when it dries out.\n\n"
+      ]
+    },
+    {
+      "id": "S12",
+      "url": "https://churchfoundationrepair.com/service-areas/mckinney-tx/",
+      "title": "Foundation Repair McKinney, TX",
+      "quotes": [
+        "## McKinney Foundation Repair Built for Blackland Prairie Clay\nChurch Foundation Repair provides **foundation repair in McKinney, TX** for homes built..."
+      ]
+    },
+    {
+      "id": "S13",
+      "url": "https://tridentgcs.com/areas-served/mckinney",
+      "title": "General Contractor McKinney TX",
+      "quotes": [
+        "We design foundations to the geotechnical reality of the lot: post-tension or reinforced slabs, drilled pier systems, and footing depths set below the..."
+      ]
+    },
+    {
+      "id": "S14",
+      "url": "https://www.heyallergy.com/allergy-forecast/mckinney-tx",
+      "title": "Today's Allergy Forecast in McKinney, TX",
+      "quotes": [
+        "Despite being over 200 miles from the densest cedar forests, McKinney receives significant cedar pollen from December through February as wind carries...",
+        "This means McKinney has virtually no pollen-free period.\n\n"
+      ]
+    },
+    {
+      "id": "S15",
+      "url": "https://ercleanservice.com/seasonal-cleaning-guide-mckinney/",
+      "title": "A Seasonal Cleaning Guide for McKinney Homes",
+      "quotes": [
+        "Mountain cedar drifts in from the Hill Country through January and February, then oak, elm and ash take over through March and April, and grass pollen..."
+      ]
+    },
+    {
+      "id": "S16",
+      "url": "https://turfcleaningdallasfortworth.com/blog/artificial-turf-allergen-removal-summer-2026-guide-for-mckinney-residents",
+      "title": "Artificial turf allergen removal: Summer 2026",
+      "quotes": [
+        "**From February through November, we deal with cedar**, oak, grass, and ragweed pollen—often overlapping seasons that create nearly continuous allerge..."
+      ]
+    },
+    {
+      "id": "S17",
+      "url": "https://mckinneytexas.net/",
+      "title": "McKinney, TX City Guide: History, Layout, Schools, Roads",
+      "quotes": [
+        "**Neighboring cities** include Allen and Fairview to the south, Frisco to the southwest, Prosper to the northwest, Melissa to the north, and Princeton...",
+        "Older neighborhoods surround the downtown square east of US 75, master-planned communities such as **Stonebridge Ranch and Craig Ranch fill the west**...",
+        "**Lots**: about 0.19 acre (median)\n**Built**: 1988 onward\n**Schools**: McKinney ISD\n\nLot layout of Craig Ranch Golf\n\n### Craig Ranch\nA 2,200-acre comm...",
+        "## McKinney neighborhoods\nHome in Stonebridge Ranch Master-planned\n\n### Stonebridge Ranch\nMore than 5,000 acres and 70-plus villages begun in the late...",
+        "**The 53 single-family villas of Adriatica, the stone village inside Stonebridge Ranch** modeled on Supetar, Croatia, with a replica bell tower and a ...",
+        "**Lots**: about 0.19 acre (median)\n**Built**: 1988 onward\n**Schools**: McKinney ISD\n\nLot layout of Craig Ranch Golf\n\n### Adriatica Villa District\nThe ..."
+      ]
+    },
+    {
+      "id": "S18",
+      "url": "https://expandrealty.com/blog/best-suburbs-near-mckinney-tx",
+      "title": "10 Best Suburbs Near McKinney, TX",
+      "quotes": [
+        "Allen\n**Vibe:** Allen is McKinney's southern neighbor along US 75 and feels like a slightly older, more settled version of south McKinney.\n\n"
+      ]
+    },
+    {
+      "id": "S19",
+      "url": "https://database.earth/countries/united-states/regions/texas/cities/mckinney",
+      "title": "McKinney (GPS Coordinates, Nearby Cities & Power Plants)",
+      "quotes": [
+        "# McKinney\n## Cities and Towns near McKinney\nThe nearest significant population center from McKinney is Fairview in Texas , United States, located 4.7..."
+      ]
+    },
+    {
+      "id": "S20",
+      "url": "https://housedrealestate.com/school-districts/mckinney-isd-texas/large-houses",
+      "title": "Large Houses in McKinney ISD School District",
+      "quotes": [
+        "The square holds the 1876 courthouse, now the McKinney Performing Arts Center, and the Collin County History Museum occupies the 1911 post office.\\n\\n..."
+      ]
+    },
+    {
+      "id": "S21",
+      "url": "https://nextdoor.com/neighborhood/stonebridgeranch--mckinney--tx/",
+      "title": "Stonebridge Ranch, McKinney",
+      "quotes": [
+        "**Stonebridge Ranch is a neighborhood north-west of Craig Ranch** North and north-east of South Stonebridge in McKinney.\n\n"
+      ]
+    },
+    {
+      "id": "S22",
+      "url": "https://vaughanteamhomes.com/uncategorized/what-are-the-best-neighborhoods-in-mckinney-tx/",
+      "title": "What Are the Best Neighborhoods in McKinney, TX? - The Vaughan Team - VaughanTeamHomes.com",
+      "quotes": [
+        "What people love:\n\n- Multiple pools and parks\n- Golf courses\n- Walking trails and lakes\n- Strong community feel\n\nHome prices:\n\n- Typically mid-range t..."
+      ]
+    },
+    {
+      "id": "S23",
+      "url": "https://dustinpitts.com/dallas-suburbs/mckinney-neighborhoods/trinity-falls/",
+      "title": "Trinity Falls Neighborhood in McKinney",
+      "quotes": [
+        "## Location and Surroundings\nTrinity Falls is located about six miles north of historic downtown McKinney, just west of US-75.\n\n"
+      ]
+    },
+    {
+      "id": "S24",
+      "url": "https://reneburchell.com/blog/great-neighborhoods-in-mckinney-tx",
+      "title": "Great Neighborhoods in McKinney, TX",
+      "quotes": [
+        "- Trinity Falls spans 2,000 acres in north McKinney and is built around a 350-acre natural park along the east fork of the Trinity River, with wooded ..."
+      ]
+    },
+    {
+      "id": "S25",
+      "url": "https://dustinpitts.com/relocation-guides/where-should-you-live-in-allen-tx/",
+      "title": "Where Should You Live in Allen TX",
+      "quotes": [
+        "**Twin Creeks is one of Allen’s best-known master-planned communities**, known for its tree-lined streets, walking trails, and golf course setting.\n\n",
+        "## Understanding the Layout of Allen\n\nThe town developed in layers—older neighborhoods east of Highway 75 and larger planned communities on the west s..."
+      ]
+    },
+    {
+      "id": "S26",
+      "url": "https://www.ntxpropertysearch.com/guide/allen/",
+      "title": "Allen",
+      "quotes": [
+        "Wimberly Place within Twin Creeks is Allen’s only gated community featuring custom homes held to a high design standard.\n\n",
+        "Montgomery Farm\n\n**Montgomery Farm** is a community based on the preservation of the environment through energy efficiency, parks, and homes that are ..."
+      ]
+    },
+    {
+      "id": "S27",
+      "url": "https://www.homes.com/new-homes/for-sale/allen-tx/",
+      "title": "New Homes in Allen, TX - Find New Communities",
+      "quotes": [
+        "The 1493sf guest house with lake view is nestled in the trees - a move-in ready retreat while you bring the impressive 6718sf main home Melissa Hailey...",
+        "Situated outside city limits, this property offers the freedom of country-style lake living while remaining just minutes from the conveniences of grow..."
+      ]
+    },
+    {
+      "id": "S28",
+      "url": "https://lyndaroundtree.com/locations/allen-tx/",
+      "title": "Allen, TX - Lynda Roundtree",
+      "quotes": [
+        "StarCreek: **StarCreek is a master-planned neighborhood in southwest Allen** near State Highway 121.\n\n"
+      ]
+    },
+    {
+      "id": "S29",
+      "url": "https://dustinpitts.com/dallas-suburbs/allen-neighborhoods/",
+      "title": "Allen, Texas Real Estate & Neighborhood Guide",
+      "quotes": [
+        "- **Saddleridge** Known for its mature trees and well-maintained streets, Saddleridge stands out for its sense of privacy and the feeling of being set..."
+      ]
+    },
+    {
+      "id": "S30",
+      "url": "https://themovegenie.com/texas/livinginallen",
+      "title": "Living in Allen Texas (2026)",
+      "quotes": [
+        "Shaddock Park offers a planned community feel with access to Allen's trail network and a housing mix that draws families who want newer construction w..."
+      ]
+    },
+    {
+      "id": "S31",
+      "url": "https://www.texava.com/cities/allen",
+      "title": "Living in Allen, TX: Neighborhoods, Schools & Taxes",
+      "quotes": [
+        "Explore →Lost Creek Ranch An east Allen neighborhood of early 2000s homes and duplexes, built around three ponds, shaded trails, parks and a community..."
+      ]
+    },
+    {
+      "id": "S32",
+      "url": "https://www.sharonallenrealty.com/allen/",
+      "title": "Allen TX",
+      "quotes": [
+        "It borders Plano on the south, Fairview & Lucas on the east and McKinney on the north. "
+      ]
+    },
+    {
+      "id": "S33",
+      "url": "https://www.point2homes.com/US/Neighborhood/TX/Allen-Demographics.html",
+      "title": "Allen, TX Demographics: Population, Income, and More",
+      "quotes": [
+        "In Allen, the **median construction year is 2003**. ",
+        "Most development happened in the second half of the 20th century.\n\n# Allen, TX demographics: population, income, and more\n## Housing in Allen\n### The ...",
+        "Construction year breakdown by decade\n\n|  | Value | Percent | YoY change |\n| --- | --- | --- | --- |\n| Built in 1939 or earlier | 124 | 0.3% | 134.0% ..."
+      ]
+    },
+    {
+      "id": "S34",
+      "url": "https://www.homes.com/local-guide/allen-tx/",
+      "title": "Allen, TX City Guide",
+      "quotes": [
+        "Single Family Home Size Sq Ft 2,891 Significantly above national average 1,935\n\n## Homes for Sale\nFantastic opportunity to own this beautiful 2021-bui...",
+        "Set on expansive, tree-filled acreage with no HOA, there's ample room for a shop, RV parking, greenhouse, and more."
+      ]
+    },
+    {
+      "id": "S35",
+      "url": "https://www.zillow.com/home-builders/allen-tx/23444/",
+      "title": "Find Home Builders in Allen, TX",
+      "quotes": [
+        "In Allen, TX, the **average square footage of a new construction home is 1,986 square feet for a floor plan and 1,781 square feet for a spec home**. "
+      ]
+    },
+    {
+      "id": "S36",
+      "url": "https://foundationrepairplanotx.org/locations/allen-tx/",
+      "title": "Foundation Repair in Allen, TX",
+      "quotes": [
+        "## Two ages of Allen housing, one clay base\n\nThe streets around historic downtown, Exchange Parkway, and the roads east of US-75 carry 1980s brick hom..."
+      ]
+    },
+    {
+      "id": "S37",
+      "url": "https://www.homes.com/property/1237-harbor-hills-dr-allen-tx/c8p5vcmkpymsp/",
+      "title": "1237 Harbor Hills Dr, Allen, TX 75013",
+      "quotes": [
+        "HOA Fees: **$158 Monthly HOA Fees** · Home Details: Home Type · Single Family · Year Built · **Built in 2024 | New Construction** · 7,100 Sq Ft Lot\n\nP..."
+      ]
+    },
+    {
+      "id": "S38",
+      "url": "https://callbetterearth.com/locations/allen",
+      "title": "Sprinkler Repair Allen TX",
+      "quotes": [
+        "{\"name\":\"Allen, TX\",\"description\":\"Allen sits on North Texas's Blackland Prairie with deep, heavy black-clay soils that expand and contract dramatical...",
+        "Mature oaks, elms, and pecans in established Allen neighborhoods send roots through irrigation lines, cracking pipes and engulfing valve boxes.\n\n"
+      ]
+    },
+    {
+      "id": "S39",
+      "url": "https://turfcleaningdallasfortworth.com/service-areas/allen-tx",
+      "title": "Artificial Turf Cleaning Allen TX",
+      "quotes": [
+        "## Common Turf Problems in Allen\nAllen sits on Collin County's Blackland Prairie soil, which produces fine, dark clay particles that become airborne d...",
+        "**Western Allen's ongoing residential development adds construction dust — cement, chalk, and disturbed clay** — to the ambient particulate load.\n\n",
+        "Properties in western Allen near active construction experience significantly faster infill contamination rates than homes in the established central ..."
+      ]
+    },
+    {
+      "id": "S40",
+      "url": "https://www.neighborhoods.com/the-landings-allen-tx",
+      "title": "The Landings - Allen, TX Homes for Sale & Real Estate",
+      "quotes": [
+        "Nestled within the highly desirable community of Allen, The Landings is a **new gated community** containing more than 200 single-family homes.\n\n"
+      ]
+    },
+    {
+      "id": "S41",
+      "url": "https://moosarealtygroup.com/neighborhoods/allen",
+      "title": "Allen, TX Real Estate",
+      "quotes": [
+        "**Upper Preston Lake:** *Upper Preston Lake is a gated community that offers residents a private lake, parks, and trails. "
+      ]
+    },
+    {
+      "id": "S42",
+      "url": "https://www.dallasluxuryliving.com/explore/fairview/",
+      "title": "Fairview Luxury Real Estate",
+      "quotes": [
+        "- **Oakwood Estates** – Custom estates with mature trees and acreage lots\n- **Heritage Ranch** – Active adult golf course community with luxury amenit...",
+        "Notable Luxury Neighborhoods in Fairview: **Chamberlain Place – Gated community with custom builds** on large lots · Wellington Park Estates – Estate ..."
+      ]
+    },
+    {
+      "id": "S43",
+      "url": "https://exploretexas.com/relocation-guide/fairview-texas/",
+      "title": "Fairview Texas Relocation Guide",
+      "quotes": [
+        "Top Neighborhoods in Fairview: **Heritage Ranch** – A premier 55+ gated golf community with amenities like a clubhouse, tennis courts, and social acti...",
+        "It sits between **Allen to the west**, **McKinney to the north**, and **Lucas to the south**, offering the perfect balance of **tranquil living and me..."
+      ]
+    },
+    {
+      "id": "S44",
+      "url": "https://www.homes.com/new-homes/for-sale/fairview-tx/",
+      "title": "New Construction Homes in Fairview, TX",
+      "quotes": [
+        "# New Construction Homes in Fairview, TX\n- 1.08 Acres\n  - $462,465 per Acre\n  Chamberlain Place is a sought-after luxury development with only 45 home...",
+        "**Flat lot lined with mature trees** for natural privacy.\n\n",
+        "- 1.02 Acres\n  - $581,055 per Acre\n  One acre residential lot that is heavily wooded with beautiful mature trees on a rolling terrain. Offering a park...",
+        "Previous home fully demolished, permits closed — saving time and cost. "
+      ]
+    },
+    {
+      "id": "S45",
+      "url": "https://www.homes.com/local-guide/fairview-tx/",
+      "title": "Fairview, TX City Guide",
+      "quotes": [
+        "**Stone Creek Estates is one of the most coveted neighborhoods**, with properties going for well over $1 million. ",
+        "## Luxury, townhouse and active senior living in Fairview\nProperties here are stately and often custom-built from brick. Lot sizes of a quarter to one...",
+        "Lot sizes of a quarter to one acre are standard, but it’s also possible to find a home on two acres or more. "
+      ]
+    },
+    {
+      "id": "S46",
+      "url": "https://bestmckinneyrealtor.com/collin-county-places/best-fairview-tx-real-estate/",
+      "title": "Fairview Tx",
+      "quotes": [
+        "**Fairview has beautiful subdivisions like Oakwood Estates, Stone Creek, Ascot Heath, and The Woods of Ascot Heath, and Tranquility Farms**. ",
+        "- Natural Beauty Fairview is known for its fabulous, hilly, wooded subdivisions. In fact, the subdivisions like River Oaks One, River Oaks Two and Asc...",
+        "But it's important to understand, that there are many affordable homes in the more mature neighborhoods of Fairview. And some of those are in the pret..."
+      ]
+    },
+    {
+      "id": "S47",
+      "url": "https://fairviewtexas.com/",
+      "title": "Fairview, Texas: Town Guide, Schools, Roads and Land",
+      "quotes": [
+        "## Fairview neighborhoods\n\nFairview's largest one-acre subdivision, 150 homes known for tree cover; every home carries a 2026 appraised value of $1 mi...",
+        "Most of the town's other small-lot and townhome-style neighborhoods, such as **Villas in the Park, Village of Fairview, Cypress Crossing, Sloan Creek ..."
+      ]
+    },
+    {
+      "id": "S48",
+      "url": "https://dustinpitts.com/dallas-suburbs/fairview-neighborhoods/",
+      "title": "Fairview, Texas: Distinctive North Dallas Living",
+      "quotes": [
+        "## Housing in Fairview\nThe age of homes varies, with pockets of newer construction in planned developments alongside established neighborhoods with ho...",
+        "Across Fairview, housing tends to be larger than in neighboring cities, and buyers often ask about HOA rules, well water versus city utilities, and th...",
+        "# Fairview, Texas: Distinctive North Dallas Living\n## How Fairview Is Laid Out\nFairview is bordered by Allen to the west and McKinney to the north, wi..."
+      ]
+    },
+    {
+      "id": "S49",
+      "url": "https://www.har.com/fairview/realestate/new_construction",
+      "title": "New construction Fairview, TX Homes and Houses for Sale - HAR.com",
+      "quotes": [
+        "($581/Sqft.)\n\n5 full & 2 half baths\n\n1.2 Acres\n\n2 stories\n\nPrivate Pool\n\n2026 year built\n\nOpen House\n\nNew Construction\n\n$3,890,000\n\nFor Sale\n\nActive\n\n...",
+        "6 full & 1 half baths\n\n1.1 Acres\n\n2 stories\n\nPrivate Pool\n\n2025 year built\n\nNew Construction\n\n40 Photos\n\n$4,499,000\n\nFor Sale\n\nActive\n\n801 Walden Pond..."
+      ]
+    },
+    {
+      "id": "S50",
+      "url": "https://www.dfwurbanrealty.com/fairview-real-estate.php",
+      "title": "Browse Fairview, TX Real Estate & Homes For Sale",
+      "quotes": [
+        "Despite its small-town charm, Fairview delivers a well-rounded lifestyle with a wide range of housing options including luxury estates on acreage, **n..."
+      ]
+    },
+    {
+      "id": "S51",
+      "url": "https://grisak.com/neighborhoods/fairview",
+      "title": "Fairview, Texas Homes for Sale",
+      "quotes": [
+        "- **Fairview Feels Like Country**\n\nFairview is only 8.8 square miles in size with approximately 11,000 residents.  The north Dallas sprawl has already...",
+        "But the east side abuts Lake Lavon, a 748,200 acre feet lake.  That plus the 29,450 acres surrounding the lake and owned by the Army Corps of Engineer..."
+      ]
+    },
+    {
+      "id": "S52",
+      "url": "https://dfwrealtor.ai/best-neighborhoods-frisco-tx",
+      "title": "The Best Neighborhoods in Frisco, TX (2026 Local Realtor's Guide)",
+      "quotes": [
+        "**Phillips Creek Ranch is one of Frisco’s most popular master-planned communities**, located in west Frisco near Stonebrook Parkway and Lebanon Road. ",
+        "Starwood is one of Frisco’s more established neighborhoods, with mature trees, a strong neighborhood association, and a polished residential feel that...",
+        "Hollyhock is a master-planned community on the north side of Frisco, expected to reach about 850 homes at build-out.\n\n",
+        "Panther Creek is a large, family-friendly master-planned community with parks, playgrounds, trails, and a practical north Frisco location.\n\n"
+      ]
+    },
+    {
+      "id": "S53",
+      "url": "https://turfcleaningdallasfortworth.com/service-areas/frisco-tx",
+      "title": "Artificial Turf Cleaning Frisco TX",
+      "quotes": [
+        "## Frisco Neighborhoods We Serve\n**Phillips Creek Ranch** — Frisco's most prestigious gated community — features estate homes on large lots with some ..."
+      ]
+    },
+    {
+      "id": "S54",
+      "url": "https://dustinpitts.com/neighborhood-guides/best-neighborhoods-in-frisco-tx/",
+      "title": "Best Neighborhoods in Frisco, TX (2026 Local Guide)",
+      "quotes": [
+        "**The Grove represents one of Frisco’s newer master-planned communities**, situated at the southeast edge of the city between Custer and Independence....",
+        "**Richwoods is a master-planned, gated community in the heart of Frisco** near Independence and Rolater.\n\n",
+        "# Best Neighborhoods in Frisco, TX (2026 Local Guide)\n## What to Know About Frisco\n\nGrowth has steadily moved east over the past decade, leading to a ...",
+        "## How to Choose the Right Area in Frisco\n\nWestside neighborhoods like Starwood and Chapel Creek offer more mature landscaping, larger lots, and estab..."
+      ]
+    },
+    {
+      "id": "S55",
+      "url": "https://virtualcityrealestate.com/blog/how-master-planned-communities-work-in-frisco",
+      "title": "Frisco Master Planned Communities: How They Work Today",
+      "quotes": [
+        "## Frisco examples that show the range\n### The Grove Frisco overview\nThe Grove Frisco is a 735-acre master-planned community with 102 acres of program...",
+        "### Edgestone at Legacy overview\nEdgestone at Legacy is a 307-acre master-planned community with 664 single-family homes, multiple builders, a fitness...",
+        "## How Frisco plans these neighborhoods\n\nFrisco says it has more than 200 HOAs, which gives you a sense of how common association-managed communities ...",
+        "Frisco’s 2040 Comprehensive Plan describes suburban neighborhoods as the city’s primary residential pattern, with housing that can range from estates ..."
+      ]
+    },
+    {
+      "id": "S56",
+      "url": "https://seekrealestatetx.com/blog/guide-to-master-planned-communities-in-frisco",
+      "title": "Frisco Master-Planned Communities: A 2026 Buyer’s Guide",
+      "quotes": [
+        "Starwood: Vibe: Established, guard-gated address with mature trees and rolling topography. ",
+        "Newman Village: Price/HOA note: Amenity-rich, **compact gated** experience; confirm current dues and any transfer fees. "
+      ]
+    },
+    {
+      "id": "S57",
+      "url": "https://www.brentsellsdfw.com/insights/frisco-guide.html",
+      "title": "Living in Frisco, TX (2026): Homes, Schools & Neighborhoods",
+      "quotes": [
+        "- **Newman Village and Hollyhock.** Master-planned communities in the northern half of the city.\n\n",
+        "A new mixed-use district in north Frisco with homes, retail, and offices.\n\n"
+      ]
+    },
+    {
+      "id": "S58",
+      "url": "https://landonhomes.com/new-home-masterplan-communities/lexington-frisco/",
+      "title": "Luxury Homes in Frisco TX",
+      "quotes": [
+        "Community Features: **HOA for 74' Product $2,100/yr, Gated Sections** · Low Tax Rate of 1.69%\n\n# Lexington Frisco\n### Why you will love this community..."
+      ]
+    },
+    {
+      "id": "S59",
+      "url": "https://market.nailandkey.com/frisco",
+      "title": "Frisco Housing Market · Nail & Key",
+      "quotes": [
+        "Little Elm\n\n1,087 sold · 51 days · $175/sqft\n\n$395,000\n\nThe Colony\n\n518 sold · 32 days · $216/sqft\n\n$439,450\n\nMcKinney\n\n## What a typical Frisco home ...",
+        "4\n\nSquare feet\n\n3,049\n\nBuilt around\n\n2009\n\nPer square foot\n\n$230\n\nMedians across every Frisco sale in the window. "
+      ]
+    },
+    {
+      "id": "S60",
+      "url": "https://en.wikipedia.org/wiki/Frisco,_Texas",
+      "title": "Frisco, Texas",
+      "quotes": [
+        "[[3]](./Frisco,_Texas#cite_note-2020_Census_(City)-3) [[7]](./Frisco,_Texas#cite_note-7)\n\n[urban area](https://en.wikipedia.org/wiki/Urban_area) of no..."
+      ]
+    },
+    {
+      "id": "S61",
+      "url": "https://city-stats.com/texas/frisco/",
+      "title": "Frisco, TX Population 210,238 — Demographics & Statistics",
+      "quotes": [
+        "# Frisco, TX — City Data, Demographics & Statistics\n## Housing & Real Estate\nThe housing stock is relatively new—the median year built is 2009—with mo..."
+      ]
+    },
+    {
+      "id": "S62",
+      "url": "https://lonestarlivingteam.com/blog/frisco-and-mckinney-rank-among-the-best-real-estate-markets-in-the-us",
+      "title": "Living in Frisco, McKinney, and Allen Texas",
+      "quotes": [
+        "According to WalletHub's study, **nearly 47% of homes in Frisco were built between 2010 and 2024**, giving the city a significant amount of newer hous..."
+      ]
+    },
+    {
+      "id": "S63",
+      "url": "https://texasroofingprofessional.com/frisco/",
+      "title": "Frisco, TX Roofing Data: Median Home Built 2009",
+      "quotes": [
+        "## Frisco's newer housing\nFrisco's housing is new by Texas standards (median 2009; 2.0% before 1980), so many homes are still on their first or second..."
+      ]
+    },
+    {
+      "id": "S64",
+      "url": "https://www.homes.com/local-guide/frisco-tx/",
+      "title": "Frisco, TX City Guide",
+      "quotes": [
+        "# Frisco\n## Frisco Housing Trends\n### Area Facts\n- Number of Homes 49,326 · Number of Homes for Sale 1,420\n- Median Year Built 2005 · Months of Supply..."
+      ]
+    },
+    {
+      "id": "S65",
+      "url": "https://resideline.com/market/75036/",
+      "title": "Frisco, TX 75036 Housing Market 2026: Prices & Trends",
+      "quotes": [
+        "**The median home sold was built in 2015**, and the middle half were built between 2010 and 2017.\n\n"
+      ]
+    },
+    {
+      "id": "S66",
+      "url": "https://knoxre.com/blog/master-planned-communities-in-frisco-tx",
+      "title": "Master Planned Communities in Frisco TX",
+      "quotes": [
+        "Many residential developments in Frisco were designed as master planned communities, although the city also includes smaller subdivisions and luxury c..."
+      ]
+    },
+    {
+      "id": "S67",
+      "url": "https://cleanflow360.com/service-areas/frisco-tx",
+      "title": "Cleaning Services in Frisco, TX",
+      "quotes": [
+        "Post-construction dust in new builds and more — what Frisco homes actually need, with flat\n\n# Professional Cleaning Services in Frisco, TX\n## Cleaning..."
+      ]
+    },
+    {
+      "id": "S68",
+      "url": "https://bestwindowcleanerdallas.com/service-areas/frisco-tx",
+      "title": "Window & Gutter Cleaning in Frisco, TX",
+      "quotes": [
+        "## Why homeowners in Frisco call us\n\nFrisco was open blackland prairie farmland a generation ago. Less canopy shelter means more wind-driven dust and ...",
+        "# Window & Gutter Cleaning in Frisco, TX\n## Local Window & Gutter Cleaning in Frisco\n\nHOA communities in Frisco are serious about exterior appearances...",
+        "…Ranch communities tend to have newer gutter systems, but North Texas wind carries enough dust and debris to pack them within months without guards — ...",
+        "Stonebriar and the Plantation Resort area are where we get the most gutter calls in Frisco. Larger lots with mature landscaping mean gutters collect s..."
+      ]
+    },
+    {
+      "id": "S69",
+      "url": "https://mikefarishhomes.com/blog/comparing-frisco-master-planned-communities-for-growing-families",
+      "title": "Frisco Master Planned Communities: Best for Families?",
+      "quotes": [
+        "It features more than 900 custom homes across 550 acres in a **gated, guarded setting**.\n\n",
+        "It features more than 900 custom homes across 550 acres in a gated, guarded setting.",
+        "The main trade-off is simple: newer phases often mean less mature tree canopy and a community that is still taking shape.\n\n"
+      ]
+    },
+    {
+      "id": "S70",
+      "url": "https://hygienemaids.com/locations/frisco-tx/post-construction-cleaning",
+      "title": "Post Construction Cleaning in Frisco, TX",
+      "quotes": [
+        "HEPA Dust Removal\n\nBuilder Handoff Cleaning\n\n## Post-Construction Cleaning in Frisco, built around local homes\nFrisco is still building, so post-const..."
+      ]
+    },
+    {
+      "id": "S71",
+      "url": "https://hygienemaids.com/locations/frisco-tx",
+      "title": "House Cleaning in Frisco, TX",
+      "quotes": [
+        "**Move-In Cleaning in Frisco**: Frisco move-ins are frequently into recent construction, and new does not mean clean — sheetrock dust settles into ven..."
+      ]
+    },
+    {
+      "id": "S72",
+      "url": "https://www.dandj.realty/prosper",
+      "title": "Prosper, TX Real Estate Guide",
+      "quotes": [
+        "# Prosper, TX Real Estate and City Guide\n## Neighborhood Highlights\n**Windsong Ranch** An approximately 2,030-acre master-planned community planned fo...",
+        "**Whitley Place** An established Prosper neighborhood with a community pool, playground, greenbelts, and trails. Homes date from about 2008 to 2018 an...",
+        "**Lakes of Prosper** A Prosper neighborhood with a community pool, playground, greenbelts, and trails, built from the mid 2000s to 2020 and zoned to P..."
+      ]
+    },
+    {
+      "id": "S73",
+      "url": "https://www.nitinguptadfw.com/post/the-10-best-neighborhoods-to-live-in-prosper-tx-in-2025",
+      "title": "The 10 Best Neighborhoods to Live in Prosper, TX in 2025",
+      "quotes": [
+        "**Windsong Ranch is Prosper’s flagship master-planned community**, known for its resort-style amenities and vibrant lifestyle.\n\n"
+      ]
+    },
+    {
+      "id": "S74",
+      "url": "https://www.ondemanddfw.com/blog/Top-10-Best-Neighborhoods-in-Prosper--Texas--2026-Guide-to-the-Most-Desirable-Communities--Luxury-Homes--and-Master-Planned-Living-in-Prosper-TX-",
+      "title": "Top 10 Best Neighborhoods in Prosper, Texas (2026 Guide to the Most...",
+      "quotes": [
+        "**Windsong Ranch – Prosper, Texas**\n\n- Luxury master-planned communities near Frisco\n\n**Star Trail – Prosper, Texas**\n\nStar Trail is one of the premie..."
+      ]
+    },
+    {
+      "id": "S75",
+      "url": "https://www.texasrealestatesource.com/blog/best-neighborhoods-prosper-tx/",
+      "title": "8 Best Neighborhoods in Prosper: Where to Live in Prosper TX",
+      "quotes": [
+        "Best Neighborhoods in Prosper: Whitley Place\n\n**Gentle Creek Estates is among the first master-planned communities in Prosper, dating back to the earl..."
+      ]
+    },
+    {
+      "id": "S76",
+      "url": "https://www.nitinguptadfw.com/post/prosper-tx-real-estate-guide-2026-master-planned-communities-schools-and-dfw-s-fastest-growing-lu",
+      "title": "How to Interview a Relocation Specialist Before Your Move to Texas",
+      "quotes": [
+        "**Lakes of Prosper** — Established community near downtown Prosper. ",
+        "**Light Farms** — Community on the Prosper/Celina border. Homes from $400K–$700K. **Important: Some addresses are Celina ISD, not Prosper ISD. Verify ..."
+      ]
+    },
+    {
+      "id": "S77",
+      "url": "https://dustinpitts.com/dallas-suburbs/prosper-neighborhoods/",
+      "title": "Prosper, Texas: Neighborhoods, Homes, and Local Insights",
+      "quotes": [
+        "**Lakes Of La Cima:** Large master-planned development with multiple phases, lakes, and parks.\n\n",
+        "The majority of Prosper’s residential development is concentrated west of Preston Road, where you’ll find larger master-planned communities and newer ...",
+        "While Prosper is known for new construction, there are also some established areas with mature trees and homes built in the early 2000s.\n\n",
+        "## Housing in Prosper\nThere are also select pockets of custom homes and estate properties, particularly in neighborhoods like Gentle Creek Estates and...",
+        "## Living in Prosper, Texas\n\nProsper is situated north of Frisco and west of McKinney, with easy access to the Dallas North Tollway and US-380.\n\n"
+      ]
+    },
+    {
+      "id": "S78",
+      "url": "https://themovegenie.com/texas/livinginprosper",
+      "title": "Living in Prosper Texas (2026)",
+      "quotes": [
+        "Families with school-age children are moving here specifically because the Prosper ISD holds an A rating, according to the Texas Education Agency, and..."
+      ]
+    },
+    {
+      "id": "S79",
+      "url": "https://paxrealtytx.com/market/prosper",
+      "title": "Prosper Housing Market 2026: Median Price, Days on Market",
+      "quotes": [
+        "Prosper market at a glance: Typical home: 4 bed, **3,628 sqft, built 2019**, mostly Prosper ISD\n\n# Prosper, TX Housing Market: 743 Homes Sold (Novembe..."
+      ]
+    },
+    {
+      "id": "S80",
+      "url": "https://www.360realestatedfw.com/prosper-tx-real-estate-a-comprehensive-analysis-of-the-2015-single-family-residential-housing-market/",
+      "title": "Prosper, TX Real Estate: A Comprehensive Analysis of the 2015 Single-Family Residential Housing Market - Oleg Sedletsky, Realtor®",
+      "quotes": [
+        "## Property Size and Features\n- **Bedrooms** (average): 4\n- **Bathrooms** (average): 4, including 3 full and 1 half bath\n- **Square Footage (Avg)**: 3..."
+      ]
+    },
+    {
+      "id": "S81",
+      "url": "https://www.360realestatedfw.com/prosper-tx-real-estate-a-comprehensive-analysis-of-the-2020-single-family-residential-housing-market/",
+      "title": "Prosper, TX Real Estate: A Comprehensive Analysis of the 2020 Single-Family Residential Housing Market - Oleg Sedletsky, Realtor®",
+      "quotes": [
+        "Average Bedrooms: 4 · Average Bathrooms (Full + Half): 4 · **Average Square Footage: 3,552 sq**. "
+      ]
+    },
+    {
+      "id": "S82",
+      "url": "https://www.360realestatedfw.com/prosper-tx-real-estate-a-comprehensive-analysis-of-the-2024-single-family-residential-housing-market/",
+      "title": "Prosper, TX Real Estate: A Comprehensive Analysis of the 2024 Single-Family Residential Housing Market - Oleg Sedletsky, Realtor®",
+      "quotes": [
+        "Average Bedrooms: 4 · Average Bathrooms: 4 · **Average Square Footage: 3,611 sqft** · Average Lot Size Area: 0.304 acres The data indicates consistent..."
+      ]
+    },
+    {
+      "id": "S83",
+      "url": "https://dwelldfwrealty.com/blog/discover-prosper-tx-your-ultimate-neighborhood-guide-for-2026",
+      "title": "Prosper TX neighborhood guide",
+      "quotes": [
+        "Established neighborhoods around Prosper Town Center mix older brick homes with new builds near Prosper City Hall and Prosper Community Library. "
+      ]
+    },
+    {
+      "id": "S84",
+      "url": "https://www.texasnewhomerebates.com/prosper-tx-real-estate.php",
+      "title": "Prosper New Homes and Real Estate for Sale",
+      "quotes": [
+        "Photo of Listing #21154356 *New Construction*\n\n## Prosper New Homes\nProsper is a small town, comprising of just 27 square miles, however, Prosper is a..."
+      ]
+    },
+    {
+      "id": "S85",
+      "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/prospertx-meet-a1c25f4f08e741479608cb0ff2d57d51/ITEM-Attachment-001-56619ea6f6be4b2397863616dc002eba.pdf",
+      "title": "PROSPER COMPREHENSIVE PLAN August 1, 2023",
+      "quotes": [
+        "When examining the Town’s historical growth patterns, it becomes apparent\n\nthat Prosper fits into a rapid growth pattern. In 1970, the community\n\nBetw...",
+        "The Town has entered into **boundary agreements with Frisco, McKinney**, Celina, and Little Elm and has no plans to expand west of FM 1385.\n\nThe Town ..."
+      ]
+    },
+    {
+      "id": "S86",
+      "url": "https://www.grandhomes.com/community/park-place/131/",
+      "title": "Park Place",
+      "quotes": [
+        "**Park Place is Prosper's newest gated community**, set within the highly sought-after Prosper Independent School District and positioned at the inter..."
+      ]
+    },
+    {
+      "id": "S87",
+      "url": "https://northtexasmarketinsider.com/welcome-to-mirabella-the-gated-luxury-community-in-prosper-tx/",
+      "title": "Welcome to Mirabella: The Gated Luxury Community in Prosper, TX That Has Serious Buyers Paying Attention",
+      "quotes": [
+        "Mirabella is a planned 190-acre gated luxury residential community in Prosper, Texas, developed by Tellus Group and built out primarily by Highland Ho...",
+        "It’s a car-dependent suburban community with large lots and a gated perimeter.\n\n"
+      ]
+    },
+    {
+      "id": "S88",
+      "url": "https://prospertxrealestate.com/prosper-tx-neighborhoods/",
+      "title": "Prosper, TX Neighborhoods",
+      "quotes": [
+        "### Quail Lake\nA gated luxury community off Coit Road with homes by Paul Taylor, Old Stonecreek, and Drees Custom Homes. ",
+        "Gated access adds privacy that few Prosper neighborhoods offer.",
+        "### Lakes at Legacy\nA master-planned community built around a picturesque lake system, with hiking and biking trails, parks, playgrounds, and a resort...",
+        "Many homes back to greenbelts or wooded areas, giving residents a level of seclusion that is hard to find in newer developments.\n\n",
+        "## Communities in Prosper, Texas\n### Amberwood Farms\nProsper's only gated equestrian community, Amberwood Farms holds roughly 40 custom homes on one-a..."
+      ]
+    },
+    {
+      "id": "S89",
+      "url": "https://www.prospertx.homes/new-developments",
+      "title": "New Developments in Prosper & Celina, TX",
+      "quotes": [
+        "~285 oversized homesites across four lot sections, scenic hike-and-bike trails, a creek, mature tree canopies, and pocket parks. "
+      ]
+    },
+    {
+      "id": "S90",
+      "url": "https://bertrandteamrealestate.com/melissa-tx/neighborhoods/",
+      "title": "Melissa, TX Neighborhoods",
+      "quotes": [
+        "Liberty is a 535-acre master-planned community by Hillwood that opened in 2003 and is now fully built out, with 1,855 homes built by builders includin...",
+        "## Melissa Neighborhoods at a Glance\n| Community | Area of Melissa | Type | School district(s) | Highlights |\n\n| Legacy Ranch | Melissa 75454, near SH...",
+        "## Established Neighborhoods\n\nHunters Ridge is an established neighborhood in Melissa 75454 with a community pool and a mandatory HOA.\n\n",
+        "Melissa ISD also serves part of McKinney, and some communities that families associate with Melissa, such as Willow Wood, have McKinney addresses even...",
+        "Riverstone Estates, a planned community of about 650 homes west of US-75, is expected to start delivering lots to builders in early 2027."
+      ]
+    },
+    {
+      "id": "S91",
+      "url": "https://whymovetodallas.com/melissa-texas",
+      "title": "Living in Melissa, Texas",
+      "quotes": [
+        "**One of Melissa's original master-planned communities**, North Creek offers a more mature neighborhood feel, established trees, multiple pools, a clu...",
+        "# Living in Melissa, Texas\n## Best Neighborhoods in Melissa for Families\n### Milrany Ranch\nA newer entry in Melissa's MPC landscape, Milrany Ranch fea...",
+        "In Melissa, the heart of the market is the typical band: 63% of homes sold in the past year landed between $400K and $700K, where a **median of about ...",
+        "# Living in Melissa, Texas\n## Best Neighborhoods in Melissa for Families\nMelissa's residential landscape is dominated by master-planned communities bu...",
+        "## Melissa, Texas: Frequently Asked Questions\nMany newer master-planned communities in Melissa, including Liberty, Milrany Ranch, and Meadow Run, also..."
+      ]
+    },
+    {
+      "id": "S92",
+      "url": "https://omegamejiarealestate.com/areas/melissa",
+      "title": "Melissa TX Neighborhoods & Real Estate · Omega Mejia",
+      "quotes": [
+        "- Meadow Run Meadow Run is a Pacesetter Homes community in Melissa ISD, north of McKinney.\n",
+        "- **Legacy Ranch (Bloomfield Homes).** A Bloomfield Homes community in Melissa.\n"
+      ]
+    },
+    {
+      "id": "S93",
+      "url": "https://www.point2homes.com/US/Neighborhood/TX/Melissa-Demographics.html",
+      "title": "Melissa, TX Demographics: Population, Income, and More",
+      "quotes": [
+        "In Melissa, the **median construction year is 2015**. ",
+        "Then, 18.1% of homes were added from 2000 to 2009, 44.2% between 2010 and 2019, and 29.1% are part of the newest wave of development.\n\n"
+      ]
+    },
+    {
+      "id": "S94",
+      "url": "https://melissatexas.com/",
+      "title": "Melissa, Texas: City Guide to Collin County's US 75 Town",
+      "quotes": [
+        "**Built**: 2023 to 2025\n**Schools**: Melissa ISD\n\nMore than half of Melissa's single-family homes were built in 2020 or later, and nine in ten sit on ...",
+        "Several newer subdivisions are built around constructed lakes and preserved creek corridors.\n\n",
+        "## City services and facilities\n**Melissa Lake Park** on Liberty Way has a 10-acre stocked lake, a splash pad, an amphitheater and a kayak launch; it ...",
+        "The land is gently rolling Blackland Prairie, which kept this part of the county in cotton, corn, wheat and hay for most of a century. ",
+        "Anna adjoins Melissa to the north, and **McKinney adjoins it to the south**. ",
+        "McKinney, the county seat, is about 6 miles southwest.  ",
+        "- **Princeton:** southeast of Melissa on US 380."
+      ]
+    },
+    {
+      "id": "S95",
+      "url": "https://www.zillow.com/home-builders/melissa-tx/39739/",
+      "title": "Find Home Builders in Melissa, TX",
+      "quotes": [
+        "In Melissa, TX, the **average square footage of a new construction home is 2,668 square feet for a floor plan and 2,524 square feet for a spec home**...."
+      ]
+    },
+    {
+      "id": "S96",
+      "url": "https://www.ezhomesearch.com/us/tx/melissa/meadow-park/houses/",
+      "title": "Houses For Sale In Meadow Park Neighborhood - Melissa, TX",
+      "quotes": [
+        "The median interior size is 2,673 sq ft.\n\nThe median lot size is 0.17 acres.\n\nThe median year built among active homes is 2020."
+      ]
+    },
+    {
+      "id": "S97",
+      "url": "https://www.ondemanddfw.com/blog/Discover-Your-Dream-Home--The-Best-Neighborhoods-in-Melissa--TX",
+      "title": "Best Neighborhoods in Melissa, TX: A Homebuyer's Guide",
+      "quotes": [
+        "Unlike the newer, denser subdivisions, Country Ridge features custom homes on acre-plus lots.\n\n"
+      ]
+    },
+    {
+      "id": "S98",
+      "url": "https://nycholebaxter.com/melissa/",
+      "title": "Melissa, TX Real Estate: A Local REALTOR®'s Guide to a Fast-Growing US-75 Town",
+      "quotes": [
+        "Older in-town Melissa The original town core near downtown and the older grid, with more established homes on larger lots and a quieter pace than the ..."
+      ]
+    },
+    {
+      "id": "S99",
+      "url": "https://dustinpitts.com/relocation-guides/moving-to-melissa-tx-what-you-need-to-know/",
+      "title": "Moving to Melissa TX: What You Need to Know",
+      "quotes": [
+        "What to Know Before Moving to Melissa Growth in Melissa continues, and that means active construction in many neighborhoods."
+      ]
+    },
+    {
+      "id": "S100",
+      "url": "https://chorbie.com/lawn-care/north-dfw/",
+      "title": "Lawn Treatment",
+      "quotes": [
+        "**Melissa sits at the northern edge of Collin County, between McKinney and Anna**. Liberty, Meadow Run, and the Melissa portion of Trinity Falls are t..."
+      ]
+    },
+    {
+      "id": "S101",
+      "url": "https://mdregroup.com/residential/princeton-texas-subdivisions-best-neighborhoods",
+      "title": "Princeton Texas Subdivisions",
+      "quotes": [
+        "**Whitewing Trails is a new master-planned community by Centurion American Development Group**, and the development is expected to be on over 800 acre...",
+        "Whitewing Trails is a new master-planned community by Centurion American Development Group, and the development is expected to be on over 800 acres of...",
+        "Meritage Homes also offers new builds in this community starting at $377,553 ranging from 1,833 to 3,627 square feet with 3-5 bedrooms.\n\n"
+      ]
+    },
+    {
+      "id": "S102",
+      "url": "https://homes.com/princeton-tx/new-construction",
+      "title": "New Homes in Princeton, TX - Find New Communities",
+      "quotes": [
+        "Conveniently located near Highway 380 in Princeton, Whitewing Trails is a master-planned new home community.\n\n"
+      ]
+    },
+    {
+      "id": "S103",
+      "url": "https://www.newhomesource.com/communities/tx/dallas-area/princeton/collin-county-county",
+      "title": "New Construction Homes in Princeton, TX",
+      "quotes": [
+        "## Popular Housing Developments in Princeton, TX\n\n- Monticello Park\n- Simpson Crossing\n- Whitewing Trails\n\nCommunity Priced From Daybreak - Coastline ..."
+      ]
+    },
+    {
+      "id": "S104",
+      "url": "https://www.homes.com/new-homes/for-sale/princeton-tx/",
+      "title": "New Homes in Princeton, TX - Find New Communities",
+      "quotes": [
+        "**Sicily is a Megatel Homes community of new single-family homes in Princeton, Texas**, on US 380 in eastern Collin County, a short drive east of McKi...",
+        "Many homes in Princeton have been built in the last 20 years, ranging from older ranch-style properties to New Traditional homes in master planned com...",
+        "The median home price in Princeton is $345,000, which is lower than the Dallas-Fort Worth-Arlington area median.\n\n"
+      ]
+    },
+    {
+      "id": "S105",
+      "url": "https://dallasexpress.com/metroplex/princeton-named-fastest-growing-u-s-city-as-north-texas-booms/",
+      "title": "Princeton Named Fastest-Growing U.S. City As North Texas Booms",
+      "quotes": [
+        "According to Zillow, the typical Princeton home is valued at $325,000, compared to $500,000 in nearby McKinney or $685,000 in Frisco.\n\n"
+      ]
+    },
+    {
+      "id": "S106",
+      "url": "https://www.newhomesource.com/communities/tx/tyler-area/princeton",
+      "title": "New Construction Homes in Princeton, TX",
+      "quotes": [
+        "Princeton Heights - Princeton, TX · Popular Housing Developments in Princeton, TX: **Monticello Park** · **Simpson Crossing** · Whitewing Trails\n\n# Ne..."
+      ]
+    },
+    {
+      "id": "S107",
+      "url": "https://www.knoxre.com/princeton-tx/lavon-estates/",
+      "title": "Lavon Estates Homes for Sale",
+      "quotes": [
+        "…in Lavon Estates were built around 2021, the neighborhood contains homes with **living areas ranging in size from 1800 to 2659 square feet, with an o..."
+      ]
+    },
+    {
+      "id": "S108",
+      "url": "https://dentonrc.com/news/state/the-fastest-growing-city-in-the-u-s-is-in-texas-and-it-s-not/article_fbbc1829-8f26-444f-be1a-e360fd7b0f3a.html",
+      "title": "The fastest-growing city in the U.S. is in Texas, and it’s not the one you’re thinking of",
+      "quotes": [
+        "Princeton added twice as many homes between 2020 and 2023 as it did in the entire previous decade, Census data shows. Sprawling single-family subdivis..."
+      ]
+    },
+    {
+      "id": "S109",
+      "url": "https://www.texasnewhomerebates.com/listing/21273285-9390-lakeridge-drive-princeton-tx-75407/",
+      "title": "Beautiful Residential Listing Located at 9390 Lakeridge Drive, Princeton,TX, in LAKERIDGE FARMS Subdivision",
+      "quotes": [
+        "Payment** /m\n- **Cumulative Days on Market** Unlock\n- **MLS® #**21273285\n- **Bedrooms** 4\n- **Bathrooms** 3.00\n- **Square Footage** 2,936\n- **Acres** ...",
+        "Payment /m · Cumulative Days on Market Unlock · MLS® #21273285 · Bedrooms 4 · Bathrooms 3.00 · **Square Footage 2,936** · Acres 12.27\n\n### Login using...",
+        "This gated property is fully fenced and cross-fenced, surrounded by a private tree-lined perimeter, and offers a rare combination of privacy, recreati..."
+      ]
+    },
+    {
+      "id": "S110",
+      "url": "https://search.pjzaji.com/idx/details/listing/d018/21007955",
+      "title": "Residential for sale in Princeton, Texas, 21007955",
+      "quotes": [
+        "NO HOA. Located in a quiet, small community just minutes from Allen’s shopping and dining.\n\n",
+        "Located in a quiet, small community just minutes from Allen’s shopping and dining.\n\n"
+      ]
+    },
+    {
+      "id": "S111",
+      "url": "https://www.allyrealestate.com/listing/21334447-4535-county-road-894-princeton-texas-75407-5213/",
+      "title": "4535 County Road 894, Princeton Property Listing: MLS® #21334447",
+      "quotes": [
+        "Features of 4535 County Road 894: MLS® #: 21334447 · Price: $425,000 · Bedrooms: 5 · Bathrooms: 3.00 · Full Baths: 3 · **Square Footage: 1,736** · Acr..."
+      ]
+    },
+    {
+      "id": "S112",
+      "url": "https://www.redfin.com/city/15420/TX/Princeton/amenity/lakefront",
+      "title": "Lakefront - Princeton, TX Real Estate & Homes for Sale",
+      "quotes": [
+        "Perfectly positioned on a rare 1-acre lakefront homesite inside a prestigious gated enclave, this 5,100+ sqft residence delivers the kind of privacy, ..."
+      ]
+    },
+    {
+      "id": "S113",
+      "url": "https://princetontx.gov/713/City-of-Princeton-Press-Kit",
+      "title": "City of Princeton Press Kit",
+      "quotes": [
+        "Population: In May 2025, Princeton was officially **recognized by the U.S. Census Bureau as the fastest-growing city in the United States**.\n\n"
+      ]
+    },
+    {
+      "id": "S114",
+      "url": "https://www.wfaa.com/article/news/local/fastest-growing-cities-us-america-census-bureau-data/287-db8f5d70-4b27-4d8f-aa68-2154be556a09",
+      "title": "Census Bureau data: Fastest-growing cities in America; 4 in North Texas",
+      "quotes": [
+        "Princeton increased its population by nearly a third in 2024, and it's **grown from 17,000 residents in 2020 to 37,000 residents** now, the Census Bur...",
+        "**Princeton, which is located east of McKinney in Collin County, took the top spot**. "
+      ]
+    },
+    {
+      "id": "S115",
+      "url": "https://www.rdeskwebsite.com/homes-for-sale/TX/Princeton/p-14",
+      "title": "Princeton, TX Homes For Sale",
+      "quotes": [
+        "## 620 Pineywood Trail Princeton, TX 75407\n\n## 231 Olmstead Drive Princeton, TX 75407\n\n## 909 Pine Beach Drive Princeton, TX 75071\n\n## 604 Calm Spring..."
+      ]
+    },
+    {
+      "id": "S116",
+      "url": "https://themovegenie.com/texas/livinginprinceton",
+      "title": "Living in Princeton Texas (2026)",
+      "quotes": [
+        "US-380 backs up, the school district is expanding rapidly, and some amenities you'd expect in a city of 43,000 are still arriving.\n\n"
+      ]
+    },
+    {
+      "id": "S117",
+      "url": "https://en.wikipedia.org/wiki/Princeton,_Texas",
+      "title": "Princeton, Texas",
+      "quotes": [
+        "Its population surged by 30% in just one year, making it the fastest-growing city or town in the country, according to the U.S.\n\nRoute 380 passes thro..."
+      ]
+    },
+    {
+      "id": "S118",
+      "url": "https://thenunciorealtygroup.com/blog/exploring-historic-downtown-mckinney-neighborhoods-and-homes",
+      "title": "Historic McKinney Neighborhoods & Downtown Homes Guide",
+      "quotes": [
+        "### Mill District and East Louisiana\nOn the east side of downtown, older mill and grain buildings have seen new life as restaurants, breweries, and cr...",
+        "Many blocks around the square fall within McKinney’s local Historic Overlay, also known as the “H” overlay.\n\n"
+      ]
+    },
+    {
+      "id": "S119",
+      "url": "https://www.mckinneytexas.org/351/Home-Recognition-Program",
+      "title": "Home Recognition Program",
+      "quotes": [
+        "# Home Recognition Program\n## Recognizing Significant Exterior Improvements and Outstanding Maintenance\nFor the 19^th annual calendar, the Historic Ho..."
+      ]
+    },
+    {
+      "id": "S120",
+      "url": "https://x.com/squarechestnut",
+      "title": "Heritage Village at Chestnut Square (@SquareChestnut) / X",
+      "quotes": [
+        "**Heritage Village at Chestnut Square** is a collection of historic buildings on 2.5 acres just south of the downtown McKinney square.\n\n"
+      ]
+    },
+    {
+      "id": "S121",
+      "url": "https://www.homes.com/local-guide/mckinney-tx/historical-mckinney-neighborhood/",
+      "title": "About Historical McKinney",
+      "quotes": [
+        "## Nearby Neighborhoods\nEast McKinney\n\nEast McKinney\n\nTree-lined streets near major thoroughfares and downtown McKinney\n\nNorth McKinney\n\nNorth McKinne...",
+        "Most homes tend to be between $400,000 and $600,000.\n\n",
+        "You can find modest ranch-style homes with three bedrooms for $375,000.\n\n",
+        "Most of the neighborhood is laid out in a grid formation with small city blocks **full of large, shady trees**. ",
+        "The area has few sidewalks, but everything is close by, and the quiet streets are still walkable.\n\n"
+      ]
+    },
+    {
+      "id": "S122",
+      "url": "https://mrrestore.com/mckinney-restoration-services/",
+      "title": "Water Damage Restoration McKinney, TX",
+      "quotes": [
+        "** Coverage includes Stonebridge Ranch, Craig Ranch, Adriatica, Tucker Hill, Trinity Falls, Erwin Park area, Prosper border communities, the historic ...",
+        "For historic downtown McKinney structures, valves may be in basement utility rooms.\n\n"
+      ]
+    },
+    {
+      "id": "S123",
+      "url": "https://maligariani.com/guides/mckinney/neighborhoods/historic-downtown-mckinney",
+      "title": "Historic Downtown McKinney, McKinney TX",
+      "quotes": [
+        "Historic single-family, Victorian and Craftsman, Downtown lofts and apartments, Infill new construction\n\nYear Built\n\nLargely 1880s–1940s, with modern ...",
+        "Downtown lofts and condominium buildings do, and those dues can be significant. ",
+        "It is one of very few places in the northern suburbs where daily life on foot is genuinely possible.\n\n"
+      ]
+    },
+    {
+      "id": "S124",
+      "url": "https://deedanddoor.com/journal-mckinney-downtown.html",
+      "title": "Inside McKinney's Historic Downtown District",
+      "quotes": [
+        "Homes within walking distance of the square are a mix of early-1900s bungalows and Craftsman-style houses on smaller, walkable lots, alongside newer i..."
+      ]
+    },
+    {
+      "id": "S125",
+      "url": "https://www.homes.com/mckinney-tx/historical-mckinney-neighborhood/houses-for-sale/",
+      "title": "Historical McKinney, McKinney Single Family Homes for Sale - Homes.com",
+      "quotes": [
+        "The area has several residential neighborhoods and a historic downtown, with architecture ranging from Craftsman to Folk Victorian. ",
+        "Homes often feature large front porches. "
+      ]
+    },
+    {
+      "id": "S126",
+      "url": "https://www.discoverdfw.com/city/mckinney/historic-downtown",
+      "title": "Historic Downtown — McKinney, TX Neighborhood Guide & Homes",
+      "quotes": [
+        "Housing around Historic Downtown McKinney is a sampler of the last century-plus: Victorian-era cottages, Craftsman bungalows with the original shiplap...",
+        "Lots are modest, **trees are not**, and no two facades match. ",
+        "Century-Old Streets\n\nBungalows and cottages under mature pecans, one block from the action.\n\n",
+        "Condition varies house to house more than in any master plan, so a thorough inspection and a contractor walk-through matter more here than anywhere el..."
+      ]
+    },
+    {
+      "id": "S127",
+      "url": "https://activerain.com/blogsview/635293/mckinney-historical-district",
+      "title": "McKinney Historical District",
+      "quotes": [
+        "They built on much bigger lots in the historic district and many homes have ¼ acre or more with **full grown trees** compared to the small planned sub..."
+      ]
+    },
+    {
+      "id": "S128",
+      "url": "https://dustinpitts.com/neighborhood-guides/best-historic-neighborhoods-in-mckinney-tx/",
+      "title": "Best Historic Neighborhoods in Mckinney TX",
+      "quotes": [
+        "The downtown area, with its early 1900s commercial buildings and **surrounding Craftsman and Victorian homes**, set the tone for later neighborhoods t..."
+      ]
+    },
+    {
+      "id": "S129",
+      "url": "https://incredibletexas.com/best-things-to-do-in-mckinney-tx-historic-square/",
+      "title": "Best Things to Do in McKinney TX: Square, Adriatica & Trails",
+      "quotes": [
+        "**The Yard:** Situated just one block west of the courthouse, The Yard offers an expansive outdoor picnic environment beneath towering live oak trees....",
+        "Recognized as one of the oldest and largest continuous historic districts in Texas, the square encompasses more than a dozen blocks of tree-lined bric..."
+      ]
+    },
+    {
+      "id": "S130",
+      "url": "https://www.cindycogginsrealtygroup.com/mckinney-tx-real-estate-agent",
+      "title": "McKinney, TX Realtor & Real Estate Agent",
+      "quotes": [
+        "Some properties near Downtown are located within historic districts or have specific preservation designations that may affect exterior alterations, a..."
+      ]
+    },
+    {
+      "id": "S131",
+      "url": "https://www.reneemears.com/neighborhood/stonebridge-ranch-homes-for-sale/",
+      "title": "Stonebridge Ranch Homes for Sale- Mckinney Texas",
+      "quotes": [
+        "Kings Lake a gated community located in Stonebridge Ranch and is known for its immaculate lake front mansion properties.\n\n",
+        "Low maintenance provided by second HOA of $76 a month.\n\n"
+      ]
+    },
+    {
+      "id": "S132",
+      "url": "https://nationaltoday.com/us/tx/mckinney/news/2026/04/14/exquisite-french-inspired-home-in-prestigious-mckinney-community/",
+      "title": "Exquisite French-Inspired Home in Prestigious McKinney Community - McKinney Today",
+      "quotes": [
+        "A beautifully updated, **3,931-square-foot French custom home in the prestigious gated community of Kings Lake, Stonebridge Ranch** in McKinney, Texas...",
+        "A beautifully updated, 3,931-square-foot French custom home in the prestigious gated community of Kings Lake, Stonebridge Ranch in McKinney, Texas is ..."
+      ]
+    },
+    {
+      "id": "S133",
+      "url": "https://redfin.com/neighborhood/339871/TX/McKinney/Stonebridge-Ranch",
+      "title": "Stonebridge Ranch",
+      "quotes": [
+        "Stonebridge Ranch\n\nStonebridge Ranch, TX Homes for Sale\nExceptional Stonecrest custom home perfectly positioned on the 9th hole of the Pete Dye Champi..."
+      ]
+    },
+    {
+      "id": "S134",
+      "url": "https://www.texasnewhomerebates.com/stonebridge-ranch-mckinney-texas-homes.php",
+      "title": "Stonebridge Ranch, McKinney, TX Homes & Real Estate",
+      "quotes": [
+        "The Wide One ...\n\n### - $1,150,000\nGorgeous Home With A Tranquil Wooded View In Paradiso Valle, An Exclusive Gated Enclave Within The Master Plan Of S...",
+        "As The New Owner Of This Better Than New 2022 Toll Brothers Home, You'll Enjoy One Of The Most Comprehensive Ameni...\n\n### - $1,099,000\nPositioned Wit...",
+        "Looking For Exceptional Finishes In A Better Than New 2021 Built Home With All The Extras?\n\n",
+        "Built In Late 2023, This Home Offers The Feel Of New Construction Without The Wait.\n\n"
+      ]
+    },
+    {
+      "id": "S135",
+      "url": "https://www.homes.com/mckinney-tx/stonebridge-ranch-neighborhood/houses-for-sale/",
+      "title": "Stonebridge Ranch, McKinney Single Family Homes for Sale - Homes.com",
+      "quotes": [
+        "Welcome to 104 Stonehaven Court, a well-maintained two-story home situated on a 6,372-square-foot lot in the Village of Ballantrae within the master-p...",
+        "Welcome to 5601 S Woodcreek Circle, a stunning five-bedroom, 4.5-bath home nestled on a spacious lot in the highly sought-after gated community of Sto...",
+        "Spectacular views of this home with Stonebridge Ranch Golf course and pond view.\n\n"
+      ]
+    },
+    {
+      "id": "S136",
+      "url": "https://teamduffy.com/stonebridge",
+      "title": "stonebridge ranch mckinney homes for sale",
+      "quotes": [
+        "Single Family Home Size **Sq Ft**\n\n# Stonebridge Ranch\n## Demographics and Home Trends\n### Home Facts\nNumber of Homes in Neighborhood\n\n9,445\n\nMedian Y..."
+      ]
+    },
+    {
+      "id": "S137",
+      "url": "https://www.neighborhoods.com/stonebridge-ranch-mckinney-tx",
+      "title": "Stonebridge Ranch - McKinney, TX Homes for Sale & Real Estate",
+      "quotes": [
+        "), Single-Family Home · Age:: 1990 to 2015 · Sq. Ft.:: **1781 to 5320** Sq. ",
+        "Ft.:: **1781 to 5320** Sq. ",
+        "Ft.:**: 1781 to 5320 Sq. Ft."
+      ]
+    },
+    {
+      "id": "S138",
+      "url": "https://mckinneytxrealestate.com/neighborhoods",
+      "title": "McKinney TX Neighborhoods Guide",
+      "quotes": [
+        "…master-planned community at 5,200+ acres, developed by Toll Brothers across multiple phases with championship golf. "
+      ]
+    },
+    {
+      "id": "S139",
+      "url": "https://blackswanrealtor.com/mckinney/stonebridge-ranch",
+      "title": "Living in Stonebridge Ranch, McKinney TX",
+      "quotes": [
+        "## Stonebridge Ranch HOA Fees, Property Taxes & Homeowner Considerations\nStonebridge Ranch is governed by the Stonebridge Ranch Community Association ...",
+        "- Icon of an open book Neighborhoods 70+ Distinct Residential Villages\n\n## Homes & Architecture in Stonebridge Ranch\n\nStonebridge Ranch is also known ...",
+        "### Explore the Villages of Stonebridge Ranch\n\n## Schools Serving Stonebridge Ranch\nStonebridge Ranch is primarily served by McKinney Independent Scho..."
+      ]
+    },
+    {
+      "id": "S140",
+      "url": "https://www.greysq.com/blog/mckinney-texas-real-estate-guide-2026",
+      "title": "What Does It Actually Cost to Live in McKinney, Texas in 2026? — Grey Square",
+      "quotes": [
+        "The city spans five distinct sub-markets: Stonebridge Ranch (established master-planned, $400K-$900K+), Trinity Falls and Painted Tree (active new con..."
+      ]
+    },
+    {
+      "id": "S141",
+      "url": "https://dl.iir.edu.ua/iir-news/mckinney-tx-new-housing-developments-unveiled-1767647450",
+      "title": "McKinney, TX: New Housing Developments Unveiled",
+      "quotes": [
+        "**Known for its mature trees**, beautiful landscaping, and extensive amenities, Stonebridge Ranch offers residents a luxurious and active lifestyle.\n\n"
+      ]
+    },
+    {
+      "id": "S142",
+      "url": "https://alterradesignllc.com/projects/stonebridge-ranch-backyard-retreat/",
+      "title": "Landscape Design in Stonebridge Ranch McKinney, TX",
+      "quotes": [
+        "**Mature trees were preserved and folded into the design**, giving the space shade, scale, and the established feel that makes Stonebridge Ranch prope..."
+      ]
+    },
+    {
+      "id": "S143",
+      "url": "https://www.redfin.com/neighborhood/339871/TX/McKinney/Stonebridge-Ranch/page-5",
+      "title": "Stonebridge Ranch",
+      "quotes": [
+        "Residents enjoy Stonebridge Ranch amenities such as access to a sand beach community pool, parks, playgrounds, sports courts, and miles of hike and bi...",
+        "A one of a kind opportunity to combine suburban and lakeside living in the sought after Harbor at Adriatica located in the heart of McKinney.\n\nThis Me..."
+      ]
+    },
+    {
+      "id": "S144",
+      "url": "https://poolburg.com/pool-service-mckinney-tx/",
+      "title": "Dedicated Pool Service in McKinney TX Never Cutting Corners on Your Pool - poolburg",
+      "quotes": [
+        "## People Also Ask About Pool Service in McKinney\n\nLook for a company that already services multiple homes in both neighborhoods and understands the s..."
+      ]
+    },
+    {
+      "id": "S145",
+      "url": "https://www.homes.com/local-guide/mckinney-tx/stonebridge-ranch-neighborhood/",
+      "title": "Stonebridge Ranch Neighborhood Guide",
+      "quotes": [
+        "Nearby Neighborhoods: Family-oriented suburb close to U.S. Route 75 into Dallas · **Craig Ranch**\n\nStonebridge Ranch Neighborhood Guide. "
+      ]
+    },
+    {
+      "id": "S146",
+      "url": "https://www.texasally.com/neighborhoods/collin/mckinney/stonebridge-ranch",
+      "title": "Stonebridge Ranch McKinney TX Neighborhood Guide",
+      "quotes": [
+        "**Boyd is about 1.9 miles away, and Craig Ranch around 2.8 miles adds** another nearby hub that many locals tap for workouts, meetups, and daily erran..."
+      ]
+    },
+    {
+      "id": "S147",
+      "url": "https://www.texasnewhomerebates.com/craig-ranch-new-homes.php?p=2",
+      "title": "New Homes for Sale in Craig Ranch, McKinney, Texas",
+      "quotes": [
+        "**Craig Ranch North**: The original phase at Craig Ranch, located north of Stacy Road, is huge, established neighborhood of single-family homes.\n\n",
+        "**The Settlement at Craig Ranch**: Bordering the TPC Craig Ranch private course and wood parks and trails, The Settlement offers a combination of sing...",
+        "**Residences at 17 Green**: The ultra-luxury community of 17 Green sits within the TPC Craig Ranch Private Golf Club.\n\n"
+      ]
+    },
+    {
+      "id": "S148",
+      "url": "https://dustinpitts.com/dallas-suburbs/mckinney-neighborhoods/grove-at-craig-ranch/",
+      "title": "Grove At Craig Ranch Neighborhood in McKinney",
+      "quotes": [
+        "5204 Tuscarora Trail McKinney, TX 75070 **Grove At Craig Ranch Ph 2, The Subdivision** · 5609 Acoma Lane McKinney, TX 75070 **Grove At Craig Ranch Ph ...",
+        "Grove At Craig Ranch is located in southwest McKinney, just east of Custer Road and south of Stacy Road.\n\n"
+      ]
+    },
+    {
+      "id": "S149",
+      "url": "https://dustinpitts.com/dallas-suburbs/mckinney-neighborhoods/spicewood-at-craig-ranch/",
+      "title": "Spicewood At Craig Ranch Neighborhood in McKinney",
+      "quotes": [
+        "Spicewood At Craig Ranch is distinct from nearby neighborhoods due to its consistent architectural styles, HOA-maintained common areas, and proximity ..."
+      ]
+    },
+    {
+      "id": "S150",
+      "url": "https://www.redfin.com/TX/McKinney/5409-Twin-Cities-Ln-75070/home/31728741",
+      "title": "5409 Twin Cities Ln, McKinney, TX 75070",
+      "quotes": [
+        "Breathtaking panoramic views backing to the 12th hole of the championship **TPC Craig Ranch Golf Course** in the gated community of The Estates at Cra...",
+        "## Schools\nCraig Ranch, located between State Highway 121 and Custer Road, is a master-planned and golf-centered McKinney neighborhood with a TPC cour..."
+      ]
+    },
+    {
+      "id": "S151",
+      "url": "https://bestmckinneyrealtor.com/collin-county-places/craig-ranch-menu/",
+      "title": "Craig Ranch Subdivisions",
+      "quotes": [
+        "- Search Craig Ranch Real Estate between $900,000 and $1.000,000\n  - Search Craig Ranch Real Estate over $1,000,000\n- Craig Ranch Subdivision Search\n ..."
+      ]
+    },
+    {
+      "id": "S152",
+      "url": "https://www.texasnewhomerebates.com/craig-ranch-new-homes.php",
+      "title": "New Homes for Sale in Craig Ranch, McKinney, Texas",
+      "quotes": [
+        "Fairways is located on the western border of Craig Ranch along Custer Road.\n\n",
+        "**Town Center:** The urban center of Craig Ranch, Town Center features convenient walkways to TPC Craig Ranch, Cooper Fitness Center & Spa, Times Squa..."
+      ]
+    },
+    {
+      "id": "S153",
+      "url": "https://www.neighborhoods.com/craig-ranch-mckinney-tx",
+      "title": "Craig Ranch - McKinney, TX Homes for Sale & Real Estate",
+      "quotes": [
+        "Named after renown developer David Craig, this community will boast over 3,700 single-family homes upon completion with plans for about 3,000 apartmen...",
+        "Quick Facts: Age:: 2002 to 2023 · Sq. Ft.:: 1212 to 4310 Sq. Ft.\n\n# Craig Ranch\n2. "
+      ]
+    },
+    {
+      "id": "S154",
+      "url": "https://www.hdavidballinger.com/mckinney-homes-craig-ranch.php",
+      "title": "Craig Ranch",
+      "quotes": [
+        "Overview: expected to contain more than 1,500 homes when build-out is complete ... **first homes constructed in 2012** ... typical lot sizes .1 to .5 ..."
+      ]
+    },
+    {
+      "id": "S155",
+      "url": "https://jome.com/community/tx/170317-craig-ranch-by-castlerock-communities-van-tuyl-parkway-mckinney-tx-75070",
+      "title": "Craig Ranch, McKinney, TX - Community by CastleRock Communities - Jome",
+      "quotes": [
+        "Craig Ranch **homes size vary between 2,299 and 2,570 square feet** on various lot sizes. ",
+        "In terms of ongoing costs, the community features HOA fees of $136/monthly, ensuring a well-maintained neighborhood that can increase property value o...",
+        "- 4 homes\n- 3 plans\n- 2,299 - 2,570 sqft\n\nfrom $655,624\n\n## Available homes\n- New construction Single-Family house 6517 Millie Wy, McKinney, TX 75070 ..."
+      ]
+    },
+    {
+      "id": "S156",
+      "url": "https://www.redfin.com/TX/McKinney/5700-Natchez-Ln-75070/home/148557803",
+      "title": "5700 Natchez Ln, McKinney, TX 75070 - 4 beds/2.5 baths",
+      "quotes": [
+        "Immediate equity in this charming, improved Beazer home **completed in 2019 located in the master-planned community of Grove At Craig Ranch**.\n\n"
+      ]
+    },
+    {
+      "id": "S157",
+      "url": "https://maligariani.com/guides/mckinney/neighborhoods/craig-ranch",
+      "title": "Craig Ranch, McKinney TX",
+      "quotes": [
+        "Property Types\n\nMaster-planned single-family, New construction resale, Golf-course estate homes\n\n## What makes Craig Ranch stand out\n- TPC Craig Ranch...",
+        "Property Types · Master-planned single-family, **New construction resale, Golf-course** estate homes\n\n# Craig Ranch\nGolf-course master-plan on the McK...",
+        "TPC Craig Ranch membership is separate and additional, and tournament week brings closures, traffic and crowds.\n\n"
+      ]
+    },
+    {
+      "id": "S158",
+      "url": "https://www.glazersrealtors.com/neighborhood/craig-ranch",
+      "title": "Craig Ranch Homes for Sale in McKinney, TX",
+      "quotes": [
+        "This **2,200-acre master-planned community** has it all, including your next dream home.\n\n",
+        "This 2,200-acre master-planned community has it all, including your next dream home.\n\n",
+        "Just off SH-121, Craig Ranch sits minutes from Allen, Plano, and Frisco."
+      ]
+    },
+    {
+      "id": "S159",
+      "url": "https://dustinpitts.com/dallas-suburbs/mckinney-neighborhoods/settlement-at-craig-ranch-the/",
+      "title": "Settlement At Craig Ranch The Neighborhood in McKinney",
+      "quotes": [
+        "## Homes For Sale in Settlement At Craig Ranch The\n7912 Texian Trail McKinney, TX 75070 *Settlement At Craig Ranch The Subdivision*\n\n5909 Settlement W..."
+      ]
+    },
+    {
+      "id": "S160",
+      "url": "https://www.dallasnews.com/sports/golf/2025/12/11/tpc-craig-ranch-renovation-mckinney-texas-cj-cup-byron-nelson/",
+      "title": "With $22.5M makeover complete, TPC Craig Ranch feels like 'a brand new golf course'",
+      "quotes": [
+        "**TPC Craig Ranch's $22.5 million makeover is complete**. The resodding and seeding were completed in mid-September, a mere three months after the gre..."
+      ]
+    },
+    {
+      "id": "S161",
+      "url": "https://communityimpact.com/dallas-fort-worth/mckinney/sports/2026/01/09/tpc-craig-ranch-golf-course-in-mckinney-reopens-after-renovations/",
+      "title": "TPC Craig Ranch golf course in McKinney reopens after renovations",
+      "quotes": [
+        "**The TPC Craig Ranch golf course has reopened after a renovation proejct** that included turf enhancements and drainage updates. (Courtesy TPC Craig ..."
+      ]
+    },
+    {
+      "id": "S162",
+      "url": "https://images3.loopnet.com/d2/kXCRfTBZqBPCFKJvfTwtdbgb7eT8jiX4orVU-Z0rMcg/document.pdf",
+      "title": "CRAIG RANCH AMMENITY SUMMARY  Residential Developments ",
+      "quotes": [
+        "Gated/Controlled Access/ Includes TPC & Cooper Memberships Prices Ranging between $600,000 - $2.5M · Lots are on west side of the world -class TPC Cra..."
+      ]
+    },
+    {
+      "id": "S163",
+      "url": "https://www.zillow.com/community/craig-ranch/31414983_plid/",
+      "title": "Craig Ranch by CastleRock Communities in McKinney TX",
+      "quotes": [
+        "Residents enjoy exclusive access to acres of scenic green space, walking and biking trails, outdoor gathering areas, and a gated pet park, with Life T..."
+      ]
+    },
+    {
+      "id": "S164",
+      "url": "https://jome.com/community/tx/170317-craig-ranch-by-castlerock-communities-mckinney-tx",
+      "title": "Craig Ranch, McKinney, TX - Community by CastleRock Communities - Jome",
+      "quotes": [
+        "Ready for touring\n\nModel now open\n\nModel now open\n\nCraig Ranch by CastleRock Communities\n\nMcKinney, TX 75070\n\n- 2 homes\n- 2,299 - 2,299 sqft\n\n## Commu..."
+      ]
+    },
+    {
+      "id": "S165",
+      "url": "https://brayreg.com/blog/historic-downtown-mckinney-vs-new-subdivisions-how-to-choose",
+      "title": "Historic Downtown McKinney vs New Subdivisions",
+      "quotes": [
+        "Trinity Falls is a 2,000-acre master-planned community in McKinney’s 380 corridor. ",
+        "Trinity Falls shows available homes ranging from roughly 1,200 to 4,100 square feet, with 2- to 5-bedroom options and 1- to 2-story layouts.\n\n"
+      ]
+    },
+    {
+      "id": "S166",
+      "url": "https://jome.com/community/tx/1308-del-webb-at-trinity-falls-by-del-webb-901-cormorant-drive-mckinney-tx-75071",
+      "title": "Del Webb at Trinity Falls, McKinney, TX - Community by Del Webb - Jome",
+      "quotes": [
+        "Walking, Jogging, Hike Or Bike Trails\n\nLake Access\n\n### Community amenities\n\n- Lake Access\n\n- Gated Community\n\n- Multigenerational Homes Available\n\n- ...",
+        "### Taxes & HOA\n**HOA name**: CCMC\n\n**HOA fee**: $405+/quarterly"
+      ]
+    },
+    {
+      "id": "S167",
+      "url": "https://communityimpact.com/sponsored/what-s-next-for-trinity-falls-new-homes-expanded-amenities-and-more-on-the-horizon-in-mckinney/",
+      "title": "New homes and expanded amenities coming to Trinity Falls",
+      "quotes": [
+        "Trinity Falls is expanding with new Perry Homes models, the debut of Chesmar Courtyards featuring four model homes, and the addition of David Weekley ...",
+        "New homes, expanded amenities and more on the horizon in McKinney\n## The Overview\nFrom new neighborhoods and home designs to expanded amenities and mo...",
+        "Trinity Falls offers traditional single-family homes, townhomes, build-to-rent single-family homes and homes in a dedicated Del Webb 55-plus neighborh...",
+        "Trinity Falls is a 2,000-acre master-planned community at 7801 Trinity Falls Parkway in McKinney, Texas. Located near US 75 and US 380, it offers conv..."
+      ]
+    },
+    {
+      "id": "S168",
+      "url": "https://www.trinityfalls.com/",
+      "title": "New Homes for Sale in McKinney, TX at Trinity Falls",
+      "quotes": [
+        "# VIEW NEW HOMES FOR SALE IN MCKINNEY, TX STARTING IN THE 400’s\n\nTrinity Falls is a vibrant 2,000-acre master-planned community by Johnson Development...",
+        "There, residents can **hike authentic nature trails**, enjoying the calls of birds in the trees while searching for footprints of small animals. There..."
+      ]
+    },
+    {
+      "id": "S169",
+      "url": "https://www.homes.com/new-homes/community/trinity-falls/v9h5m23gj87hq/",
+      "title": "Trinity Falls in McKinney, TX by Cadence Homes - Homes.com",
+      "quotes": [
+        "Within Trinity Falls, there are 5,200 lots planned.\n\n",
+        "Some settings offer non-HOA homes, but most include amenities such as playgrounds, pools and access to community waterfronts paid for through monthly ...",
+        "Nestled within 2,000 acres of preserved green space, Trinity Falls is a community where scenic parks, winding trails, lakes, and open skies set the st..."
+      ]
+    },
+    {
+      "id": "S170",
+      "url": "https://maligariani.com/guides/mckinney/neighborhoods/trinity-falls",
+      "title": "Trinity Falls, McKinney TX",
+      "quotes": [
+        "New construction single-family, Resale from earlier phases, Townhomes in some phases\n\nYear Built\n\n2014–present\n\nHOA: Community-wide association fundin..."
+      ]
+    },
+    {
+      "id": "S171",
+      "url": "https://www.trinityfalls.com/faq",
+      "title": "Trinity Falls FAQs",
+      "quotes": [
+        "Trinity Falls Master Association, our Home Owners Association (HOA), is managed by CCMC.\n\n",
+        "Residents also enjoy access to Trinity Falls amenities, including more than 5 miles of hiking and biking trails, parks, open spaces, and community gat..."
+      ]
+    },
+    {
+      "id": "S172",
+      "url": "https://www.airviewac.com/air-duct-cleaning-trinity-falls-mckinney-tx/",
+      "title": "Air Duct Cleaning Trinity Falls McKinney, TX",
+      "quotes": [
+        "If you moved into a new build in the last 5 years and haven't had the ducts cleaned, you are likely **breathing in drywall dust left by the builder**....",
+        "Unfortunately, during construction, contractors often run the HVAC system while sanding drywall, cutting wood, and installing flooring.\n\n- **The Resul..."
+      ]
+    },
+    {
+      "id": "S173",
+      "url": "https://ppi-homeinspection.com/mckinney-tx.html",
+      "title": "Home Inspector McKinney, TX",
+      "quotes": [
+        "**Brand-new construction** in Painted Tree, Trinity Falls, and Erwin Farms — even from quality builders — routinely has framing shortcuts, drainage pr...",
+        "McKinney's brutal summers and clay soils reveal new construction defects within the first year. Catch them all before your builder warranty expires.\n\n"
+      ]
+    },
+    {
+      "id": "S174",
+      "url": "https://www.mysticdetailingdtx.com/mckinney.html",
+      "title": "Mobile Ceramic Coating & Detailing in McKinney, TX",
+      "quotes": [
+        "Up in Trinity Falls and Painted Tree, the streets are newer, the lots are still being finished, and **paint picks up dust** the same way a truck picks...",
+        "## McKinney Is Really Two Paint Climates\nMcKinney is really two landscapes sharing a name.  Up in Trinity Falls and Painted Tree, the streets are newe...",
+        "### New-Build Dust\nTrinity Falls and Painted Tree are still growing. Construction dust and dirt from unfinished lots settle into paint and turn abrasi..."
+      ]
+    },
+    {
+      "id": "S175",
+      "url": "https://www.highlandhomes.com/dfw/mckinney/trinity-falls",
+      "title": "Trinity Falls New Home Community",
+      "quotes": [
+        "…of the Trinity River in McKinney, the master-planned community of Trinity Falls includes more than 1,700 acres of beautifully landscaped boulevards, ..."
+      ]
+    },
+    {
+      "id": "S176",
+      "url": "https://nextdoor.com/neighborhood/trinityfalls--mckinney--tx/",
+      "title": "Trinity Falls, McKinney",
+      "quotes": [
+        "**Trinity Falls is a neighborhood south-west of Melissa and north-east of McKinney North Rural in McKinney**.\n\n"
+      ]
+    }
+  ],
+  "research": {
+    "zips": [
+      "75069",
+      "75070",
+      "75071",
+      "75072"
+    ],
+    "suburbs": [
+      {
+        "name": "Allen",
+        "slug": "allen",
+        "neighbors": [
+          "fairview",
+          "craig-ranch"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Allen sits on Blackland Prairie with deep, heavy black-clay soils that expand and contract and produce fine, dark clay dust.",
+            "implication": "This soil tracks fine clay dust indoors readily, requiring frequent floor and surface dusting, and the soil's shrink-swell cycle can crack slabs that let in additional dust."
+          },
+          {
+            "copySafe": true,
+            "condition": "Western Allen's ongoing residential development adds construction dust — cement, chalk, and disturbed clay — to the air, and homes near active construction see faster particulate buildup than those in established central Allen.",
+            "implication": "Homes in actively developing western Allen need more frequent dusting, window cleaning, and air-filter attention than homes in older, established parts of the city."
+          }
+        ],
+        "subdivisions": [
+          "Twin Creeks",
+          "Montgomery Farm",
+          "StarCreek",
+          "Saddleridge",
+          "Shaddock Park",
+          "The Landings",
+          "Upper Preston Lake"
+        ],
+        "housingCharacter": "Allen's housing has a median construction year around 2003, with older 1980s brick homes concentrated east of US-75 near downtown and larger master-planned communities with newer construction built out to the west; typical single-family homes run around 2,891 square feet, though new-construction floor plans in Allen have trimmed down to roughly 1,986 square feet."
+      },
+      {
+        "name": "Fairview",
+        "slug": "fairview",
+        "neighbors": [
+          "allen",
+          "historic-downtown-mckinney"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Some Fairview homes rely on well water rather than city utilities",
+            "implication": "Well water can carry more minerals, leading to hard-water spotting and buildup that calls for different cleaning products than city water."
+          },
+          {
+            "copySafe": true,
+            "condition": "Fairview properties often sit on large, wooded or acreage lots with mature trees",
+            "implication": "Heavier tree canopy drops more leaves and debris, increasing the need for gutter clearing and exterior upkeep."
+          }
+        ],
+        "subdivisions": [
+          "Heritage Ranch",
+          "Chamberlain Place",
+          "Wellington Park Estates",
+          "Stone Creek Estates",
+          "Stone Creek",
+          "Ascot Heath",
+          "The Woods of Ascot Heath",
+          "Tranquility Farms",
+          "River Oaks One",
+          "River Oaks Two",
+          "Villas in the Park",
+          "Village of Fairview",
+          "Cypress Crossing",
+          "Sloan Creek"
+        ],
+        "housingCharacter": "Properties in Fairview are often stately and custom-built from brick on lots ranging from a quarter acre to one acre or more, with housing that tends to be larger than in neighboring cities. The town mixes luxury estates on acreage and newer planned developments with established neighborhoods."
+      },
+      {
+        "name": "Frisco",
+        "slug": "frisco",
+        "neighbors": [
+          "prosper",
+          "craig-ranch"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Frisco was historically open blackland prairie farmland with little tree canopy to shelter homes.",
+            "implication": "Wind carries more dust onto exterior surfaces and windows, requiring more frequent exterior cleaning."
+          },
+          {
+            "copySafe": true,
+            "condition": "HOA communities in Frisco are serious about exterior appearances.",
+            "implication": "Homes need regular, visible upkeep of windows and exteriors to meet HOA standards."
+          },
+          {
+            "copySafe": true,
+            "condition": "Even newer gutter systems in master-planned ranch communities pack with wind-driven dust and debris within months without guards.",
+            "implication": "Gutters need frequent cleaning even on newer homes."
+          },
+          {
+            "copySafe": true,
+            "condition": "Stonebriar and the Plantation Resort area have larger lots with mature landscaping that collect more debris.",
+            "implication": "These neighborhoods generate more gutter and yard debris, driving more frequent cleaning calls."
+          },
+          {
+            "copySafe": true,
+            "condition": "Frisco is still under active new-home construction, producing ongoing post-construction dust in new builds.",
+            "implication": "Demand for post-construction and builder handoff cleaning, including HEPA dust removal, is high."
+          },
+          {
+            "copySafe": true,
+            "condition": "Frisco move-ins are frequently into recent new construction, where sheetrock dust settles into vents and surfaces despite the home being new.",
+            "implication": "Move-in cleaning must address builder dust even in brand-new homes."
+          }
+        ],
+        "subdivisions": [
+          "Phillips Creek Ranch",
+          "Starwood",
+          "Hollyhock",
+          "Panther Creek",
+          "The Grove",
+          "Richwoods",
+          "Chapel Creek",
+          "Edgestone at Legacy",
+          "Newman Village",
+          "Lexington Frisco",
+          "Stonebriar",
+          "Plantation Resort"
+        ],
+        "housingCharacter": "Frisco's housing stock is relatively new, with median year-built figures across sources ranging from the mid-2000s to mid-2010s and nearly half of all homes built since 2010; housing ranges from master-planned-community single-family homes to gated luxury estates and custom homes on large lots."
+      },
+      {
+        "name": "Prosper",
+        "slug": "prosper",
+        "neighbors": [
+          "frisco"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Several named developments are explicitly gated (Park Place, Mirabella, Quail Lake)",
+            "implication": "Crews will need gate codes, resident authorization, or guard-visitor-list coordination before arrival — build extra scheduling buffer for gate entry."
+          },
+          {
+            "copySafe": true,
+            "condition": "Numerous subdivisions are built around lakes, ponds, and creek features",
+            "implication": "Homes backing to lakes/ponds/creeks can see more window and patio-door grime from humidity and waterfowl, plus higher pollen/algae-related exterior buildup near water features tracked indoors."
+          },
+          {
+            "copySafe": true,
+            "condition": "Mature tree canopy in older established pockets, in contrast to new builds",
+            "implication": "These older, tree-shaded properties will bring in more leaf litter, pollen, and tracked-in organic debris than the open, newly-landscaped lots in master-planned sections."
+          }
+        ],
+        "subdivisions": [
+          "Windsong Ranch",
+          "Star Trail",
+          "Whitley Place",
+          "Gentle Creek Estates",
+          "Lakes of Prosper",
+          "Lakes of La Cima",
+          "Christie Farms",
+          "Amberwood Farms",
+          "Mirabella",
+          "Park Place",
+          "Quail Lake",
+          "Lakes at Legacy"
+        ],
+        "housingCharacter": ""
+      },
+      {
+        "name": "Melissa",
+        "slug": "melissa",
+        "neighbors": [
+          "princeton",
+          "trinity-falls"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Melissa sits on gently rolling Blackland Prairie land that supported cotton, corn, wheat and hay farming for generations",
+            "implication": "This clay-heavy soil produces fine dust and shifts with moisture, which can track dirt into homes and stress foundations and slabs"
+          },
+          {
+            "copySafe": true,
+            "condition": "Melissa's rapid growth means active construction is underway in many neighborhoods",
+            "implication": "Ongoing nearby construction can introduce dust and debris into homes, increasing the need for post-construction and regular cleaning"
+          }
+        ],
+        "subdivisions": [
+          "Liberty",
+          "Legacy Ranch",
+          "Hunters Ridge",
+          "Riverstone Estates",
+          "North Creek",
+          "Milrany Ranch",
+          "Meadow Run",
+          "Meadow Park",
+          "Country Ridge"
+        ],
+        "housingCharacter": "Melissa's housing stock is dominated by newer master-planned communities, with a median construction year of 2015 and more than half of single-family homes built in 2020 or later; new construction there averages roughly 2,668 square feet, while the older in-town core near downtown has more established homes on larger lots."
+      },
+      {
+        "name": "Princeton",
+        "slug": "princeton",
+        "neighbors": [
+          "melissa",
+          "historic-downtown-mckinney"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Princeton is among the fastest-growing cities in the U.S., with population rising from about 17,000 in 2020 to roughly 37,000 now, and the city added twice as many homes between 2020 and 2023 as in the entire previous decade, producing sprawling new single-family subdivisions.",
+            "implication": "A large share of homes are brand new, so there is strong demand for post-construction and move-in/move-out cleaning to clear drywall dust and builder debris."
+          },
+          {
+            "copySafe": false,
+            "condition": "Typical home values in Princeton (around $325,000–$345,000) are notably lower than in nearby McKinney (about $500,000) or Frisco (about $685,000).",
+            "implication": "Lower average home values suggest smaller average job sizes and more price-sensitive customers than in neighboring higher-end markets."
+          }
+        ],
+        "subdivisions": [
+          "Whitewing Trails",
+          "Simpson Crossing",
+          "Sicily",
+          "Princeton Heights",
+          "Lavon Estates",
+          "Lakeridge Farms"
+        ],
+        "housingCharacter": "Princeton's housing stock has exploded in recent years, with sprawling new single-family subdivisions and master-planned communities; homes range from older ranch-style properties to newer New Traditional designs, and the median home price runs around $325,000–$345,000, well below nearby McKinney and Frisco."
+      },
+      {
+        "name": "Historic Downtown McKinney",
+        "slug": "historic-downtown-mckinney",
+        "neighbors": [
+          "stonebridge-ranch",
+          "fairview",
+          "princeton"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Many blocks around the downtown square fall within McKinney's local Historic Overlay ('H' overlay), and some downtown properties carry specific preservation designations.",
+            "implication": "Exterior work such as pressure washing, painting, or material changes on these homes may need historic-preservation approval before it can be scheduled or performed."
+          },
+          {
+            "copySafe": true,
+            "condition": "House condition varies block to block and house to house more than in any master-planned subdivision, since homes date from the 1880s through the 1940s alongside newer infill.",
+            "implication": "Crews should plan to assess each historic home individually rather than assume uniform build quality, finishes, or access when quoting or scheduling jobs."
+          }
+        ],
+        "subdivisions": [
+          "Mill District"
+        ],
+        "housingCharacter": "Homes near the square are a mix of Victorian-era cottages, Craftsman bungalows and Folk Victorian houses—many with large front porches—built largely between the 1880s and 1940s, interspersed with newer infill houses and downtown lofts and condominiums; lot sizes range from modest in-town lots to a quarter acre or more, but mature shade trees are a constant across the grid of small city blocks."
+      },
+      {
+        "name": "Stonebridge Ranch",
+        "slug": "stonebridge-ranch",
+        "neighbors": [
+          "craig-ranch",
+          "historic-downtown-mckinney"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Many homes are shaded by mature, well-established trees throughout the community's villages",
+            "implication": "Expect heavier leaf litter and gutter debris, plus shaded roof and siding surfaces that are more prone to mold or algae, calling for regular gutter and exterior cleaning."
+          },
+          {
+            "copySafe": true,
+            "condition": "Numerous homes back onto golf courses, ponds, or Kings Lake's waterfront within gated sections",
+            "implication": "Irrigation overspray, grass clippings, and higher humidity near water increase window and exterior grime, so more frequent window and patio cleaning is needed."
+          }
+        ],
+        "subdivisions": [
+          "Adriatica",
+          "Kings Lake",
+          "Paradiso Valle",
+          "Village of Ballantrae"
+        ],
+        "housingCharacter": "Stonebridge Ranch is an established master-planned community of more than 5,000 acres with 70-plus residential villages; single-family homes were built mainly from 1990 to 2015 and range from about 1,781 to 5,320 square feet, typically priced from the $400Ks to $900K or more, set amid mature trees and extensive landscaping."
+      },
+      {
+        "name": "Craig Ranch",
+        "slug": "craig-ranch",
+        "neighbors": [
+          "allen",
+          "frisco",
+          "stonebridge-ranch"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "TPC Craig Ranch tournament week brings closures, traffic and crowds",
+            "implication": "Cleaning crews should expect scheduling disruptions, traffic delays, and limited access to homes near the golf course during tournament week"
+          },
+          {
+            "copySafe": true,
+            "condition": "Several Craig Ranch neighborhoods are gated or have controlled access, such as The Estates at Craig Ranch and communities with TPC & Cooper memberships",
+            "implication": "Crews need gate codes, resident escorts, or prior registration to reach homes in these sections"
+          }
+        ],
+        "subdivisions": [
+          "Craig Ranch North",
+          "The Settlement at Craig Ranch",
+          "Residences at 17 Green",
+          "Grove At Craig Ranch",
+          "The Estates at Craig Ranch"
+        ],
+        "housingCharacter": "Craig Ranch is a roughly 2,200-acre, golf-centered master-planned community where homes began going up around 2012 and continue with new-construction phases today, with lot sizes from about 0.1 to 0.5 acre and square footage ranging from roughly 1,200 to 4,310 sq ft. Pricing spans from new builds in the $650,000s up to golf-course estate and gated-enclave homes priced as high as $2.5 million."
+      },
+      {
+        "name": "Trinity Falls",
+        "slug": "trinity-falls",
+        "neighbors": [
+          "melissa"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Ongoing new-home construction across many builder sections leaves drywall dust, sawdust, nails and debris inside HVAC returns and ductwork of homes built in the last several years.",
+            "implication": "Expect heavier-than-normal dust loads on baseboards, vents, window sills and interior surfaces in recently-closed homes, even in houses that look move-in ready; first-clean and post-construction-style deep cleans are in higher demand here."
+          },
+          {
+            "copySafe": true,
+            "condition": "Streets are still newer and many lots remain unfinished as the community continues building out, so construction dust and dirt from those lots settle into surfaces nearby.",
+            "implication": "Homes near active build phases will track more fine grit and dirt indoors via shoes and open doors/windows, raising floor and entryway cleaning frequency even in finished, occupied homes."
+          },
+          {
+            "copySafe": true,
+            "condition": "The community includes 2,000 acres of preserved green space with scenic parks, winding trails, lakes, and nature trails for fishing.",
+            "implication": "Homes backing to or near ponds/lakes may see more humidity, insects, and pollen/algae residue tracked onto patios and back entries, relevant for patio doors, sunrooms, and back entryway cleaning."
+          },
+          {
+            "copySafe": true,
+            "condition": "The Del Webb 55+ section within Trinity Falls is a gated community.",
+            "implication": "Crews servicing Del Webb homes should expect gate codes or access scheduling, unlike the rest of Trinity Falls, which does not appear to be gated."
+          },
+          {
+            "copySafe": true,
+            "condition": "McKinney's brutal summers and clay soils reveal new-construction defects within the first year of a home's life.",
+            "implication": "Points to a market of first-year homeowners dealing with settling and drainage issues, making move-in or warranty-period deep cleans a relevant service niche here."
+          }
+        ],
+        "subdivisions": [
+          "Del Webb at Trinity Falls"
+        ],
+        "housingCharacter": "Trinity Falls is a 2,000-acre master-planned community developed by Johnson Development with 5,200 lots planned, offering traditional single-family homes, townhomes, build-to-rent single-family homes, and homes in a dedicated 55+ Del Webb neighborhood, with construction ongoing since 2014. Home sizes range from roughly 1,200 to 4,100 square feet with 2- to 5-bedroom options and 1- to 2-story layouts, and while most homes fall under the community-wide HOA, a small minority of larger lots sit on non-HOA acreage."
+      }
+    ],
+    "conditions": [
+      {
+        "copySafe": true,
+        "condition": "McKinney has a humid subtropical climate with hot, humid summers and mild winters, though record extremes range from 118°F to -7°F showing occasional hard freezes despite the mild-winter reputation",
+        "implication": "Seasonal extremes mean cooling and heating systems run hard much of the year, and homes experience both summer humidity buildup and occasional winter freeze stress"
+      },
+      {
+        "copySafe": true,
+        "condition": "A five-month humid season runs May through September, with May averaging about 76% relative humidity and even the driest month (August) still averaging 59%",
+        "implication": "Sustained high humidity causes bathrooms to stay damp longer between uses, accelerating mildew and soap-scum buildup in showers and around grout lines faster than homeowners expect; the drier fall/winter stretch is a more forgiving window for deep-cleaning projects"
+      },
+      {
+        "copySafe": true,
+        "condition": "The city receives about 40 inches of rain annually, with May the wettest month (5.6 in) and August the driest (2.0 in), and summer thunderstorms commonly bring heavy rain, lightning, and hail",
+        "implication": "Summer thunderstorms and humidity swings mean homes track in more mud and moisture through entryways during storm season"
+      },
+      {
+        "copySafe": true,
+        "condition": "Homes sit on expansive Blackland Prairie clay that swells when wet and shrinks when dry, driving seasonal foundation settlement, slab cracks, and sticking doors/windows, with nearly all homes built on concrete slab foundations (post-tension, reinforced slab, or drilled pier systems)",
+        "implication": "Nearly every home is slab-on-grade with no crawlspace dust source, but seasonal foundation movement generates fine debris (drywall dust, grout grit) along floor edges, baseboards, and corners that needs attention beyond a surface pass, especially late summer into fall"
+      },
+      {
+        "copySafe": true,
+        "condition": "McKinney has a long, overlapping pollen season rather than a single spring allergy season—cedar pollen December through February, oak/elm/ash through March-April, grass into May, and cedar/oak/grass/ragweed overlapping February through November—leaving virtually no pollen-free period",
+        "implication": "Pollen settles on horizontal surfaces, window sills, blinds, and works into HVAC vents and upholstery; because the season is nearly year-round, homes need consistent attention to sills, blinds, ceiling fans, and vents, and dry-dusting these areas tends to re-circulate pollen rather than remove it"
+      }
+    ],
+    "mapEmbedUrl": null
+  },
+  "sections": {
+    "about.story": [
+      "Since 2023, McKinney, Texas, households have been able to book home cleaning with Ivy Cleans. In that time we have cleaned 280 homes in McKinney. Each one has been someone’s own place, and we are grateful to everyone who has let us in to look after it.",
+      "Our McKinney crew is four people, led by Elena. It is a small crew, and that suits us. If your McKinney household could use some cleaning help, Elena’s team would be pleased to talk. Get in touch whenever it suits you, and tell us a little about your home and what would help."
+    ],
+    "suburb.allen.homes": "The median Allen house went up around 2003, and the city splits along US-75. East of the highway, near downtown, you’ll find 1980s brick homes with older tile, original cabinetry, and grout that has had decades to darken. West of it, Twin Creeks, Montgomery Farm, and StarCreek fill out the larger master-planned streets, and a typical Allen house runs around 2,891 square feet. Those homes mean tall entry ceilings, long runs of wood-look flooring, and big primary bathrooms with glass showers. Newer floor plans have trimmed down to roughly 1,986 square feet, with open kitchens that flow into the living area, so a spill or a film of clay dust shows across the whole room. We plan each visit around which side of the highway your house is on.",
+    "suburb.allen.intro": "Ivy Cleans delivers residential house cleaning in Allen, and what you get is a crew that knows what this ground does to a floor. Allen sits on Blackland Prairie clay, and the fine, dark dust it sheds rides in on shoes and paws and settles along every baseboard. We’ve served McKinney since 2023, and Elena leads our crew of 4 professional house cleaners, who have cleaned 280 homes in this market.",
+    "suburb.allen.local": "Blackland Prairie clay is the first thing we fight in Allen. It dries into a fine, dark dust that tracks in from yards and driveways, leaving a dark line along baseboards and entryway corners. When the soil shrinks in late summer, slab and grout cracks add more grit. Western Allen gets a second layer from active building: cement, chalk, and stirred-up clay coat window sills and clog air filters faster than in established central Allen, so we dust and wipe glass more often there. From May through September, humid air keeps showers damp and feeds grout mildew, while pollen lands on blinds, fan blades, and vents nearly all year. We damp-wipe those surfaces so pollen stays off the air, and families listing a home in Twin Creeks or StarCreek often pair that pass with a pre-listing clean.",
+    "suburb.frisco.homes": "Nearly half the homes in Frisco went up since 2010, so most of the houses we walk into have newer fixtures and builder finishes that still look close to new. In Phillips Creek Ranch and Newman Village that usually means a master-planned single-family home with an open kitchen and living area, where one long run of flooring collects everything tracked in from the garage. Stonebriar and the Plantation Resort area are different, with larger lots under mature landscaping and bigger homes with more rooms and more glass to cover. Elena plans those visits around the size of the house so our crew of 4 never rushes the last bathroom. Newer finishes reward gentle products and steady upkeep over hard scrubbing.",
+    "suburb.frisco.intro": "We provide residential house cleaning in Frisco, sending our crew down from McKinney, where we’ve served homeowners since 2023, to keep your kitchens, bathrooms, floors, and bedrooms clean on a schedule that suits your household. Most of the city was open blackland prairie farmland not long ago, and there still isn’t much tree canopy to break the wind. That wind pushes fine dust into window tracks, door thresholds, and sills, so those spots get real attention on every visit.",
+    "suburb.frisco.local": "Frisco sat on open Blackland Prairie farmland before the subdivisions arrived, and with little mature tree canopy to break the wind, dust blows onto sills, window tracks, and back patios faster than homeowners expect. New construction is still active across the city, so even brand-new homes collect sheetrock dust in vents, closets, and window channels long after closing. That is why many calls here start with our move-in cleaning or our post-construction cleaning before the furniture goes in. In Stonebriar and Plantation Resort, larger lots and mature landscaping track more yard grit through back doors. From May through September, humidity slows shower drying and feeds mildew on grout, while short-term rental hosts near the sports venues book our Airbnb cleaning between bookings.",
+    "suburb.melissa.homes": "Most houses in Melissa are new. The median home here was built in 2015, and more than half the single-family homes went up in 2020 or later. In Liberty, Legacy Ranch, and Meadow Run, we mostly clean original fixtures, builder-grade counters, and wide runs of luxury vinyl plank or tile. New construction averages roughly 2,668 square feet, with open kitchens that flow into family rooms and often a bathroom or two upstairs. Fresh finishes scratch fast under abrasive pads, so we use soft microfiber on new glass shower doors and matte fixtures. Moving into a new build leaves construction dust inside cabinets and closets. The older in-town core near downtown is different, with established homes on larger lots and more yard dirt carried in.",
+    "suburb.melissa.intro": "Ivy Cleans handles residential house cleaning in Melissa, with our four-person crew led by Elena following the same room-by-room standard on every visit. We’ve served McKinney since 2023 and cleaned 280 homes in this market. Out here the work is shaped by the ground itself. The old Blackland Prairie farmland that once grew cotton and hay now sits under new neighborhoods, and its fine clay dust finds its way through every door.",
+    "suburb.melissa.local": "New streets are still going in across Melissa, so construction dust drifts in on the wind and settles on window tracks, sills, and the floor inside the garage door. The Blackland Prairie clay adds its own fine powder, and after a summer storm it comes in as mud on shoes and paws. That clay also swells and shrinks under every slab, so by late summer we find drywall dust and grout grit along baseboards and in corners, and we clean those edges by hand. The humid stretch from May through September lets mildew start in shower grout, and the drier fall is the easier window for a deep clean. Pollen lands nearly year round, so we wipe blinds, fan blades, and vents damp rather than dry.",
+    "suburb.prosper.homes": "Much of Prosper is newer construction in master-planned sections like Windsong Ranch, Star Trail, and Lakes of Prosper. These large two-story plans pair an open kitchen and family room with tall ceilings, a foyer staircase, and long runs of wood-look tile or engineered hardwood that show every footprint from the garage. Fittings are mostly recent: quartz or granite counters, frameless glass showers, and matte fixtures that show water spots right away. High fan blades and ledges take extension tools, and the baseboards run a long way. In the newest phases, houses hold drywall dust inside vents and window channels, so a move-in clean means working top to bottom before the furniture arrives.",
+    "suburb.prosper.intro": "We provide residential house cleaning in Prosper, and every visit is handled by our own local team. Elena leads our crew of 4 people, and we’ve cleaned 280 homes in this market since we started serving McKinney in 2023. One thing about Prosper shapes our day before we lift a cloth. Park Place, Mirabella, and Quail Lake are gated, so we line up gate codes, resident authorization, or a spot on the guard’s visitor list ahead of time and leave room in the schedule for entry.",
+    "suburb.prosper.local": "Homes backing onto the water at Lakes of La Cima, Lakes at Legacy, and Quail Lake pick up a film on back windows and patio doors from damp air and waterfowl, and shoreline grit comes in on shoes, so we pay attention to glass, door tracks, and the floor inside the back door. Under the mature trees on older streets, leaf litter reaches entryways faster than on the open, newly landscaped lots. Humid weather from May to September prevents Prosper showers from drying quickly, allowing soap residue and mildew to collect. Shifting clay under the slabs leaves fine grit along baseboards by late summer. Pollen arrives nearly year round, so we wipe sills, blinds, fans, and vents damp instead of dry dusting, which only stirs it back up.",
+    "services.cards.window": "Window cleaning makes a visible difference in McKinney, where big two-story windows take long hours of Texas sun. Pollen, storm spatter, and sprinkler spray leave spots and haze that the late afternoon light shows off. Our window cleaning covers the glass, the sills, and the tracks, clearing out the dead bugs and grit that collect there, so your rooms look brighter and the view outside is clear again.",
+    "services.serviceIntro": [
+      "Ivy Cleans cleans homes across McKinney and surrounding cities. Arrange ongoing visits, order a deep clean, or have the house cleaned when a lease ends or before a sale. Elena’s crew brings its own supplies and treats granite counters, wood floors, and tile with products appropriate to each. For busy households, we offer weekly and biweekly plans as well as monthly or one-off appointments. A newer build in Trinity Falls and an older house near downtown get the same full pass.",
+      "Dusting matters in McKinney because the air conditioning runs from late spring into fall with the house closed up, pulling fine dust through the vents and onto every flat surface. Spring tree pollen and dust from nearby construction add to it. We dust from ceiling fans and vent covers down to the baseboards.",
+      "After rain, McKinney’s black clay turns into sticky mud and dries into fine grit that tracks across carpet. Summer brings grass clippings, pool days, and dogs coming in from the heat. We vacuum the grit out of carpets and rugs, along stairs, and beside the walls.",
+      "Bathroom cleaning matters in McKinney because the water here is hard and the humid summer air keeps showers slow to dry. Scale builds on glass and faucets, and grout stays damp. We scrub tile, glass, and fixtures and disinfect the surfaces hands touch, leaving a healthier room with fewer germs and safer footing.",
+      "McKinney windows collect spring pollen, lawn sprinklers leave mineral spots on lower panes, and storm rain dries into streaks. We clean the panes, sills, and tracks so the haze comes off and the daylight comes back in. The house feels brighter the same afternoon."
+    ],
+    "suburb.fairview.homes": "Most houses we clean here are custom brick homes, larger than what you’ll find in the neighboring cities and set on lots from a quarter acre to an acre or more. In custom builds like those in Wellington Park Estates and Stone Creek Estates, we often work around tall ceilings, wide entry halls, and long runs of baseboard, so we plan time for high ledges and light fixtures. On the bigger acreage in Tranquility Farms, a long drive and a wide yard mean more dirt reaches the back door. The town also mixes newer planned streets with established neighborhoods, from Heritage Ranch to Villas in the Park, so the finishes we see range from original custom millwork to recent remodels.",
+    "suburb.fairview.intro": "We clean houses across Fairview, and the first thing our crew checks at a new home is the water. Some properties here run on well water instead of city lines, and it deposits a pale residue on bathroom glass and hardware that a standard routine won’t lift. Elena leads our crew of four. We’ve served McKinney since 2023 and have cleaned 280 homes in this market. We bring hard-water products on the first visit so we can start on that film from day one.",
+    "suburb.fairview.local": "Well water is the first thing we plan around in Fairview. Its minerals leave spotting on glass, faucets, and tile that hardens into crust if it sits, so we bring descaling products made for hard water. Mature trees on wooded lots drop leaves and debris that ride in on shoes, so entryways and mudrooms get extra time. Between May and September, Fairview’s muggy air slows drying in showers and lets mildew grow between tiles. As the clay soil shifts under the slab, fine grit collects along baseboards by late summer. Cedar, oak, and grass pollen settles on sills, blinds, and fan blades nearly every month, so we wipe those with damp cloths rather than dry dusting. The drier fall months are a good time for a deep clean, and sellers preparing acreage homes often book a pre-listing clean before photos.",
+    "services.cards.dusting": "Dusting in a McKinney home is a year-round job. With the windows shut and the air conditioning cycling for months, fine particles settle on blinds, shelves, picture frames, and the blades of every ceiling fan. In March and April a yellow-green film of tree pollen joins it, and a house near an active building site picks up a gritty layer on top. Our dusting takes all of it off, so allergy season is easier indoors.",
+    "suburb.princeton.homes": "Much of what we clean in Whitewing Trails, Simpson Crossing, Sicily, and Lakeridge Farms is newer construction in the New Traditional style: open kitchens that flow into the living room, tall windows, and hard flooring across most of the main level. New homes come with their own mess, like builder residue on faucets, grit packed into sliding door tracks, and dust inside cabinets nobody has opened yet. Mixed in among the new streets are older ranch-style houses with smaller rooms, lower ceilings, and bathroom fixtures that need patient scrubbing rather than a quick wipe. Having cleaned 280 homes around McKinney, our crew has learned to plan each visit around which kind of house you have, because a big open floor plan and a compact ranch take different hours.",
+    "suburb.princeton.intro": "We provide residential house cleaning in Princeton, and you get a clean home from a crew that knows how new most of these houses are. The city has more than doubled since 2020, so many of the homes we walk into still have fine drywall dust in the vents, on window tracks, and along the tops of baseboards. We’ve served McKinney since 2023, and Elena leads the crew of 4 people who do this work.",
+    "suburb.princeton.local": "With whole subdivisions still going up, construction dust doesn’t stop at the property line. It drifts in from neighboring lots and settles on sills and blinds. If your home just closed, a post-construction cleaning clears the drywall powder the builder left behind, and a move-out cleaning handles the house you’re leaving. The Blackland Prairie clay under every slab swells and shrinks, and by late summer we find fine grit along baseboards and in corners, so we work those edges by hand. From May through September, bathrooms stay damp between showers and mildew reaches grout fast. Storm season tracks mud into entryways, and pollen runs nearly all year, so we wipe sills, blinds, fan blades, and vents with damp cloths instead of dusting it back into the air.",
+    "services.cards.bathroom": "Bathroom cleaning is where McKinney’s hard water shows first. Minerals leave a white crust on shower heads, faucets, and glass doors, and the sticky summer air means towels and grout rarely dry out completely. Left alone, that damp invites mildew. Our bathroom cleaning breaks down scale, scrubs grout and tub surrounds, and disinfects toilets, sinks, and handles, so the room your family uses every morning is sanitary.",
+    "services.heroParagraphs": [
+      "Ivy Cleans provides residential house cleaning in McKinney, Texas, for single-family homes, apartments, condos, and rental properties from Historic Downtown McKinney to Stonebridge Ranch. Our local, insured crew scrubs kitchens and baths, vacuums floors, wipes baseboards and ceiling fans, and clears the AC vents that circulate dust across McKinney homes most of the year. After spring storms, we pull tracked-in black clay grit from entryways and rugs so rooms feel fresh again. Tell us what your McKinney home needs, and we’ll send a free quote.",
+      "We’ve served McKinney since 2023, and we’ve cleaned 280 homes here. Elena leads our crew of 4 people. Before the visit, you’ll hear what’s included, roughly how long the job runs, and anything that needs a closer look, like scale building on a glass shower door. We clean every McKinney home to one standard, regardless of how many bedrooms it has. We dust from the top of the room down, clean under what we can move, and walk every room before we leave.",
+      "Why is every windowsill yellow again each April? Can anyone get the hard water spots off my shower glass? Will that black clay ever come out of my entry rug?",
+      "Call our professional house cleaning company today and request a quote for your McKinney home.",
+      "Call Ivy Cleans today, tell us about your house, and we’ll get you an estimate."
+    ],
+    "services.cards.vacuuming": "Vacuuming earns its place in McKinney homes because the soil here is heavy clay. After a thunderstorm it sticks to shoes and paws, then dries into a fine powder that works deep into carpet fibers and rug pile. Summer adds sand from the playground and cut grass from the yard. Our vacuuming pulls it out of carpets, area rugs, stairs, and corners, so the floors you walk on barefoot feel clean.",
+    "suburb.craig-ranch.homes": "Most houses are young. Building began around 2012 and new phases are still going up, so in Craig Ranch North, The Settlement at Craig Ranch, and Grove At Craig Ranch you’ll find new fixtures, builder tile in the baths, and hard flooring through open living areas that shows every footprint. Sizes run from roughly 1,200 square feet to 4,310, on lots from about a tenth of an acre to half an acre. The golf-course homes in The Estates at Craig Ranch sit at the large end, with tall ceilings, more bathrooms, and big kitchens that take our crew longer to finish. Of the 280 homes we’ve cleaned in this market, the newest builds remain a source of shedding construction dust, especially around vents and inside cabinets, for months after move-in.",
+    "suburb.craig-ranch.intro": "Ivy Cleans handles residential house cleaning in Craig Ranch, with our four-person crew led by Elena cleaning your kitchen, baths, floors, and rooms on the schedule you choose. We have served McKinney since 2023 and cleaned 280 local homes. Much of our work here sits near TPC Craig Ranch, so during tournament week we plan around street closures and confirm your arrival window ahead of time.",
+    "suburb.craig-ranch.local": "Access shapes the first part of the job. The Estates at Craig Ranch and other controlled-access sections tied to TPC and Cooper memberships need gate codes or prior registration, so we collect those when you book and keep them with your visit notes. Inside, the McKinney climate takes over. From May through September the air stays humid enough that showers and grout lines grow mildew and soap scum faster than you’d expect, and we scrub them rather than wipe. Blackland Prairie clay moves the slabs under these homes, leaving fine grit along baseboards and corners by late summer, so we vacuum edges before mopping. Pollen lands nearly year round, and we damp-wipe sills, blinds, fan blades, and vents so it leaves the house instead of drifting back.",
+    "services.cards.upholstery": "Upholstery cleaning matters in McKinney homes because so much of summer is spent indoors, out of the heat. Sofas, sectionals, and dining chairs soak up pet hair, spilled drinks, and the same pollen and dust that settle everywhere else in the house. We vacuum cushions and seams, lift surface stains, and freshen the fabric, so the furniture you sit on every evening looks cared for and smells clean.",
+    "suburb.trinity-falls.homes": "Most houses here went up in the last ten years or so, since building started in 2014 and hasn’t stopped. You’ll find townhomes around 1,200 square feet, two-story family homes past 4,000, build-to-rent houses, and a handful of bigger places on acreage outside the HOA. Inside, that usually means open kitchens running into living rooms, high ceiling fans, long runs of tile and plank flooring, and fixtures still in their first finish. In Del Webb at Trinity Falls, the gated 55+ neighborhood, we clean a lot of single-story plans, so the whole house sits on one level and more of our time goes to kitchens, baths, and shower glass. Because the finishes are new, we skip abrasive pads and harsh cleaners that would dull them.",
+    "suburb.trinity-falls.intro": "We provide residential house cleaning in Trinity Falls, with a crew that knows these streets are still being built. Our team of 4, led by Elena, has served McKinney since 2023 and has cleaned 280 homes in this market. Out here the biggest factor in the work is the construction itself. Builders are still finishing sections across the community, so even a house that closed last year can carry drywall dust in its vents and fine grit along every baseboard.",
+    "suburb.trinity-falls.local": "With crews still framing and pouring nearby, the dust out here comes from two directions. Recently closed homes often hold drywall dust and sawdust in the HVAC returns, which blows back onto vents, sills, and baseboards for months, so a first visit here usually looks more like a post-construction clean. Unfinished lots send fine grit through entryways on shoes. Homes backing onto the ponds and trails pick up pollen, algae residue, and insects at the patio doors and back entries. In Del Webb at Trinity Falls we arrange gate access with you ahead of time. Beyond that, McKinney’s humid May through September keeps showers damp and grout mildewing, and pollen lands nearly year round, so we wipe blinds, fans, and vents with damp cloths instead of dry-dusting.",
+    "service.deep-cleaning.local": "We’ve handled deep cleaning in McKinney since 2023, and after 280 homes our four-person crew led by Elena knows where grit hides. Blackland Prairie clay swells and shrinks under nearly every slab here, shedding fine drywall dust and grout grit along baseboards, door frames, and corners. Late summer into fall, we work those edges by hand instead of trusting a vacuum pass. From May through September, humid air keeps showers in Stonebridge Ranch, Craig Ranch, and Prosper homes damp long enough for mildew to settle into grout lines. Fall and winter bring drier air that lets scrubbed grout dry out completely, making those months the ideal window to request a quote for a full reset.",
+    "service.airbnb-cleaning.local": "McKinney barely has a pollen-free month. Cedar starts in December, oak and elm follow in spring, and grass and ragweed run into November, so a short-term rental near the Historic Downtown square or in Craig Ranch collects a fine film on sills, blinds, and fan blades between stays. We wipe those surfaces damp on every turnover so the next guest walks into clean air. From May through September, humid air keeps showers wet long after checkout, so we dry glass and grout lines before locking up. Elena’s four-person team has served McKinney since 2023 and turns over rentals across Frisco, Allen, and central McKinney.",
+    "suburb.stonebridge-ranch.homes": "Houses here run from about 1,781 square feet to about 5,320, and that spread can show up inside a short drive. Across Paradiso Valle, the Village of Ballantrae, and the streets around Kings Lake, a smaller plan and a large one ask very different things of a crew: more bathrooms, more stairs, more floor to cover. These homes went up over roughly twenty-five years, so plenty of you have original fixtures in one bathroom and a remodel in the next. Older tub surrounds and faucets hold years of soap film, while newer tile and countertops need gentler products. In Adriatica and every other village, we check what each surface is before anything goes on it, and we plan the visit around the size of your house.",
+    "suburb.stonebridge-ranch.intro": "We clean houses in Stonebridge Ranch, and the trees shape a lot of how we work. Most of these villages went up between 1990 and 2015, so the landscaping has had years to fill in: shade over the back of the house, leaves blowing in whenever the door opens, and window glass under the canopy that stays damp and streaky longer than you’d expect. Elena leads our crew of 4 here. We’ve served McKinney since 2023 and have cleaned 280 homes in this market.",
+    "suburb.stonebridge-ranch.local": "Homes backing onto a fairway, a pond, or Kings Lake catch irrigation overspray and grass clippings on back windows and patio doors, and damp air off the water films that glass faster than the street side. Under the mature trees, leaf grit rides in on shoes and packs into entry tile and door tracks. Across McKinney, the humid stretch from May through September keeps showers wet between uses, so soap scum and mildew reach the grout early, and the drier months after are the better time for a deep clean. Pollen settles almost all year on sills, blinds, and fan blades, so we wipe them damp rather than dry dusting. Late summer clay movement under the slab leaves fine grit along baseboards, and we clean those by hand.",
+    "service.standard-cleaning.local": "Most McKinney homes sit on slab foundations over Blackland Prairie clay, which swells and shrinks with rainfall. As the slab shifts, fine drywall dust and grout grit collect along baseboards and corners, worst from late summer into fall, so our standard clean works those edges by hand instead of letting a vacuum skim past them. Pollen here barely takes a month off, with cedar in winter and grass and ragweed into November, so we damp-wipe sills, blinds, and fan blades so dust stays out of the air. Elena’s crew of four has cleaned 280 homes across McKinney since 2023, serving weekly and biweekly households in Allen, Fairview, and Historic Downtown McKinney.",
+    "service.apartment-cleaning.local": "Many apartment and condo bathrooms in McKinney have only an exhaust fan and no window, and from May through September high humidity keeps tile damp for hours after a shower. Soap scum and mildew start early on the grout line, so our crew scrubs that seam by hand instead of doing a quick spray and wipe. Pollen is the other constant: cedar, oak, grass, and ragweed overlap from February into November, collecting on balcony door tracks, blinds, and return vents. We wipe those surfaces damp so pollen does not circulate back indoors. Elena’s crew has cleaned 280 local residences since 2023, from apartments in Craig Ranch and Frisco to lofts near downtown McKinney.",
+    "service.pre-listing-cleaning.local": "Before a McKinney home hits the market, our crew spends extra time at the floor line. Blackland Prairie clay under local slabs swells and shrinks with the seasons, shedding fine drywall dust and grout grit into corners and along baseboards where buyers look first during showings. We wipe those edges by hand instead of rushing past them. Because pollen runs nearly all year, we damp-wipe sills, blinds, and fan blades so listing photos never catch a yellow film. Serving McKinney since 2023 across 280 homes, Elena’s crew prepares listings from Stonebridge Ranch and Fairview to Prosper and downtown McKinney.",
+    "suburb.historic-downtown-mckinney.homes": "Most of what stands around the square went up between the 1880s and 1940s: Victorian cottages, Craftsman bungalows and Folk Victorian houses, many fronted by deep porches that collect leaves from the old shade trees. Inside, rooms tend to be smaller and broken up, with tall baseboards, window trim, built-ins and older hardware that need a hand cloth rather than a quick wipe. Floors and finishes can be original or recently redone, and we treat aged wood and old tile with care. Mixed in are newer infill homes and downtown lofts and condos, including around the Mill District, where open layouts and big windows trade carved trim for long stretches of glass and hard flooring. Elena’s crew of 4 plans around whichever home you have.",
+    "suburb.historic-downtown-mckinney.intro": "We clean houses, lofts and condos in Historic Downtown McKinney, and our crew learned early that no two homes on these blocks are alike. A Craftsman bungalow from the 1920s can sit beside a Folk Victorian from the 1890s and a new infill house, each with different floors, trim and quirks. So we walk through every home before the first clean and plan it room by room. We’ve served McKinney since 2023, and that habit hasn’t changed.",
+    "suburb.historic-downtown-mckinney.local": "Many blocks near the square fall inside the city’s Historic Overlay, and some houses carry preservation designations that govern exterior work. Inside, each house ages differently. Blackland Prairie clay swells and shrinks under these homes, sticking doors and leaving fine grit along baseboards and corners, which we clear by hand in late summer and fall. From May through September, humidity keeps tile and grout damp, so showers are where mildew shows first. Storm-season mud tracks in off deep porches, giving entry floors extra passes. Pollen runs nearly all year, so we wipe sills, blinds, and fan blades damp rather than dusting it back into the air. Hosts running guest cottages near the square also rely on our Airbnb turnover cleaning between weekend stays.",
+    "service.post-construction-cleaning.local": "Nearly every house we clean in McKinney sits on a concrete slab over Blackland Prairie clay, and that soil shifts seasonally. After a build or remodel, fine drywall dust and grout grit settle where baseboards meet the slab, in corners, and along thresholds, so we clean those edges by hand instead of relying on a vacuum pass. Year-round pollen mixes with construction dust inside HVAC vents, so we damp-wipe registers, sills, and blinds. Since 2023, Elena’s crew has cleaned 280 local homes, handling post-remodel and new-build handoffs across Trinity Falls, Melissa, Princeton, and Stonebridge Ranch."
+  },
+  "phoneHref": "tel:9724359239",
+  "stateName": "Texas",
+  "phoneDisplay": "(972) 435-9239",
+  "hasSuburbPages": true
+}

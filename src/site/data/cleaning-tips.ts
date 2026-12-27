@@ -224,12 +224,446 @@ function austinGuide(c: CityContent): CityGuide {
   }
 }
 
+
+const FRISCO_FAQS: GuideFaq[] = [
+  {
+    "q": "When does pollen get into Frisco homes?",
+    "a": "Mountain cedar pollen starts in mid-December and lasts through February. Tree pollen follows from March through May, grass pollen runs from April through September, and ragweed lasts from August into November. Wipe sills, blinds, and reachable fan blades with a damp microfiber cloth, starting high and working down."
+  },
+  {
+    "q": "How do I remove hard-water spots from Frisco shower glass?",
+    "a": "Wipe shower glass and faucets dry after use to keep new mineral spots from forming. For existing spots, use a cleaner labeled for that surface and test it on a small hidden area. Avoid vinegar and other acids on natural stone, and never mix cleaning products."
+  },
+  {
+    "q": "How can I keep Frisco bathrooms from getting mildew?",
+    "a": "Frisco's humid air slows drying in every season. Run the bathroom fan during and after a shower, wipe water from the door tracks, and hang towels where they can dry. Clean soap film off grout before it builds into a thicker layer."
+  },
+  {
+    "q": "What is the best way to clean Frisco clay mud off floors?",
+    "a": "Put a mat outside and inside the front door, back door, and garage entry. Let wet clay mud dry on hard floors, then vacuum it up before damp mopping so you do not smear it. Vacuum carpeted stairs and landings after the entry floors."
+  },
+  {
+    "q": "How do I deal with construction dust in a Frisco home?",
+    "a": "Use a damp microfiber cloth or a vacuum instead of a dry feather duster, which puts fine dust back into the air. Check window tracks, baseboards, and return vent covers. If the dust came from a remodel, wait until the contractors finish sanding and painting before booking a full clean."
+  },
+  {
+    "q": "Which Ivy Cleans visit should I book for my Frisco home?",
+    "a": "Choose standard cleaning for weekly, biweekly, or monthly upkeep. Choose deep cleaning when dust, grout buildup, or hard-water spots have accumulated. Choose move-in or move-out cleaning for an empty home. Ivy Cleans cleans homes only, and every visit gets a free quote."
+  }
+]
+
+function friscoGuide(c: CityContent): CityGuide {
+  return {
+    path: CLEANING_TIPS_PATH,
+    navLabel: 'Cleaning Tips',
+    meta: {
+      title: "Frisco Cleaning Tips for Pollen and Hard Water | Ivy Cleans",
+      description: "Frisco home cleaning tips for cedar pollen, hard-water spots, humid bathrooms, and black clay mud, plus which Ivy Cleans visit fits each cleaning job.",
+    },
+    h1: "Frisco Cleaning Tips for Pollen and Hard Water",
+    eyebrow: 'LOCAL GUIDE',
+    intro: "Frisco homes collect pollen for much of the year, and hard water leaves spots on glass and faucets between cleanings. This guide explains what to clean in each season and when to book Ivy Cleans for help.",
+    hubLead: "For Frisco pollen, hard water, and clay mud",
+    faqs: FRISCO_FAQS,
+    links: [
+      { label: 'Standard cleaning for weekly pollen and dust', href: cityHref(c, '/services/standard-cleaning') },
+      { label: 'Deep cleaning for hard-water scale and shower grout', href: cityHref(c, '/services/deep-cleaning') },
+      { label: 'Compare Frisco house cleaning packages', href: cityHref(c, '/cleaning-services') },
+      { label: 'Request a Frisco cleaning quote', href: cityHref(c, '/book-now') },
+    ],
+  }
+}
+
+
+const DOWNERS_GROVE_FAQS: GuideFaq[] = [
+  {
+    q: 'How do I remove white winter road salt haze from Downers Grove hardwood and tile?',
+    a: 'DuPage County snowmelt brings calcium and sodium chloride into foyers and garage entries from November through March. Vacuum dry salt crystals first so they do not scratch wood finishes, then damp-wipe with a neutral floor cleaner and clean water before the chalky residue sets.',
+  },
+  {
+    q: 'Why do Downers Grove basements smell musty in summer?',
+    a: 'Glacial clay soil holds moisture against foundation walls, and humid Illinois summers keep lower levels damp. Wipe baseboards, vents, and the floor around sump pumps and laundry areas regularly, run a dehumidifier, and keep air circulating so mildew does not settle into carpet or drywall.',
+  },
+  {
+    q: 'Why does Lake Michigan tap water still leave spots on shower glass and faucets?',
+    a: 'Downers Grove receives Lake Michigan water through the DuPage Water Commission at roughly 7 to 8 grains per gallon. That moderate hardness dries into chalky rings on chrome taps, stainless sinks, and frameless shower glass. Squeegeeing glass after showers and descaling weekly keeps buildup from hardening.',
+  },
+  {
+    q: 'How should I clean vintage Sears catalog homes and pre-1980 trim without damage?',
+    a: 'Nearly 150 Sears catalog homes and many pre-1980 ranches still have original plaster walls, painted millwork, and vintage bathroom tile. Skip abrasive pads and harsh solvents; hand-dust trim with soft microfiber and use gentle, surface-safe cleaners on older tile and enamel.',
+  },
+  {
+    q: 'When does spring tree pollen coat Downers Grove windowsills?',
+    a: 'Oak, maple, and birch pollen peaks in late April and May across tree-lined DuPage neighborhoods. Wipe sills, screens, blinds, and reachable ceiling fans with a damp microfiber cloth instead of a dry duster so fine pollen does not float back into the room.',
+  },
+  {
+    q: 'Which Ivy Cleans visit fits my Downers Grove home?',
+    a: 'A standard cleaning keeps weekly salt grit, oak pollen, and moderate hard-water spots in check. Choose a deep cleaning when basement baseboards, shower glass scale, or older trim need extra attention, or book post-construction cleaning after a remodel. We clean residential homes only and quote every job to the house.',
+  },
+]
+
+function downersGroveGuide(c: CityContent): CityGuide {
+  return {
+    path: CLEANING_TIPS_PATH,
+    navLabel: 'Cleaning Tips',
+    meta: {
+      title: 'Downers Grove Cleaning Tips: Salt, Clay & Hard Water',
+      description:
+        'How winter road salt, glacial-clay basement humidity, Lake Michigan hard water, and May pollen affect Downers Grove homes, and which visit helps.',
+    },
+    h1: 'Downers Grove Cleaning Tips: Salt, Clay & Hard Water',
+    eyebrow: 'LOCAL GUIDE',
+    intro:
+      'Downers Grove homes face winter road salt tracked into foyers, damp glacial-clay basements, moderately hard Lake Michigan water, and heavy May tree pollen. Pre-1980 ranches and Sears catalog homes also need gentle care on original plaster and trim. This guide answers the questions local homeowners ask most and points you to the right residential visit.',
+    hubLead: 'For road salt, damp basements, hard water, and older homes',
+    faqs: DOWNERS_GROVE_FAQS,
+    links: [
+      { label: 'Standard cleaning for weekly salt, pollen, and dust', href: cityHref(c, '/services/standard-cleaning') },
+      { label: 'Deep cleaning for basements, trim, and hard-water scale', href: cityHref(c, '/services/deep-cleaning') },
+      { label: 'Compare Downers Grove house cleaning packages', href: cityHref(c, '/cleaning-services') },
+      { label: 'Request a Downers Grove cleaning quote', href: cityHref(c, '/book-now') },
+    ],
+  }
+}
+
+
+const CASTLE_ROCK_FAQS: GuideFaq[] = [
+  {
+    q: 'Why does dust come back so fast in Castle Rock homes?',
+    a: 'Castle Rock sits at 6,224 feet on the Palmer Divide, where dry Front Range wind blows fine dirt off open space and active residential construction sites. In winter, indoor humidity often drops below 15 percent without a humidifier, so static electricity pulls dust straight onto blinds, wood trim, ceiling fans, and electronics. Wiping high surfaces with damp microfiber and vacuuming with a HEPA filter keeps that fine grit from resettling.',
+  },
+  {
+    q: 'How do I remove winter road salt and spring clay mud from Castle Rock floors?',
+    a: 'Winter de-icer and sand ride in from driveways and garages onto entry tile, hardwood, and walk-out basement stairs, drying into a white chalky film. When April and May swing from 70-degree afternoons to wet snowstorms in the same week, yards turn into sticky Douglas County clay mud. Dry-vacuum the grit first so it does not scratch the finish, then damp-mop entry tile with a neutral cleaner rather than flooding wood seams.',
+  },
+  {
+    q: 'Why does Castle Rock water leave white spots on shower glass and chrome?',
+    a: 'Castle Rock municipal water carries dissolved calcium and magnesium, officially rated moderately hard to hard at 6.6 to 10.8 grains per gallon, with some neighborhoods such as The Meadows and private wells in Larkspur and Sedalia testing higher. Dry altitude air evaporates droplets quickly and bakes mineral rings onto frameless shower glass, faucets, and dark tile. Soap alone will not lift scale; fixtures need a dedicated descaling step and a quick squeegee habit between visits.',
+  },
+  {
+    q: 'When is pollen season worst for Castle Rock households?',
+    a: 'Spring brings cottonwood and native grass pollen across Douglas County, while ponderosa pines in Castle Pines, Larkspur, and Franktown shed needles and sticky sap through much of the year. Fine pollen drifts through window screens and patio sliders, packing into window tracks, sills, and ceiling fan blades. Vacuuming tracks with a crevice attachment and running a HEPA-filtered vacuum helps allergy-sensitive homes stay ahead of the buildup.',
+  },
+  {
+    q: 'Why does dust keep reappearing along baseboards in newer Castle Rock subdivisions?',
+    a: 'More than 70 percent of Castle Rock homes were built since 2000 over Douglas County expansive clay soil, which swells and shrinks with seasonal moisture. Small slab and foundation shifts create hairline gaps between baseboards and flooring where fine dust collects and works back out. Running a crevice tool along wall-floor joints during regular cleanings removes trapped grit that a standard mop pushes deeper.',
+  },
+  {
+    q: 'How should I clean up new-build or renovation dust in Crystal Valley Ranch and The Meadows?',
+    a: 'Drywall dust and fine construction grit settle inside return vents, above kitchen cabinets, on light fixtures, and in window tracks long after contractors leave. Wiping vents and tracks before vacuuming the room only spreads the dust again. Start high with dry and damp microfiber, finish with a HEPA vacuum, and descale brand-new shower glass that trade crews rinsed with hard tap water.',
+  },
+  {
+    q: 'What does summer wildfire smoke leave inside a Castle Rock house?',
+    a: 'From June through September, drifting Front Range wildfire smoke can leave a faint ash haze on windowpanes, sills, and flat horizontal surfaces even when windows stay shut. The strong sun at elevation highlights streaks on large glass expanses. Wipe sills and flat surfaces with a damp microfiber cloth, clean interior glass and tracks, and check HVAC filters after smoky weeks.',
+  },
+  {
+    q: 'Should I book standard cleaning or deep cleaning for a Castle Rock home?',
+    a: 'Book deep cleaning when hard-water scale has built up on shower glass, baseboards and window tracks hold packed grit, or the home has not had a detailed clean in several months. Once the heavy mineral film and high-surface dust are cleared, weekly, biweekly, or monthly standard cleaning keeps kitchens, baths, and entry floors under control year-round.',
+  },
+]
+
+function castleRockGuide(c: CityContent): CityGuide {
+  return {
+    path: CLEANING_TIPS_PATH,
+    navLabel: 'Cleaning Tips',
+    meta: {
+      title: 'Castle Rock Cleaning Tips for Dust, Salt, and Hard Water',
+      description:
+        'How Front Range dust, winter road salt, Castle Rock hard water, and spring pollen affect local homes, and which house cleaning visit helps.',
+    },
+    h1: 'Castle Rock Cleaning Tips for Dust, Salt, and Hard Water',
+    eyebrow: 'LOCAL GUIDE',
+    intro:
+      'Castle Rock homes deal with 6,224-foot dry winter air, Front Range wind dust, winter road salt, hard municipal and well water, and spring cottonwood and pine pollen. New residential construction adds fine grit in growing neighborhoods. This guide answers the questions local homeowners ask most, then points you to the cleaning visit that fits.',
+    hubLead: 'For Front Range dust, road salt, hard water, and pollen',
+    faqs: CASTLE_ROCK_FAQS,
+    links: [
+      { label: 'Standard cleaning for weekly dust and entry floors', href: cityHref(c, '/services/standard-cleaning') },
+      { label: 'Deep cleaning for hard-water scale and window tracks', href: cityHref(c, '/services/deep-cleaning') },
+      { label: 'Compare Castle Rock house cleaning packages', href: cityHref(c, '/cleaning-services') },
+      { label: 'Request a Castle Rock cleaning quote', href: cityHref(c, '/book-now') },
+    ],
+  }
+}
+
+
+const RIO_RANCHO_FAQS: GuideFaq[] = [
+  {
+    "q": "Why does fine dust return so fast in Rio Rancho homes from March through May?",
+    "a": "Spring winds cross the open West Mesa unbroken and lift fine sand off graded lots and xeriscape yards. That grit slips past door sweeps and window seals onto sills, blinds, ceiling fans, and HVAC returns. Vacuuming slider tracks dry before wiping keeps the sand from turning into paste."
+  },
+  {
+    "q": "Why does Rio Rancho tap water leave white scale on shower glass and faucets?",
+    "a": "Rio Rancho pulls drinking water from deep wells averaging around 14 grains per gallon of dissolved minerals. In dry high-desert air, droplets evaporate fast and leave chalky white scale on glass, shower heads, and sink rims. Ordinary glass cleaner smears mineral scale; a descaler breaks it down."
+  },
+  {
+    "q": "When do juniper pollen and cottonwood fluff affect Rio Rancho and valley homes?",
+    "a": "Juniper pollen picks up in late winter and rides indoors alongside early spring wind. Closer to the Rio Grande bosque in Corrales and Los Ranchos, cottonwood fluff arrives in late spring and packs into window screens and porches. Top-to-bottom dusting from fans down keeps pollen off freshly wiped surfaces."
+  },
+  {
+    "q": "How do evaporative (swamp) coolers change indoor house cleaning in Rio Rancho?",
+    "a": "Swamp coolers pull outside air straight through the house, bringing in fine mesa dust and leaving mineral streaks near cooler vents and cracked window tracks. Wiping vent grilles, window frames, and nearby sills regularly stops that buildup from setting into paint and trim."
+  },
+  {
+    "q": "How should Rio Rancho homeowners handle August monsoon mud on tile and Saltillo floors?",
+    "a": "Summer monsoon rain turns gravel and sandy walks into fine mud that settles deep into porcelain, brick, and Saltillo grout lines. Vacuuming dry grit out of corners and grout joints before damp mopping prevents dirty water from dulling the tile."
+  },
+  {
+    "q": "Which Ivy Cleans visit helps with West Mesa dust, hard water, and monsoon grit?",
+    "a": "Standard cleaning keeps weekly or biweekly dust, pollen, and bathroom scale under control. Deep cleaning is the right first visit when grout, window tracks, vents, and shower glass have months of buildup. Move-in or move-out cleaning covers empty cabinets, appliances, and floors before a walkthrough. We clean homes only, and every visit is quoted."
+  }
+]
+
+function rioRanchoGuide(c: CityContent): CityGuide {
+  return {
+    path: CLEANING_TIPS_PATH,
+    navLabel: 'Cleaning Tips',
+    meta: {
+      title: "Rio Rancho Cleaning Tips for Dust & Hard Water",
+      description: "How West Mesa spring wind, 14-grain well water, juniper pollen, and monsoon mud affect Rio Rancho homes, plus which cleaning visit helps. Read the guide.",
+    },
+    h1: "Rio Rancho Cleaning Tips for Dust, Hard Water, Pollen",
+    eyebrow: 'LOCAL GUIDE',
+    intro: "Rio Rancho homes deal with March through May West Mesa windstorms, 14-grain deep-well hard water, late-winter juniper pollen, and August monsoon mud. Homes with evaporative coolers or adobe details add extra surfaces that trap fine grit. This guide answers the questions our crew hears from local households and points you to the residential visit that fits.",
+    hubLead: "For West Mesa dust, 14-grain hard water, juniper pollen, and monsoon mud",
+    faqs: RIO_RANCHO_FAQS,
+    links: [
+      { label: 'Standard cleaning for weekly West Mesa dust and hard water', href: cityHref(c, '/services/standard-cleaning') },
+      { label: 'Deep cleaning for grout, tracks, vents, and shower scale', href: cityHref(c, '/services/deep-cleaning') },
+      { label: 'Compare Rio Rancho house cleaning packages', href: cityHref(c, '/cleaning-services') },
+      { label: 'Request a Rio Rancho cleaning quote', href: cityHref(c, '/book-now') },
+    ],
+  }
+}
+
+//
+
+
+const QUEEN_CREEK_FAQS: GuideFaq[] = [
+  {
+    q: 'Why does Queen Creek water leave white spots on shower glass and faucets?',
+    a: 'Town of Queen Creek water hardness runs roughly 6 to 17 grains per gallon, carrying dissolved calcium and magnesium that dry into a chalky film on shower glass, chrome taps, and drains within days. Sprinklers leave the same white scale on lower patio sliders. Standard glass cleaner smears mineral buildup; an acid-safe descaler applied routinely lifts it before it etches the glass.',
+  },
+  {
+    q: 'How do monsoon haboob dust storms affect indoor cleaning in Queen Creek?',
+    a: 'From mid-June through September, monsoon haboobs push fine desert dust through door seals, sliding tracks, and attic vents overnight. Once inside, year-round air conditioning recirculates that dust onto ceiling fan blades, shutters, blinds, and return vents. Starting high on fans and sills before vacuuming floors stops grit from resettling.',
+  },
+  {
+    q: 'Why does wood-look plank tile grout turn gray or hazy in East Valley homes?',
+    a: 'Many Queen Creek homes built in the 2000s and 2010s have wood-look plank tile across main living areas. Mopping with untreated hard tap water leaves behind a dull mineral residue that settles into textured grout lines along with tracked-in desert sand. Rinsing with clean water and scrubbing grout joints restores the floor without damaging the tile.',
+  },
+  {
+    q: 'How can I keep desert dust and hard-water spots down between visits?',
+    a: 'Squeegee shower glass after use, wipe standing water off dark faucets, and replace HVAC filters more often during spring wind and summer monsoon months. Use washable walk-off mats at garage and patio doors so gravel grit and backyard dust stay off main tile floors.',
+  },
+  {
+    q: 'What should gated or HOA homeowners prepare before a cleaning visit?',
+    a: 'Communities like Encanterra, Sun Lakes, and gated Gilbert subdivisions require guardhouse clearance or entry codes. Sharing gate instructions when you book lets our crew head straight to your door at your appointment time without delays at the entrance.',
+  },
+  {
+    q: 'Which Ivy Cleans visit fits desert dust, hard water, and grout buildup?',
+    a: 'A standard cleaning keeps weekly dust, floor grit, and light bathroom scale under control. A deep cleaning is the better starting point when shower glass, window tracks, blinds, ceiling fans, and tile grout have months of buildup. Move-out or post-construction cleaning covers empty homes and remodel dust. We clean residential homes only and quote every visit for the home.',
+  },
+]
+
+function queenCreekGuide(c: CityContent): CityGuide {
+  return {
+    path: CLEANING_TIPS_PATH,
+    navLabel: 'Cleaning Tips',
+    meta: {
+      title: 'Queen Creek Cleaning Tips: Dust, Hard Water & Tile',
+      description:
+        'How monsoon haboob dust, East Valley hard water, and plank tile grout affect Queen Creek homes, and which house cleaning visit helps. Read the guide.',
+    },
+    h1: 'Queen Creek Cleaning Tips: Dust, Hard Water & Tile',
+    eyebrow: 'LOCAL GUIDE',
+    intro:
+      'Queen Creek homes deal with very hard East Valley tap water, summer monsoon haboob dust, fine desert grit from gravel yards and nearby construction, and mineral haze in wood-look plank tile grout. This guide answers the questions local homeowners ask most, then points you to the residential cleaning visit that matches the job.',
+    hubLead: 'For monsoon dust, hard water, plank tile, and desert grit',
+    faqs: QUEEN_CREEK_FAQS,
+    links: [
+      { label: 'Standard cleaning for weekly desert dust and hard water', href: cityHref(c, '/services/standard-cleaning') },
+      { label: 'Deep cleaning for hard-water scale, tracks, and grout', href: cityHref(c, '/services/deep-cleaning') },
+      { label: 'Compare Queen Creek house cleaning packages', href: cityHref(c, '/cleaning-services') },
+      { label: 'Request a Queen Creek cleaning quote', href: cityHref(c, '/book-now') },
+    ],
+  }
+}
+
+
+const MCKINNEY_FAQS: GuideFaq[] = [
+  {
+    q: 'Why does fine dust keep showing up along baseboards in McKinney homes?',
+    a: 'McKinney sits on expansive Blackland Prairie clay that swells after rain and shrinks in dry summer heat. Because most local houses rest on concrete slab foundations, that seasonal shift works fine drywall dust and grout grit into corners, door frames, and the seam where baseboards meet the floor. A quick vacuum pass skims past that seam, so wiping baseboards and thresholds by hand in late summer and fall keeps the grit from building up.',
+  },
+  {
+    q: 'When is pollen season worst inside McKinney homes?',
+    a: 'McKinney has overlapping pollen nearly year-round: mountain cedar runs from December through February, oak, elm, and ash peak in March and April, and grass and ragweed carry through November. With air conditioning cycling for months behind closed windows, pollen settles on window sills, blinds, ceiling fan blades, and return vents. Wipe those surfaces with a damp microfiber cloth rather than a dry duster, which only sends pollen back into the room.',
+  },
+  {
+    q: 'Why does McKinney tap water leave white spots on shower glass and faucets?',
+    a: 'McKinney receives treated surface water through the North Texas Municipal Water District, which runs moderately hard to very hard (roughly 96 to 200 mg/L). Dissolved calcium and magnesium dry into a chalky film on frameless shower doors, dark tile, and matte fixtures, and lawn sprinklers leave the same mineral haze on lower windows. In neighboring Fairview, private well water can leave even heavier scale. Squeegeeing shower glass after use and using a non-abrasive descaler stops crust from etching the glass.',
+  },
+  {
+    q: 'How does McKinney summer humidity cause shower mildew?',
+    a: 'From May through September, relative humidity in McKinney averages 59% to 76%, with May being both the wettest and most humid month. Windowless guest and apartment bathrooms stay damp for hours after a shower, giving soap scum and mildew a head start on grout lines and door tracks. Run the exhaust fan during and for 20 minutes after every shower, leave the door cracked so air moves, and schedule a full grout scrub during drier fall or winter months when tile dries completely.',
+  },
+  {
+    q: 'How do I deal with black clay mud tracked indoors after McKinney storms?',
+    a: 'McKinney averages about 40 inches of rain a year, and wet Blackland Prairie clay sticks to shoes and dog paws before drying into a dark powder that works deep into carpet pile and entry rugs. Place heavy-duty scraper mats outside and washable runners inside garage and porch entries, let wet clay dry before vacuuming so it does not smear into fibers, and vacuum entryways slowly along edges and stairs.',
+  },
+  {
+    q: 'Why do new builds in Trinity Falls, Melissa, and Craig Ranch stay dusty after move-in?',
+    a: 'Active framing and grading on nearby lots send disturbed clay, cement, and sawdust through entries and open garage doors, while sheetrock dust from construction lingers inside HVAC return ducts, cabinets, and window tracks for months after closing. Swap HVAC filters more often during your first year, damp-wipe vent covers and window channels, and book a top-to-bottom post-construction or move-in clean before unpacking.',
+  },
+  {
+    q: 'Which house cleaning visit matches my McKinney home?',
+    a: 'Book standard cleaning on a weekly, biweekly, or monthly schedule to stay ahead of year-round pollen, clay dust, and everyday kitchen and bath upkeep. Choose deep cleaning when hard-water scale, shower grout mildew, or baseboard grit has built up, or move-in and post-construction cleaning for a newly built or recently remodeled home. Request a free quote online or call (972) 435-9239 and we will match the visit to your home.',
+  },
+]
+
+function mckinneyGuide(c: CityContent): CityGuide {
+  return {
+    path: CLEANING_TIPS_PATH,
+    navLabel: 'Cleaning Tips',
+    meta: {
+      title: 'McKinney Cleaning Tips for Clay, Pollen, Hard Water',
+      description:
+        'How Blackland Prairie clay, year-round pollen, hard water, and summer humidity affect McKinney homes, and which house cleaning visit helps. Read now.',
+    },
+    h1: 'McKinney Cleaning Tips for Clay, Pollen, Hard Water',
+    eyebrow: 'LOCAL GUIDE',
+    intro:
+      'McKinney homes deal with expansive Blackland Prairie clay dust, overlapping pollen almost every month, moderately hard to very hard tap water, and sticky May-through-September humidity. Active new construction in Trinity Falls, Melissa, and Craig Ranch adds drywall grit, while older cottages around Historic Downtown McKinney need gentle care on original trim and floors. This guide answers the questions local homeowners ask most and points you to the right residential cleaning visit.',
+    hubLead: 'For Blackland Prairie clay, pollen, hard water, and summer humidity',
+    faqs: MCKINNEY_FAQS,
+    links: [
+      { label: 'Standard cleaning for weekly pollen and clay dust', href: cityHref(c, '/services/standard-cleaning') },
+      { label: 'Deep cleaning for hard-water scale and shower grout', href: cityHref(c, '/services/deep-cleaning') },
+      { label: 'Compare McKinney house cleaning packages', href: cityHref(c, '/cleaning-services') },
+      { label: 'Request a McKinney house cleaning quote', href: cityHref(c, '/book-now') },
+    ],
+  }
+}
+
+
+const GOODYEAR_FAQS: GuideFaq[] = [
+  {
+    q: 'Why does fine desert dust come back so fast in Goodyear homes?',
+    a: 'Goodyear sits in the dry West Valley surrounded by desert soil, gravel yards, and active new construction. Fine silt slips past door sweeps and window seals daily, and air conditioning running most of the year keeps moving it onto blinds, ceiling fans, and return vents. Weekly or biweekly dusting from ceiling fans down to baseboards keeps that film from resettling.',
+  },
+  {
+    q: 'What should I clean first after a monsoon haboob in Goodyear?',
+    a: 'Start with sliding patio door tracks, west-facing window sills, and entry thresholds where wind-driven dust meets monsoon rain and bakes on in the sun. Vacuum dry grit out of tracks before wiping them damp so the silt does not smear into mud, then dust ceiling fans, blinds, and AC return grilles before finishing the floors.',
+  },
+  {
+    q: 'Why does Goodyear tap water leave white spots on shower glass and faucets?',
+    a: 'Goodyear tap water carries high calcium and magnesium levels, and dry desert air evaporates water droplets quickly so mineral rings set fast on shower glass, chrome faucets, and dark tile. Plain glass cleaner only smears mineral film; a descaler made for hard-water deposits is what breaks it down without scratching the finish.',
+  },
+  {
+    q: 'How do I keep gravel and decomposed granite grit from scratching tile floors?',
+    a: 'Decomposed granite yards and desert walkways send fine pebbles indoors on shoes and pets every day. Place walk-off mats at front and patio doors, vacuum tile and grout lines with a brush-off hard-floor setting before mopping, and clear patio thresholds after windstorms so grit does not grind into tile glaze.',
+  },
+  {
+    q: 'When do allergens and pollen build up inside Goodyear homes?',
+    a: 'Dry air lets pollen travel far across the valley, with spring trees, a long grass season, and late-summer weeds all feeding indoor dust. Even though low humidity reduces mold risk, allergen-laden dust settles in HVAC vents, ceiling fans, blinds, and upholstery nearly year-round and needs routine top-down dusting.',
+  },
+  {
+    q: 'Which Ivy Cleans visit helps with desert dust, haboob grit, and hard water?',
+    a: 'Standard cleaning on a weekly or biweekly schedule keeps daily dust, floor grit, and light bathroom film under control. Deep cleaning is the right first visit when hard-water scale on shower glass, window tracks, blinds, and grout need extra descaling and detail work. Move-in, move-out, and post-construction visits cover empty or newly remodeled homes. We clean residences only.',
+  },
+]
+
+function goodyearGuide(c: CityContent): CityGuide {
+  return {
+    path: CLEANING_TIPS_PATH,
+    navLabel: 'Cleaning Tips',
+    meta: {
+      title: 'Goodyear Cleaning Tips: Dust, Monsoon & Hard Water',
+      description:
+        'How desert dust, monsoon haboobs, hard water mineral film, and gravel grit affect Goodyear, AZ homes, and which Ivy Cleans visit helps. Read the guide.',
+    },
+    h1: 'Goodyear Cleaning Tips: Dust, Monsoon & Hard Water',
+    eyebrow: 'LOCAL GUIDE',
+    intro:
+      'Goodyear homes deal with daily desert dust, late-summer monsoon haboobs, calcium-heavy tap water, and gravel grit tracked in from desert yards. This guide answers the local care questions our crew of four hears most across 85338 and 85395, then points you to the residential visit that fits.',
+    hubLead: 'For desert dust, monsoon haboobs, hard water, and gravel grit',
+    faqs: GOODYEAR_FAQS,
+    links: [
+      { label: 'Standard cleaning for weekly desert dust', href: cityHref(c, '/services/standard-cleaning') },
+      { label: 'Deep cleaning for hard-water scale and tracks', href: cityHref(c, '/services/deep-cleaning') },
+      { label: 'Compare Goodyear house cleaning packages', href: cityHref(c, '/cleaning-services') },
+      { label: 'Request a Goodyear cleaning quote', href: cityHref(c, '/book-now') },
+    ],
+  }
+}
+
+
+const ROCKWALL_FAQS: GuideFaq[] = [
+  {
+    q: 'Why does Rockwall tap water leave white scale on shower glass and faucets so fast?',
+    a: 'Rockwall tap water runs 15 to 20 grains per gallon, which is classified as very hard. Dissolved calcium and magnesium dry into chalky white spots on showerheads, faucet bases, chrome drains, and glass doors after every shower. A quick spray-and-wipe smears the minerals around; descaling treatment that sits on the fixture before scrubbing is what actually lifts the film.',
+  },
+  {
+    q: 'How does Houston Black clay affect indoor dust and baseboards in Rockwall homes?',
+    a: 'Most Rockwall homes sit on concrete slabs over Houston Black clay, a soil that swells after spring rain and shrinks during dry August heat. That seasonal movement opens hairline gaps where baseboards and door trim pull away from the wall or floor. Fine clay dust and pet hair pack into those edges where a standard vacuum pass cannot reach, so we detail trim lines by hand with a crevice tool and damp cloth.',
+  },
+  {
+    q: 'When are oak pollen and construction dust worst in Rockwall, Fate, and Royse City?',
+    a: 'Spring oak pollen peaks from March through May across Rockwall and Lake Ray Hubbard neighborhoods, coating sills, screens, and ceiling fans in fine yellow dust. Active subdivision grading in Fate, Heath, and Royse City adds dry grit year-round whenever south winds blow. Wiping high surfaces first (fans, vents, blinds) and finishing with floors keeps dust from resettling.',
+  },
+  {
+    q: 'Why do bathrooms in Rockwall develop grout mildew even when cleaned regularly?',
+    a: 'Rockwall summers pair highs near 95 degrees with 65 to 75 percent humidity, so bathrooms and lakeside condos stay damp long after a shower. Moisture lingers in grout lines, caulk seams, and glass door tracks, letting mildew and soap film take hold between visits. Running the exhaust fan for 20 minutes after showering and keeping a weekly or biweekly cleaning schedule stops buildup before it stains.',
+  },
+  {
+    q: 'How do you handle black clay mud and lake grit at Rockwall entryways?',
+    a: 'After a spring storm, wet Blackland Prairie clay sticks to shoes and paws and dries hard on foyer tile, hardwoods, and entry rugs. Dry-sweeping scratches hardwood finishes, so we vacuum loose grit first, then damp-mop with a product matched to tile, stained concrete, granite, or hardwood.',
+  },
+  {
+    q: 'Which Ivy Cleans visit fits hard water scale, clay dust, or new-build grit?',
+    a: 'A standard cleaning keeps weekly pollen, clay dust, and bathroom film from building up. A deep cleaning is the right first visit when hard-water scale, grout mildew, vents, and baseboard gaps have built up for months. Move-in, move-out, and post-construction visits handle empty homes and remodel dust. We clean residential homes only, operate daily 8:00 AM to 5:00 PM, and quote every visit for your home.',
+  },
+]
+
+function rockwallGuide(c: CityContent): CityGuide {
+  return {
+    path: CLEANING_TIPS_PATH,
+    navLabel: 'Cleaning Tips',
+    meta: {
+      title: 'Rockwall Cleaning Tips for Hard Water & Clay | Ivy Cleans',
+      description:
+        "How Rockwall's 15-20 gpg hard water, Houston Black clay, oak pollen, and 65-75% summer humidity affect local homes, and which visit helps. Read now.",
+    },
+    h1: 'Rockwall Cleaning Tips for Hard Water, Clay, and Pollen',
+    eyebrow: 'LOCAL GUIDE',
+    intro:
+      'Rockwall homes deal with 15 to 20 gpg hard water, shrink-swell Houston Black clay, spring oak pollen, and humid 95-degree summers off Lake Ray Hubbard. Active new builds in Fate, Heath, and Royse City add steady drywall and grading dust. This guide answers the questions local homeowners ask most, then points you to the residential visit that solves the problem.',
+    hubLead: 'For hard water scale, Houston Black clay dust, oak pollen, and summer humidity',
+    faqs: ROCKWALL_FAQS,
+    links: [
+      { label: 'Standard cleaning for weekly dust and hard-water upkeep', href: cityHref(c, '/services/standard-cleaning') },
+      { label: 'Deep cleaning for mineral scale, grout, and baseboards', href: cityHref(c, '/services/deep-cleaning') },
+      { label: 'Compare Rockwall house cleaning packages', href: cityHref(c, '/cleaning-services') },
+      { label: 'Request a free Rockwall cleaning quote', href: cityHref(c, '/book-now') },
+    ],
+  }
+}
+
 export function cityGuide(c: CityContent): CityGuide | null {
   const key = cityKeyOf(c)
   if (key === 'orlando') return orlandoGuide(c)
   if (key === 'austin') return austinGuide(c)
   if (key === 'alexandria') return alexandriaGuide(c)
   if (key === 'bowie') return bowieGuide(c)
+  if (key === 'frisco') return friscoGuide(c)
+  if (key === 'downers-grove') return downersGroveGuide(c)
+  if (key === 'castle-rock') return castleRockGuide(c)
+  if (key === 'rio-rancho') return rioRanchoGuide(c)
+  if (key === 'queen-creek') return queenCreekGuide(c)
+  if (key === 'mckinney') return mckinneyGuide(c)
+  if (key === 'goodyear') return goodyearGuide(c)
+  if (key === 'rockwall') return rockwallGuide(c)
   return null
 }
 
