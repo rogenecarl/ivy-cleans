@@ -72,32 +72,44 @@
     ],
     "service.standard-cleaning.local": [
       {
+        "href": "/cleaning-services",
+        "anchor": "recurring cleaning packages"
+      },
+      {
         "href": "/services/deep-cleaning",
         "anchor": "start with a deep clean"
       },
       {
         "href": "/book-now",
-        "anchor": "request a quote"
+        "anchor": "standard cleaning quote"
       }
     ],
     "service.deep-cleaning.local": [
       {
+        "href": "/book-now",
+        "anchor": "deep house cleaning"
+      },
+      {
         "href": "/services/standard-cleaning",
-        "anchor": "standard visits"
+        "anchor": "recurring standard visits"
       },
       {
         "href": "/book-now",
-        "anchor": "Request a quote"
+        "anchor": "deep cleaning quote"
       }
     ],
     "service.apartment-cleaning.local": [
       {
+        "href": "/book-now",
+        "anchor": "apartment cleaning in Alexandria"
+      },
+      {
         "href": "/cleaning-services",
-        "anchor": "residential cleaning of your rooms"
+        "anchor": "residential cleaning packages"
       },
       {
         "href": "/book-now",
-        "anchor": "Request a quote"
+        "anchor": "apartment cleaning quote"
       }
     ],
     "service.airbnb-cleaning.local": [
@@ -107,37 +119,49 @@
       },
       {
         "href": "/book-now",
-        "anchor": "request a quote"
+        "anchor": "turnover cleaning quote"
       }
     ],
     "service.post-construction-cleaning.local": [
+      {
+        "href": "/book-now",
+        "anchor": "remodel dust cleaning"
+      },
       {
         "href": "/del-ray",
         "anchor": "Del Ray bungalow additions"
       },
       {
         "href": "/book-now",
-        "anchor": "Request a quote"
+        "anchor": "remodel cleaning quote"
       }
     ],
     "service.pre-listing-cleaning.local": [
+      {
+        "href": "/book-now",
+        "anchor": "listing prep cleaning"
+      },
       {
         "href": "/springfield",
         "anchor": "Vacant houses in Springfield"
       },
       {
         "href": "/book-now",
-        "anchor": "Request a quote"
+        "anchor": "pre-listing cleaning quote"
       }
     ],
     "service.move-in-move-out-cleaning.local": [
       {
+        "href": "/book-now",
+        "anchor": "empty-house cleaning in Alexandria"
+      },
+      {
         "href": "/services/deep-cleaning",
-        "anchor": "deep clean"
+        "anchor": "deep house cleaning"
       },
       {
         "href": "/book-now",
-        "anchor": "request a quote"
+        "anchor": "move-out cleaning quote"
       }
     ],
     "suburb.old-town.intro": [
@@ -151,6 +175,10 @@
       }
     ],
     "suburb.old-town.local": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "Old Town house cleaning"
+      },
       {
         "href": "/services/move-in-move-out-cleaning",
         "anchor": "move-in move-out cleaning in Old Town"
@@ -172,22 +200,26 @@
     ],
     "suburb.del-ray.homes": [
       {
+        "href": "/services/standard-cleaning",
+        "anchor": "bungalow cleaning in Del Ray"
+      },
+      {
         "href": "/services/deep-cleaning",
-        "anchor": "first deep clean"
+        "anchor": "first Del Ray deep clean"
       }
     ],
     "suburb.del-ray.local": [
       {
+        "href": "/services/standard-cleaning",
+        "anchor": "Del Ray house cleaning"
+      },
+      {
         "href": "/services/move-in-move-out-cleaning",
-        "anchor": "move-in move-out cleaning"
+        "anchor": "Del Ray move-out cleaning"
       },
       {
         "href": "/areas-we-serve",
         "anchor": "areas we serve"
-      },
-      {
-        "href": "/about",
-        "anchor": "about Ivy Cleans in Alexandria"
       }
     ],
     "suburb.rosemont.intro": [
@@ -202,8 +234,12 @@
     ],
     "suburb.rosemont.local": [
       {
+        "href": "/services/standard-cleaning",
+        "anchor": "Rosemont house cleaning"
+      },
+      {
         "href": "/services/move-in-move-out-cleaning",
-        "anchor": "move-in move-out cleaning"
+        "anchor": "Rosemont move-out cleaning"
       },
       {
         "href": "/cleaning-tips",
@@ -211,6 +247,10 @@
       }
     ],
     "suburb.belle-haven.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Belle Haven Alexandria"
+      },
       {
         "href": "/book-now",
         "anchor": "Request a Belle Haven cleaning quote"
@@ -228,8 +268,12 @@
     ],
     "suburb.belle-haven.local": [
       {
+        "href": "/services/standard-cleaning",
+        "anchor": "Belle Haven house cleaning"
+      },
+      {
         "href": "/services/post-construction-cleaning",
-        "anchor": "post-construction cleaning"
+        "anchor": "Belle Haven remodel cleaning"
       },
       {
         "href": "/cleaning-services",
@@ -238,14 +282,22 @@
     ],
     "suburb.mount-vernon.intro": [
       {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Mount Vernon"
+      },
+      {
         "href": "/book-now",
         "anchor": "Request a Mount Vernon cleaning quote"
       }
     ],
     "suburb.mount-vernon.local": [
       {
+        "href": "/services/standard-cleaning",
+        "anchor": "Mount Vernon house cleaning"
+      },
+      {
         "href": "/services/move-in-move-out-cleaning",
-        "anchor": "move-in move-out cleaning"
+        "anchor": "Mount Vernon move-out cleaning"
       },
       {
         "href": "/faq",
@@ -264,8 +316,12 @@
     ],
     "suburb.franconia.local": [
       {
+        "href": "/services/standard-cleaning",
+        "anchor": "Franconia house cleaning"
+      },
+      {
         "href": "/services/deep-cleaning",
-        "anchor": "deep clean"
+        "anchor": "Franconia deep clean"
       },
       {
         "href": "/about",
@@ -274,18 +330,26 @@
     ],
     "suburb.kingstowne.intro": [
       {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Kingstowne"
+      },
+      {
         "href": "/book-now",
         "anchor": "Request a Kingstowne cleaning quote"
       },
       {
         "href": "/services/move-in-move-out-cleaning",
-        "anchor": "move-out clean"
+        "anchor": "Kingstowne move-out clean"
       }
     ],
     "suburb.kingstowne.local": [
       {
+        "href": "/services/standard-cleaning",
+        "anchor": "Kingstowne house cleaning"
+      },
+      {
         "href": "/services/move-in-move-out-cleaning",
-        "anchor": "move-in move-out cleaning"
+        "anchor": "Kingstowne move-out cleaning"
       },
       {
         "href": "/areas-we-serve",
@@ -304,8 +368,12 @@
     ],
     "suburb.springfield.local": [
       {
+        "href": "/services/standard-cleaning",
+        "anchor": "Springfield house cleaning"
+      },
+      {
         "href": "/services/move-in-move-out-cleaning",
-        "anchor": "move-in move-out cleaning"
+        "anchor": "Springfield move-out cleaning"
       },
       {
         "href": "/cleaning-tips",
@@ -324,16 +392,70 @@
     ],
     "suburb.arlington.local": [
       {
-        "href": "/services/move-in-move-out-cleaning",
-        "anchor": "move-in move-out cleaning"
+        "href": "/services/standard-cleaning",
+        "anchor": "Arlington house cleaning"
       },
       {
-        "href": "/areas-we-serve",
-        "anchor": "areas we serve"
+        "href": "/services/move-in-move-out-cleaning",
+        "anchor": "Arlington move-out cleaning"
       },
       {
         "href": "/faq",
         "anchor": "read the FAQ"
+      }
+    ],
+    "suburb.old-town.homes": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "row house cleaning in Old Town"
+      },
+      {
+        "href": "/services/apartment-cleaning",
+        "anchor": "apartment cleaning in Old Town"
+      }
+    ],
+    "suburb.rosemont.homes": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "Rosemont house cleaning"
+      },
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "first Rosemont deep clean"
+      }
+    ],
+    "suburb.mount-vernon.homes": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "house cleaning in Mount Vernon"
+      }
+    ],
+    "suburb.franconia.homes": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "standard cleaning in Franconia"
+      }
+    ],
+    "suburb.kingstowne.homes": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "townhouse cleaning in Kingstowne"
+      }
+    ],
+    "suburb.springfield.homes": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "standard cleaning in Springfield"
+      }
+    ],
+    "suburb.arlington.homes": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "Arlington house cleaning"
+      },
+      {
+        "href": "/services/apartment-cleaning",
+        "anchor": "apartment cleaning in Arlington"
       }
     ]
   },
@@ -3520,65 +3642,65 @@
     "mapEmbedUrl": null
   },
   "sections": {
-    "suburb.del-ray.homes": "Walk Del Ray II, Hume, Mount Ida, Saint Elmo's, or St. Elmo and you will pass Craftsman bungalows with deep porches, square foursquares, Colonial Revivals, and the occasional early ranch, most built between the 1910s and the 1940s. Newer townhomes sit among them and try to match the older street. In the original houses we work around hardwood with gaps, grooved trim, and smaller divided rooms. Some homes are fully renovated and some still need a slower first visit. A first deep clean in a house like this can run longer while we learn it.",
+    "suburb.del-ray.homes": "Walk Del Ray II, Hume, Mount Ida, Saint Elmo's, or St. Elmo and you will pass Craftsman bungalows with deep porches, square foursquares, Colonial Revivals, and the occasional early ranch, most built between the 1910s and the 1940s. Book bungalow cleaning in Del Ray for grooved trim and smaller divided rooms. Newer townhomes sit among them and try to match the older street. In the original houses we work around hardwood with gaps, grooved trim, and smaller divided rooms. Some homes are fully renovated and some still need a slower first visit. A first Del Ray deep clean in a house like this can run longer while we learn it.",
     "suburb.del-ray.intro": "We provide residential house cleaning in Del Ray Alexandria for bungalows, foursquares, duplexes, and the newer townhomes mixed in with them. Most original houses are more than a hundred years old, so the work starts with wood trim, deep window casings, and plaster that holds dust in its texture. Claire leads our crew of 5. We have served Alexandria since 2023 and cleaned 350 homes in this market. When you are ready, request a Del Ray cleaning quote.",
-    "suburb.del-ray.local": "Del Ray sits in the Hooffs Run watershed. Heavy rain can leave ground-level rooms and basement baths damp, so we watch those spots even though the neighborhood is not a waterfront flood zone. Porch grit and garden soil come in on shoes, and we spend extra time on mats and the first stretch of floor. The Potomac Yard Metro station opened in 2023 and is part of the neighborhood now, not an active construction site. If you are leaving a Del Ray rental, book move-in move-out cleaning. See areas we serve for nearby neighborhoods, or read about Ivy Cleans in Alexandria.",
+    "suburb.del-ray.local": "Del Ray sits in the Hooffs Run watershed. Book Del Ray house cleaning if ground-level rooms and basement baths stay damp after rain. Heavy rain can leave those rooms damp, so we watch them even though the neighborhood is not a waterfront flood zone. Porch grit and garden soil come in on shoes, and we spend extra time on mats and the first stretch of floor. The Potomac Yard Metro station opened in 2023 and is part of the neighborhood now, not an active construction site. If you are leaving a Del Ray rental, book Del Ray move-out cleaning. See areas we serve for nearby neighborhoods, or read about Ivy Cleans in Alexandria.",
     "services.cards.window": "The window work on this page is part of a house cleaning visit, not a standalone window service. We wipe reachable interior glass, sills, and tracks, which collect April pollen, rain spotting, and the haze that builds when the house stays shut for summer air conditioning. Exterior ladder work and a windows-only booking are not offered.",
     "services.serviceIntro": [
-      "Ivy Cleans provides residential house cleaning in Alexandria and nearby areas, including recurring visits, deep cleans, and move-out work. Our house cleaners bring products and equipment, and they choose the cleaner for the surface, whether it is century-old heart pine, ceramic tile, or a quartz counter in a newer condo. People here keep full weeks and often move on a lease cycle, so we book weekly, every other week, monthly, or once, around the hours you are out of the house. See the full list of Alexandria cleaning services when you are ready to pick a visit.",
+      "Ivy Cleans provides residential house cleaning in Alexandria and nearby areas, including recurring visits, deep cleans, and move-out work. Our house cleaners bring products and equipment. They choose the cleaner for the surface, whether it is century-old heart pine, ceramic tile, or a quartz counter in a newer condo. People here keep full weeks and often move on a lease cycle. We book weekly, every other week, monthly, or once, around the hours you are out of the house. See the full list of Alexandria cleaning services when you are ready to pick a visit.",
       "Dusting matters in Alexandria because spring tree pollen turns porches and sills yellow in April, and it drifts indoors every time a door opens. In older houses, gaps around original windows let in more. We dust from the crown molding down to the baseboards, so pollen and fine grit do not settle back on wiped surfaces.",
       "Vacuuming matters here because every season brings something in. Wet leaves and mud in the fall, grit after a winter storm, and pollen and grass clippings through spring and summer all ride in on shoes. We vacuum rugs, stair runners, and floor edges so that grit does not wear down old hardwood.",
       "Bathroom cleaning matters in Alexandria because summers are long and humid, and a shower that never fully dries leaves film in the grout and along the caulk. Basement bathrooms stay damp even longer. We scrub tile, glass, and fixtures and dry the corners where water sits.",
       "Reachable interior glass is wiped as part of a house clean. April pollen coats panes, summer storms leave water spots, and older homes often have divided lights that show every streak. We clean the glass we can reach, plus sills and tracks. We do not sell standalone window cleaning."
     ],
-    "suburb.old-town.homes": "Most houses here are Federal, Georgian, and Greek Revival row houses built to the sidewalk, including narrow flounder houses. Around Parker-Gray and St. Asaph Square we see original trim that dents under a hard scrub, tall slim rooms, and fireplace surrounds that want a damp cloth. Some homes still have wavy glass and tight stair turns, so the crew works one room at a time. Newer condos near the waterfront are a different job: smaller kitchens, more glass, and building access to plan. We match the visit to the house in front of us.",
+    "suburb.old-town.homes": "Most houses here are Federal, Georgian, and Greek Revival row houses built to the sidewalk, including narrow flounder houses. Book row house cleaning in Old Town for original trim, tall rooms, and tight stairs. Around Parker-Gray and St. Asaph Square we see original trim that dents under a hard scrub, tall slim rooms, and fireplace surrounds that want a damp cloth. Some homes still have wavy glass and tight stair turns, so the crew works one room at a time. Newer condos near the waterfront are a different job. Book apartment cleaning in Old Town for those smaller kitchens, extra glass, and building access. We match the visit to the house in front of us.",
     "suburb.old-town.intro": "We provide residential house cleaning in Old Town Alexandria for row houses, townhouses, and condos in the historic core. Claire leads our crew of 5, and we have served Alexandria since 2023. These streets ask for a careful pace: wide-plank floors, plaster walls, and narrow stairs in houses that are often more than 200 years old. We use gentle products on original wood and carry supplies in by hand when the van cannot sit at the curb. When you are ready, request an Old Town cleaning quote.",
-    "suburb.old-town.local": "Mature street trees drop pollen and leaf grit onto sidewalk-level sills, so we wipe those sills and the first feet of hallway on every visit. Weekend crowds from spring through fall make parking tight, and many homes have no off-street space, so we plan the stop before we arrive. After rain, mud crosses old floorboards quickly. Waterfront blocks can stay damp after storms, and we give those entries extra time. For a lease or a sale, book move-in move-out cleaning in Old Town. Read the Alexandria house cleaning FAQ if you still have booking questions.",
-    "suburb.rosemont.homes": "Across Rosemont Park, the Rosemont Historic District, and Rucker-Johnson, most of the more than 450 houses went up between 1908 and 1930 as Craftsman bungalows, Colonial Revivals, American Foursquares, and early ranches. Rooms are small to medium, which means a lot of doorways, casings, and baseboard per square foot. Deep sills, built-in cabinets, and staircase spindles hold dust where a newer house does not. On a first deep clean, those details take the longest. We clean the original rooms and the later additions for what each one is.",
+    "suburb.old-town.local": "Book Old Town house cleaning when pollen and tracked-in grit start to pile up. Mature street trees drop pollen and leaf grit onto sidewalk-level sills, so we wipe those sills and the first feet of hallway on every visit. Weekend crowds from spring through fall make parking tight, and many homes have no off-street space, so we plan the stop before we arrive. After rain, mud crosses old floorboards quickly. Waterfront blocks can stay damp after storms, and we give those entries extra time. For a lease or a sale, book move-in move-out cleaning in Old Town. Read the Alexandria house cleaning FAQ if you still have booking questions.",
+    "suburb.rosemont.homes": "Across Rosemont Park, the Rosemont Historic District, and Rucker-Johnson, most of the more than 450 houses went up between 1908 and 1930. Those homes are Craftsman bungalows, Colonial Revivals, American Foursquares, and early ranches. Book Rosemont house cleaning for those smaller rooms, deep sills, and later additions. Rooms are small to medium, which means a lot of doorways, casings, and baseboard per square foot. Deep sills, built-in cabinets, and staircase spindles hold dust where a newer house does not. On a first Rosemont deep clean, those details take the longest. We clean the original rooms and the later additions for what each one is.",
     "suburb.rosemont.intro": "Ivy Cleans provides residential house cleaning in Rosemont Alexandria. Many houses here started as 1920s bungalows and later gained a rear addition, so one visit can cover older front rooms and a newer kitchen. Front rooms often keep wood floors and painted trim that want gentle products. Added baths and kitchens can take a firmer hand on tile and fixtures. We have served Alexandria since 2023, and Claire leads our crew of 5. Request a Rosemont cleaning quote when you are ready.",
-    "suburb.rosemont.local": "Rosemont is a planted historic district, and that greenery ends up indoors. Leaves, mulch, and garden soil ride in on shoes and settle along front hall floors and porch thresholds. After rain, that tracking is the first thing we see. Compact bathrooms still need grout and glass scrubbed, and we wipe vents that collect dust while the air conditioner runs. If you are buying or leaving a Rosemont house, book move-in move-out cleaning. The Alexandria cleaning tips guide covers pollen and older-home care in more detail.",
-    "services.cards.dusting": "Our dusting starts at the ceiling fan and works down. In Alexandria that order matters, because the air conditioner runs from May into September and pushes fine dust through the vents, while spring pollen keeps landing on bookshelves, mantels, and stair rails. Old Town and Rosemont homes have a lot of trim to catch it. We wipe every ledge so rooms stay easier to live in.",
-    "suburb.arlington.homes": "Out in Bluemont, Brandon Village, and Lacey Forest, streets still hold brick and frame houses from the 1930s to the 1950s: modest rooms, original hardwood, narrow stairs, and older chrome that needs a gentle hand. Nearby teardowns replaced by larger new builds have open kitchens, quartz, wide-plank floors, and more glass. In National Landing, Crystal City, Pentagon City, and Potomac Yard, the home is usually a condo or apartment with big windows and luxury vinyl or engineered floors. We bring different products and a different pace to each of those.",
+    "suburb.rosemont.local": "Book Rosemont house cleaning when garden soil and porch grit start showing up indoors. Rosemont is a planted historic district, and that greenery ends up indoors. Leaves, mulch, and garden soil ride in on shoes and settle along front hall floors and porch thresholds. After rain, that tracking is the first thing we see. Compact bathrooms still need grout and glass scrubbed, and we wipe vents that collect dust while the air conditioner runs. If you are buying or leaving a Rosemont house, book Rosemont move-out cleaning. The Alexandria cleaning tips guide covers pollen and older-home care in more detail.",
+    "services.cards.dusting": "Our dusting starts at the ceiling fan and works down. In Alexandria that order matters. The air conditioner runs from May into September and pushes fine dust through the vents. Spring pollen keeps landing on bookshelves, mantels, and stair rails. Old Town and Rosemont homes have a lot of trim to catch it. We wipe every ledge so rooms stay easier to live in.",
+    "suburb.arlington.homes": "Out in Bluemont, Brandon Village, and Lacey Forest, streets still hold brick and frame houses from the 1930s to the 1950s. Those homes have modest rooms, original hardwood, narrow stairs, and older chrome that needs a gentle hand. Book Arlington house cleaning for those older houses, nearby new builds, and high-rise condos. Nearby teardowns replaced by larger new builds have open kitchens, quartz, wide-plank floors, and more glass. In National Landing, Crystal City, Pentagon City, and Potomac Yard, the home is usually a condo or apartment with big windows and luxury vinyl or engineered floors. Book apartment cleaning in Arlington for those units. We bring different products and a different pace to each of those.",
     "suburb.arlington.intro": "We provide residential house cleaning in Arlington for apartments, condos, and single-family houses. Claire leads our crew of 5, and we have served Alexandria since 2023. Many Arlington visits begin at a concierge desk or a garage elevator in Crystal City or Pentagon City instead of a front walk. We clean the rooms inside the home and plan around the building notes you send. Request an Arlington cleaning quote with the unit size and access details.",
-    "suburb.arlington.local": "Tree cover swings from sparse near the Potomac to dense around parks. Houses on wooded lots in Bluemont or Virginia Heights get leaf bits and pollen on sills and entry floors, so we spend longer on mats, tracks, and blinds than in a riverside high-rise. High-rise visits need elevator time and quiet work around neighbors. If you are leaving an Arlington rental, book move-in move-out cleaning and share the building checkout rules. See areas we serve for Alexandria neighborhoods, and read the FAQ before you book.",
-    "suburb.franconia.homes": "Most houses we clean here are ramblers, split-levels, and colonials from the 1950s and 1960s, with a typical house dating to around 1962. Rose Hill, begun in 1954, is the largest subdivision, and its streets share a look with Wilton Woods, Bush Hill Woods, Franconia Forest, Virginia Hills, and Manchester Lakes. Split-levels put a short flight of stairs between floors, and we vacuum each tread by hand. Bathrooms from that era tend toward small tile and a lot of grout, and original fixtures need gentler products than new chrome.",
+    "suburb.arlington.local": "Book Arlington house cleaning for high-rise condos, wooded-lot houses, and rental move-outs. Tree cover swings from sparse near the Potomac to dense around parks. Houses on wooded lots in Bluemont or Virginia Heights get leaf bits and pollen on sills and entry floors. We spend longer on mats, tracks, and blinds there than in a riverside high-rise. High-rise visits need elevator time and quiet work around neighbors. If you are leaving an Arlington rental, book Arlington move-out cleaning and share the building checkout rules. See areas we serve for Alexandria neighborhoods, and read the FAQ before you book.",
+    "suburb.franconia.homes": "Most houses we clean here are ramblers, split-levels, and colonials from the 1950s and 1960s, with a typical house dating to around 1962. Book standard cleaning in Franconia for those postwar rooms and split-level stairs. Rose Hill, begun in 1954, is the largest subdivision, and its streets share a look with Wilton Woods, Bush Hill Woods, Franconia Forest, Virginia Hills, and Manchester Lakes. Split-levels put a short flight of stairs between floors, and we vacuum each tread by hand. Bathrooms from that era tend toward small tile and a lot of grout, and original fixtures need gentler products than new chrome.",
     "suburb.franconia.intro": "Ivy Cleans provides residential house cleaning in Franconia. Our crew of 5, led by Claire, leaves floors mopped, bathrooms scrubbed, and kitchen counters clear. We have served Alexandria since 2023. Older streets here sit under canopy that has been growing since the houses went up, and what falls from it finds the threshold most of the year. Request a Franconia cleaning quote when you know the home type and size.",
-    "suburb.franconia.local": "The canopy over older Franconia streets drops leaves, twigs, and seed pods onto walks and porches, and plenty of it rides in on shoes. New construction and road work nearby add fine dust that drifts through screens onto sills and fan blades, so we wipe those down. We plan the visit around the split-level stairs and the postwar baths that take more time than their size suggests. For a house that has not been reset in months, book a deep clean. Read about Ivy Cleans if you want to know who will be in the home.",
+    "suburb.franconia.local": "Book Franconia house cleaning when canopy debris and road dust start riding indoors. The canopy over older Franconia streets drops leaves, twigs, and seed pods onto walks and porches, and plenty of it rides in on shoes. New construction and road work nearby add fine dust that drifts through screens onto sills and fan blades, so we wipe those down. We plan the visit around the split-level stairs and the postwar baths that take more time than their size suggests. For a house that has not been reset in months, book a Franconia deep clean. Read about Ivy Cleans if you want to know who will be in the home.",
     "services.cards.bathroom": "Our bathroom cleaning is built for muggy August air. Steam from a morning shower lingers, soap film hardens on glass, and grout in a small row house bathroom without much ventilation darkens fast. We scrub the tub and shower walls, clean the toilet top to base, polish faucets, and mop behind the door.",
     "services.heroParagraphs": [
       "Ivy Cleans provides residential house cleaning in Alexandria, Virginia. We clean houses, apartments, condos, and rentals, from brick row houses in Old Town to bungalows in Del Ray. The crew works through kitchens, bathrooms, floors, baseboards, stair rails, and the dust that sits on window trim and ceiling fans. We are a local, insured crew and have served Alexandria since 2023. Ask for a recurring visit, a deep clean, or a move-out clean, then compare our house cleaning packages or request a quote.",
-      "Claire leads our crew of 5. Across the 350 homes we have cleaned in this market, a one-bedroom apartment and a three-story townhouse get the same standard. You hear from us before the visit about timing and what is included, and after it about anything we noticed, like a loose tile or a stain that needs a second pass. We dust top down, wash floors to the edges, and scrub bathrooms. Then we check the work before we leave.",
+      "Claire leads our crew of 5. Across the 350 homes we have cleaned in this market, a one-bedroom apartment and a three-story townhouse get the same standard. You hear from us before the visit about timing and what is included. After the visit we tell you about anything we noticed, like a loose tile or a stain that needs a second pass. We dust top down, wash floors to the edges, and scrub bathrooms. Then we check the work before we leave.",
       "Can you get April pollen off our Old Town row house sills? Will you tackle the basement bathroom in our Del Ray bungalow? Can you reset a Kingstowne townhouse before a lease walkthrough?",
       "Call our professional house cleaning company today and request a quote for your Alexandria home.",
       "Call Ivy Cleans today, tell us about the house, and we will give you an estimate."
     ],
-    "suburb.kingstowne.homes": "About seven in ten Kingstowne homes are townhouses, and the typical one went up around 1994. In Prestwick, Bradford, Eastbourne, South Village, or Turnberry Mews, that often means two or three floors joined by carpeted stairs. We vacuum each tread and hand-wipe railings and balusters. Building continued into the 2020s, so newer homes can have plank floors and quartz counters that want gentler products. Condos and apartments here add elevator time, and we plan the visit around the access notes you send.",
-    "suburb.kingstowne.intro": "Ivy Cleans provides residential house cleaning in Kingstowne for townhouses, condos, and single-family homes. We have served Alexandria since 2023. Claire leads our crew of 5. Most housing here falls under KROC, and many townhomes and condos add a sub-association, so parking, building access, and elevator reservations can be strict. Before a first visit or a move-out clean, we confirm those details with you. Request a Kingstowne cleaning quote and include any association notes.",
-    "suburb.kingstowne.local": "Many Kingstowne homes back onto trees and more than 1,200 acres of green space, trails, and a lake. Leaf litter and yard debris collect in patio slider tracks and on the floor just inside, so we clean those tracks and mop the rear entry. Townhouse stairs and association rules shape the day more than any single weather note. If you are leaving a Kingstowne rental, book move-in move-out cleaning and tell us the walkthrough date. See areas we serve for Franconia and other nearby pages.",
+    "suburb.kingstowne.homes": "About seven in ten Kingstowne homes are townhouses, and the typical one went up around 1994. Book townhouse cleaning in Kingstowne when stairs, rails, and association access shape the visit. In Prestwick, Bradford, Eastbourne, South Village, or Turnberry Mews, that often means two or three floors joined by carpeted stairs. We vacuum each tread and hand-wipe railings and balusters. Building continued into the 2020s, so newer homes can have plank floors and quartz counters that want gentler products. Condos and apartments here add elevator time, and we plan the visit around the access notes you send.",
+    "suburb.kingstowne.intro": "Ivy Cleans provides residential house cleaning in Kingstowne for townhouses, condos, and single-family homes. We have served Alexandria since 2023. Claire leads our crew of 5. Most housing here falls under KROC, and many townhomes and condos add a sub-association, so parking, building access, and elevator reservations can be strict. Before a first visit or a Kingstowne move-out clean, we confirm those details with you. Request a Kingstowne cleaning quote and include any association notes.",
+    "suburb.kingstowne.local": "Book Kingstowne house cleaning when slider tracks and townhouse stairs collect grit. Many Kingstowne homes back onto trees and more than 1,200 acres of green space, trails, and a lake. Leaf litter and yard debris collect in patio slider tracks and on the floor just inside, so we clean those tracks and mop the rear entry. Townhouse stairs and association rules shape the day more than any single weather note. If you are leaving a Kingstowne rental, book Kingstowne move-out cleaning and tell us the walkthrough date. See areas we serve for Franconia and other nearby pages.",
     "services.cards.vacuuming": "Vacuuming in an Alexandria home means dealing with foot traffic on old floors. Brick sidewalks and garden beds send fine sand and soil inside, and a dog walked twice a day adds hair to every rug. We vacuum carpets, area rugs, stairs, and the gap under the bed, then go along the baseboards with an edge tool.",
     "suburb.belle-haven.homes": "A house in Belle Haven proper is often a 1920s detached home on a large lot, with older hardwood and painted trim that need gentle products. In Belle View, early-1950s brick garden condos have smaller kitchens and tiled baths where every spot shows. Belle Haven Mews runs to craftsman-style homes from the 1980s on, with more square footage and newer fixtures. We also clean homes in Belle Haven Estates. New houses past 5,000 square feet are rising on established streets, and those often need post-construction cleaning before anyone moves in.",
     "suburb.belle-haven.intro": "Ivy Cleans provides residential house cleaning in Belle Haven Alexandria. The oaks here set the pace: pollen in spring, leaf litter in fall, and sap that sticks to whatever gets tracked across the entry. Our crew of 5, led by Claire, has cleaned homes across Alexandria since 2023. A country-club lot, a Belle View condo, and a new infill house are three different visits, and we plan each one from the rooms in front of us. Request a Belle Haven cleaning quote when you are ready.",
-    "suburb.belle-haven.local": "The oaks along these wide, winding streets drop something nearly every month. Spring pollen films sills and porch rails, fall leaves crumble into entry corners, and sap rides in on shoes and paws. We wipe sills and tracks and give front hall floors extra time. Homes closer to the river and Belle View have a history of high-water flooding, so we pay attention to damp lower rooms after storms. For a first visit after a renovation, book post-construction cleaning. Compare Alexandria cleaning services if you are choosing between a standard visit and a deep clean.",
-    "suburb.springfield.homes": "Older streets in North Springfield and Springfield Estates are lined with 1950s and 1960s ranches, split-levels, and Dutch Colonials. Rooms are modest, and many homes still have original hardwood under rugs, plus bathrooms with small square tile. Dutch Colonials put bedrooms upstairs under sloped ceilings, where dust sits along the knee walls. In townhome communities around Cardinal Forest, West Springfield, Daventry, Newington Forest, and Pohick Hills, the work runs vertical: two or three narrow floors, a stair rail on every trip, and a lower level that often opens onto the patio. We work from the top floor down.",
+    "suburb.belle-haven.local": "Book Belle Haven house cleaning when oak pollen, leaf litter, or sap starts riding indoors. The oaks along these wide, winding streets drop something nearly every month. Spring pollen films sills and porch rails, fall leaves crumble into entry corners, and sap rides in on shoes and paws. We wipe sills and tracks and give front hall floors extra time. Homes closer to the river and Belle View have a history of high-water flooding, so we pay attention to damp lower rooms after storms. For a first visit after a renovation, book Belle Haven remodel cleaning. Compare Alexandria cleaning services if you are choosing between a standard visit and a deep clean.",
+    "suburb.springfield.homes": "Older streets in North Springfield and Springfield Estates are lined with 1950s and 1960s ranches, split-levels, and Dutch Colonials. Book standard cleaning in Springfield for those stairs, ranches, and townhomes. Rooms are modest, and many homes still have original hardwood under rugs, plus bathrooms with small square tile. Dutch Colonials put bedrooms upstairs under sloped ceilings, where dust sits along the knee walls. In townhome communities around Cardinal Forest, West Springfield, Daventry, Newington Forest, and Pohick Hills, the work runs vertical. Those homes have two or three narrow floors, a stair rail on every trip, and a lower level that often opens onto the patio. We work from the top floor down.",
     "suburb.springfield.intro": "We clean houses and townhomes in Springfield, and most of the work here starts on a staircase. Split-levels put a short flight of steps between nearly every floor, and those treads collect more grit than any hallway. Claire leads our crew of 5, and we have served Alexandria since 2023. We bring a handheld vacuum for the stairs on every visit. Request a Springfield cleaning quote with the home type so we can plan the time.",
-    "suburb.springfield.local": "Partly below-grade lower levels hold summer dampness longest, so we check grout and glass in those downstairs baths and wipe AC vents. Garage entries and back sliders bring in grit after rain. The Mixing Bowl interchange nearby means many households keep busy commute hours, and we book around the times you are out. If you are moving into a Springfield split-level, book move-in move-out cleaning so cabinets and the lower level are done before boxes arrive. The Alexandria cleaning tips guide explains rain, pollen, and older-home care.",
+    "suburb.springfield.local": "Book Springfield house cleaning when lower-level baths stay damp and stair treads collect grit. Partly below-grade lower levels hold summer dampness longest, so we check grout and glass in those downstairs baths and wipe AC vents. Garage entries and back sliders bring in grit after rain. The Mixing Bowl interchange nearby means many households keep busy commute hours, and we book around the times you are out. If you are moving into a Springfield split-level, book Springfield move-out cleaning so cabinets and the lower level are done before boxes arrive. The Alexandria cleaning tips guide explains rain, pollen, and older-home care.",
     "services.cards.upholstery": "Upholstery care here means vacuuming sofa cushions, chair seats, and crevices as part of the house clean. Pollen settles into fabric each spring, pet hair builds up in the seams, and humid summers leave fabric holding odor. We do not offer a separate carpet-cleaning or furniture-only service.",
-    "suburb.mount-vernon.homes": "Housing here spans half a century. Hollin Hills went up between 1949 and 1971, and its low houses pair long runs of glass with compact kitchens and original fittings that call for a gentle hand. Homes around Sequoyah date from the 1970s through the 1990s, with updated baths next to older tile. Mount Vernon on the Potomac is mostly five-bedroom houses over 4,000 square feet, built from 1977 to 1999. Townhome communities near Route 1, including Tauxemont-area streets, Yacht Haven, Grist Mill, Woodlawn Park, and Woodlawn Manor, stack rooms over several floors, and we clean every level.",
-    "suburb.mount-vernon.intro": "We provide residential house cleaning across Mount Vernon, from mid-century streets to larger houses nearer the Potomac. Ivy Cleans has served Alexandria since 2023, and Claire leads our crew of 5. A compact modernist house in Hollin Hills and a five-bedroom home in Mount Vernon on the Potomac need very different amounts of time, so we plan each visit room by room. Request a Mount Vernon cleaning quote with the bedroom and bathroom count.",
-    "suburb.mount-vernon.local": "Wooded lots in Hollin Hills and Tauxemont put wet leaves and mud on entry floors in most months. Larger houses have guest baths that sit unused, and those still need grout and glass cleaned. Air conditioning runs hard in summer, so we wipe vent covers and return grilles. We treat this as house cleaning for the rooms you live in, with time matched to glass, baths, and stairs. If you are moving into a Mount Vernon house, book move-in move-out cleaning before the furniture arrives. See the Alexandria house cleaning FAQ for quote and scheduling answers.",
-    "service.deep-cleaning.local": "A deep clean in Alexandria is the first visit when a house has been left, or the reset before company, a listing, or a new routine. We go past the weekly wipe: baseboards, blinds, vents, door frames, and the buildup behind bathroom fixtures. Older homes in Rosemont and Old Town hide dust in deep casings and along plaster texture. Townhomes in Kingstowne hide it on stair treads and rails. We plan extra time for those details and for baths that have not been scrubbed in a while. After the deep clean, most households drop to standard visits. Request a quote with the home size and how long it has been since the last thorough clean.",
-    "service.airbnb-cleaning.local": "Airbnb and short-term rental cleaning in Alexandria runs on a turnover clock. Guests notice made beds, a clear kitchen, empty trash, and a bath that looks ready for the next arrival. Old Town rowhouse rentals add steep stairs and original floors that need a gentle mop. Kingstowne and Arlington condos add building access and a tighter window between checkout and check-in. We restock only what you leave for us, reset the rooms on your checklist, and tell you if something is broken or missing. Share the listing size, the turnover window, and any building rules when you request a quote.",
-    "service.standard-cleaning.local": "A standard visit in Alexandria is the weekly or biweekly reset for a lived-in home. We dust reachable surfaces, vacuum and mop, and clean the kitchen and baths you used since the last visit. In Old Town that often means pollen on sidewalk-level sills and grit along the first stretch of hallway. In a Del Ray bungalow it means window casings and stair rails. Recurring standard cleaning is the right fit once the house is already in decent shape. If grout, vents, and baseboards have been left for months, start with a deep clean instead, then keep the house on a standard schedule. Compare packages or request a quote when you know the bedroom count.",
-    "service.apartment-cleaning.local": "Apartment and condo cleaning in Alexandria is scaled to the unit, not the building. We clean the kitchen, baths, floors, and living areas inside your home, whether that is a compact Old Town flat, a Kingstowne condo, or a Crystal City apartment. Smaller floor plans mean every surface shows, so we work the galley kitchen, the one bath, and the entry that collects grit from the corridor. Building check-in, elevator time, and quiet hours still matter, and we plan the visit around the access notes you send. This is residential cleaning of your rooms. Request a quote with the bedroom count and any building instructions.",
-    "service.pre-listing-cleaning.local": "Pre-listing cleaning in Alexandria is meant to help a home show clean in person and in photos. We wipe kitchens and baths, clean floors, and take dust off the surfaces a buyer notices first: counters, fixtures, glass, and floors in the main rooms. Listing photos pick up film on shower glass and dull floors, so those get extra time. Vacant houses in Springfield and occupied row houses in Old Town both use this visit. We work around lockboxes and showing windows when you tell us the schedule. Request a quote with the home size and the photo date.",
-    "service.post-construction-cleaning.local": "Post-construction cleaning in Alexandria is for the dust a remodel leaves after the trades go. Fine drywall grit sits in window tracks, on cabinet tops, inside vents, and along baseboards, and it keeps showing up after a regular wipe. We vacuum those traps, wipe horizontal surfaces more than once, and clean the baths and kitchen so the rooms can be used. Del Ray bungalow additions and Old Town kitchen renovations both leave this kind of dust. The visit happens after the heavy work is done and before you unpack. Request a quote with the rooms that were opened up and whether the house is empty.",
+    "suburb.mount-vernon.homes": "Housing here spans half a century. Book house cleaning in Mount Vernon for Hollin Hills glass, Sequoyah baths, and larger Potomac-area homes. Hollin Hills went up between 1949 and 1971, and its low houses pair long runs of glass with compact kitchens and original fittings that call for a gentle hand. Homes around Sequoyah date from the 1970s through the 1990s, with updated baths next to older tile. Mount Vernon on the Potomac is mostly five-bedroom houses over 4,000 square feet, built from 1977 to 1999. Townhome communities near Route 1, including Tauxemont-area streets, Yacht Haven, Grist Mill, Woodlawn Park, and Woodlawn Manor, stack rooms over several floors, and we clean every level.",
+    "suburb.mount-vernon.intro": "We provide residential house cleaning in Mount Vernon, from mid-century streets to larger houses nearer the Potomac. Ivy Cleans has served Alexandria since 2023, and Claire leads our crew of 5. A compact modernist house in Hollin Hills and a five-bedroom home in Mount Vernon on the Potomac need very different amounts of time. We plan each visit room by room. Request a Mount Vernon cleaning quote with the bedroom and bathroom count.",
+    "suburb.mount-vernon.local": "Book Mount Vernon house cleaning when wooded lots leave wet leaves and mud on entry floors. Wooded lots in Hollin Hills and Tauxemont put that grit indoors in most months. Larger houses have guest baths that sit unused, and those still need grout and glass cleaned. Air conditioning runs hard in summer, so we wipe vent covers and return grilles. We treat this as house cleaning for the rooms you live in, with time matched to glass, baths, and stairs. If you are moving into a Mount Vernon house, book Mount Vernon move-out cleaning before the furniture arrives. See the Alexandria house cleaning FAQ for quote and scheduling answers.",
+    "service.deep-cleaning.local": "A deep clean in Alexandria is the first visit when a house has been left, or the reset before company, a listing, or a new routine. Book deep house cleaning when grout, vents, and baseboards need more than a weekly wipe. We go past the weekly wipe: baseboards, blinds, vents, door frames, and the buildup behind bathroom fixtures. Older homes in Rosemont and Old Town hide dust in deep casings and along plaster texture. Townhomes in Kingstowne hide it on stair treads and rails. We plan extra time for those details and for baths that have not been scrubbed in a while. After the deep clean, most households drop to recurring standard visits. Request a deep cleaning quote with the home size and how long it has been since the last thorough clean.",
+    "service.airbnb-cleaning.local": "Airbnb and short-term rental cleaning in Alexandria runs on a turnover clock. Guests notice made beds, a clear kitchen, empty trash, and a bath that looks ready for the next arrival. Old Town rowhouse rentals add steep stairs and original floors that need a gentle mop. Kingstowne and Arlington condos add building access and a tighter window between checkout and check-in. We restock only what you leave for us, reset the rooms on your checklist, and tell you if something is broken or missing. Share the listing size, the turnover window, and any building rules when you request a turnover cleaning quote.",
+    "service.standard-cleaning.local": "A standard visit in Alexandria is the weekly or biweekly reset for a lived-in home. Compare recurring cleaning packages if you already know the visit type. We dust reachable surfaces, vacuum and mop, and clean the kitchen and baths you used since the last visit. In Old Town that often means pollen on sidewalk-level sills and grit along the first stretch of hallway. In a Del Ray bungalow it means window casings and stair rails. Recurring standard cleaning is the right fit once the house is already in decent shape. If grout, vents, and baseboards have been left for months, start with a deep clean instead, then keep the house on a standard schedule. Request a standard cleaning quote when you know the bedroom count.",
+    "service.apartment-cleaning.local": "Apartment and condo cleaning in Alexandria is scaled to the unit, not the building. Book apartment cleaning in Alexandria for a compact Old Town flat, a Kingstowne condo, or a Crystal City apartment. We clean the kitchen, baths, floors, and living areas inside your home. Smaller floor plans mean every surface shows, so we work the galley kitchen, the one bath, and the entry that collects grit from the corridor. Building check-in, elevator time, and quiet hours still matter, and we plan the visit around the access notes you send. Compare residential cleaning packages if you are choosing a visit type. Request an apartment cleaning quote with the bedroom count and any building instructions.",
+    "service.pre-listing-cleaning.local": "Pre-listing cleaning in Alexandria is meant to help a home show clean in person and in photos. Book listing prep cleaning before photos and showings. We wipe kitchens and baths, clean floors, and take dust off the surfaces a buyer notices first: counters, fixtures, glass, and floors in the main rooms. Listing photos pick up film on shower glass and dull floors, so those get extra time. Vacant houses in Springfield and occupied row houses in Old Town both use this visit. We work around lockboxes and showing windows when you tell us the schedule. Request a pre-listing cleaning quote with the home size and the photo date.",
+    "service.post-construction-cleaning.local": "Post-construction cleaning in Alexandria is for the dust a remodel leaves after the trades go. Book remodel dust cleaning after the heavy work is done. Fine drywall grit sits in window tracks, on cabinet tops, inside vents, and along baseboards, and it keeps showing up after a regular wipe. We vacuum those traps, wipe horizontal surfaces more than once, and clean the baths and kitchen so the rooms can be used. Del Ray bungalow additions and Old Town kitchen renovations both leave this kind of dust. The visit happens after the heavy work is done and before you unpack. Request a remodel cleaning quote with the rooms that were opened up and whether the house is empty.",
     "about.story": [
       "Ivy Cleans is a residential house cleaning company serving Alexandria and nearby Northern Virginia homes. We have worked in this market since 2023. Claire leads a crew of 5, and the work is homes only: houses, apartments, condos, and rentals. We do not take commercial, office, or janitorial jobs.",
       "Every visit is quoted for the home. We do not publish a price list. The crew is insured, brings its own supplies, and has cleaned 350 homes here so far. If you want a standard visit, a deep clean, or a move-out clean, request a quote or get in touch and we will reply with next steps."
     ],
-    "service.move-in-move-out-cleaning.local": "Move-in and move-out cleaning in Alexandria is the empty-house visit before keys change hands. Renters book it before a landlord walkthrough. Buyers book it before furniture arrives. We clean cabinets, appliances, baths, floors, window tracks, and the insides of closets that a furnished visit cannot reach. Kingstowne move-outs often need elevator and parking notes from the association. Old Town rentals add steep stairs and original floors. Springfield split-levels add a lower level that needs the same attention as the main floor. Compare this visit with a deep clean if some furniture will stay, or request a quote with the move date.",
+    "service.move-in-move-out-cleaning.local": "Move-in and move-out cleaning in Alexandria is the empty-house visit before keys change hands. Book empty-house cleaning in Alexandria before a landlord walkthrough or before furniture arrives. We clean cabinets, appliances, baths, floors, window tracks, and the insides of closets that a furnished visit cannot reach. Kingstowne move-outs often need elevator and parking notes from the association. Old Town rentals add steep stairs and original floors. Springfield split-levels add a lower level that needs the same attention as the main floor. Compare this visit with deep house cleaning if some furniture will stay, or request a move-out cleaning quote with the move date.",
     "recruit.jobs.local": "Jobs around Alexandria cover a wide mix of homes. In Old Town you will work in historic row houses with original wood, plaster, and narrow stairs. Del Ray and Rosemont add bungalows and foursquares, some with later additions. Kingstowne and Arlington bring townhouses, condos, and building access rules. Springfield and Franconia lean on split-levels, ramblers, and postwar colonials with stairs between floors.\n\nA few things shape the work here. Spring pollen lands on sills and rails. Summer humidity keeps baths damp longer. Frequent rain tracks grit indoors most months. Older homes want a gentler hand than a new condo. If you already know Northern Virginia houses, you will settle in quickly.",
-    "recruit.partner.local": "Handed-off work covers Alexandria and nearby areas, including Old Town, Del Ray, Rosemont, Belle Haven, Mount Vernon, Franconia, Kingstowne, Springfield, and Arlington. Partner crews usually settle into one part of town to keep drive times short. A crew that knows Old Town and Del Ray can stay close to the historic core, while a crew based farther west might cover Franconia, Kingstowne, and Springfield without crossing the city for every job.\n\nHomes vary from area to area. Expect historic row houses, bungalows, postwar split-levels, townhouses with association rules, and Arlington condos that start at a concierge desk. Pollen, summer humidity, and tracked-in grit are part of the work. Crews that already know these homes tend to fit in quickly."
+    "recruit.partner.local": "Handed-off work covers Alexandria and nearby areas, including Old Town, Del Ray, Rosemont, Belle Haven, Mount Vernon, Franconia, Kingstowne, Springfield, and Arlington. Partner crews usually settle into one part of town to keep drive times short. A crew that knows Old Town and Del Ray can stay close to the historic core. A crew based farther west might cover Franconia, Kingstowne, and Springfield without crossing the city for every job.\n\nHomes vary from area to area. Expect historic row houses, bungalows, postwar split-levels, townhouses with association rules, and Arlington condos that start at a concierge desk. Pollen, summer humidity, and tracked-in grit are part of the work. Crews that already know these homes tend to fit in quickly."
   },
   "phoneHref": "tel:7038312654",
   "stateName": "Virginia",
