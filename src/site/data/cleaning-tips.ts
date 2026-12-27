@@ -47,6 +47,33 @@ const ORLANDO_FAQS: GuideFaq[] = [
   },
 ]
 
+const ALEXANDRIA_FAQS: GuideFaq[] = [
+  {
+    q: 'When does spring pollen coat Alexandria homes?',
+    a: 'Tree pollen usually builds through April and into May. It settles on porch rails, sidewalk-level sills, and window tracks, then rides indoors on shoes. Older houses with original sashes let more of it in than a tightly sealed new condo.',
+  },
+  {
+    q: 'Why do Alexandria bathrooms stay damp in summer?',
+    a: 'From late May into mid-September the air stays muggy, so a shower that would dry quickly in cooler months can leave grout and glass wet for hours. Compact row-house baths and basement bathrooms hold that damp longest. Running the fan and wiping standing water helps between visits.',
+  },
+  {
+    q: 'Why does Alexandria tap water leave spots on glass and fixtures?',
+    a: 'The municipal supply is moderately hard to hard. Minerals dry as a white film on shower glass, faucets, and stainless sinks. Ordinary glass cleaner often smears that film. A remover made for mineral deposits is what lifts it.',
+  },
+  {
+    q: 'How does frequent rain affect floors in Alexandria?',
+    a: 'Alexandria sees rain on more days than most of Virginia, so mud and grit come in on shoes in most months, not only in spring. Entry floors, runners, and the first few feet of hallway take the wear. A regular clean that actually mops those paths keeps grit from grinding into older wood.',
+  },
+  {
+    q: 'What should I know before cleaning an older Alexandria house?',
+    a: 'Many Old Town, Del Ray, and Rosemont homes have original hardwood, plaster, and painted trim. Those surfaces want gentle products and a damp cloth rather than a harsh scrub. Newer condos and townhomes can take a firmer hand on tile and quartz.',
+  },
+  {
+    q: 'Which Ivy Cleans visit helps with pollen, humidity, and hard water?',
+    a: 'A standard cleaning keeps pollen, grit, and bathroom film from building week to week. A deep cleaning is the better first visit when grout, tracks, vents, and mineral scale have sat for months. Move-in or move-out cleaning covers the same local conditions in an empty house. We clean homes only, and every visit is quoted.',
+  },
+]
+
 const AUSTIN_FAQS: GuideFaq[] = [
   {
     q: 'Why is there yellow dust on furniture in Austin every winter?',
@@ -98,6 +125,30 @@ function orlandoGuide(c: CityContent): CityGuide {
   }
 }
 
+function alexandriaGuide(c: CityContent): CityGuide {
+  return {
+    path: CLEANING_TIPS_PATH,
+    navLabel: 'Cleaning Tips',
+    meta: {
+      title: 'Alexandria Cleaning Tips for Pollen, Humidity, Hard Water',
+      description:
+        'How spring pollen, summer humidity, hard water, and frequent rain affect Alexandria homes, and which house cleaning visit helps. Read the guide.',
+    },
+    h1: 'Alexandria Cleaning Tips for Pollen, Humidity, Hard Water',
+    eyebrow: 'LOCAL GUIDE',
+    intro:
+      'Alexandria houses deal with April pollen, muggy summers, mineral-heavy tap water, and rain that tracks mud indoors most of the year. Older row houses and bungalows add original wood and plaster that need a gentler hand. This guide answers the questions we hear from local households, then points you to the residential visit that matches the problem.',
+    hubLead: 'For pollen, humidity, hard water, and older-home care',
+    faqs: ALEXANDRIA_FAQS,
+    links: [
+      { label: 'Standard cleaning for weekly pollen and dust', href: cityHref(c, '/services/standard-cleaning') },
+      { label: 'Deep cleaning for grout, tracks, and mineral film', href: cityHref(c, '/services/deep-cleaning') },
+      { label: 'Compare Alexandria house cleaning packages', href: cityHref(c, '/cleaning-services') },
+      { label: 'Request an Alexandria cleaning quote', href: cityHref(c, '/book-now') },
+    ],
+  }
+}
+
 function austinGuide(c: CityContent): CityGuide {
   return {
     path: CLEANING_TIPS_PATH,
@@ -126,6 +177,7 @@ export function cityGuide(c: CityContent): CityGuide | null {
   const key = cityKeyOf(c)
   if (key === 'orlando') return orlandoGuide(c)
   if (key === 'austin') return austinGuide(c)
+  if (key === 'alexandria') return alexandriaGuide(c)
   return null
 }
 

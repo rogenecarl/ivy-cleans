@@ -55,7 +55,7 @@ export default async function PartnerPage({ params }: { params: Params }) {
             kind="partner"
             cityKey={citySlug(c.city)}
             pageSlug={slug}
-            fields={recruitFormFields("partner")}
+            fields={recruitFormFields("partner", c)}
             copy={{ ...RECRUIT_FORM_COPY, ...RECRUIT_FORM_COPY.partner }}
             phone={site.phone}
             phoneHref={site.phoneHref}

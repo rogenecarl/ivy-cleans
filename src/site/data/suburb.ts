@@ -8,7 +8,9 @@ import { sOpt, suburbSlots } from '@/server/content/slots'
 import { suburbMetaDescription } from './meta'
 import { pickOtherServices } from './other-services'
 import { serviceBySlug } from './services/registry'
-import { fitTitle, isMinneapolis, shortAreaName } from './clone-city'
+import { fitTitle, isAlexandria, isMinneapolis, shortAreaName } from './clone-city'
+import { alexandriaAreaSeo } from './alexandria-areas'
+import type { Faq } from './faqs'
 
 export type SuburbRef = { name: string; slug: string }
 
@@ -21,6 +23,7 @@ export type SuburbData = {
   nearby: { heading: string; links: { label: string; href: string }[] }
   workInAction: { heading: string; images: MarketPhoto[] }
   closing: { heading: string; paragraph: string; ctaLabel: string }
+  faqs: Faq[]
 }
 
 const CTA_LABEL = 'Set an appointment 👈' // dump lines 21, 34, 42
@@ -72,13 +75,16 @@ function uniqueAreaLinks(links: { label: string; href: string }[]): { label: str
   })
 }
 
-function suburbTitle(c: CityContent, name: string): string {
+function suburbTitle(c: CityContent, name: string, slug: string): string {
   if (isMinneapolis(c)) return `House Cleaning Service in ${name}, ${c.state} | Ivy Cleans`
+  const local = isAlexandria(c) ? alexandriaAreaSeo(slug) : undefined
+  if (local) return fitTitle(local.titleLead)
   return fitTitle(`House Cleaning in ${shortAreaName(name)}, ${c.state}`)
 }
 
 function suburbH1(c: CityContent, name: string): [string, string] {
   if (isMinneapolis(c)) return ['House Cleaning in', `${name}, ${c.state}`]
+  if (isAlexandria(c)) return ['House Cleaning in', `${shortAreaName(name)} Alexandria`]
   return ['House Cleaning in', `${shortAreaName(name)}, ${c.state}`]
 }
 
@@ -102,8 +108,10 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
   return {
     // description from suburb-savage.html; the title gained the brand in the 2026-11 title pass
     suburbMeta: {
-      title: suburbTitle(c, name),
-      description: suburbMetaDescription(clone ? name : short, c.state, areaHook(c, suburb.slug)),
+      title: suburbTitle(c, name, suburb.slug),
+      description:
+        (isAlexandria(c) ? alexandriaAreaSeo(suburb.slug)?.description : undefined) ??
+        suburbMetaDescription(clone ? name : short, c.state, areaHook(c, suburb.slug)),
     },
 
     // dump lines 17-21. `intro` (suburb.<slug>.intro) is Task 16's generated
@@ -160,7 +168,11 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
             .map((slug) => c.research.suburbs.find((s) => s.slug === slug))
             .filter((s): s is Suburb => s !== undefined)
             .map((s) => ({
-              label: clone ? s.name : `${short} neighbors ${shortAreaName(s.name)}`,
+              label: clone
+                ? s.name
+                : isAlexandria(c)
+                  ? `House cleaning in ${shortAreaName(s.name)}`
+                  : `${short} neighbors ${shortAreaName(s.name)}`,
               href: cityHref(c, `/${s.slug}`),
             }))
         : [],
@@ -194,5 +206,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
       paragraph: `Contact us today to book house cleaning in ${name}.`,
       ctaLabel: CTA_LABEL,
     },
+
+    faqs: isAlexandria(c) ? (alexandriaAreaSeo(suburb.slug)?.faqs ?? []) : [],
   }
 }

@@ -44,7 +44,11 @@ export function aboutData(c: CityContent): AboutData {
         ]
           .filter(Boolean)
           .join(', ')
-          .concat('. Who we are, how the crew works, and what local house cleaning customers say.'),
+          .concat(
+            (ops.reviews?.length ?? 0) > 0
+              ? '. Who we are, how the crew works, and what local house cleaning customers say.'
+              : '. Who we are, how the crew works, and how to request a house cleaning quote.',
+          ),
       ),
     },
     h1: isMinneapolis(c) ? `About Ivy Cleans in ${c.city}, ${c.state}` : `About ${c.city} House Cleaning`,

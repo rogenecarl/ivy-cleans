@@ -20,7 +20,8 @@ import SuburbClosing from "@/site/components/area/Closing";
 import JsonLd from "@/site/components/JsonLd";
 import AreaRecruitLine from "@/site/components/recruiting/AreaRecruitLine";
 import { areaRecruitLine } from "@/site/data/recruiting";
-import { localBusinessJsonLd } from "@/site/data/structured-data";
+import { faqPageJsonLd, localBusinessJsonLd } from "@/site/data/structured-data";
+import FaqAccordion from "@/site/components/faq-page/FaqAccordion";
 
 // Root-level slugs: stored suburb slugs render here; /deep-cleaning-<city> and /<city>-move-out-cleaning-services
 // 308 to /services/..., and WordPress-era slugs with a replacement 308 there (all indexed URLs). Retired posts 410
@@ -85,7 +86,7 @@ export default async function InnerSlugPage({ params }: { params: SlugParams }) 
 
 /* New for Plan 5, Task 2 — one page per suburb.slug (c.research.suburbs). */
 function SuburbPage({ c, suburb }: { c: CityContent; suburb: SuburbRef }) {
-  const { hero, houseCleaning, benefits, nearby, otherServices, workInAction, closing } = suburbData(
+  const { hero, houseCleaning, benefits, nearby, otherServices, workInAction, closing, faqs } = suburbData(
     c,
     suburb,
   );
@@ -101,8 +102,19 @@ function SuburbPage({ c, suburb }: { c: CityContent; suburb: SuburbRef }) {
       <OtherServices otherServices={otherServices} />
       <WorkInAction workInAction={workInAction} />
       <SuburbClosing closing={closing} bookHref={innerSite.bookUrl} />
+      {faqs.length > 0 && (
+        <section className="bg-white px-[1rem] py-[3rem] lg:px-0 lg:py-[6rem]">
+          <div className="ec max-w-[90rem]">
+            <h2 className="text-herogreen mb-[2rem] text-center text-[2.4rem] leading-[1.2em] font-semibold md:text-[3rem]">
+              Questions about house cleaning in {suburb.name}
+            </h2>
+            <FaqAccordion items={faqs} />
+          </div>
+        </section>
+      )}
       {recruit && <AreaRecruitLine line={recruit} />}
       <JsonLd data={localBusinessJsonLd(c)} />
+      {faqs.length > 0 && <JsonLd data={faqPageJsonLd(faqs)} />}
     </>
   );
 }
