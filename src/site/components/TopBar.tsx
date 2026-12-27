@@ -37,9 +37,9 @@ export default function TopBar({
           <div className="flex w-1/2 flex-col items-center pr-[1rem] text-center md:mb-[2rem] md:w-auto md:flex-row md:items-start md:gap-[15px] md:pr-0 md:text-left lg:mr-[3rem] lg:mb-0">
             <TileIcon kind="phone" />
             <div className="w-full min-w-0 md:w-auto">
-              <h3 className="mt-[0.5rem] text-[1.4rem] leading-[1.2em] font-light">
+              <p className="mt-[0.5rem] text-[1.4rem] leading-[1.2em]! font-light">
                 <a href={site.phoneHref}>Prefer to call? We&rsquo;re available now.</a>
-              </h3>
+              </p>
               <p className="text-[1.8rem] leading-[1.5em] font-medium break-words md:text-[2rem]">
                 <a href={site.phoneHref}>{site.phone}</a>
               </p>
@@ -49,9 +49,9 @@ export default function TopBar({
           <div className="flex w-1/2 flex-col items-center pl-[1rem] text-center md:w-auto md:flex-row md:items-start md:gap-[15px] md:pl-0 md:text-left">
             <TileIcon kind="email" />
             <div className="w-full min-w-0 md:w-auto">
-              <h3 className="mt-[0.5rem] text-[1.4rem] leading-[1.2em] font-light">
+              <p className="mt-[0.5rem] text-[1.4rem] leading-[1.2em]! font-light">
                 <a href={`mailto:${site.email}`}>Email</a>
-              </h3>
+              </p>
               {/* phones break the address at the @, never inside ".com" */}
               <p className="text-[1.6rem] leading-[1.5em] font-medium md:text-[2rem]">
                 <a href={`mailto:${site.email}`}>

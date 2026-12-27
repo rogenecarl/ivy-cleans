@@ -103,7 +103,7 @@ export default async function Home({ params }: { params: CityParams }) {
       <CtaBand
         site={site}
         bits={bits}
-        heading={clone ? undefined : `Ready to schedule house cleaning in ${c.city}?`}
+        heading={clone ? undefined : `Schedule house cleaning in ${c.city}`}
       />
       <BlogPreview c={c} posts={posts} />
       {recruit && <RecruitBand band={recruit} />}

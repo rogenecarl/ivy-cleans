@@ -93,8 +93,8 @@ export default function Footer({
         <div className="mb-[2rem] py-[15px] md:mb-[5rem]">
           <div className="border-t border-white" />
         </div>
-        {/* live 50e4d28: 1.4rem/1.2em centred heading */}
-        <h5 className="text-center text-[1.4rem] leading-[1.2em]">{innerSite.copyright}</h5>
+        {/* live 50e4d28: 1.4rem/1.2em centred; a <p> so the footer h3s are not followed by an h5 */}
+        <p className="text-center text-[1.4rem] leading-[1.2em]!">{innerSite.copyright}</p>
       </div>
     </footer>
   );
