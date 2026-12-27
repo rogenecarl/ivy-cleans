@@ -8,9 +8,41 @@ import { sOpt, suburbSlots } from '@/server/content/slots'
 import { suburbMetaDescription } from './meta'
 import { pickOtherServices } from './other-services'
 import { serviceBySlug } from './services/registry'
-import { fitTitle, isAlexandria, isBowie, isMinneapolis, shortAreaName } from './clone-city'
+import {
+  fitTitle,
+  isAlexandria,
+  isBowie,
+  isDownersGrove,
+  isFrisco,
+  isGoodyear,
+  isMcKinney,
+  isMinneapolis,
+  isRioRancho,
+  isRockwall,
+  shortAreaName,
+} from './clone-city'
 import { alexandriaAreaSeo } from './alexandria-areas'
 import { bowieAreaSeo } from './bowie-areas'
+import { downersGroveAreaSeo } from './downers-grove-areas'
+import { friscoAreaSeo } from './frisco-areas'
+import { goodyearAreaSeo } from './goodyear-areas'
+import { mckinneyAreaSeo } from './mckinney-areas'
+import { rioRanchoAreaSeo } from './rio-rancho-areas'
+import { rockwallAreaSeo } from './rockwall-areas'
+
+type LocalAreaSeo = { titleLead: string; h1Place?: string; description: string; faqs: Faq[] }
+
+function localAreaSeo(c: CityContent, slug: string): LocalAreaSeo | undefined {
+  if (isAlexandria(c)) return alexandriaAreaSeo(slug)
+  if (isBowie(c)) return bowieAreaSeo(slug)
+  if (isFrisco(c)) return friscoAreaSeo(slug)
+  if (isDownersGrove(c)) return downersGroveAreaSeo(slug)
+  if (isRioRancho(c)) return rioRanchoAreaSeo(slug)
+  if (isMcKinney(c)) return mckinneyAreaSeo(slug)
+  if (isGoodyear(c)) return goodyearAreaSeo(slug)
+  if (isRockwall(c)) return rockwallAreaSeo(slug)
+  return undefined
+}
 import type { Faq } from './faqs'
 
 export type SuburbRef = { name: string; slug: string }
@@ -78,7 +110,7 @@ function uniqueAreaLinks(links: { label: string; href: string }[]): { label: str
 
 function suburbTitle(c: CityContent, name: string, slug: string): string {
   if (isMinneapolis(c)) return `House Cleaning Service in ${name}, ${c.state} | Ivy Cleans`
-  const local = isAlexandria(c) ? alexandriaAreaSeo(slug) : isBowie(c) ? bowieAreaSeo(slug) : undefined
+  const local = localAreaSeo(c, slug)
   if (local) return fitTitle(local.titleLead)
   return fitTitle(`House Cleaning in ${shortAreaName(name)}, ${c.state}`)
 }
@@ -86,7 +118,8 @@ function suburbTitle(c: CityContent, name: string, slug: string): string {
 function suburbH1(c: CityContent, name: string, slug: string): [string, string] {
   if (isMinneapolis(c)) return ['House Cleaning in', `${name}, ${c.state}`]
   if (isAlexandria(c)) return ['House Cleaning in', `${shortAreaName(name)} Alexandria`]
-  if (isBowie(c)) return ['House Cleaning in', bowieAreaSeo(slug)?.h1Place ?? `${shortAreaName(name)}, ${c.state}`]
+  const local = localAreaSeo(c, slug)
+  if (local?.h1Place) return ['House Cleaning in', local.h1Place]
   return ['House Cleaning in', `${shortAreaName(name)}, ${c.state}`]
 }
 
@@ -112,8 +145,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
     suburbMeta: {
       title: suburbTitle(c, name, suburb.slug),
       description:
-        (isAlexandria(c) ? alexandriaAreaSeo(suburb.slug)?.description : undefined) ??
-        (isBowie(c) ? bowieAreaSeo(suburb.slug)?.description : undefined) ??
+        localAreaSeo(c, suburb.slug)?.description ??
         suburbMetaDescription(clone ? name : short, c.state, areaHook(c, suburb.slug)),
     },
 
@@ -210,10 +242,6 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
       ctaLabel: CTA_LABEL,
     },
 
-    faqs: isAlexandria(c)
-      ? (alexandriaAreaSeo(suburb.slug)?.faqs ?? [])
-      : isBowie(c)
-        ? (bowieAreaSeo(suburb.slug)?.faqs ?? [])
-        : [],
+    faqs: localAreaSeo(c, suburb.slug)?.faqs ?? [],
   }
 }

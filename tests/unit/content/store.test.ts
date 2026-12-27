@@ -41,7 +41,20 @@ describe("resolveCityKey", () => {
 
 describe("listLiveCityKeys", () => {
   it("resolves to the keys of cities whose status is live", async () => {
-    expect((await listLiveCityKeys()).sort()).toEqual(["alexandria", "austin", "bowie", "minneapolis"]);
+    expect((await listLiveCityKeys()).sort()).toEqual([
+      "alexandria",
+      "austin",
+      "bowie",
+      "castle-rock",
+      "downers-grove",
+      "frisco",
+      "goodyear",
+      "mckinney",
+      "minneapolis",
+      "queen-creek",
+      "rio-rancho",
+      "rockwall",
+    ]);
   });
 });
 

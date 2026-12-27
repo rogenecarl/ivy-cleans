@@ -1,0 +1,3726 @@
+{
+  "ops": {
+    "zips": [
+      "85140",
+      "85142",
+      "85143"
+    ],
+    "crewLead": "Camila",
+    "crewSize": 4,
+    "recruiting": {
+      "enabled": true,
+      "jobTypes": [
+        "Standard cleaning",
+        "Deep cleaning",
+        "Move-out cleaning"
+      ],
+      "payModel": "per_job",
+      "jobsPerWeek": 30,
+      "payPerJobLow": 50,
+      "openingStatus": "open",
+      "payPerJobHigh": 125,
+      "openingPostedOn": "2026-12-03",
+      "cleanerRequirements": [
+        "A smartphone to receive job offers",
+        "Reliable transportation"
+      ],
+      "openingValidThrough": "2027-03-31",
+      "partnerRequirements": [
+        "General liability insurance",
+        "A registered business",
+        "A crew of at least two cleaners"
+      ],
+      "partnerVolumePerWeek": 20
+    },
+    "homesCleaned": 230,
+    "servingSince": "2023",
+    "serviceAreaBusiness": true
+  },
+  "city": "Queen Creek",
+  "maps": {
+    "home": null,
+    "front": null,
+    "contact": null
+  },
+  "links": {
+    "suburb.mesa-az.homes": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "real attention on every visit"
+      }
+    ],
+    "suburb.mesa-az.local": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "one storm can call for an extra visit"
+      }
+    ],
+    "suburb.encanterra.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Encanterra"
+      }
+    ],
+    "suburb.encanterra.local": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "come out for a dust-down"
+      }
+    ],
+    "suburb.gilbert-az.homes": [
+      {
+        "href": "/services/move-in-move-out-cleaning",
+        "anchor": "a move-in clean"
+      }
+    ],
+    "suburb.gilbert-az.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Gilbert"
+      }
+    ],
+    "suburb.chandler-az.homes": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "work haze out of grout lines"
+      }
+    ],
+    "suburb.chandler-az.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Chandler"
+      }
+    ],
+    "suburb.sun-lakes-az.local": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "a one-off deep clean"
+      }
+    ],
+    "service.deep-cleaning.local": [
+      {
+        "href": "/encanterra",
+        "anchor": "homes in Encanterra"
+      },
+      {
+        "href": "/mesa-az",
+        "anchor": "East Valley houses in Mesa"
+      }
+    ],
+    "suburb.gold-canyon-az.homes": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "part of a regular cleaning"
+      }
+    ],
+    "suburb.gold-canyon-az.local": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "an extra deep-dust visit"
+      }
+    ],
+    "suburb.san-tan-valley.homes": [
+      {
+        "href": "/services/post-construction-cleaning",
+        "anchor": "construction dust that lingers after move-in day"
+      }
+    ],
+    "suburb.san-tan-valley.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in San Tan Valley"
+      }
+    ],
+    "service.airbnb-cleaning.local": [
+      {
+        "href": "/gold-canyon-az",
+        "anchor": "vacation rentals in Gold Canyon"
+      },
+      {
+        "href": "/apache-junction-az",
+        "anchor": "short-term stays in Apache Junction"
+      }
+    ],
+    "suburb.chandler-heights.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Chandler Heights"
+      }
+    ],
+    "suburb.chandler-heights.local": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "deep cleaning visit"
+      }
+    ],
+    "service.standard-cleaning.local": [
+      {
+        "href": "/gilbert-az",
+        "anchor": "neighborhoods in Gilbert"
+      },
+      {
+        "href": "/san-tan-valley",
+        "anchor": "homes in San Tan Valley"
+      }
+    ],
+    "suburb.apache-junction-az.homes": [
+      {
+        "href": "/services/deep-cleaning",
+        "anchor": "first deep cleaning"
+      }
+    ],
+    "service.apartment-cleaning.local": [
+      {
+        "href": "/chandler-az",
+        "anchor": "apartments and condos in Chandler"
+      },
+      {
+        "href": "/gilbert-az",
+        "anchor": "smaller rentals in Gilbert"
+      }
+    ],
+    "service.pre-listing-cleaning.local": [
+      {
+        "href": "/sun-lakes-az",
+        "anchor": "listings in Sun Lakes"
+      },
+      {
+        "href": "/mesa-az",
+        "anchor": "homes going on the market in Mesa"
+      }
+    ],
+    "service.post-construction-cleaning.local": [
+      {
+        "href": "/san-tan-valley",
+        "anchor": "new builds in San Tan Valley"
+      },
+      {
+        "href": "/chandler-heights",
+        "anchor": "custom homes in Chandler Heights"
+      }
+    ],
+    "suburb.sun-lakes-az.intro": [
+      {
+        "href": "/services/standard-cleaning",
+        "anchor": "residential house cleaning in Sun Lakes"
+      }
+    ],
+    "about.story": [
+      {
+        "href": "/book-now",
+        "anchor": "Reach out to Ivy Cleans"
+      }
+    ],
+    "services.serviceIntro": [
+      {
+        "href": "/cleaning-services",
+        "anchor": "regular housekeeping, a thorough deep clean, or an empty-house cleaning"
+      }
+    ]
+  },
+  "phone": "520-614-4596",
+  "state": "AZ",
+  "claims": [
+    {
+      "id": "gilbert-az:area:gilbert-az",
+      "area": "gilbert-az",
+      "kind": "area",
+      "text": "Gilbert, AZ",
+      "status": "confirmed",
+      "sources": [
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S24",
+        "S30",
+        "S31",
+        "S32",
+        "S33",
+        "S34",
+        "S35",
+        "S36",
+        "S37",
+        "S38",
+        "S42",
+        "S66"
+      ]
+    },
+    {
+      "id": "gilbert-az:subdivision:morrison-ranch",
+      "area": "gilbert-az",
+      "kind": "subdivision",
+      "text": "Morrison Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S30"
+      ]
+    },
+    {
+      "id": "gilbert-az:subdivision:downtown-gilbert-heritage-district",
+      "area": "gilbert-az",
+      "kind": "subdivision",
+      "text": "Downtown Gilbert (Heritage District)",
+      "status": "confirmed",
+      "sources": [
+        "S30"
+      ]
+    },
+    {
+      "id": "gilbert-az:subdivision:power-ranch",
+      "area": "gilbert-az",
+      "kind": "subdivision",
+      "text": "Power Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S31",
+        "S38"
+      ]
+    },
+    {
+      "id": "gilbert-az:subdivision:layton-lakes",
+      "area": "gilbert-az",
+      "kind": "subdivision",
+      "text": "Layton Lakes",
+      "status": "confirmed",
+      "sources": [
+        "S31"
+      ]
+    },
+    {
+      "id": "gilbert-az:subdivision:val-vista-lakes",
+      "area": "gilbert-az",
+      "kind": "subdivision",
+      "text": "Val Vista Lakes",
+      "status": "confirmed",
+      "sources": [
+        "S32",
+        "S33",
+        "S38"
+      ]
+    },
+    {
+      "id": "gilbert-az:subdivision:agritopia",
+      "area": "gilbert-az",
+      "kind": "subdivision",
+      "text": "Agritopia",
+      "status": "confirmed",
+      "sources": [
+        "S32"
+      ]
+    },
+    {
+      "id": "gilbert-az:subdivision:seville",
+      "area": "gilbert-az",
+      "kind": "subdivision",
+      "text": "Seville",
+      "status": "confirmed",
+      "sources": [
+        "S34",
+        "S38"
+      ]
+    },
+    {
+      "id": "gilbert-az:subdivision:the-islands",
+      "area": "gilbert-az",
+      "kind": "subdivision",
+      "text": "The Islands",
+      "status": "confirmed",
+      "sources": [
+        "S38"
+      ]
+    },
+    {
+      "id": "gilbert-az:housing:gilbert-homes-have-a-median-construction-year-of-2003-and-a-median-size-of-about-2-121-square-feet-and-most-remaining-new-construction-is-concentrated-in-southeast-parcels-near-the-queen-creek-border",
+      "area": "gilbert-az",
+      "kind": "housing",
+      "text": "Gilbert homes have a median construction year of 2003 and a median size of about 2,121 square feet, and most remaining new construction is concentrated in southeast parcels near the Queen Creek border.",
+      "status": "confirmed",
+      "sources": [
+        "S35",
+        "S36",
+        "S37",
+        "S66"
+      ]
+    },
+    {
+      "id": "gilbert-az:condition:haboob-dust-storms-move-through-gilbert-during-monsoon-season",
+      "area": "gilbert-az",
+      "kind": "condition",
+      "text": "Haboob dust storms move through Gilbert during monsoon season.",
+      "status": "confirmed",
+      "sources": [
+        "S39",
+        "S40"
+      ]
+    },
+    {
+      "id": "gilbert-az:condition:many-gilbert-neighborhoods-are-gated-hoa-governed-master-planned-communities-such-as-power-ranch-seville-val-vista-lakes-and-the-islands",
+      "area": "gilbert-az",
+      "kind": "condition",
+      "text": "Many Gilbert neighborhoods are gated, HOA-governed master-planned communities such as Power Ranch, Seville, Val Vista Lakes and The Islands.",
+      "status": "confirmed",
+      "sources": [
+        "S38"
+      ]
+    },
+    {
+      "id": "gilbert-az:condition:median-household-income-in-gilbert-is-122-551-per-year",
+      "area": "gilbert-az",
+      "kind": "condition",
+      "text": "Median household income in Gilbert is $122,551 per year.",
+      "status": "unchecked",
+      "sources": [
+        "S35"
+      ]
+    },
+    {
+      "id": "mesa-az:area:mesa-az",
+      "area": "mesa-az",
+      "kind": "area",
+      "text": "Mesa, AZ",
+      "status": "confirmed",
+      "sources": [
+        "S43",
+        "S44",
+        "S45",
+        "S46",
+        "S47",
+        "S48",
+        "S49",
+        "S50",
+        "S51",
+        "S52",
+        "S53",
+        "S54",
+        "S55",
+        "S56",
+        "S57",
+        "S58"
+      ]
+    },
+    {
+      "id": "mesa-az:subdivision:eastmark",
+      "area": "mesa-az",
+      "kind": "subdivision",
+      "text": "Eastmark",
+      "status": "confirmed",
+      "sources": [
+        "S43",
+        "S44",
+        "S45",
+        "S54"
+      ]
+    },
+    {
+      "id": "mesa-az:subdivision:las-sendas",
+      "area": "mesa-az",
+      "kind": "subdivision",
+      "text": "Las Sendas",
+      "status": "confirmed",
+      "sources": [
+        "S44",
+        "S46"
+      ]
+    },
+    {
+      "id": "mesa-az:subdivision:red-mountain-ranch",
+      "area": "mesa-az",
+      "kind": "subdivision",
+      "text": "Red Mountain Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S43",
+        "S45"
+      ]
+    },
+    {
+      "id": "mesa-az:subdivision:hawes-crossing",
+      "area": "mesa-az",
+      "kind": "subdivision",
+      "text": "Hawes Crossing",
+      "status": "confirmed",
+      "sources": [
+        "S43"
+      ]
+    },
+    {
+      "id": "mesa-az:subdivision:dobson-ranch",
+      "area": "mesa-az",
+      "kind": "subdivision",
+      "text": "Dobson Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S46",
+        "S55"
+      ]
+    },
+    {
+      "id": "mesa-az:subdivision:augusta-ranch",
+      "area": "mesa-az",
+      "kind": "subdivision",
+      "text": "Augusta Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S46"
+      ]
+    },
+    {
+      "id": "mesa-az:subdivision:kleinman-park",
+      "area": "mesa-az",
+      "kind": "subdivision",
+      "text": "Kleinman Park",
+      "status": "confirmed",
+      "sources": [
+        "S49"
+      ]
+    },
+    {
+      "id": "mesa-az:subdivision:west-second-street-historic-district",
+      "area": "mesa-az",
+      "kind": "subdivision",
+      "text": "West Second Street Historic District",
+      "reason": "the map places it in OH, not AZ",
+      "status": "unconfirmed",
+      "sources": [
+        "S45"
+      ]
+    },
+    {
+      "id": "mesa-az:subdivision:leisure-world",
+      "area": "mesa-az",
+      "kind": "subdivision",
+      "text": "Leisure World",
+      "status": "confirmed",
+      "sources": [
+        "S48"
+      ]
+    },
+    {
+      "id": "mesa-az:subdivision:the-estates",
+      "area": "mesa-az",
+      "kind": "subdivision",
+      "text": "The Estates",
+      "status": "confirmed",
+      "sources": [
+        "S53"
+      ]
+    },
+    {
+      "id": "mesa-az:housing:mesa-has-a-wide-mix-of-home-ages-with-housing-built-continuously-from-the-1950s-through-today-and-an-average-build-year-around-1988-established-neighborhoods-tend-to-have-older-smaller-homes-on-larger-lots-while-southeast-mesa-has-newer-construction-mostly-built-from-2013-onward-ranging-from-about-1-200-to-5-400-square-feet",
+      "area": "mesa-az",
+      "kind": "housing",
+      "text": "Mesa has a wide mix of home ages, with housing built continuously from the 1950s through today and an average build year around 1988; established neighborhoods tend to have older, smaller homes on larger lots, while southeast Mesa has newer construction, mostly built from 2013 onward, ranging from about 1,200 to 5,400 square feet.",
+      "reason": "The quoted lines support the 1950s-onward build range, the 1988 average, the 2013-onward southeast Mesa construction, and the 1,200 to 5,400 square foot range, but none say established neighborhoods have older, smaller homes on larger lots.",
+      "status": "unconfirmed",
+      "sources": [
+        "S50",
+        "S51",
+        "S52",
+        "S53"
+      ]
+    },
+    {
+      "id": "mesa-az:condition:monsoon-season-haboobs-send-giant-dust-walls-rolling-across-the-mesa-landscape",
+      "area": "mesa-az",
+      "kind": "condition",
+      "text": "Monsoon-season haboobs send giant dust walls rolling across the Mesa landscape.",
+      "status": "confirmed",
+      "sources": [
+        "S57"
+      ]
+    },
+    {
+      "id": "chandler-az:area:chandler-az",
+      "area": "chandler-az",
+      "kind": "area",
+      "text": "Chandler, AZ",
+      "status": "confirmed",
+      "sources": [
+        "S59",
+        "S60",
+        "S61",
+        "S62",
+        "S63",
+        "S64",
+        "S65",
+        "S66",
+        "S67",
+        "S68",
+        "S69",
+        "S70",
+        "S71",
+        "S72",
+        "S73",
+        "S74",
+        "S75",
+        "S76"
+      ]
+    },
+    {
+      "id": "chandler-az:subdivision:ocotillo",
+      "area": "chandler-az",
+      "kind": "subdivision",
+      "text": "Ocotillo",
+      "status": "confirmed",
+      "sources": [
+        "S59",
+        "S60",
+        "S61",
+        "S63"
+      ]
+    },
+    {
+      "id": "chandler-az:subdivision:clemente-ranch",
+      "area": "chandler-az",
+      "kind": "subdivision",
+      "text": "Clemente Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S59"
+      ]
+    },
+    {
+      "id": "chandler-az:subdivision:arrowhead-meadows",
+      "area": "chandler-az",
+      "kind": "subdivision",
+      "text": "Arrowhead Meadows",
+      "status": "confirmed",
+      "sources": [
+        "S59",
+        "S62"
+      ]
+    },
+    {
+      "id": "chandler-az:subdivision:fulton-ranch",
+      "area": "chandler-az",
+      "kind": "subdivision",
+      "text": "Fulton Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S60",
+        "S61"
+      ]
+    },
+    {
+      "id": "chandler-az:subdivision:crescent-falls",
+      "area": "chandler-az",
+      "kind": "subdivision",
+      "text": "Crescent Falls",
+      "status": "confirmed",
+      "sources": [
+        "S60"
+      ]
+    },
+    {
+      "id": "chandler-az:subdivision:cooper-commons",
+      "area": "chandler-az",
+      "kind": "subdivision",
+      "text": "Cooper Commons",
+      "status": "confirmed",
+      "sources": [
+        "S60"
+      ]
+    },
+    {
+      "id": "chandler-az:subdivision:andersen-springs",
+      "area": "chandler-az",
+      "kind": "subdivision",
+      "text": "Andersen Springs",
+      "status": "confirmed",
+      "sources": [
+        "S62"
+      ]
+    },
+    {
+      "id": "chandler-az:subdivision:circle-g-ranches",
+      "area": "chandler-az",
+      "kind": "subdivision",
+      "text": "Circle G Ranches",
+      "status": "confirmed",
+      "sources": [
+        "S63"
+      ]
+    },
+    {
+      "id": "chandler-az:subdivision:layton-lakes",
+      "area": "chandler-az",
+      "kind": "subdivision",
+      "text": "Layton Lakes",
+      "status": "confirmed",
+      "sources": [
+        "S64"
+      ]
+    },
+    {
+      "id": "chandler-az:subdivision:sun-groves",
+      "area": "chandler-az",
+      "kind": "subdivision",
+      "text": "Sun Groves",
+      "status": "confirmed",
+      "sources": [
+        "S65"
+      ]
+    },
+    {
+      "id": "chandler-az:subdivision:earnhardt-ranch",
+      "area": "chandler-az",
+      "kind": "subdivision",
+      "text": "Earnhardt Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S74"
+      ]
+    },
+    {
+      "id": "chandler-az:housing:chandler-s-housing-stock-has-a-median-construction-year-of-about-1997-with-properties-ranging-from-homes-built-as-early-as-1952-to-new-construction-and-the-majority-built-in-the-early-to-mid-2000s-homes-average-roughly-2-250-to-2-280-square-feet-mostly-one-or-two-story-and-many-master-planned-communities-and-newer-subdivisions-carry-hoa-fees",
+      "area": "chandler-az",
+      "kind": "housing",
+      "text": "Chandler's housing stock has a median construction year of about 1997, with properties ranging from homes built as early as 1952 to new construction, and the majority built in the early-to-mid 2000s; homes average roughly 2,250 to 2,280 square feet, mostly one- or two-story, and many master-planned communities and newer subdivisions carry HOA fees.",
+      "status": "confirmed",
+      "sources": [
+        "S66",
+        "S67",
+        "S68",
+        "S69",
+        "S70"
+      ]
+    },
+    {
+      "id": "chandler-az:condition:hard-valley-water-lake-area-mineral-spray-heavy-pollen-and-desert-dust-are-present-in-chandler",
+      "area": "chandler-az",
+      "kind": "condition",
+      "text": "Hard Valley water, lake-area mineral spray, heavy pollen, and desert dust are present in Chandler.",
+      "status": "confirmed",
+      "sources": [
+        "S71"
+      ]
+    },
+    {
+      "id": "chandler-az:condition:monsoon-season-haboobs-massive-dust-walls-move-through-chandler",
+      "area": "chandler-az",
+      "kind": "condition",
+      "text": "Monsoon-season haboobs (massive dust walls) move through Chandler.",
+      "status": "confirmed",
+      "sources": [
+        "S39"
+      ]
+    },
+    {
+      "id": "chandler-az:condition:chandler-has-an-hoa-lakeside-community-with-roughly-120-waterfront-homes-requiring-coordination-with-waterways-maintenance-providers",
+      "area": "chandler-az",
+      "kind": "condition",
+      "text": "Chandler has an HOA lakeside community with roughly 120 waterfront homes requiring coordination with waterways maintenance providers.",
+      "status": "confirmed",
+      "sources": [
+        "S72"
+      ]
+    },
+    {
+      "id": "chandler-az:condition:xeriscape-and-desert-adapted-landscaping-decomposed-granite-drip-irrigation-and-desert-natives-is-common-in-chandler-yards",
+      "area": "chandler-az",
+      "kind": "condition",
+      "text": "Xeriscape and desert-adapted landscaping—decomposed granite, drip irrigation, and desert natives—is common in Chandler yards.",
+      "reason": "The source recommends xeriscape and desert-adapted design as working best here, but does not state that it is common in Chandler yards.",
+      "status": "unconfirmed",
+      "sources": [
+        "S76"
+      ]
+    },
+    {
+      "id": "chandler-az:condition:desert-shade-trees-are-planted-across-chandler-and-require-ongoing-trimming-and-canopy-care",
+      "area": "chandler-az",
+      "kind": "condition",
+      "text": "Desert shade trees are planted across Chandler and require ongoing trimming and canopy care.",
+      "status": "confirmed",
+      "sources": [
+        "S61"
+      ]
+    },
+    {
+      "id": "san-tan-valley:area:san-tan-valley",
+      "area": "san-tan-valley",
+      "kind": "area",
+      "text": "San Tan Valley",
+      "status": "confirmed",
+      "sources": [
+        "S24",
+        "S25",
+        "S27",
+        "S77",
+        "S78",
+        "S82",
+        "S86",
+        "S89",
+        "S90"
+      ]
+    },
+    {
+      "id": "san-tan-valley:subdivision:johnson-ranch",
+      "area": "san-tan-valley",
+      "kind": "subdivision",
+      "text": "Johnson Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S77",
+        "S78",
+        "S80",
+        "S81",
+        "S87"
+      ]
+    },
+    {
+      "id": "san-tan-valley:subdivision:san-tan-heights",
+      "area": "san-tan-valley",
+      "kind": "subdivision",
+      "text": "San Tan Heights",
+      "status": "confirmed",
+      "sources": [
+        "S77",
+        "S78",
+        "S79",
+        "S81",
+        "S87"
+      ]
+    },
+    {
+      "id": "san-tan-valley:subdivision:copper-basin",
+      "area": "san-tan-valley",
+      "kind": "subdivision",
+      "text": "Copper Basin",
+      "status": "confirmed",
+      "sources": [
+        "S80"
+      ]
+    },
+    {
+      "id": "san-tan-valley:subdivision:circle-cross-ranch",
+      "area": "san-tan-valley",
+      "kind": "subdivision",
+      "text": "Circle Cross Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S81"
+      ]
+    },
+    {
+      "id": "san-tan-valley:subdivision:pecan-creek",
+      "area": "san-tan-valley",
+      "kind": "subdivision",
+      "text": "Pecan Creek",
+      "status": "confirmed",
+      "sources": [
+        "S81"
+      ]
+    },
+    {
+      "id": "san-tan-valley:subdivision:rancho-bella-vista",
+      "area": "san-tan-valley",
+      "kind": "subdivision",
+      "text": "Rancho Bella Vista",
+      "status": "confirmed",
+      "sources": [
+        "S87"
+      ]
+    },
+    {
+      "id": "san-tan-valley:subdivision:skyline-ranch",
+      "area": "san-tan-valley",
+      "kind": "subdivision",
+      "text": "Skyline Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S87"
+      ]
+    },
+    {
+      "id": "san-tan-valley:subdivision:soleo",
+      "area": "san-tan-valley",
+      "kind": "subdivision",
+      "text": "Soleo",
+      "status": "confirmed",
+      "sources": [
+        "S83",
+        "S84"
+      ]
+    },
+    {
+      "id": "san-tan-valley:housing:most-san-tan-valley-homes-were-built-in-the-early-2000s-median-year-built-2005-roughly-2-063-sq-ft-with-many-established-communities-dating-from-1998-to-2012-some-areas-offer-large-lots-with-no-hoa-and-newer-single-family-subdivisions-continue-to-be-built-on-open-desert-terrain",
+      "area": "san-tan-valley",
+      "kind": "housing",
+      "text": "Most San Tan Valley homes were built in the early 2000s (median year built 2005, roughly 2,063 sq ft), with many established communities dating from 1998 to 2012; some areas offer large lots with no HOA, and newer single-family subdivisions continue to be built on open desert terrain.",
+      "status": "confirmed",
+      "sources": [
+        "S82",
+        "S87",
+        "S77",
+        "S89"
+      ]
+    },
+    {
+      "id": "san-tan-valley:condition:san-tan-valley-s-open-terrain-creates-severe-dust-problems-from-march-through-june",
+      "area": "san-tan-valley",
+      "kind": "condition",
+      "text": "San Tan Valley's open terrain creates severe dust problems from March through June.",
+      "status": "confirmed",
+      "sources": [
+        "S89"
+      ]
+    },
+    {
+      "id": "san-tan-valley:condition:san-tan-valley-experiences-haboob-dust-storms-that-sweep-through-the-area",
+      "area": "san-tan-valley",
+      "kind": "condition",
+      "text": "San Tan Valley experiences haboob dust storms that sweep through the area.",
+      "status": "confirmed",
+      "sources": [
+        "S90"
+      ]
+    },
+    {
+      "id": "apache-junction-az:area:apache-junction-az",
+      "area": "apache-junction-az",
+      "kind": "area",
+      "text": "Apache Junction, AZ",
+      "status": "confirmed",
+      "sources": [
+        "S22",
+        "S91",
+        "S92",
+        "S93",
+        "S94",
+        "S95",
+        "S96",
+        "S97",
+        "S98",
+        "S99",
+        "S100",
+        "S101",
+        "S102",
+        "S103",
+        "S104",
+        "S105",
+        "S106",
+        "S107",
+        "S108",
+        "S109",
+        "S110"
+      ]
+    },
+    {
+      "id": "apache-junction-az:subdivision:goldfield-ranch",
+      "area": "apache-junction-az",
+      "kind": "subdivision",
+      "text": "Goldfield Ranch",
+      "status": "confirmed",
+      "sources": [
+        "S91"
+      ]
+    },
+    {
+      "id": "apache-junction-az:subdivision:radiance-at-superstition-vistas",
+      "area": "apache-junction-az",
+      "kind": "subdivision",
+      "text": "Radiance at Superstition Vistas",
+      "status": "confirmed",
+      "sources": [
+        "S91",
+        "S93"
+      ]
+    },
+    {
+      "id": "apache-junction-az:subdivision:superstition-vistas",
+      "area": "apache-junction-az",
+      "kind": "subdivision",
+      "text": "Superstition Vistas",
+      "status": "confirmed",
+      "sources": [
+        "S92",
+        "S97"
+      ]
+    },
+    {
+      "id": "apache-junction-az:subdivision:blossom-rock",
+      "area": "apache-junction-az",
+      "kind": "subdivision",
+      "text": "Blossom Rock",
+      "status": "confirmed",
+      "sources": [
+        "S94"
+      ]
+    },
+    {
+      "id": "apache-junction-az:subdivision:superstition-vista",
+      "area": "apache-junction-az",
+      "kind": "subdivision",
+      "text": "Superstition Vista",
+      "status": "confirmed",
+      "sources": [
+        "S95"
+      ]
+    },
+    {
+      "id": "apache-junction-az:subdivision:portalis",
+      "area": "apache-junction-az",
+      "kind": "subdivision",
+      "text": "Portalis",
+      "status": "confirmed",
+      "sources": [
+        "S96"
+      ]
+    },
+    {
+      "id": "apache-junction-az:subdivision:apache-villa",
+      "area": "apache-junction-az",
+      "kind": "subdivision",
+      "text": "Apache Villa",
+      "status": "confirmed",
+      "sources": [
+        "S97"
+      ]
+    },
+    {
+      "id": "apache-junction-az:subdivision:meridian-manor",
+      "area": "apache-junction-az",
+      "kind": "subdivision",
+      "text": "Meridian Manor",
+      "status": "confirmed",
+      "sources": [
+        "S97"
+      ]
+    },
+    {
+      "id": "apache-junction-az:subdivision:bel-agave",
+      "area": "apache-junction-az",
+      "kind": "subdivision",
+      "text": "Bel Agave",
+      "status": "confirmed",
+      "sources": [
+        "S97"
+      ]
+    },
+    {
+      "id": "apache-junction-az:subdivision:sunrise-rv-resort",
+      "area": "apache-junction-az",
+      "kind": "subdivision",
+      "text": "Sunrise RV Resort",
+      "status": "confirmed",
+      "sources": [
+        "S97"
+      ]
+    },
+    {
+      "id": "apache-junction-az:subdivision:superstition-foothills",
+      "area": "apache-junction-az",
+      "kind": "subdivision",
+      "text": "Superstition Foothills",
+      "status": "confirmed",
+      "sources": [
+        "S104"
+      ]
+    },
+    {
+      "id": "apache-junction-az:subdivision:sun-valley",
+      "area": "apache-junction-az",
+      "kind": "subdivision",
+      "text": "Sun Valley",
+      "status": "confirmed",
+      "sources": [
+        "S109"
+      ]
+    },
+    {
+      "id": "apache-junction-az:housing:homes-in-apache-junction-are-generally-older-than-much-of-the-east-valley-with-a-median-construction-year-of-about-1994-1998-and-roughly-45-built-between-1990-and-2000-alongside-smaller-shares-from-the-1980s-and-earlier-decades-many-properties-are-single-family-or-manufactured-homes-and-older-single-family-and-manufactured-home-subdivisions-typically-carry-no-hoa-or-only-loose-restrictions",
+      "area": "apache-junction-az",
+      "kind": "housing",
+      "text": "Homes in Apache Junction are generally older than much of the East Valley, with a median construction year of about 1994–1998 and roughly 45% built between 1990 and 2000, alongside smaller shares from the 1980s and earlier decades. Many properties are single-family or manufactured homes, and older single-family and manufactured-home subdivisions typically carry no HOA or only loose restrictions.",
+      "status": "confirmed",
+      "sources": [
+        "S98",
+        "S99",
+        "S100",
+        "S101",
+        "S102",
+        "S103"
+      ]
+    },
+    {
+      "id": "apache-junction-az:condition:monsoon-season-dust-storms-are-common-in-apache-junction",
+      "area": "apache-junction-az",
+      "kind": "condition",
+      "text": "Monsoon-season dust storms are common in Apache Junction.",
+      "status": "confirmed",
+      "sources": [
+        "S105"
+      ]
+    },
+    {
+      "id": "apache-junction-az:condition:flash-flooding-can-impact-low-lying-roads-and-washes-during-storms",
+      "area": "apache-junction-az",
+      "kind": "condition",
+      "text": "Flash flooding can impact low-lying roads and washes during storms.",
+      "status": "unchecked",
+      "sources": [
+        "S105"
+      ]
+    },
+    {
+      "id": "apache-junction-az:condition:many-homes-rely-on-well-water-and-septic-systems-rather-than-municipal-utilities",
+      "area": "apache-junction-az",
+      "kind": "condition",
+      "text": "Many homes rely on well water and septic systems rather than municipal utilities.",
+      "reason": "The source only says buyers should budget for potential well water and septic systems, not that many homes actually rely on them instead of city utilities.",
+      "status": "unconfirmed",
+      "sources": [
+        "S105"
+      ]
+    },
+    {
+      "id": "apache-junction-az:condition:homeowners-favor-low-water-xeriscaped-yards-with-artificial-turf-rock-and-desert-landscaping-to-handle-the-heat-and-dust",
+      "area": "apache-junction-az",
+      "kind": "condition",
+      "text": "Homeowners favor low-water, xeriscaped yards with artificial turf, rock, and desert landscaping to handle the heat and dust.",
+      "status": "confirmed",
+      "sources": [
+        "S106"
+      ]
+    },
+    {
+      "id": "apache-junction-az:condition:the-superstition-mountains-and-their-extensive-trail-system-sit-directly-behind-many-homes-and-residents-hike-the-trails-weekly",
+      "area": "apache-junction-az",
+      "kind": "condition",
+      "text": "The Superstition Mountains and their extensive trail system sit directly behind many homes, and residents hike the trails weekly.",
+      "status": "confirmed",
+      "sources": [
+        "S107",
+        "S108"
+      ]
+    },
+    {
+      "id": "apache-junction-az:condition:much-of-apache-junction-especially-older-single-family-and-manufactured-home-subdivisions-has-no-hoa-or-only-loose-hoa-rules-and-newer-subdivisions-have-less-restrictive-hoas-than-gilbert-or-chandler",
+      "area": "apache-junction-az",
+      "kind": "condition",
+      "text": "Much of Apache Junction, especially older single-family and manufactured-home subdivisions, has no HOA or only loose HOA rules, and newer subdivisions have less restrictive HOAs than Gilbert or Chandler.",
+      "status": "unchecked",
+      "sources": [
+        "S91",
+        "S103"
+      ]
+    },
+    {
+      "id": "gold-canyon-az:area:gold-canyon-az",
+      "area": "gold-canyon-az",
+      "kind": "area",
+      "text": "Gold Canyon, AZ",
+      "status": "confirmed",
+      "sources": [
+        "S111",
+        "S121",
+        "S124",
+        "S125",
+        "S126"
+      ]
+    },
+    {
+      "id": "gold-canyon-az:subdivision:superstition-foothills",
+      "area": "gold-canyon-az",
+      "kind": "subdivision",
+      "text": "Superstition Foothills",
+      "status": "confirmed",
+      "sources": [
+        "S111",
+        "S112"
+      ]
+    },
+    {
+      "id": "gold-canyon-az:subdivision:peralta-trail-estates",
+      "area": "gold-canyon-az",
+      "kind": "subdivision",
+      "text": "Peralta Trail Estates",
+      "status": "confirmed",
+      "sources": [
+        "S112"
+      ]
+    },
+    {
+      "id": "gold-canyon-az:subdivision:peralta-canyon",
+      "area": "gold-canyon-az",
+      "kind": "subdivision",
+      "text": "Peralta Canyon",
+      "status": "confirmed",
+      "sources": [
+        "S112"
+      ]
+    },
+    {
+      "id": "gold-canyon-az:subdivision:hermosa-hills",
+      "area": "gold-canyon-az",
+      "kind": "subdivision",
+      "text": "Hermosa Hills",
+      "reason": "the map places it 87 miles from the city",
+      "status": "unconfirmed",
+      "sources": [
+        "S116"
+      ]
+    },
+    {
+      "id": "gold-canyon-az:subdivision:mountainbrook-village",
+      "area": "gold-canyon-az",
+      "kind": "subdivision",
+      "text": "MountainBrook Village",
+      "status": "confirmed",
+      "sources": [
+        "S112",
+        "S113",
+        "S123"
+      ]
+    },
+    {
+      "id": "gold-canyon-az:subdivision:superstition-mountain",
+      "area": "gold-canyon-az",
+      "kind": "subdivision",
+      "text": "Superstition Mountain",
+      "status": "confirmed",
+      "sources": [
+        "S123"
+      ]
+    },
+    {
+      "id": "gold-canyon-az:housing:gold-canyon-homes-include-gated-golf-course-communities-such-as-superstition-mountain-superstition-foothills-and-peralta-trail-estates-alongside-the-55-active-adult-mountainbrook-village-with-established-neighborhoods-like-hermosa-hills-built-between-1988-and-2007-and-some-lots-as-large-as-109-000-square-feet",
+      "area": "gold-canyon-az",
+      "kind": "housing",
+      "text": "Gold Canyon homes include gated golf-course communities such as Superstition Mountain, Superstition Foothills, and Peralta Trail Estates alongside the 55+ active-adult MountainBrook Village, with established neighborhoods like Hermosa Hills built between 1988 and 2007 and some lots as large as 109,000 square feet.",
+      "status": "confirmed",
+      "sources": [
+        "S112",
+        "S113",
+        "S116",
+        "S121",
+        "S122",
+        "S123"
+      ]
+    },
+    {
+      "id": "gold-canyon-az:condition:many-gold-canyon-neighborhoods-are-gated-golf-course-or-55-age-restricted-communities-such-as-mountainbrook-village-and-superstition-mountain",
+      "area": "gold-canyon-az",
+      "kind": "condition",
+      "text": "Many Gold Canyon neighborhoods are gated golf-course or 55+ age-restricted communities such as MountainBrook Village and Superstition Mountain.",
+      "status": "confirmed",
+      "sources": [
+        "S112",
+        "S113",
+        "S121",
+        "S123"
+      ]
+    },
+    {
+      "id": "gold-canyon-az:condition:some-home-lots-in-gold-canyon-range-from-63-000-to-109-000-square-feet",
+      "area": "gold-canyon-az",
+      "kind": "condition",
+      "text": "Some home lots in Gold Canyon range from 63,000 to 109,000 square feet.",
+      "status": "confirmed",
+      "sources": [
+        "S122"
+      ]
+    },
+    {
+      "id": "gold-canyon-az:condition:gold-canyon-currently-has-around-135-active-new-subdivisions-under-construction",
+      "area": "gold-canyon-az",
+      "kind": "condition",
+      "text": "Gold Canyon currently has around 135 active new subdivisions under construction.",
+      "reason": "The quoted line says there are 135 active new subdivisions offering homes, but does not say they are under construction.",
+      "status": "unconfirmed",
+      "sources": [
+        "S115"
+      ]
+    },
+    {
+      "id": "sun-lakes-az:area:sun-lakes-az",
+      "area": "sun-lakes-az",
+      "kind": "area",
+      "text": "Sun Lakes, AZ",
+      "status": "confirmed",
+      "sources": [
+        "S127",
+        "S129",
+        "S131",
+        "S134",
+        "S135",
+        "S136",
+        "S67"
+      ]
+    },
+    {
+      "id": "sun-lakes-az:subdivision:sun-lakes-country-club",
+      "area": "sun-lakes-az",
+      "kind": "subdivision",
+      "text": "Sun Lakes Country Club",
+      "status": "confirmed",
+      "sources": [
+        "S127",
+        "S128"
+      ]
+    },
+    {
+      "id": "sun-lakes-az:subdivision:cottonwood",
+      "area": "sun-lakes-az",
+      "kind": "subdivision",
+      "text": "Cottonwood",
+      "status": "confirmed",
+      "sources": [
+        "S127",
+        "S128"
+      ]
+    },
+    {
+      "id": "sun-lakes-az:subdivision:palo-verde",
+      "area": "sun-lakes-az",
+      "kind": "subdivision",
+      "text": "Palo Verde",
+      "status": "confirmed",
+      "sources": [
+        "S127",
+        "S128"
+      ]
+    },
+    {
+      "id": "sun-lakes-az:subdivision:ironwood",
+      "area": "sun-lakes-az",
+      "kind": "subdivision",
+      "text": "Ironwood",
+      "status": "confirmed",
+      "sources": [
+        "S127",
+        "S128"
+      ]
+    },
+    {
+      "id": "sun-lakes-az:subdivision:oakwood",
+      "area": "sun-lakes-az",
+      "kind": "subdivision",
+      "text": "Oakwood",
+      "status": "confirmed",
+      "sources": [
+        "S127",
+        "S128"
+      ]
+    },
+    {
+      "id": "sun-lakes-az:housing:sun-lakes-is-a-55-active-adult-master-planned-community-of-about-9-960-homes-offering-single-family-homes-attached-villas-townhomes-and-manufactured-homes-ranging-roughly-from-1-000-to-3-500-square-feet-with-resale-listings-averaging-about-1-932-square-feet",
+      "area": "sun-lakes-az",
+      "kind": "housing",
+      "text": "Sun Lakes is a 55+ active adult master-planned community of about 9,960 homes, offering single-family homes, attached villas, townhomes and manufactured homes ranging roughly from 1,000 to 3,500 square feet, with resale listings averaging about 1,932 square feet.",
+      "status": "confirmed",
+      "sources": [
+        "S129",
+        "S130",
+        "S131"
+      ]
+    },
+    {
+      "id": "sun-lakes-az:condition:three-of-the-five-sun-lakes-neighborhoods-palo-verde-ironwood-and-oakwood-have-24-7-guard-gates-while-cottonwood-and-sun-lakes-country-club-are-non-gated",
+      "area": "sun-lakes-az",
+      "kind": "condition",
+      "text": "Three of the five Sun Lakes neighborhoods (Palo Verde, Ironwood, and Oakwood) have 24/7 guard gates, while Cottonwood and Sun Lakes Country Club are non-gated.",
+      "status": "confirmed",
+      "sources": [
+        "S128"
+      ]
+    },
+    {
+      "id": "sun-lakes-az:condition:sun-lakes-riggs-road-position-places-it-close-to-the-agricultural-fringe-character-of-southeast-chandler-and-queen-creek",
+      "area": "sun-lakes-az",
+      "kind": "condition",
+      "text": "Sun Lakes' Riggs Road position places it close to the agricultural-fringe character of southeast Chandler and Queen Creek.",
+      "status": "confirmed",
+      "sources": [
+        "S132"
+      ]
+    },
+    {
+      "id": "sun-lakes-az:condition:sun-lakes-contains-five-distinct-golf-courses-across-its-country-clubs",
+      "area": "sun-lakes-az",
+      "kind": "condition",
+      "text": "Sun Lakes contains five distinct golf courses across its country clubs.",
+      "reason": "The heading mentions five country club golf courses and the sentence 'Sun Lakes contains five golf courses' is cut off, so the full statement is only partly visible.",
+      "status": "unconfirmed",
+      "sources": [
+        "S132"
+      ]
+    },
+    {
+      "id": "chandler-heights:area:chandler-heights",
+      "area": "chandler-heights",
+      "kind": "area",
+      "text": "Chandler Heights",
+      "status": "confirmed",
+      "sources": [
+        "S137",
+        "S138",
+        "S139"
+      ]
+    },
+    {
+      "id": "chandler-heights:subdivision:chandler-heights-citrus",
+      "area": "chandler-heights",
+      "kind": "subdivision",
+      "text": "Chandler Heights Citrus",
+      "status": "confirmed",
+      "sources": [
+        "S140",
+        "S141",
+        "S146",
+        "S147",
+        "S148"
+      ]
+    },
+    {
+      "id": "chandler-heights:subdivision:chandler-heights-ranches",
+      "area": "chandler-heights",
+      "kind": "subdivision",
+      "text": "Chandler Heights Ranches",
+      "status": "confirmed",
+      "sources": [
+        "S142"
+      ]
+    },
+    {
+      "id": "chandler-heights:subdivision:ranchos-jardines",
+      "area": "chandler-heights",
+      "kind": "subdivision",
+      "text": "Ranchos Jardines",
+      "status": "confirmed",
+      "sources": [
+        "S143",
+        "S144"
+      ]
+    },
+    {
+      "id": "chandler-heights:subdivision:circle-g",
+      "area": "chandler-heights",
+      "kind": "subdivision",
+      "text": "Circle G",
+      "status": "confirmed",
+      "sources": [
+        "S145"
+      ]
+    },
+    {
+      "id": "chandler-heights:housing:chandler-heights-is-a-semi-rural-unincorporated-community-where-homes-range-from-original-1930s-era-ranch-style-houses-to-custom-built-estates-and-new-construction-often-sitting-on-large-irrigated-lots-that-were-once-part-of-citrus-groves-with-some-areas-still-served-by-dirt-roads-and-no-hoa",
+      "area": "chandler-heights",
+      "kind": "housing",
+      "text": "Chandler Heights is a semi-rural, unincorporated community where homes range from original 1930s-era ranch-style houses to custom-built estates and new construction, often sitting on large, irrigated lots that were once part of citrus groves, with some areas still served by dirt roads and no HOA.",
+      "reason": "The quoted lines support the mix of ranch-style, custom and new homes on irrigated citrus-grove lots, but do not state the community is unincorporated or that it has no HOA across the area.",
+      "status": "unconfirmed",
+      "sources": [
+        "S140",
+        "S141",
+        "S142",
+        "S146",
+        "S148"
+      ]
+    },
+    {
+      "id": "chandler-heights:condition:large-irrigated-horse-properties-with-flood-irrigation-on-many-lots",
+      "area": "chandler-heights",
+      "kind": "condition",
+      "text": "Large irrigated horse properties with flood irrigation on many lots",
+      "status": "confirmed",
+      "sources": [
+        "S140",
+        "S143",
+        "S144",
+        "S145",
+        "S147",
+        "S149"
+      ]
+    },
+    {
+      "id": "chandler-heights:condition:dirt-roads-and-a-more-open-less-densely-developed-rural-character",
+      "area": "chandler-heights",
+      "kind": "condition",
+      "text": "Dirt roads and a more open, less densely developed rural character",
+      "status": "confirmed",
+      "sources": [
+        "S148"
+      ]
+    },
+    {
+      "id": "ironwood-crossing:area:ironwood-crossing",
+      "area": "ironwood-crossing",
+      "kind": "area",
+      "text": "Ironwood Crossing",
+      "status": "confirmed",
+      "sources": [
+        "S29",
+        "S150",
+        "S151",
+        "S152",
+        "S153",
+        "S157",
+        "S158",
+        "S159",
+        "S160",
+        "S162",
+        "S163",
+        "S164"
+      ]
+    },
+    {
+      "id": "ironwood-crossing:housing:ironwood-crossing-is-a-fulton-homes-master-planned-community-of-mostly-single-family-homes-built-between-1998-and-2016-with-floor-plans-ranging-from-compact-three-bedroom-layouts-up-to-larger-five-bedroom-homes-organized-into-roughly-six-pocket-neighborhoods-some-newer-construction-phases-are-still-underway-today",
+      "area": "ironwood-crossing",
+      "kind": "housing",
+      "text": "Ironwood Crossing is a Fulton Homes master-planned community of mostly single-family homes built between 1998 and 2016, with floor plans ranging from compact three-bedroom layouts up to larger five-bedroom homes, organized into roughly six pocket neighborhoods; some newer construction phases are still underway today.",
+      "status": "confirmed",
+      "sources": [
+        "S151",
+        "S152",
+        "S157",
+        "S160",
+        "S164"
+      ]
+    },
+    {
+      "id": "ironwood-crossing:condition:ironwood-crossing-continues-to-have-active-new-construction-phases-unlike-many-mature-queen-creek-master-plans-that-are-fully-built-out",
+      "area": "ironwood-crossing",
+      "kind": "condition",
+      "text": "Ironwood Crossing continues to have active new construction phases, unlike many mature Queen Creek master plans that are fully built out",
+      "status": "confirmed",
+      "sources": [
+        "S164"
+      ]
+    },
+    {
+      "id": "encanterra:area:encanterra",
+      "area": "encanterra",
+      "kind": "area",
+      "text": "Encanterra",
+      "status": "confirmed",
+      "sources": [
+        "S29",
+        "S165",
+        "S166",
+        "S167",
+        "S172",
+        "S173"
+      ]
+    },
+    {
+      "id": "encanterra:subdivision:trilogy-at-encanterra",
+      "area": "encanterra",
+      "kind": "subdivision",
+      "text": "Trilogy at Encanterra",
+      "status": "confirmed",
+      "sources": [
+        "S166",
+        "S172"
+      ]
+    },
+    {
+      "id": "encanterra:housing:encanterra-is-a-gated-golf-and-country-club-master-planned-community-with-both-55-and-all-ages-neighborhoods-homes-range-from-about-1-342-to-2-758-square-feet-including-single-level-homes-in-the-age-restricted-sections-one-and-two-level-homes-in-the-non-age-restricted-neighborhoods-and-villa-style-townhomes-built-for-low-maintenance-lock-and-leave-living",
+      "area": "encanterra",
+      "kind": "housing",
+      "text": "Encanterra is a gated, golf-and-country-club master-planned community with both 55+ and all-ages neighborhoods; homes range from about 1,342 to 2,758 square feet, including single-level homes in the age-restricted sections, one- and two-level homes in the non-age-restricted neighborhoods, and villa-style townhomes built for low-maintenance, lock-and-leave living.",
+      "status": "confirmed",
+      "sources": [
+        "S29",
+        "S165",
+        "S171"
+      ]
+    },
+    {
+      "id": "encanterra:condition:encanterra-is-fully-gated-with-multiple-guard-secured-entrances",
+      "area": "encanterra",
+      "kind": "condition",
+      "text": "Encanterra is fully gated with multiple guard-secured entrances.",
+      "status": "confirmed",
+      "sources": [
+        "S165",
+        "S167",
+        "S173"
+      ]
+    },
+    {
+      "id": "encanterra:condition:many-homes-sit-on-golf-course-or-lake-view-lots-within-the-encanterra-golf-country-club-grounds",
+      "area": "encanterra",
+      "kind": "condition",
+      "text": "Many homes sit on golf-course or lake-view lots within the Encanterra Golf & Country Club grounds.",
+      "status": "confirmed",
+      "sources": [
+        "S170",
+        "S176",
+        "S177",
+        "S179"
+      ]
+    },
+    {
+      "id": "encanterra:condition:villa-style-homes-offer-lock-and-leave-living-with-landscaping-included-by-the-community",
+      "area": "encanterra",
+      "kind": "condition",
+      "text": "Villa-style homes offer lock-and-leave living with landscaping included by the community.",
+      "status": "confirmed",
+      "sources": [
+        "S165",
+        "S168"
+      ]
+    },
+    {
+      "id": "_city:condition:hot-desert-climate-k-ppen-bwh-with-long-extremely-hot-summers-3-8-months-daily-highs-above-97-f-july-average-high-104-f-low-80-f-and-mild-winters-january-average-low-42-f-hard-freezes-rare",
+      "area": null,
+      "kind": "condition",
+      "text": "Hot desert climate (Köppen BWh) with long extremely hot summers (~3.8 months, daily highs above 97°F, July average high 104°F/low 80°F) and mild winters (January average low 42°F, hard freezes rare)",
+      "status": "confirmed",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": "_city:condition:monsoon-season-mid-june-through-september-nws-dates-june-15-sept-30-brings-strong-winds-and-dust-storms-including-haboobs-that-can-coat-window-sills-ceiling-fans-and-entry-floors-overnight",
+      "area": null,
+      "kind": "condition",
+      "text": "Monsoon season (mid-June through September, NWS dates June 15–Sept 30) brings strong winds and dust storms, including haboobs that can coat window sills, ceiling fans and entry floors overnight",
+      "status": "confirmed",
+      "sources": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": "_city:condition:monsoon-season-brings-humidity-spikes-and-a-leak-left-wet-for-48-hours-is-enough-to-start-mold-mildew-growth-even-in-the-desert",
+      "area": null,
+      "kind": "condition",
+      "text": "Monsoon season brings humidity spikes, and a leak left wet for 48 hours is enough to start mold/mildew growth even in the desert",
+      "status": "confirmed",
+      "sources": [
+        "S5"
+      ]
+    },
+    {
+      "id": "_city:condition:winters-are-mild-with-hard-freezes-28-f-or-below-rare-happening-only-every-couple-of-years-on-average",
+      "area": null,
+      "kind": "condition",
+      "text": "Winters are mild, with hard freezes (28°F or below) rare, happening only every couple of years on average",
+      "status": "confirmed",
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "_city:condition:fine-desert-dust-blows-across-the-valley-year-round-intensifying-during-monsoon-outflow-winds-that-can-move-a-wall-of-dust-through-town-in-minutes-slipping-in-through-door-thresholds-window-frames-and-garage-door-gaps-and-settling-on-ceiling-fan-blades-door-frame-tops-blinds-and-the-tops-of-kitchen-cabinets-ongoing-new-construction-and-surrounding-open-land-farms-add-to-the-loose-dirt-blown-onto-homes",
+      "area": null,
+      "kind": "condition",
+      "text": "Fine desert dust blows across the Valley year-round, intensifying during monsoon outflow winds that can move a wall of dust through town in minutes, slipping in through door thresholds, window frames, and garage door gaps, and settling on ceiling fan blades, door frame tops, blinds, and the tops of kitchen cabinets; ongoing new construction and surrounding open land/farms add to the loose dirt blown onto homes",
+      "reason": "The quoted lines confirm wind-blown desert dust, nearby farms and new construction, but do not show the detailed claims about thresholds, cabinet tops or a wall of dust moving through town in minutes.",
+      "status": "unconfirmed",
+      "sources": [
+        "S6",
+        "S7"
+      ]
+    },
+    {
+      "id": "_city:condition:very-hard-water-the-town-lists-hardness-at-roughly-6-to-17-grains-per-gallon-anything-above-10-5-counts-as-very-hard-with-other-local-sources-citing-18-to-22-gpg-among-the-hardest-in-the-east-valley",
+      "area": null,
+      "kind": "condition",
+      "text": "Very hard water — the Town lists hardness at roughly 6 to 17 grains per gallon (anything above 10.5 counts as very hard), with other local sources citing 18 to 22 gpg, among the hardest in the East Valley",
+      "status": "confirmed",
+      "sources": [
+        "S4",
+        "S8",
+        "S6"
+      ]
+    },
+    {
+      "id": "_city:condition:hard-water-from-sprinklers-or-irrigation-systems-leaves-mineral-deposits-white-streaks-spots-on-stucco-siding-or-concrete",
+      "area": null,
+      "kind": "condition",
+      "text": "Hard water from sprinklers or irrigation systems leaves mineral deposits (white streaks/spots) on stucco, siding, or concrete",
+      "status": "confirmed",
+      "sources": [
+        "S7"
+      ]
+    },
+    {
+      "id": "_city:condition:year-round-reliance-on-central-air-conditioning-recommended-by-hvac-technicians-as-essentially-a-necessity-through-the-long-hot-summers",
+      "area": null,
+      "kind": "condition",
+      "text": "Year-round reliance on central air conditioning, recommended by HVAC technicians as essentially a necessity through the long hot summers",
+      "reason": "The HVAC source says technicians recommend central air conditioning for the long summers, but does not say it is needed year-round or is essentially a necessity.",
+      "status": "unconfirmed",
+      "sources": [
+        "S9"
+      ]
+    },
+    {
+      "id": "_city:condition:predominantly-newer-build-housing-stock-median-construction-year-2012-building-stock-concentrated-in-the-2000s-2010s-with-sand-finish-stucco-exteriors-tile-roofing-and-dual-pane-windows-as-common-standards",
+      "area": null,
+      "kind": "condition",
+      "text": "Predominantly newer-build housing stock (median construction year 2012; building stock concentrated in the 2000s–2010s), with sand-finish stucco exteriors, tile roofing, and dual-pane windows as common standards",
+      "status": "confirmed",
+      "sources": [
+        "S10",
+        "S11",
+        "S13",
+        "S14"
+      ]
+    },
+    {
+      "id": "_city:condition:tile-is-the-dominant-flooring-choice-often-wood-look-plank-tile-in-main-living-areas-with-carpet-reserved-for-bedrooms-and-luxury-vinyl-plank-lvp-also-appearing-in-newer-spec-homes",
+      "area": null,
+      "kind": "condition",
+      "text": "Tile is the dominant flooring choice, often wood-look plank tile in main living areas with carpet reserved for bedrooms, and luxury vinyl plank (LVP) also appearing in newer spec homes",
+      "status": "confirmed",
+      "sources": [
+        "S14",
+        "S15",
+        "S16"
+      ]
+    },
+    {
+      "id": "_city:condition:homes-are-slab-on-grade-with-plumbing-run-through-the-slab-and-tile-frequently-set-directly-on-it-extremely-hard-water-accelerates-corrosion-of-copper-supply-lines-and-homes-approaching-10-15-years-old-are-reaching-the-age-for-accelerated-water-heater-failure-pressure-regulator-issues-and-pinhole-leaks",
+      "area": null,
+      "kind": "condition",
+      "text": "Homes are slab-on-grade with plumbing run through the slab and tile frequently set directly on it; extremely hard water accelerates corrosion of copper supply lines, and homes approaching 10–15 years old are reaching the age for accelerated water heater failure, pressure regulator issues, and pinhole leaks",
+      "status": "unchecked",
+      "sources": [
+        "S5",
+        "S8"
+      ]
+    }
+  ],
+  "domain": "www.ivycleansqueencreek.com",
+  "status": "live",
+  "address": "Queen Creek, AZ",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://en.wikipedia.org/wiki/Queen_Creek,_Arizona",
+      "title": "Queen Creek, Arizona",
+      "quotes": [
+        "[2]\nClimate\nTypical of the Sonoran Desert, Queen Creek has a hot desert climate (Köppen: BWh), characterized by long, extremely hot summers and mild w...",
+        "In contrast, while light frosts can occur, a hard freeze where temperatures drop to 28°F (−2°C) or below is rare, happening only every couple of years..."
+      ]
+    },
+    {
+      "id": "S2",
+      "url": "https://weatherspark.com/y/2612/Average-Weather-in-Queen-Creek-Arizona-United-States-Year-Round",
+      "title": "Queen Creek Climate, Weather By Month, Average Temperature (Arizona, United States) - Weather Spark",
+      "quotes": [
+        "## Queen Creek Temperature By Month\n\nAverage daily high above 97°F\n\nAverage daily high below 73°F\n\nThe *hot season* lasts for *3.8 months*, from *May ...",
+        "Hottest month July average high **104°F**\n\nColdest month January average low **42°F**\n\nWettest month February 1.3 in on average; driest June\n\nClearest..."
+      ]
+    },
+    {
+      "id": "S3",
+      "url": "https://www.livinginthephoenixsuburbs.com/blog/7-things-people-hate-about-living-in-queen-creek-az",
+      "title": "Avoid Queen Creek, AZ Unless You Can Handle This!",
+      "quotes": [
+        "In Queen Creek, **summer temperatures regularly hit 112 to 117 degrees** for months. And while people say “it is a dry heat,” that does not make it an...",
+        "One phenomenon people learn about quickly is the haboob. It is a giant wall of dust created when cold air blasts out of a thunderstorm and pushes up d..."
+      ]
+    },
+    {
+      "id": "S4",
+      "url": "https://www.dm-az.com/post/recurring-house-cleaning-in-queen-creek-costs-schedules-and-what-s-really-included",
+      "title": "Recurring House Cleaning in Queen Creek: Costs, Schedules and What's Really Included",
+      "quotes": [
+        "The National Weather Service sets Arizona's monsoon season from June 15 to September 30, and it brings strong winds and dust storms. ",
+        "One haboob can coat your window sills, ceiling fans and entry floors overnight.\n\n",
+        "The Town of Queen Creek lists its water hardness at roughly 6 to 17 grains per gallon. Anything above 10.5 counts as very hard.\n\n"
+      ]
+    },
+    {
+      "id": "S5",
+      "url": "https://azwaterdamagerestoration.com/locations/water-damage-restoration-queen-creek-az/",
+      "title": "Water Damage Restoration Queen Creek AZ",
+      "quotes": [
+        "Queen Creek humidity spikes during monsoon season, and a leak left wet for 48 hours is enough to start growth even in the desert.\n\n",
+        "Queen Creek's dry desert air helps evaporation but hides moisture inside wall cavities and under slab-set tile, so we meter rather than assume.\n\n"
+      ]
+    },
+    {
+      "id": "S6",
+      "url": "https://sunlifecleaning.com/house-cleaning-services-in-queen-creek/",
+      "title": "House Cleaning Services in Queen Creek, AZ: A Homeowner's Guide",
+      "quotes": [
+        "# House Cleaning Services in Queen Creek, AZ: A Homeowner’s Guide\nHomes on the southeast edge of the Valley live with fine desert dust, hard water, bi...",
+        "## What Queen Creek Homes Do to a Cleaning Routine\nThe dust itself comes from the surrounding desert. Wind carries fine, pale particles across the Val...",
+        "## Hard Water and Glass: The Problem Nobody Warns You About\n\nThat is calcium and magnesium left behind when hard water evaporates, and Arizona water c..."
+      ]
+    },
+    {
+      "id": "S7",
+      "url": "https://trashbincleaningco.com/post/queen-creek-pressure-washing-remove-desert-dust-dirt-buildup",
+      "title": "Why Queen Creek Homes Get Dirty Fast",
+      "quotes": [
+        "We’re surrounded by open land, farms, and new construction—which means all that loose dirt gets kicked up by wind and blown onto your home.\n\n",
+        "Irrigation Systems + Hard Water = Stains\nHard water from sprinklers or irrigation systems often leaves mineral deposits on stucco, siding, or concrete..."
+      ]
+    },
+    {
+      "id": "S8",
+      "url": "https://3sraz.com/water-damage-restoration-queen-creek-az",
+      "title": "Water Damage Restoration Queen Creek AZ",
+      "quotes": [
+        "## What Makes Queen Creek Water Damage Different\n\nThe Hardest Water in the East Valley — 18 to 22 gpg\n\nCombined with hard water accelerating copper co...",
+        "First, **Queen Creek's extremely hard water (18-22 gpg)** accelerates corrosion of copper supply lines embedded in the slab.\n\n# Water Damage Restorati...",
+        "About 61% of buildings in Queen Creek have some flood risk according to climate risk assessments. "
+      ]
+    },
+    {
+      "id": "S9",
+      "url": "https://www.ferrellair.com/queen-creek-az-heating-air-conditioning-contractor/",
+      "title": "Ferrell Air, LLC, Queens Creek, AZ Furnace, AC HVAC Service & Repair",
+      "quotes": [
+        "Professional HVAC technicians recommend residents of the town have central air conditioning units installed in their homes. During the long summer sea..."
+      ]
+    },
+    {
+      "id": "S10",
+      "url": "https://www.zipcodestogo.com/city/Queen%20Creek/AZ/",
+      "title": "Queen Creek, AZ ZIP Code List — All 1 ZIP Codes & Map",
+      "quotes": [
+        "**$116,587** · Queen Creek ZIP codes start with 851. Find all 1 ZIP codes in Queen Creek, AZ (Maricopa County) with map & demographics.\n\n"
+      ]
+    },
+    {
+      "id": "S11",
+      "url": "https://www.point2homes.com/US/Neighborhood/AZ/Queen-Creek-Demographics.html",
+      "title": "Queen Creek, AZ Demographics: Population, Income, and More",
+      "quotes": [
+        "Median household income **$141,978/yr** · In Queen Creek, the **median construction year is 2012**.\n\n"
+      ]
+    },
+    {
+      "id": "S12",
+      "url": "https://www.homes.com/local-guide/queen-creek-az/",
+      "title": "Queen Creek, AZ City Guide",
+      "quotes": [
+        "Prior to its incorporation in 1989, Queen Creek was an agricultural community dominated by farmland; since 2000, though, Queen Creek’s population has ..."
+      ]
+    },
+    {
+      "id": "S13",
+      "url": "https://www.nexstarhomes.com/new-construction-homes-in-queen-creek",
+      "title": "New Construction Homes in Queen Creek, AZ",
+      "quotes": [
+        "Sand finish stucco walls · Pella Windows · Solid surface countertops · **Tile flooring** in the kitchen, bathrooms, and laundry room · Synthetic under..."
+      ]
+    },
+    {
+      "id": "S14",
+      "url": "https://www.findazvalleyhomes.com/new-construction-homes-for-sale-in-queen-creek-arizona/?page=34",
+      "title": "New Construction Homes for Sale in Queen Creek Arizona",
+      "quotes": [
+        "THERE IS A FRONT AND REAR COVERED PATIO, 2X6 CONSTRUCTION, TILE ROOF, LOW-E DUAL PANE VINYL FRAME WINDOWS,, **ALL PICTURES ARE OF THE COMPLETED HOME**...",
+        "Wood plank tile in main living areas with upgraded carpet in the bedrooms.\n\nWood plank tile in main living areas with upgraded carpet in the bedrooms...."
+      ]
+    },
+    {
+      "id": "S15",
+      "url": "https://www.findazvalleyhomes.com/new-construction-homes-for-sale-in-queen-creek-arizona/",
+      "title": "New Construction Homes for Sale in Queen Creek, AZ",
+      "quotes": [
+        "Wood plank tile flooring extends through the main living areas, and a board and batten accent dresses the hall.\n\n"
+      ]
+    },
+    {
+      "id": "S16",
+      "url": "https://chamberlindevelopmentaz.com/available-home",
+      "title": "Available semi-custom spec home in Queen Creek",
+      "quotes": [
+        "With custom cabinetry, quartz countertops, LVP and **tile flooring**, every detail has been meticulously chosen to elevate the ambiance of this home.\n..."
+      ]
+    },
+    {
+      "id": "S17",
+      "url": "https://www.census.gov/quickfacts/fact/table/queencreektownarizona/INC110224",
+      "title": "U.S. Census Bureau QuickFacts: Queen Creek town, Arizona",
+      "quotes": [
+        "# QuickFacts\n## Queen Creek town, Arizona\n### Table\n|  | Queen Creek town, Arizona  |\n| --- | --- |\n| Median households income (in 2024 dollars), 2020..."
+      ]
+    },
+    {
+      "id": "S18",
+      "url": "https://datausa.io/profile/geo/queen-creek-az",
+      "title": "Queen Creek, AZ: Population, Income & Demographics",
+      "quotes": [
+        "The poverty rate was 3.75% and the median property value was $635,400.\n\n"
+      ]
+    },
+    {
+      "id": "S19",
+      "url": "https://www.knowol.com/information/arizona/map-of-queen-creek-arizona/",
+      "title": "Map of Queen Creek, Arizona in 2026 - KNOWOL",
+      "quotes": [
+        "The town sits in the far southeast corner of the Phoenix area, with **Mesa to the north, Gilbert to the west** and the 10,200-acre San Tan Mountain Re..."
+      ]
+    },
+    {
+      "id": "S20",
+      "url": "https://www.mapquest.com/us/arizona/queen-creek-az-282041820",
+      "title": "Queen Creek, AZ Map & Directions - MapQuest",
+      "quotes": [
+        "Nearby cities include: San Tan Valley, Higley, Gilbert, Gold Canyon, Chandler, Sacaton, Apache Junction, Bapchule, Mesa, Coolidge."
+      ]
+    },
+    {
+      "id": "S21",
+      "url": "https://www.worldmaps.info/United-States/arizona/cities/queen-creek/",
+      "title": "Map of Queen Creek, Arizona (AZ) — ZIP codes, county, area codes & population",
+      "quotes": [
+        "## Cities near Queen Creek\n**San Tan Valley**5 mi · 105,231**Gilbert**9 mi · 288,790**Apache Junction**11 mi · 44,309**Mesa**13 mi · 517,151**Blackwat..."
+      ]
+    },
+    {
+      "id": "S22",
+      "url": "https://pseo-network-three.vercel.app/places/apache-junction-az/",
+      "title": "Apache Junction, AZ: Area, Location & Nearby Places",
+      "quotes": [
+        "Nearest incorporated places: **Gold Canyon CDP, Mesa, Queen Creek, Gilbert, San Tan Valley CDP**.\n\n",
+        "| Place | State | Distance (mi) | Land (sq mi) |\n| --- | --- | --- | --- |\n| Gold Canyon CDP | AZ | 6.9 | 28.67 |\n| Mesa | AZ | 10.2 | 141.81 |\n| Quee...",
+        "Nearest incorporated places: Gold Canyon CDP, Mesa, Queen Creek, Gilbert, San Tan Valley CDP.\n\n"
+      ]
+    },
+    {
+      "id": "S23",
+      "url": "https://www.thecitiesnow.com/united_states/arizona/sun_lakes",
+      "title": "Cities Nearby Sun Lakes, Arizona, United States",
+      "quotes": [
+        "# Cities Nearby Sun Lakes, Arizona, United States\n## Cities near Sun Lakes\n| Location | Miles | Km | Nm | Direction  |\n| --- | --- | --- | --- | --- |..."
+      ]
+    },
+    {
+      "id": "S24",
+      "url": "https://www.mapquest.com/us/arizona/san-tan-valley-az-282031504",
+      "title": "San Tan Valley, AZ Map & Directions - MapQuest",
+      "quotes": [
+        "**Situated adjacent to Queen Creek**, it is part of the Phoenix metropolitan area and offers a mix of residential living and scenic desert landscapes....",
+        "Nearby cities include: Queen Creek, Sacaton, Coolidge, Florence, Higley, Valley Farms, Gold Canyon, Gilbert, Apache Junction, Bapchule.\n\n"
+      ]
+    },
+    {
+      "id": "S25",
+      "url": "https://diaocthongthai.com/en/map-of-az-queen-creek/",
+      "title": "Map of Queen Creek town - Thong Thai Real",
+      "quotes": [
+        "## Geography\nThe town of Queen Creek is primarily within Maricopa County, but the town limits extend into Pinal County on the eastern and southern bor...",
+        "The town is bordered to the south and east in Pinal County by the unincorporated community of San Tan Valley (population 96,692).\n\n"
+      ]
+    },
+    {
+      "id": "S26",
+      "url": "https://database.earth/countries/united-states/regions/arizona/cities/gold-canyon",
+      "title": "Gold Canyon (GPS Coordinates, Nearby Cities & Power Plants)",
+      "quotes": [
+        "## Cities and Towns near Gold Canyon\nThe nearest significant population center from Gold Canyon is Apache Junction in Arizona , United States, located..."
+      ]
+    },
+    {
+      "id": "S27",
+      "url": "https://www.roadonmap.com/us/where-is/San_Tan_Valley,arizona",
+      "title": "Where is San Tan Valley Pinal County, Arizona United States",
+      "quotes": [
+        "## Position of San Tan Valley (AZ) on the map\n- Position on the map of San Tan Valley Pinal County, Arizona United States\n- Calculate directions to ge..."
+      ]
+    },
+    {
+      "id": "S28",
+      "url": "https://www.topozone.com/arizona/maricopa-az/city/queen-creek-6/",
+      "title": "Queen Creek Topo Map AZ, Maricopa County (Chandler Heights Area)",
+      "quotes": [
+        "See the FREE topo map of Queen Creek a City in Maricopa County Arizona on the Chandler Heights USGS quad map.\n\n"
+      ]
+    },
+    {
+      "id": "S29",
+      "url": "https://nonstopmoving.co/moving-to-queen-creek-az-guide/",
+      "title": "Moving to Queen Creek, AZ in 2026: Neighborhoods, Costs, Local Tips",
+      "quotes": [
+        "## Queen Creek Neighborhoods Worth Knowing\n### Ironwood Crossing (North Queen Creek)\nCloser to Gilbert, popular with families wanting Gilbert-style am...",
+        "### Encanterra (Far Southeast — Active Adult / 55+)\nThe 55+ master-planned community in Queen Creek. Golf, country club, resort-style amenities, gated..."
+      ]
+    },
+    {
+      "id": "S30",
+      "url": "https://www.theholmgroupaz.com/gilbert-real-estate-listings",
+      "title": "Gilbert Real Estate Communities You Should Consider",
+      "quotes": [
+        "**Morrison Ranch** is one of Gilbert’s best-known master-planned communities.\n\n",
+        "**Downtown Gilbert, officially known as the Heritage District**, provides a different residential experience from Gilbert’s larger suburban master-pla..."
+      ]
+    },
+    {
+      "id": "S31",
+      "url": "https://www.realestatechandler.com/blog/the-top-six-neighborhoods-in-gilbert-az.html",
+      "title": "The Top Six Neighborhoods in Gilbert AZ",
+      "quotes": [
+        "# Real Estate Blog\n## The Top Six Neighborhoods offering Gilbert AZ Homes for Sale\nBelow are the top six neighborhoods offering **Gilbert AZ homes for...",
+        "Power Ranch is comprised of 11 distinct neighborhoods offering their own unique character and charm, which are connected by sidewalks and a 26-mile me...",
+        "**The master-planned community is comprised of several distinct subdivisions** and nearly 4000 homes nestled around the 18-hole, Gary Panks-designed g...",
+        "Located in both Gilbert and Chandler, off Queen Creek and Lindsay roads, the desirable subdivision of Layton Lakes features scenic waterfalls and beau..."
+      ]
+    },
+    {
+      "id": "S32",
+      "url": "https://pricemortgage.com/best-neighborhoods-gilbert-az/",
+      "title": "Best Neighborhoods in Gilbert, AZ - Price Mortgage",
+      "quotes": [
+        "## Val Vista Lakes\nSituated in the heart of Gilbert, AZ, Val Vista Lakes is one of the original masterplanned communities in Gilbert, established back...",
+        "# Best Neighborhoods in Gilbert, AZ\n## Agritopia\nAgritopia is a planned community spread across 166 acres in Gilbert, Arizona.\n\n"
+      ]
+    },
+    {
+      "id": "S33",
+      "url": "https://www.privatecommunities.com/arizona/valvistalakes/index.htm",
+      "title": "Val Vista Lakes",
+      "quotes": [
+        "# Val Vista Lakes\n### Community Information\n## Gilbert, Arizona\n\nVal Vista Lakes\n\n### Community Information\nShowcased by an Independent Real Estate Ag...",
+        "With 24 distinct subdivisions, lakeside living, and easy access to shopping, dining, and top-rated schools, Val Vista Lakes offers residents the perfe..."
+      ]
+    },
+    {
+      "id": "S34",
+      "url": "https://www.homie.com/blog/where-to-live-in-gilbert-arizona-a-neighborhood-by-neighborhood-buyers-guide/",
+      "title": "Where to Live in Gilbert, Arizona: A Neighborhood-by-Neighborhood Buyer's Guide - Homie",
+      "quotes": [
+        "**Seville is one of Gilbert’s larger master plans**, built out between roughly 2001 and 2020, and it is organized around the Seville Golf and Country ..."
+      ]
+    },
+    {
+      "id": "S35",
+      "url": "https://www.point2homes.com/US/Neighborhood/AZ/Gilbert-Demographics.html",
+      "title": "Gilbert, AZ Demographics: Population, Income, and More",
+      "quotes": [
+        "In Gilbert, the **median construction year is 2003**. ",
+        "Most development happened in the second half of the 20th century.\n\n",
+        "Construction year breakdown by decade\n\n| Built in 1939 or earlier | 227 | 0.2% | 10.2%  |\n| Built between 1940 and 1949 | 103 | 0.1% | 281.5%  |\n| Bui...",
+        "# Gilbert, AZ demographics: population, income, and more\nTotal population\n\n280,262\n\n**3.4%** year-over-year change\n\nMedian household income\n\n$122,551/..."
+      ]
+    },
+    {
+      "id": "S36",
+      "url": "https://www.tophap.com/market/GILBERT-AZ/place/76ccf5e8e608a573a0ce02f6eecfbc3d",
+      "title": "Gilbert, AZ Housing Market",
+      "quotes": [
+        "Median size The middle home size here, measured in square **feet.2,121 ft²** · Gilbert, AZ contains 88,300 residential properties, with a **median of ..."
+      ]
+    },
+    {
+      "id": "S37",
+      "url": "https://moxleycollective.com/blog/gilbert-neighborhoods-guide-2026",
+      "title": "Gilbert AZ Neighborhoods Guide 2026: Best Areas",
+      "quotes": [
+        "### Gilbert's Character and Community Identity\n\nThe remaining new construction in Gilbert is concentrated in southeast parcels near the Queen Creek bo..."
+      ]
+    },
+    {
+      "id": "S38",
+      "url": "https://nationwidemovinglabor.com/arizona/gilbert-moving-labor/",
+      "title": "Moving Labor in Gilbert, AZ - Nationwide Moving Labor",
+      "quotes": [
+        "** Power Ranch, Seville, Val Vista Lakes, The Islands, and other master-planned communities have gates, homeowners association (HOA) rules, and lake a...",
+        "**Mesa and Chandler border Gilbert on the west and north, Queen Creek sits to the east**, and the Gila River Indian Community lies to the south.\n\n"
+      ]
+    },
+    {
+      "id": "S39",
+      "url": "https://www.youtube.com/watch?v=3sv9ewx0NZg",
+      "title": "Arizona haboob: Wall of dust moved through Chandler and Gilbert Friday - YouTube",
+      "quotes": [
+        "This is video from Arizona, where a massive wall of dust -- known as a haboob -- moved through parts of the state. **The haboob moved over Chandler an..."
+      ]
+    },
+    {
+      "id": "S40",
+      "url": "https://transcendcommunitymanagement.com/hoa-management/gilbert-az/",
+      "title": "Gilbert HOA Management for Master-Planned HOAs",
+      "quotes": [
+        "Add summer heat that wears out pool pumps, monsoon microbursts that damage trees and walls, and **haboob dust** in every filter, and budgets get tight..."
+      ]
+    },
+    {
+      "id": "S41",
+      "url": "https://celinaacosta.com/blog/guide-to-gilberts-master-planned-communities-and-amenities",
+      "title": "Gilbert Master Planned Communities: Which Fits You?",
+      "quotes": [
+        "The HOA describes it as a 900-acre water-wonderland with four sports parks, meandering bicycle paths, a clubhouse, and **24 residential subdivisions**..."
+      ]
+    },
+    {
+      "id": "S42",
+      "url": "https://metrophoenix.com/communities/gilbert/",
+      "title": "Town of Gilbert, AZ",
+      "quotes": [
+        "It is **bordered by Chandler on the west, Mesa on the north, and Queen Creek to the east**. "
+      ]
+    },
+    {
+      "id": "S43",
+      "url": "https://www.redpennyrealty.com/mesa-az-neighborhoods/",
+      "title": "Best Neighborhoods in Mesa, AZ: 2026 Local Broker Guide",
+      "quotes": [
+        "******#1 Master Planned in AZ · New Build · Top Schools******\n\nEastmark has earned the title of Arizona’s #1 best-selling master-planned community for...",
+        "Over 1,400 homes are organized into multiple gated sub-neighborhoods, each with its own character.\n\n",
+        "**Red Mountain Ranch is a beloved, established master-planned community** sitting on more than 800 acres in northeast Mesa.\n\n",
+        "Hawes Crossing, developed by Taylor Morrison, earned a coveted spot on the national Top 50 Master-Planned Communities list for 2025, a testament to it..."
+      ]
+    },
+    {
+      "id": "S44",
+      "url": "https://haustheorycollective.com/communities/mesa",
+      "title": "Mesa AZ Real Estate Guide 2026",
+      "quotes": [
+        "The largest master-planned communities in Mesa are Eastmark (3,200 acres, southeast Mesa), Las Sendas (a guarded gated golf community in northeast Mes...",
+        "Newer master-plan with Spanish Colonial and contemporary architecture.\n\n",
+        "The largest **master-planned communities in Mesa** are Eastmark (3,200 acres, southeast Mesa), Las Sendas (a guarded gated golf community in northeast..."
+      ]
+    },
+    {
+      "id": "S45",
+      "url": "https://openshawrealestategroup.com/blog/mesa-neighborhoods-and-home-styles-explained",
+      "title": "Mesa Neighborhoods and Home Styles Explained",
+      "quotes": [
+        "One important detail is that Eastmark is now built out. Its current homepage says the final new home has been sold, so it is better understood as an e...",
+        "Red Mountain Ranch, built in 1988 in northeast Mesa, is another strong example of master-planned living.\n\n",
+        "West Second Street homes West Second Street Historic District is the oldest and most architecturally diverse historic district in Mesa.\n\n"
+      ]
+    },
+    {
+      "id": "S46",
+      "url": "https://www.lovingphoenixrealty.com/mesa-az-homes-for-sale/",
+      "title": "Mesa, AZ Homes for Sale",
+      "quotes": [
+        "**Las Sendas is Mesa's premier master-planned community**, sitting on roughly 1,800 acres in northeast Mesa at the base of the Tonto National Forest.\n...",
+        "Dobson Ranch is one of Arizona's earliest large-scale master-planned communities, established in central Mesa in 1973.\n\n",
+        "Southeast Mesa · Master Plan\n\nAugusta Ranch is a southeast Mesa master-planned community built around an 18-hole executive golf course.\n\n"
+      ]
+    },
+    {
+      "id": "S47",
+      "url": "https://arizonahomesandcondos.com/mesa-arizona-real-estate/",
+      "title": "Mesa Arizona Real Estate Market Report — September 2026",
+      "quotes": [
+        "One of Mesa’s most established master-planned communities, built around three man-made lakes and a public golf course.\n\n"
+      ]
+    },
+    {
+      "id": "S48",
+      "url": "https://www.homesbymarco.com/cities/mesa-az/subdivisions?primary=new_construction",
+      "title": "Subdivisions & Condo Buildings in Mesa — 879 Communities from $4,000",
+      "quotes": [
+        "The largest by active inventory is Leisure World, a 55+ community with dozens of listings at any given time, and it's joined by other age-restricted o..."
+      ]
+    },
+    {
+      "id": "S49",
+      "url": "https://www.trulia.com/research/best-neighborhoods-in-mesa-az/",
+      "title": "Best Neighborhoods in Mesa, AZ: A Local Guide - Trulia",
+      "quotes": [
+        "Kleinman Park is one of Mesa’s older residential neighborhoods.\n\n",
+        "Housing here is older and smaller than in outlying Mesa, a mix of early-20th-century cottages, bungalows, and infill near the tracks. Lots are compact..."
+      ]
+    },
+    {
+      "id": "S50",
+      "url": "https://thepropertyprofessor.blog/tempe-vs-mesa-which-to-buy/",
+      "title": "Tempe vs. Mesa, AZ: Which Should You Buy In?",
+      "quotes": [
+        "Mesa covers more than three times that, with **housing built continuously from the 1950s through today**.\n\n",
+        "Mesa is far larger, with a much wider mix of home ages, bigger lots, more streets without an HOA, and active new-construction in the southeast.\n\n"
+      ]
+    },
+    {
+      "id": "S51",
+      "url": "https://bestneighborhood.org/housing-data-in-mesa-az/",
+      "title": "Mesa, AZ Housing Data",
+      "quotes": [
+        "**The average home in Mesa was built in 1988**. "
+      ]
+    },
+    {
+      "id": "S52",
+      "url": "https://www.findazvalleyhomes.com/new-construction-homes-for-sale-in-mesa-arizona/",
+      "title": "New Construction Homes for Sale in Mesa, AZ",
+      "quotes": [
+        "In Mesa specifically, the resale inventory in established neighborhoods can be significantly older (many Mesa neighborhoods were built in the 1970s–19..."
+      ]
+    },
+    {
+      "id": "S53",
+      "url": "https://donnalugersoutheastmesaarizona.com/",
+      "title": "Southeast Mesa Real Estate",
+      "quotes": [
+        "Most inventory was built from 2013 onward, so condition and finish level vary far less than in older submarkets.\n\n",
+        "Southeast Mesa local authority deep-dive: **Homes span roughly 1,200 to 5,400 square feet across many neighborhoods**. ",
+        "A home inside The Estates carries a gated sub-association. ",
+        "A home built in a 2015 parcel and a home built in a 2023 parcel are not interchangeable, even at identical square footage. "
+      ]
+    },
+    {
+      "id": "S54",
+      "url": "https://azinspiredliving.com/blog/mesa-new-builds-vs-established-neighborhoods",
+      "title": "Mesa New Build vs Resale: Which Mesa Home Fits You?",
+      "quotes": [
+        "In Eastmark tracts, several builders historically purchased 50 by 115 foot and 60 by 120 foot lots, which equates to about 5,700 to 7,200 square feet ...",
+        "Many established neighborhoods offer larger parcels, often about 0.15 to 0.25 acres or more, plus mature landscaping that can improve shade and privac...",
+        "If you value larger yards, mature trees, and a central commute pattern with access to rail or established retail, an older neighborhood may serve you ..."
+      ]
+    },
+    {
+      "id": "S55",
+      "url": "https://moxleycollective.com/blog/moving-to-mesa-az-guide-2026",
+      "title": "Moving to Mesa AZ 2026: The Complete Relocation Guide",
+      "quotes": [
+        "### Dobson Ranch — Mesa's Most Beloved Established Community\n\nHomes in Dobson Ranch typically range from 1,400 to 2,800 square feet, with the older se..."
+      ]
+    },
+    {
+      "id": "S56",
+      "url": "https://www.theholmgroupaz.com/mesa-real-estate-resource-center/explore-mesa-communities",
+      "title": "Mesa Communities: Discover Your Perfect Neighborhood",
+      "quotes": [
+        "## Common Questions About Mesa Communities\n**Do most Mesa neighborhoods have an HOA?** Many do, especially master-planned and gated areas. However, so..."
+      ]
+    },
+    {
+      "id": "S57",
+      "url": "https://elearning.asc.edu.ag/mesa-arizona-map",
+      "title": "Mesa Arizona On A Map — Elearning",
+      "quotes": [
+        "It’s the gateway to the \"Queen Creek\" area, which used to be nothing but farms but is now a sea of new construction.\n\n",
+        "## Why the Elevation Matters\n### The Monsoon Impact\n\nYou’ll see haboobs—giant dust walls—rolling across the landscape.\n\n",
+        "## Locating Mesa Arizona On A Map and Understanding the Grid\n### The Border Paradox\nMesa’s borders are jagged. You might think you’re in Gilbert or Ch..."
+      ]
+    },
+    {
+      "id": "S58",
+      "url": "https://en.wikipedia.org/wiki/Mesa,_Arizona",
+      "title": "Mesa, Arizona",
+      "quotes": [
+        "- Mesa Arts Center building in downtown Mesa\n\n- Interactive map of Mesa\n- Map credit Mesa Location within ArizonaMap credit Mesa Location within the U..."
+      ]
+    },
+    {
+      "id": "S59",
+      "url": "https://www.homes.com/neighborhood-search/chandler-az/",
+      "title": "10+ Neighborhoods in Chandler, AZ - Homes.com",
+      "quotes": [
+        "Ocotillo Ocotillo Ocotillo /31 Ocotillo In Chandler, **Ocotillo is a master-planned community** home to the Ocotillo Golf Club. ",
+        "Central Chandler\n\n- Clemente Ranch Clemente Ranch Clemente Ranch /20 Clemente Ranch Clemente Ranch is a Chandler suburb with Spanish Revival-style hom...",
+        "- Arrowhead Meadows Arrowhead Meadows Arrowhead Meadows /28 Arrowhead Meadows Arrowhead Meadows features ranch-style homes near parks and commercial c..."
+      ]
+    },
+    {
+      "id": "S60",
+      "url": "https://www.lovingphoenixrealty.com/chandler-az-homes-for-sale/",
+      "title": "Chandler, AZ Homes for Sale",
+      "quotes": [
+        "# Chandler, AZ Homes for Sale\n## Featured Chandler Neighborhoods\n\nOcotillo is Chandler's marquee waterfront master-planned community, covering nearly ...",
+        "## Featured Chandler Neighborhoods\n\nFulton Ranch is the 520-acre master-planned community at Arizona Avenue and Ocotillo Road, often called \"Chandler'...",
+        "Fulton Ranch is structured as a \"community of communities\" with both gated and non-gated enclaves.\n\nThe community also includes Crescent Falls and oth...",
+        "Cooper Commons is one of central Chandler's most established family-anchored master-planned communities, with mature landscaping, walking paths, neigh...",
+        "Most homes were built in the late 1990s and early 2000s, with floor plans typically running 1,800 to 3,500 square feet. ",
+        "It can be, but the best entry points are usually the older central Chandler subdivisions north of Chandler Boulevard and condo or townhome communities...",
+        "**Chandler is mostly built out.** The city is at roughly 80 percent of its estimated final population, and Fulton Ranch has been called \"the last larg...",
+        "# Chandler, AZ Homes for Sale\n## Buying a Home in Chandler\nChandler covers about 58 square miles bordered by Tempe to the north and west, Mesa to the ..."
+      ]
+    },
+    {
+      "id": "S61",
+      "url": "https://joinbreasy.com/locations/az/phoenix/chandler/",
+      "title": "Property Maintenance Services in Chandler, AZ",
+      "quotes": [
+        "Ocotillo alone covers roughly 3,000 acres with a 162-acre interconnected lake system, a 27-hole golf course, and 14 sub-neighborhoods, and Fulton Ranc...",
+        "HOA compliance built into landscaping and exterior visits, not billed as an extra\n\nScoped to Chandler’s tract-sized lots and turnover timelines, not a...",
+        "#### Irrigation System Installation\nTree Services\n\n6 services\n\nTrimming, removal, and canopy care for the desert shade trees planted across Chandler’s..."
+      ]
+    },
+    {
+      "id": "S62",
+      "url": "https://mesquitelandscapinginc.com/service-areas/chandler-arizona/",
+      "title": "Best Chandler Landscape Design & Build",
+      "quotes": [
+        "## Landscaping Services\n### City of Chandler\n- **Arrowhead Meadows** – An established neighborhood featuring a mix of older and newer homes, known for...",
+        "- **Andersen Springs** – A picturesque community centered around a series of lakes, offering waterfront living with easy access to shopping and dining..."
+      ]
+    },
+    {
+      "id": "S63",
+      "url": "https://nelsonwesterberg.com/guides/moving-guide-to-chandler/",
+      "title": "Moving Guide To Chandler (2026): The Semiconductor Engineer's Arizona",
+      "quotes": [
+        "### Ocotillo: The Master-Planned Anchor\n\nCircle G Ranches is one of Chandler’s older established premium neighborhoods, with a custom-home market that...",
+        "North Chandler — north of Loop 202 — includes the historic downtown core, established mid-century neighborhoods, and the older residential corridors t..."
+      ]
+    },
+    {
+      "id": "S64",
+      "url": "https://mapofarizona.com/cities/chandler",
+      "title": "Chandler, Arizona — Map, Maricopa County, Population & Facts",
+      "quotes": [
+        "Frequently Asked Questions: South Chandler: Newer residential development south of Loop 202, featuring **master-planned communities like Layton Lakes,...",
+        "Technically separate from Chandler but closely associated with the city.\n- **Chandler Heights:** A semi-rural area in southeast Chandler that maintain..."
+      ]
+    },
+    {
+      "id": "S65",
+      "url": "https://themovegenie.com/arizona/livinginchandler",
+      "title": "Living in Chandler Arizona (2026)",
+      "quotes": [
+        "Sun Groves is a family-oriented neighborhood inside Chandler Unified, and Warner Ranch sits just across the line in south Tempe.",
+        "## Pros & Cons of Living in Chandler\n\n- Highly rated Chandler Unified School District\n- Walkable Downtown Chandler dining/arts scene plus major retail..."
+      ]
+    },
+    {
+      "id": "S66",
+      "url": "https://www.gilbertsunnews.com/business/valley-houses-still-young-but-aging-fast/article_94a2e1e8-d109-4f93-bb11-ca21e38425ab.html",
+      "title": "Valley houses still young but aging fast",
+      "quotes": [
+        "Median construction years show a clear progression across the region: Queen Creek: 2012 · Gilbert: 2003 · **Chandler: 1997** · Scottsdale: 1991 · Mesa..."
+      ]
+    },
+    {
+      "id": "S67",
+      "url": "https://hugecashoffer.com/we-buy-houses-chandler-az/",
+      "title": "We Buy Houses in Chandler, AZ: Cash Offer",
+      "quotes": [
+        "**The median home was built in 1997**, and 43% of homes were built in 2000 or later. ",
+        "Sun Lakes is not part of the City of Chandler. It is unincorporated Maricopa County, so county rules apply to permits and code issues.\n\n",
+        "Sun Lakes is an unincorporated community in Maricopa County with a Chandler mailing address."
+      ]
+    },
+    {
+      "id": "S68",
+      "url": "https://www.ezhomesearch.com/us/az/chandler/",
+      "title": "Real Estate For Sale In Chandler, AZ",
+      "quotes": [
+        "Properties in Chandler, AZ vary widely in construction date, ranging from as early as 1952 to as recent as 2026, with the majority constructed in 2002...",
+        "## Frequently Asked Questions\nAbout 60% one-story, 37% two-story, and 3% three-plus-story properties are active. "
+      ]
+    },
+    {
+      "id": "S69",
+      "url": "https://www.arizonabest.com/chandler-arizona-real-estate-and-homes.html",
+      "title": "Chandler, AZ Real Estate",
+      "quotes": [
+        "**Ft.2,281** · Avg. Age In Years 27 · Avg. ",
+        "On average, homes in the area are 26 years old, offer 2,256 square feet of living space, and remain on the market for about 72 days."
+      ]
+    },
+    {
+      "id": "S70",
+      "url": "https://moxleycollective.com/blog/chandler-relocation-guide-2026",
+      "title": "The Complete Chandler AZ Relocation Guide 2026",
+      "quotes": [
+        "The Chandler Real Estate Market in 2026\n\nMost master-planned communities and many newer subdivisions in Chandler have HOA associations, with fees rang..."
+      ]
+    },
+    {
+      "id": "S71",
+      "url": "https://www.arizonapreferredwindowcleaning.com/chandler",
+      "title": "Window Cleaning Chandler",
+      "quotes": [
+        "Hard Valley water, lake-area mineral spray, heavy pollen, and **desert dust** mean windows get dirty fast.\n\n",
+        "\"}},{\"itemOffered\":{\"name\":\"Screen Cleaning and Repair\",\"description\":\"Deep cleaning and on-site repair of window screens affected by desert dust and ...",
+        "Pollen, desert dust, and hard-water irrigation overspray cut panel efficiency fast.\n\n"
+      ]
+    },
+    {
+      "id": "S72",
+      "url": "https://www.yellowstonelandscape.com/about/portfolio/rarefied-lakeside-homes-chandler-az",
+      "title": "Rarefied Lakeside Homes",
+      "quotes": [
+        "However, this East Valley city is also known for an amazing HOA community unlike any other in the area, laying claim to roughly 120 waterfront homes. ...",
+        "That treasured feature does come with challenges. Coordination with the waterways maintenance providers is a must for the landscape teams.\n\n"
+      ]
+    },
+    {
+      "id": "S73",
+      "url": "https://www.landscapersinmesaaz.com/landscaping-in-chandler-az",
+      "title": "Landscaping & Lawn Care in Chandler, AZ",
+      "quotes": [
+        "The caliche layer beneath many properties creates drainage complications, while **dust storms require durable hardscaping**.\n\n",
+        "The caliche layer beneath many properties creates drainage complications, while dust storms require durable hardscaping.\n\n"
+      ]
+    },
+    {
+      "id": "S74",
+      "url": "https://www.lovingphoenixrealty.com/for-sale/chandler/gated-homes/",
+      "title": "Chandler, AZ Gated Homes for Sale",
+      "quotes": [
+        "Earnhardt Ranch, an intimate Community of 100 Homes.\n\n"
+      ]
+    },
+    {
+      "id": "S75",
+      "url": "https://www.findazvalleyhomes.com/gated-community-homes-for-sale-in-chandler-arizona/",
+      "title": "Gated Community Homes for Sale in Chandler Arizona",
+      "quotes": [
+        "The HOA **covers exterior maintenance**, roof maintenance, water, and trash, making for an effortless, low-maintenance lifestyle. Your dues include Wa..."
+      ]
+    },
+    {
+      "id": "S76",
+      "url": "https://www.victorslandscaping.com/landscaping-chandler-az/",
+      "title": "Landscaping Chandler, AZ",
+      "quotes": [
+        "**: Xeriscape and desert-adapted design work best here — decomposed granite, drip irrigation, and natives like palo verde, mesquite, and agave that ha..."
+      ]
+    },
+    {
+      "id": "S77",
+      "url": "https://www.lovingphoenixrealty.com/san-tan-valley-az-homes-for-sale/",
+      "title": "San Tan Valley, AZ Homes for Sale",
+      "quotes": [
+        "# San Tan Valley, AZ Homes for Sale\n## Featured San Tan Valley Communities\n\nJohnson Ranch is the original San Tan Valley master plan and still the lar...",
+        "Established · Mixed Builder\n\n### San Tan Heights\nSan Tan Heights is one of San Tan Valley's older master plans, sitting in the foothills of the San Ta...",
+        "Large-Lot Living + No HOA in San Tan Valley!\n\n"
+      ]
+    },
+    {
+      "id": "S78",
+      "url": "https://amandapinkerton.com/welcome-to-san-tan-valley-arizona/",
+      "title": "San Tan Valley, AZ",
+      "quotes": [
+        "Top neighborhoods include: Johnson Ranch (golf community with 19 parks, 3 pools, 20K+ residents), **San Tan Heights (mountain views, master-planned)**..."
+      ]
+    },
+    {
+      "id": "S79",
+      "url": "https://www.homes.com/local-guide/san-tan-valley-az/san-tan-heights-neighborhood/",
+      "title": "About San Tan Heights",
+      "quotes": [
+        "Median **Year Built**\n\n# San Tan Heights\n## Master-planned suburbia near the San Tan Mountains\nAbout 44 miles southeast of Phoenix, San Tan Heights is...",
+        "Homes here have three to five bedrooms and sit on lots ranging from 5,000 to 65,000 square feet with 1,500- to 3,500-square-foot layouts; yards with d...",
+        "Residents are part of the local homeowners association, whose monthly dues of about $100 grant access to the neighborhood’s shared spaces. ",
+        "## New homes built over the past 20 years\nSet along sidewalk-lined streets in planned subdivisions, San Tan Heights’ homes have been built since the e..."
+      ]
+    },
+    {
+      "id": "S80",
+      "url": "https://theforkenbrockgroup.com/what-to-know-before-buying-a-home-in-san-tan-valley-az-dawn-forkenbrock-realtors-honest-guide/",
+      "title": "What to Know Before Buying a Home in San Tan Valley, AZ: Dawn Forkenbrock, Realtor's Honest Guide - The Forkenbrock Group",
+      "quotes": [
+        "The most consistently sought-after communities include Copper Basin and Johnson Ranch in the 85143 zip code for master-planned community living at acc..."
+      ]
+    },
+    {
+      "id": "S81",
+      "url": "https://www.loanswithkevinkerivan.com/san-tan-valley-az-home-loans-buyers-guide/",
+      "title": "San Tan Valley AZ Home Loans: A Buyer's Guide",
+      "quotes": [
+        "Master-planned communities like Johnson Ranch, Circle Cross Ranch, and Pecan Creek have brought parks, pools, and community centers to what was once o...",
+        "### Circle Cross Ranch: Family-Friendly and Growing\n\n### San Tan Heights and Newer Developments\n\nNewer developments continue to rise in the southern p..."
+      ]
+    },
+    {
+      "id": "S82",
+      "url": "https://www.homes.com/san-tan-valley-az/neighborhood/san-tan-valley/",
+      "title": "About San Tan Valley",
+      "quotes": [
+        "You’ll find plenty of newly-built luxury properties in the 55 and older Encanterra community, which offers a variety of amenities including two Resort...",
+        "Many of the homes in this neighborhood and throughout San Tan Valley were built in the early 2000s but have undergone interior renovations to include ...",
+        "## Demographics and Home Trends\n### Home Facts\nNumber of Homes in Neighborhood\n\n12,789\n\nMedian Year Built\n\n2005\n\n Single Family Home Size Sq Ft\n\n2,063..."
+      ]
+    },
+    {
+      "id": "S83",
+      "url": "https://inbusinessphx.com/commercial-real-estate/two-master-planned-communities-with-full-amenities-debut-in-san-tan-valley",
+      "title": "Two Master-Planned Communities with Full Amenities Debut in San Tan Valley - Greater Phoenix In Business Magazine",
+      "quotes": [
+        "# Two Master-Planned Communities with Full Amenities Debut in San Tan Valley\n\n24, 2026, marking the grand openings of two new communities, Bella Vista...",
+        "Soleo is a 252-acre master-planned community created to foster connection, activity and modern living through a design that places outdoor experiences..."
+      ]
+    },
+    {
+      "id": "S84",
+      "url": "https://www.livinginthephoenixsuburbs.com/blog/5-best-master-planned-communities-in-the-phoenix-southeast-valley",
+      "title": "Best Master Planned Communities Near Phoenix",
+      "quotes": [
+        "**Soleo is one of the more exciting master planned communities coming to San Tan Valley**. It covers nearly 500 acres and is planned for more than 1,4...",
+        "Soleo includes multiple gated sections within its master plan.\n\n"
+      ]
+    },
+    {
+      "id": "S85",
+      "url": "https://www.kallhoffteam.com/blog/New+Home+Communities+Coming+to+San+Tan+Valley+%26+Queen+Creek%3A+Fall+2026+Builder+Guide",
+      "title": "New Home Communities Coming to San Tan Valley & Queen Creek: Fall 2026 Builder Guide",
+      "quotes": [
+        "**Wildera** is Risewell Homes' master plan (the builder was formerly Landsea Homes), planned for **2,037 homes at full buildout**.\n\n"
+      ]
+    },
+    {
+      "id": "S86",
+      "url": "https://gillettegroupaz.com/neighborhoods/san-tan-valley",
+      "title": "San Tan Valley, AZ Community Guide",
+      "quotes": [
+        "# Explore San Tan Valley, AZ Communities and Homes\n## Welcome to San Tan Valley\nSan Tan Valley is located in Pinal County and borders Queen Creek. "
+      ]
+    },
+    {
+      "id": "S87",
+      "url": "https://ahpofaz.com/service-areas/san-tan-valley",
+      "title": "San Tan Valley, AZ HVAC, Plumbing & Electrical",
+      "quotes": [
+        "Most homes in the established communities **(Johnson Ranch, Rancho Bella Vista, San Tan Heights, Skyline Ranch) were built between 1998 and 2012**.\n\n",
+        "San Tan Heights has a strong sense of neighborhood identity and an active HOA — equipment placement rules and screening standards apply, and we know t..."
+      ]
+    },
+    {
+      "id": "S88",
+      "url": "https://homes.com/queen-creek-az/san-tan-mountain-neighborhood/",
+      "title": "San Tan Mountain, San Tan Valley Real Estate & Homes for Sale - Homes.com",
+      "quotes": [
+        "Nestled within a **gated, no-HOA community and surrounded** by stunning desert landscapes and nearby…\n\n# San Tan Mountain Homes for Sale\n- 4 Beds\n  - ..."
+      ]
+    },
+    {
+      "id": "S89",
+      "url": "https://www.landscapersinmesaaz.com/landscaping-in-san-tan-valley-az",
+      "title": "Landscaping & Lawn Care in San Tan Valley, AZ",
+      "quotes": [
+        "San Tan Valley's open terrain creates severe dust problems from March through June.",
+        "### Wind Erosion and Dust Control\n\nYears of mineral deposits have left many San Tan Valley planting beds struggling to support healthy root developmen...",
+        "## A Service Area Designed to Fit Your San Tan Valley Neighborhood\n\nMesa, AZ landscaping service for residential yards and desert landscape maintenanc...",
+        "# Landscaping That Understands San Tan Valley's Desert Soil, Monsoon Drainage, and Rapid Growth\nSan Tan Valley features newer single-family homes on q..."
+      ]
+    },
+    {
+      "id": "S90",
+      "url": "https://x.com/abc15/status/1681127910323769346",
+      "title": "ABC15 Arizona on X: \"Gilbert, San Tan Valley and Queen Creek quickly saw a large dust wall approach the Valley Monday evening. #arizonawx #duststorms #haboob #gilbert #santanvalley #queencreek #abc15 #abc15arizona https://t.co/T8b8v5WDF1\" / X",
+      "quotes": [
+        "**Gilbert, San Tan Valley and Queen Creek quickly saw a large dust wall approach the Valley** Monday evening. "
+      ]
+    },
+    {
+      "id": "S91",
+      "url": "https://www.findazvalleyhomes.com/homes-sale-apache-junction-arizona/",
+      "title": "Homes for Sale in Apache Junction AZ",
+      "quotes": [
+        "## Apache Junction Neighborhoods and Areas\nApache Junction does not have traditional named neighborhoods in the way that Gilbert or Chandler do with m...",
+        "**Goldfield Ranch and nearby communities** — Located in the north and northwest part of Apache Junction, these neighborhoods tend to offer access to h...",
+        "The Amber is a single-level, energy-efficient home with 3 bedrooms, 2 baths and 1,330 sq ft of well-planned space.\n\n",
+        "Some newer subdivisions do have HOAs, but they're generally less restrictive than those in Gilbert or Chandler master-planned communities.",
+        "Welcome home to Radiance at Superstition Vistas, a **master-planned community where Mesa meets Apache Junction**.\n\n"
+      ]
+    },
+    {
+      "id": "S92",
+      "url": "https://heatherarizonarealtor.com/2026/03/31/apache-junction-az-real-estate-in-2026-the-phoenix-metro-areas-most-underrated-homebuying-opportunity",
+      "title": "Apache Junction, AZ Real Estate in 2026: The Phoenix Metro Area’s Most Underrated Homebuying Opportunity",
+      "quotes": [
+        "The single biggest driver of Apache Junction’s growth story is **Superstition Vistas — a 275-square-mile master-planned development area** just south ..."
+      ]
+    },
+    {
+      "id": "S93",
+      "url": "https://heatherarizonarealtor.com/2026/05/02/apache-junction-arizona-the-most-underrated-city-in-the-east-valley-2026",
+      "title": "Apache Junction Arizona — The Most Underrated City in the East Valley 2026",
+      "quotes": [
+        "At the center of that story is Radiance at Superstition Vistas by D.R. Horton — ranked number 19 on RCLCO’s national list of top-selling master-planne...",
+        "More than 1,250 homes have closed at Radiance since launching in 2023. The community will eventually total 5,000 homes. "
+      ]
+    },
+    {
+      "id": "S94",
+      "url": "https://www.brookfieldresidential.com/new-homes/arizona/phoenix/apache-junction/blossom-rock",
+      "title": "Blossom Rock",
+      "quotes": [
+        "Explore **Blossom Rock, our newest master-planned community in Apache Junction, AZ**. ",
+        "Nestled near the Superstition Mountains and the eastern Phoenix-Metro area, Blossom Rock features innovative home designs, parks, and scenic trails fo..."
+      ]
+    },
+    {
+      "id": "S95",
+      "url": "https://www.centurycommunities.com/find-your-new-home/arizona/phoenix-metro/apache-junction/the-ridge-collection-at-superstition-vista/",
+      "title": "The Ridge Collection at Superstition Vista",
+      "quotes": [
+        "Superstition Vista is a thoughtfully planned, **gated community in Apache Junction, Arizona**, where the rugged beauty of the Superstition Mountains m...",
+        "### Community Amenities\n- **Gated**\n- **Community Hybrid Lounge Area**\n\n- **Community Pool**\n\n- **Superstition Mountain Views**\n\n## The Ridge Collecti..."
+      ]
+    },
+    {
+      "id": "S96",
+      "url": "https://images4.loopnet.com/d2/Zn9Sc7cBtUOnVf3pdSOZ_rOXNhsCnIT5HZtr5dikRqA/document.pdf",
+      "title": "APACHE JUNCTION 2010 GENERAL PLAN September 7, 2010",
+      "quotes": [
+        "The 7,700 acres **master planned community known as Portalis**, which is generally located south · (“ASLD”).\n\n",
+        "**PORTALIS MASTER PLANNED COMMUNITY**\n\nThe Portalis Master Planned Community, formerly known as “Lost Dutchman Heights”, includes\n\n**FUTURE MASTER PLA..."
+      ]
+    },
+    {
+      "id": "S97",
+      "url": "https://www.payneroofingaz.com/apache-junction-az-roofing/",
+      "title": "Apache Junction, AZ Roof Repair & Replacement",
+      "quotes": [
+        "- Apache Villa Apache Villa is a 425-home 55+ subdivision in Apache Junction built by Ray Homes between 1966 and 1986, with single-level block-and-stu...",
+        "- Meridian Manor Meridian Manor is a gated 55+ community of 443 single-family homes at 2101 S Meridian Road in Apache Junction, built from 1996 to 201...",
+        "**Apache Villa** · Bel Agave · Sunrise RV Resort · All 6 Apache Junction neighborhoods →\n\n# Roofing services in Apache Junction, Arizona\n## Roofing in...",
+        "In October 2021 the city annexed about ten square miles to the south, and that December the large **Superstition Vistas master-planned community** bro...",
+        "In October 2021 the city annexed about ten square miles to the south, and that December the large Superstition Vistas master-planned community broke g..."
+      ]
+    },
+    {
+      "id": "S98",
+      "url": "https://www.homes.com/local-guide/apache-junction-az/",
+      "title": "Apache Junction, AZ City Guide",
+      "quotes": [
+        "Area Facts: Number of Homes 11,560 · Number of Homes for Sale 639 · **Median Year Built 1998** · Months of Supply 4.40\n\n# Apache Junction\n## Apache Ju..."
+      ]
+    },
+    {
+      "id": "S99",
+      "url": "https://mmcganalytics.com/arizona/pinal-county/apache-junction/",
+      "title": "Apache Junction, AZ: Population, Housing and SBA Data",
+      "quotes": [
+        "Single family units 9,069 · Share single family 41.3 percent · Units in buildings of two or more 2,234 plus or minus 452 · Share in buildings of two o..."
+      ]
+    },
+    {
+      "id": "S100",
+      "url": "https://www.point2homes.com/US/Neighborhood/AZ/Apache-Junction-Demographics.html",
+      "title": "Apache Junction, AZ Demographics: Population, Income, and More",
+      "quotes": [
+        "In Apache Junction, the **median construction year is 1994**. "
+      ]
+    },
+    {
+      "id": "S101",
+      "url": "https://apachejunctionaz.gov/DocumentCenter/View/8413/ApacheJunctionFinalFinal?bidId=",
+      "title": "APACHE JUNCTION: DOWNTOWN PLAN 5/2/2012 Arizona State University TEAM Members:",
+      "quotes": [
+        "Approximately 45% of the\n\nhomes in Apache Junction were built from 1990 to March 2000. Homes built from 1980-1989\n\nP a g e | **24**\n\nconsisted of 24% ...",
+        "P a g e | **24** · 5% of the homes were built from 1960-1969. The percentage of homes that date from 1950-1959 made up a total of 3% of housing.\n\n"
+      ]
+    },
+    {
+      "id": "S102",
+      "url": "https://oliveairandheating.com/areas-we-serve/apache-junction-az/",
+      "title": "AC Repair & Installation in Apache Junction, AZ",
+      "quotes": [
+        "Apache Junction homes and what they need: Mostly 1980s to 2000s homes. The **median home in Apache Junction was built in 1994**, and about 1 in 5 befo..."
+      ]
+    },
+    {
+      "id": "S103",
+      "url": "https://moxleycollective.com/blog/top-realtor-apache-junction-az",
+      "title": "Top Realtor in Apache Junction AZ",
+      "quotes": [
+        "Much of Apache Junction proper (particularly older single-family neighborhoods and manufactured home subdivisions on owned lots) has **no HOA** or ver..."
+      ]
+    },
+    {
+      "id": "S104",
+      "url": "https://moxleycollective.com/blog/apache-junction-guide-2026",
+      "title": "Apache Junction AZ Real Estate Guide 2026",
+      "quotes": [
+        "#### Superstition Foothills\nNewer planned development communities at the northern base of the Superstition Mountains. More modern construction (2000s–..."
+      ]
+    },
+    {
+      "id": "S105",
+      "url": "https://indexyard.com/apache-junction-az/",
+      "title": "Apache Junction, AZ Overview (2026): Living, Costs & Feel",
+      "quotes": [
+        "Dust storms are common during monsoon season, and flash flooding can impact low-lying roads and washes.\n\n",
+        "Dust storms are common during monsoon season, and flash flooding can impact low-lying roads and washes.",
+        "Buyers should budget for potential well water, septic systems, and desert landscaping maintenance.\n\n"
+      ]
+    },
+    {
+      "id": "S106",
+      "url": "https://turfscapesofarizona.com/service-areas/apache-junction/",
+      "title": "Artificial Turf in Apache Junction, AZ",
+      "quotes": [
+        "Homeowners here want low-water yards that handle the heat and the dust.\n\nWe install durable artificial turf, putting greens, rock, and desert landscap..."
+      ]
+    },
+    {
+      "id": "S107",
+      "url": "https://amandapinkerton.com/welcome-to-apache-junction-arizona/",
+      "title": "Apache Junction, Arizona",
+      "quotes": [
+        "### Superstition Mountain Backyard\nThe Superstition Mountains are the defining feature — 160,000 acres of wilderness right out the back door. "
+      ]
+    },
+    {
+      "id": "S108",
+      "url": "https://www.arizonan.com/apache-junction/",
+      "title": "Apache Junction",
+      "quotes": [
+        "**The extensive trail system through the Superstition Wilderness provides accessible hiking opportunities** that many residents use weekly, creating a..."
+      ]
+    },
+    {
+      "id": "S109",
+      "url": "https://www.suncommunities.com/arizona/sun-valley",
+      "title": "Manufactured Homes in Apache Junction Arizona",
+      "quotes": [
+        "Settle down in a friendly, **gated 55+ community** that you'll be proud to call home.\n\n"
+      ]
+    },
+    {
+      "id": "S110",
+      "url": "https://www.jeffsetlow.com/blog/Living+in+Apache+Junction+-+jeffsetlow.com",
+      "title": "Living in Apache Junction - jeffsetlow.com",
+      "quotes": [
+        "It borders Mesa to the west and Gold Canyon to the south, with easy access to **U.S. Route 60 and the scenic Apache Trail (SR-88), which winds through..."
+      ]
+    },
+    {
+      "id": "S111",
+      "url": "https://www.homesbymarco.com/cities/gold-canyon-az/top-subdivisions",
+      "title": "299 Homes for Sale in Gold Canyon, AZ",
+      "quotes": [
+        "## Neighborhoods\n|  | Neighborhood | Median Price |\n| --- | --- | --- |\n| No Photos  | Superstition Foothills Superstition Foothills is a neighborhood...",
+        "# Gold Canyon, AZ Homes for Sale & Real Estate\n## Schools\nGold Canyon, AZ is served by Apache Junction Unified District and Cartwright Elementary Dist...",
+        "...\n\n## Subdivisions in Gold Canyon\nGold Canyon, AZ has 59 subdivisions. "
+      ]
+    },
+    {
+      "id": "S112",
+      "url": "https://www.findazvalleyhomes.com/homes-sale-gold-canyon-arizona/",
+      "title": "Homes for Sale in Gold Canyon AZ",
+      "quotes": [
+        "**Peralta Trail Estates and Superstition Foothills** — These are the signature golf course communities of Gold Canyon. ",
+        "**Mountainbrook Village** — One of the largest 55+ active adult communities in Gold Canyon.\n\n",
+        "Peralta Canyon is one of Gold Canyon's Very Popular Newest communities offering AMENITIES including Walking Trails, Many Open Parks, Pickle Ball, Comm...",
+        "Built in 1999, this 3-bedroom, 2-bathroom home features a spacious 1,692-square-foot floor plan designed for comfortable living.\n\n"
+      ]
+    },
+    {
+      "id": "S113",
+      "url": "https://arizonahomesandcondos.com/gold-canyon-arizona-real-estate/",
+      "title": "Gold Canyon Arizona Real Estate Market Report — September 2026",
+      "quotes": [
+        "**MountainBrook Village is the only HOPA-enforced 55+ community in Gold Canyon**. ",
+        "Robson Communities master plan with the MountainBrook Golf Club, fitness, pickleball, tennis, and clubhouse social calendar.\n\n",
+        "The **Arizona Department of Public Safety (AZ DPS)** patrols US-60, which is the only major route in and out of the community.\n\n"
+      ]
+    },
+    {
+      "id": "S114",
+      "url": "https://goldcanyonviews.com/",
+      "title": "Gold Canyon Homes for Sale",
+      "quotes": [
+        "Three separate footprints anchor the community: the public Gold Canyon Golf Resort & Spa with its Dinosaur Mountain and Sidewinder courses, the privat..."
+      ]
+    },
+    {
+      "id": "S115",
+      "url": "https://www.newhomesource.com/homes/az/phoenix-mesa-area/gold-canyon/page-37",
+      "title": "New Construction Homes in Gold Canyon, AZ",
+      "quotes": [
+        "### Things to Do & Places to Visit in Gold Canyon, AZ\nThere are currently 135 active new subdivisions in Gold Canyon offering homes constructed by 33 ..."
+      ]
+    },
+    {
+      "id": "S116",
+      "url": "https://www.homesbymarco.com/subdivisions/hermosa-hills-in-gold-canyon-az",
+      "title": "Hermosa Hills in Gold Canyon, AZ - 1 Home for Sale at $535,000",
+      "quotes": [
+        "Hermosa Hills is a single-family home community in Gold Canyon, Arizona, **built between 1988 and 2007**. The homes range in size from 1,515 ft2 to 3,...",
+        "The HOA fees range from $4 to $5 per month.\n\n"
+      ]
+    },
+    {
+      "id": "S117",
+      "url": "https://ejtallmanteam.com/search-cities/gold-canyon-arizona/",
+      "title": "Gold Canyon,Arizona",
+      "quotes": [
+        "Square Footage: 5500 **Year Built: 2014** · Square Footage: 5838 **Year Built: 2008** · Square Footage: 3948 Year Built: 2026\n\n# Gold Canyon, Arizona\n..."
+      ]
+    },
+    {
+      "id": "S118",
+      "url": "https://www.legacyrealestateteam.com/gold-canyon/",
+      "title": "Gold Canyon AZ Homes for Sale - Gold Canyon Real Estate",
+      "quotes": [
+        "2006\n\nYear Built\n\n1\n\nDay on Site\n\nBoard of Realty Logo MLS #: 7081079\n\n8206 E Apache Plumb Dr Gold Canyon, AZ 85118\n\n$548,000\n\nNeighborhood: Parcel 27..."
+      ]
+    },
+    {
+      "id": "S119",
+      "url": "https://www.homes.com/property/7252-s-kachina-place-gold-canyon-az/74q6hew9hz3ss/",
+      "title": "7252 S Kachina Place, Gold Canyon, AZ 85118",
+      "quotes": [
+        "Inside, **approximately 2,713 square feet** include three bedrooms and a dedicated flex room with space for a home office, fitness studio, or creative..."
+      ]
+    },
+    {
+      "id": "S120",
+      "url": "https://reynolds-realty.com/idx/details/listing/b012/6824271",
+      "title": "Residential for sale in Gold Canyon, Arizona, 6824271",
+      "quotes": [
+        "Spacious and modern, this energy-efficient 3-bed, 2-bath home spans 1,270 square feet. Total Baths **2** · Neighborhood Information: Property Type Res..."
+      ]
+    },
+    {
+      "id": "S121",
+      "url": "https://transcendcommunitymanagement.com/hoa-management/gold-canyon-az/",
+      "title": "Gold Canyon, Arizona HOA Management Company",
+      "quotes": [
+        "| Location | Unincorporated community in Pinal County, east of Apache Junction along US-60 |\n\n| Common HOA types | Gated golf communities, master-plan...",
+        "**Gold Canyon stretches along US-60 east of Apache Junction, set against the dramatic south face of the Superstition Mountains**. It’s known for golf,..."
+      ]
+    },
+    {
+      "id": "S122",
+      "url": "https://www.findazvalleyhomes.com/gold-canyon-homes-sale-under-500000/",
+      "title": "Gold Canyon Homes for Sale Under $500,000",
+      "quotes": [
+        "The lots range in size from 63,000 square feet to 109,000 square feet."
+      ]
+    },
+    {
+      "id": "S123",
+      "url": "https://www.phoenixhomes.com/real-estate/gold-canyon-az/",
+      "title": "Gold Canyon AZ Real Estate",
+      "quotes": [
+        "From exclusive gated golf communities **like Superstition Mountain to active-adult neighborhoods like MountainBrook Village**, Gold Canyon provides di..."
+      ]
+    },
+    {
+      "id": "S124",
+      "url": "https://www.mapquest.com/us/arizona/gold-canyon-az-282034759",
+      "title": "Gold Canyon, AZ Map & Directions - MapQuest",
+      "quotes": [
+        "The community is **situated at the base of the Superstition Mountains** and features a desert landscape characterized by dramatic scenery.\n\n",
+        "Nearby cities include: Apache Junction, Tortilla Flat, Queen Creek, San Tan Valley, Higley, Gilbert, Mesa, Superior, Chandler, Florence.\n\n"
+      ]
+    },
+    {
+      "id": "S125",
+      "url": "https://metrophoenix.com/communities/gold-canyon/",
+      "title": "Gold Canyon, Arizona",
+      "quotes": [
+        "While Gold Canyon lacks direct access to major freeways within its borders, transportation routes connect Gold Canyon to nearby communities within Met...",
+        "Gold Canyon is an unincorporated community of the East Valley, directly east and **bordering Apache Junction**.\n\n"
+      ]
+    },
+    {
+      "id": "S126",
+      "url": "https://citiea.com/neighborhoods/gold-canyon",
+      "title": "Gold Canyon",
+      "quotes": [
+        "An unincorporated census-designated place (CDP) in Pinal County, Arizona, **located along US Route 60 at the foothills of the Superstition Mountains, ..."
+      ]
+    },
+    {
+      "id": "S127",
+      "url": "https://www.55places.com/arizona/communities/sun-lakes?adgroupid=1289728579691915&keyword=Sun+Lakes&creative=&extension=%7Bextensionid%7D&placement=&matchtype=p&device=c&loc_physical_ms=87545&loc_interest_ms=43434&targetid=kwd-80608359188911%3Aloc-190&adposition=&creative=&network=o&devicemodel=&adposition=&sem_account_id=X7933206&sem_campaign_id=607075112&sem_ad_group_id=1289728579691915&sem_device_type=c&sem_ad_id=&sem_network=o&msclkid=%7Bmsclkid%7D",
+      "title": "Sun Lakes - 55+ Community in Sun Lakes, Arizona",
+      "quotes": [
+        "**There are five neighborhoods in this Sun Lakes, AZ community, including Oakwood, Ironwood, Cottonwood, Palo Verde and Sun Lakes Country Club**.\n\n",
+        "The original neighborhood is Sun Lakes Country Club, which is a non-gated community that was started in 1972. ",
+        "After the completion of the Sun Lakes neighborhood, Robson built Cottonwood and then the Palo Verde neighborhoods, which collectively contain 3,809 ho...",
+        "The fourth and fifth neighborhoods are Ironwood and Oakwood, respectively. These two neighborhoods are gated and are located north of Riggs Road.\n\n"
+      ]
+    },
+    {
+      "id": "S128",
+      "url": "https://themovegenie.com/arizona/sun-lakes/best-neighborhoods",
+      "title": "Best Neighborhoods in Sun Lakes, Arizona: Where to Buy or Rent (2026)",
+      "quotes": [
+        "## Neighborhoods at a Glance\n| Neighborhood | Best For | Vibe |\n\n## Most Popular Neighborhoods\n\nOakwood is the newest and largest of the five Sun Lake...",
+        "## The Sun Lakes Reality\n\nCottonwood and Sun Lakes Country Club are the two non-gated communities; Palo Verde, Ironwood, and Oakwood all have 24/7 gua...",
+        "## Best Areas to Rent in Sun Lakes\n\n📍 Three of the five communities — Palo Verde, Ironwood, and Oakwood — have 24/7 guard gates; Cottonwood and Sun La..."
+      ]
+    },
+    {
+      "id": "S129",
+      "url": "https://www.55places.com/arizona/communities/sun-lakes",
+      "title": "Sun Lakes - 55+ Community in Sun Lakes, Arizona",
+      "quotes": [
+        "# Sun Lakes - Sun Lakes, AZ\n\n- **New or resale:** Resale Homes Only\n\n## About Sun Lakes\nSun Lakes, AZ is a 55+ active adult community by Robson Commun...",
+        "Single-family homes and attached villas range from about 1,000 to 3,500 square feet.\n\n",
+        "Sun Lakes has single-family homes, attached villas and townhomes, and manufactured homes. "
+      ]
+    },
+    {
+      "id": "S130",
+      "url": "https://www.lovingphoenixrealty.com/az-active-adult-communities/sun-lakes-homes-for-sale/",
+      "title": "Sun Lakes, AZ Homes for Sale",
+      "quotes": [
+        "Sun Lakes homes on the market average about 1,932 square feet, with 2.4 bedrooms and 2.2 baths. The homes that sold last month were a little smaller, ..."
+      ]
+    },
+    {
+      "id": "S131",
+      "url": "https://www.builtbyreferral.com/sun-lakes-general-community-info",
+      "title": "Sun Lakes General Community Info",
+      "quotes": [
+        "# SUN LAKES GENERAL COMMUNITY INFO\n## Sun Lakes Arizona Lifestyle\nSun Lakes Arizona is a magnificent master planned community with 9960 homes. It is c...",
+        "## Sun Lakes Arizona Amenities\nThe grounds are joined together by miles of walking and biking trails, scenic parks, fishing lakes, bocce ball courts a..."
+      ]
+    },
+    {
+      "id": "S132",
+      "url": "https://zonateam.com/55-plus-communities/sun-lakes-az/",
+      "title": "Sun Lakes Arizona 55+ Master-Planned Community Guide",
+      "quotes": [
+        "## Cross-Club Access and the Amenity Architecture Inside Sun Lakes\n### Five Distinct Country Club Golf Courses\nSun Lakes contains five golf courses ac...",
+        "The Riggs Road position also places residents close to the agricultural-fringe character of southeast Chandler and Queen Creek."
+      ]
+    },
+    {
+      "id": "S133",
+      "url": "https://www.homes.com/property/25635-s-beech-creek-dr-sun-lakes-az/87p2f8ybtmzj2/",
+      "title": "25635 S Beech Creek Dr, Sun Lakes, AZ 85248",
+      "quotes": [
+        "# 25635 S Beech Creek Dr Sun Lakes, AZ 85248\n1,550 Sq Ft\n\n7,052 Sq Ft Lot\n\n## Home Details\n### Home Type\n\n- Single Family\n\n### Year Built\n\n- Built in ..."
+      ]
+    },
+    {
+      "id": "S134",
+      "url": "https://www.theholmgroupaz.com/sun-lakes-homes-for-sale-2",
+      "title": "Sun Lakes Homes For Sale In Chandler Community Features",
+      "quotes": [
+        "**Sun Lakes is an unincorporated community in Maricopa County that borders the city of Chandler** to its north and east.\n\n"
+      ]
+    },
+    {
+      "id": "S135",
+      "url": "https://www.findazvalleyhomes.com/homes-sale-sun-lakes-arizona/",
+      "title": "Sun Lakes Real Estate - Homes for Sale in Phoenix AZ",
+      "quotes": [
+        "Sun Lakes sits in **unincorporated Maricopa County immediately south of Chandler**, bordered by Ocotillo Road to the north and accessible from I-10 to..."
+      ]
+    },
+    {
+      "id": "S136",
+      "url": "https://en.wikipedia.org/wiki/Sun_Lakes,_Arizona",
+      "title": "Sun Lakes, Arizona",
+      "quotes": [
+        "[Chandler](https://en.wikipedia.org/wiki/Chandler,_Arizona) and to the south by unincorporated [Goodyear Village](https://en.wikipedia.org/wiki/Goodye..."
+      ]
+    },
+    {
+      "id": "S137",
+      "url": "https://en.wikipedia.org/wiki/Chandler_Heights,_Arizona",
+      "title": "Chandler Heights, Arizona",
+      "quotes": [
+        "- Chandler Heights Location within Arizona Chandler Heights Location within the United States\n- Coordinates: 33°12′43″N 111°41′10″W﻿ / ﻿33.21194°N 111...",
+        "Formerly, Chandler Heights had a [ZIP code](https://en.wikipedia.org/wiki/ZIP_code) of 85227, but it has since been abolished, and the [United States ...",
+        "Much of Chandler Heights is located within the planning boundaries of the town of\n[Queen Creek](https://en.wikipedia.org/wiki/Queen_Creek,_Arizona) fo..."
+      ]
+    },
+    {
+      "id": "S138",
+      "url": "https://www.realestatechandler.com/blog/homes-for-sale-in-chandler-heights.html",
+      "title": "Homes For Sale in Chandler Heights",
+      "quotes": [
+        "## Discover Homes For Sale in Chandler Heights, Arizona\n\nThe unincorporated community of Chandler Heights is situated about 11 miles southeast of the ..."
+      ]
+    },
+    {
+      "id": "S139",
+      "url": "https://nextdoor.com/neighborhood/chandlerheightsaz--queen-creek--az/",
+      "title": "Chandler Heights, Queen Creek",
+      "quotes": [
+        "Residents:4,557 · **Chandler Heights is a neighborhood south-east of Seville and south-east of Sun Groves in Queen Creek**.\n\n",
+        "The top reasons Nextdoor Neighbors love Chandler Heights are: beautiful, dog friendly, family friendly, friendly, neighbors, open, peaceful, quiet, ru..."
+      ]
+    },
+    {
+      "id": "S140",
+      "url": "https://worldofarizona.com/neighborhoods/queen-creek/chandler-heights-citrus/",
+      "title": "Chandler Heights Citrus",
+      "quotes": [
+        "**Neighborhood in Queen Creek, AZ** Rural/Agricultural · **Chandler Heights Citrus is a unique and historic area in Queen Creek that retains the essen...",
+        "The properties here are diverse, featuring a mix of original ranch-style homes, custom-built estates, and newly constructed residences, all coexisting...",
+        "This expansive neighborhood is characterized by its large, irrigated lots, many of which were once part of the original citrus groves that dominated t..."
+      ]
+    },
+    {
+      "id": "S141",
+      "url": "https://www.neighborhoods.com/chandler-heights-citrus-queen-creek-az",
+      "title": "Chandler Heights Citrus - Queen Creek, AZ Homes for Sale & Real Estate",
+      "quotes": [
+        "This community dates back to 1965 and has continued to develop over the years.\n\n",
+        "), Single-Family Home\n\n**Age:** 1930 to 2023\n\n**Sq. Ft.:** 1100 to 4042 Sq. Ft.\n\n**Bedrooms:** 1 to 6 Bedrooms\n\n**Bathrooms:** 1 to 5 Bathrooms\n\n**Lot..."
+      ]
+    },
+    {
+      "id": "S142",
+      "url": "https://www.neighborhoods.com/chandler-heights-ranches-queen-creek-az",
+      "title": "Chandler Heights Ranches - Queen Creek, AZ Homes for Sale & Real Estate",
+      "quotes": [
+        "**Chandler Heights Ranches is a neighborhood in Queen Creek, Arizona**. ",
+        "This community dates back to 1980 and has continued to develop over the years.\n\n",
+        "), Single-Family Home\n\n**Age:** 1977 to 2022\n\n**Sq. Ft.:** 1100 to 4560 Sq. Ft.\n\n**Bedrooms:** 2 to 7 Bedrooms\n\n**Bathrooms:** 2 to 4 Bathrooms\n\n**Lot..."
+      ]
+    },
+    {
+      "id": "S143",
+      "url": "https://www.redfin.com/AZ/Queen-Creek/19321-E-Chandler-Heights-Rd-85142/home/27716587",
+      "title": "19321 E Chandler Heights Rd, Queen Creek, AZ 85142 - 4 beds/2 baths",
+      "quotes": [
+        "Irrigated Horse property in Ranchos Jardines AKA R...\n\n# 19321 E Chandler Heights Rd, Queen Creek, AZ 85142\n## About this home\nIrrigated Horse propert...",
+        "This charming 3-bedroom, 2-bathroom home with Den, built in 1986, is nestled on an expansive 1.345-acre parcel of irrigated land, providing ample spac...",
+        "One of the unique features of this property is its lack of HOA, allowing you the freedom to create your own haven without the restrictions often assoc...",
+        "Here, you have the freedom to raise horses, goats, chickens, and more - the possibilities are endless!\n\n"
+      ]
+    },
+    {
+      "id": "S144",
+      "url": "https://theveteransteam.com/sold-listing/detail/1110184113/18849-E-Chandler-Heights-Road-Queen-Creek-AZ",
+      "title": "18849 E Chandler Heights Road, Queen Creek, AZ 85142",
+      "quotes": [
+        "2.4 acre irrigated horse property in the highly desired Rancho Jardines neighborhood. ",
+        "18849 E Chandler Heights Road Queen Creek, AZ 85142\n\n# 18849 E Chandler Heights Road Queen Creek, AZ 85142\n$542,000\n\n$575,000\n\n3 Beds\n\n2 Baths\n\n2,223 ...",
+        "Arena with lights, irrigated pasture, fenced turnout area, and over 100 mature shade trees make this property very unique.\n\n"
+      ]
+    },
+    {
+      "id": "S145",
+      "url": "https://queencreekrealestatesite.com/communities/circle-g-homes-for-sale/",
+      "title": "Queen Creek Real Estate",
+      "quotes": [
+        "This community is located at **Chandler Heights** and Hawes Roads and has many custom and semi-custom homes and in general, lot sizes are around 1 acr...",
+        "This community is located at Chandler Heights and Hawes Roads and has many custom and semi-custom homes and in general, lot sizes are around 1 acre or...",
+        "Most of the lots  in Circle G are flood- irrigated which is an affordable way to water a large pasture. With these larger lot homes, you will see hors..."
+      ]
+    },
+    {
+      "id": "S146",
+      "url": "https://www.homesbymarco.com/subdivisions/chandler-heights-citrus-in-queen-creek-az",
+      "title": "Chandler Heights Citrus subdivision in Queen Creek, AZ - Homes for Sale",
+      "quotes": [
+        "**Chandler Heights Citrus is a single-family home community in Queen Creek, Arizona, built between 1930 and 2026**. "
+      ]
+    },
+    {
+      "id": "S147",
+      "url": "https://www.homes.com/queen-creek-az/chandler-heights-citrus-neighborhood/",
+      "title": "Chandler Heights Citrus, Queen Creek Real Estate & Homes for Sale - Homes.com",
+      "quotes": [
+        "An unbelievable property sitting on almost 1.5 acres w/ **irrigation, horse privileges**, & NO HOA!\n\n"
+      ]
+    },
+    {
+      "id": "S148",
+      "url": "https://hometownhawk.com/neighborhoods/arizona/queen-creek/chandler-heights-citrus/",
+      "title": "Chandler Heights Citrus • Arizona's Hometown Hawk",
+      "quotes": [
+        "The area maintains a more open and less densely developed feel, with **dirt roads** and mature trees contributing to its distinctive country atmospher..."
+      ]
+    },
+    {
+      "id": "S149",
+      "url": "https://www.compass.com/homedetails/18605-E-Chandler-Heights-Rd-Queen-Creek-AZ-85142/ZOY7I_pid/",
+      "title": "18605 E Chandler Heights Rd, Queen Creek, AZ 85142",
+      "quotes": [
+        "**Rare Irrigated Horse Property** with large pastures, 4 large covered stalls, full size lighted arena, plenty of room horses, cattle, livestock. "
+      ]
+    },
+    {
+      "id": "S150",
+      "url": "https://queencreekrealestatesite.com/communities/ironwood-crossing/",
+      "title": "Queen Creek Real Estate",
+      "quotes": [
+        "1149 W BEECH TREE Avenue Queen Creek, AZ 85140 **IRONWOOD CROSSING UNIT 4B Subdivision** · 42163 N WOLLEMI Street Queen Creek, AZ 85140 **IRONWOOD CRO...",
+        "# Ironwood Crossing\n## Ironwood Crossing Homes for Sale in Queen Creek (click here for listings)\nIronwood Crossing is an absolutely wonderful, family ...",
+        "There is also a state-of-the-art aquatics cen ter that has a splash pad for smaller children and an **almost 7000 square foot, heated pool**, for year..."
+      ]
+    },
+    {
+      "id": "S151",
+      "url": "https://www.neighborhoods.com/ironwood-crossing-queen-creek-az",
+      "title": "Ironwood Crossing - Queen Creek, AZ Homes for Sale & Real Estate",
+      "quotes": [
+        "The majority of residences in this community are single-family homes that were built between 1998 and 2016. There are roughly six pocket neighborhoods...",
+        "The majority of residences in this community are single-family homes that were built between 1998 and 2016. "
+      ]
+    },
+    {
+      "id": "S152",
+      "url": "https://www.yourvalley.net/stories/queen-creek-council-oks-annexation-includes-ironwood-crossing-homes,82151",
+      "title": "Queen Creek council OKs annexation, includes Ironwood Crossing homes - Daily Independent",
+      "quotes": [
+        "The agreement with Fulton Homes allows the town to annex about 601 residential lots within the Ironwood Crossing master-planned community.\n\n"
+      ]
+    },
+    {
+      "id": "S153",
+      "url": "https://nextdoor.com/neighborhood/ironwoodcrossing--queen-creek--az/",
+      "title": "Ironwood Crossing, Queen Creek",
+      "quotes": [
+        "## Nearby neighborhoods\n\n## Nearby neighborhoods\n\nPecan Creek\n\nPecan Creek South\n\nVillages at Queen Creek",
+        "**Ironwood Crossing is a neighborhood north-west of Pecan Creek and north-east of Villages at Queen Creek in Queen Creek**.\n\n",
+        "Nextdoor Neighbors in Ironwood Crossing rate their top interests as home improvement & diy, dogs, gardening & landscape, walking, hiking & trails, coo..."
+      ]
+    },
+    {
+      "id": "S154",
+      "url": "https://worldofarizona.com/queen-creek/ironwood-crossing/",
+      "title": "Ironwood Crossing",
+      "quotes": [
+        "Malone Estates Neighborhood In Queen Creek, AZ\n\nMalone Estates\n\n0.87 miles\n\nMalone Place Parke\n\nOvation at Meridian Neighborhood In Queen Creek, AZ\n\nO..."
+      ]
+    },
+    {
+      "id": "S155",
+      "url": "https://www.trulia.com/home/1246-w-spine-tree-ave-queen-creek-az-85140-247806033",
+      "title": "1246 W Spine Tree Avenue, QUEEN CREEK, AZ 85140",
+      "quotes": [
+        "# 1246 W Spine Tree Avenue QUEEN CREEK, AZ 85140\n## $625,000\n6 Beds\n\nHOA\n\nBuilding Details Builder Name: Fulton\n\nHOA\nHOA Fee Includes: Maintenance Gro..."
+      ]
+    },
+    {
+      "id": "S156",
+      "url": "https://www.livinginthephoenixsuburbs.com/blog/underrated-phoenix-se-southeast-valley-neighborhoods",
+      "title": "5 Underrated Phoenix Southeast Valley Neighborhoods",
+      "quotes": [
+        "Construction started in 2008 and wrapped up around 2023, so it is not the newest thing on the market anymore.\n\n",
+        "The trees are grown in. The landscaping is mature. The parks are being used. ",
+        "The trees are grown in. The landscaping is mature. ",
+        "It sits near the Queen Creek and San Tan Valley border around Ironwood and E Ocotillo Rd. "
+      ]
+    },
+    {
+      "id": "S157",
+      "url": "https://openshawrealestategroup.com/blog/ironwood-crossing-a-queen-creek-community-guide",
+      "title": "Ironwood Crossing: A Queen Creek Community Guide",
+      "quotes": [
+        "Home range: Recent listings span compact three-bedroom plans up to larger five-bedroom homes.\n\n"
+      ]
+    },
+    {
+      "id": "S158",
+      "url": "https://www.redfin.com/AZ/San-Tan-Valley/1087-W-Empress-Tree-Ave-85140/home/45499983",
+      "title": "1087 W Empress Tree Ave, San Tan Valley, AZ 85140",
+      "quotes": [
+        "# 1087 W Empress Tree Ave, San Tan Valley, AZ 85140\n## Schools\nIronwood Crossing, located between E Ocotillo Rd and E Queen Creek Rd, is a master-plan...",
+        "**Ironwood Crossing**, located between E Ocotillo Rd and E **Queen Creek** Rd, is a master-planned and suburban Queen Creek neighborhood with pocket p..."
+      ]
+    },
+    {
+      "id": "S159",
+      "url": "https://www.highgarden-phoenix.com/queen-creek/ironwood-crossing-homes",
+      "title": "Ironwood Crossing Queen Creek Arizona Homes For Sale",
+      "quotes": [
+        "**HOA fee includes sewer**!\n\n"
+      ]
+    },
+    {
+      "id": "S160",
+      "url": "https://www.queencreekhousing.com/community/id/1875069/area/Ironwood%20Crossings/",
+      "title": "Ironwood Crossings - Queen Creek AZ Homes and Real Estate",
+      "quotes": [
+        "The neighborhood features a master plan which includes 20 parks. Within these parks are basketball courts, ramadas, bbq’s, and tot lots with shade str...",
+        "# Ironwood Crossings\nIronwood Crossing is a Fulton Homes community at the corner of Signal Butte and Ironwood roads. The community in Pinal County, ho..."
+      ]
+    },
+    {
+      "id": "S161",
+      "url": "https://arizonasandandgravel.com/Servicing-Area/Queen-Creek-Arizona",
+      "title": "Queen Creek Landscaping Supply",
+      "quotes": [
+        "Order bulk materials for Queen Creek desert landscaping, gravel driveways, horse properties, paver installs, drainage control, and contractor-grade si..."
+      ]
+    },
+    {
+      "id": "S162",
+      "url": "https://www.argohomesaz.com/queen-creek/ironwood-crossing/",
+      "title": "Homes for sale Ironwood Crossing - Search all homes for sale Queen Creek",
+      "quotes": [
+        "All of this in a vibrant Queen Creek community loaded with amenities, **21 parks, 2 heated pools**, splash pad, frisbee golf, bocce ball, pickle ball,...",
+        "Step through the **private gated courtyard** into an expansive, open-concept interior designed for modern entertaining.\n\n",
+        "Step through the private gated courtyard into an expansive, open-concept interior designed for modern entertaining.\n\n"
+      ]
+    },
+    {
+      "id": "S163",
+      "url": "https://www.findazvalleyhomes.com/homes-for-sale-in-ironwood-crossing-in-san-tan-valley-az/",
+      "title": "Ironwood Crossing Homes for Sale",
+      "quotes": [
+        "Nestled in Ironwood Crossing, this beautiful residence welcomes you with a 3-car garage, RV gate, and gated courtyard.\n\n"
+      ]
+    },
+    {
+      "id": "S164",
+      "url": "https://moxleycollective.com/neighborhoods/ironwood-crossing-queen-creek-az",
+      "title": "Ironwood Crossing Queen Creek AZ",
+      "quotes": [
+        "Yes — Ironwood Crossing **continues to have active new construction phases**.\n\n",
+        "New Construction Active (verify)\n\n## Active New Construction Still Underway\nUnlike many mature Queen Creek master plans that have been fully built out...",
+        "## One of Queen Creek’s Best HOA Pool Complexes\n\n## Queen Creek / Gilbert Border — SE Valley Connectivity\n\n## Ironwood Crossing Queen Creek AZ — Frequ..."
+      ]
+    },
+    {
+      "id": "S165",
+      "url": "https://golfat55.com/encanterra/",
+      "title": "Encanterra, a Trilogy Resort Community, Queen Creek AZ",
+      "quotes": [
+        "# Encanterra by Trilogy\n## Encanterra, by Trilogy\n\nBehind the massive wooden gates, Encanterra offers two lifestyle neighborhoods:\n\n- **Encanterra**, ...",
+        "There are also several neighborhoods of “villa” style townhomes, that offer a lock-and-leave, low maintenance lifestyle, but still have all of the upg...",
+        "### Real Estate at Encanterra\n\nIn the non-age restricted neighborhoods, you can find one and two-level homes, whereas the 55+ neighborhoods are all si...",
+        "The area near Encanterra continues to develop at warp speed!\n\n"
+      ]
+    },
+    {
+      "id": "S166",
+      "url": "https://worldofarizona.com/neighborhoods/queen-creek/encanterra/",
+      "title": "Encanterra",
+      "quotes": [
+        "The community is divided into an all-ages section and the 55+ Trilogy at Encanterra, but the entire development radiates an atmosphere of upscale leis..."
+      ]
+    },
+    {
+      "id": "S167",
+      "url": "https://www.legacyrealestateteam.com/blog/living-in-encanterra-queen-creek-az/",
+      "title": "Living In Encanterra Queen Creek, AZ",
+      "quotes": [
+        "Don’t miss our Top 5 Neighborhoods in Queen Creek feature, where Encanterra goes head-to-head with **Hastings Farms, Cortina, and The Pecans**.\n\n",
+        "- Higher HOA and club dues than typical Queen Creek communities.\n",
+        "\",\n\nEncanterra features multiple gated entrances providing enhanced privacy and security for residents across its all-ages and 55+ neighborhoods.\"\n\n",
+        "Located along the border of Queen Creek and San Tan Valley, this award-winning Shea Homes community redefines resort-style living in the East Valley —..."
+      ]
+    },
+    {
+      "id": "S168",
+      "url": "https://www.qcazhomes.com/homes/listing/ArizonaRegional/7061594/Queen-Creek/36106-N-DESERT-TEA-Drive",
+      "title": "Spacious Homes for Sale",
+      "quotes": [
+        "# 36106 N DESERT TEA Drive\nQueen Creek, AZ 85140\n\nSingle Family Residence|Sold 08/28/2026\n\n2\n\nBeds\n\n2\n\nTotal Baths\n\nFull Baths\n\n1,321\n\nSqFt\n\n$274\n\n/Sq...",
+        "Designed for effortless lock-and-leave living, **landscaping is included** so you can spend more time enjoying the lifestyle. "
+      ]
+    },
+    {
+      "id": "S169",
+      "url": "https://www.remax-sedona-az.com/listings/view/332-e-bracciano-avenue-san-tan-valley-az-real-estate-encanterra-cc-7070611.html",
+      "title": "Encanterra Cc in Queen Creek",
+      "quotes": [
+        "3 Beds · 3.00 Total Baths · **2,343 SqFt** · **2023 Year Built** · 0.15 Acres · 3 years Est Age · MLS# 7070611 · Residential · Single Family Residence...",
+        "#### Association Fees / Info\n#### Agriculture / Farm\n\n**Hoa Includes:**  Maintenance Grounds, Street Maint\n\n**Community Features:**  Pool, Golf, Pickl..."
+      ]
+    },
+    {
+      "id": "S170",
+      "url": "https://www.findazvalleyhomes.com/golf-course-homes-for-sale-in-queen-creek-arizona/",
+      "title": "Golf Course Homes for Sale in Queen Creek Arizona",
+      "quotes": [
+        "Welcome to Encanterra Golf & Country Club, where serene golf course & lake views guide you to this like-new 2020, open-concept, move-in ready home!\n\n",
+        "This elegant Alora model with CASITA offers over 2,900 square feet of refined living space on an expansive 11,500 sq ft golf course lot, perfectly pos...",
+        "Outside, relax beneath the covered patio or host friends in the beautiful Arizona sunshine, surrounded by pristine desert landscaping and resort-inspi..."
+      ]
+    },
+    {
+      "id": "S171",
+      "url": "https://jome.com/community/az/212060-encanterra-a-trilogy-resort-community-by-shea-homes-queen-creek-az",
+      "title": "Encanterra® a Trilogy® Resort Community, Queen Creek, AZ - Community by Shea Homes - Jome",
+      "quotes": [
+        "Encanterra® a Trilogy® Resort Community homes size range from **1,342 to 2,758 square feet** on various lot sizes. "
+      ]
+    },
+    {
+      "id": "S172",
+      "url": "https://www.55places.com/arizona/communities/encanterra",
+      "title": "Encanterra® - 55+ Community in Queen Creek, Arizona",
+      "quotes": [
+        "**Encanterra® in Queen Creek, Arizona is a 55+ neighborhood** located within the master-planned community of Encanterra® Country Club.\n\n"
+      ]
+    },
+    {
+      "id": "S173",
+      "url": "https://heatherarizonarealtor.com/2026/04/21/best-55-communities-in-the-east-valley-arizona-2026-resort-living-at-its-finest",
+      "title": "Your Next Chapter Starts Here — 55+ Communities in the East Valley Arizona 2026 - Heather Seegmiller",
+      "quotes": [
+        "The community is fully gated and guard-secured.\n\n"
+      ]
+    },
+    {
+      "id": "S174",
+      "url": "https://www.evrealestate.com/en/shops/scottsdale/properties/our-listings/105-ATOLE-Queen%20Creek-AZ-85140-ArizonaRegional-7097149",
+      "title": "105 E ATOLE Court, Queen Creek, AZ, 85140, US",
+      "quotes": [
+        "## Listing Highlights\n- Property Type Residential\n- Property Subtype Single Family Residence\n- Association Yes\n- Association Fee $1,545.56/Quarter\n- Y..."
+      ]
+    },
+    {
+      "id": "S175",
+      "url": "https://www.azeastvalleyhomesforsale.com/homedetails/az/queen-creek/azregional-20260316025828077353000000-azregional/36154-n-puente-alto-ave-queen-creek-az-85140",
+      "title": "36154 N Puente Alto Ave, Queen Creek AZ 85140 Home for Sale",
+      "quotes": []
+    },
+    {
+      "id": "S176",
+      "url": "https://www.lovingphoenixrealty.com/for-sale/queen-creek/golf-course-homes-sale-queen-creek-az/",
+      "title": "Golf Course Homes for Sale in Queen Creek, AZ",
+      "quotes": [
+        "Nestled on the 15th hole of Encanterra Golf & Resort Club in Queen Creek, this home boasts breathtaking views, stunning sunsets, and a front-row seat ..."
+      ]
+    },
+    {
+      "id": "S177",
+      "url": "https://www.findazvalleyhomes.com/retirement-community-homes-for-sale-in-queen-creek-arizona/",
+      "title": "55+ Active Adult Retirement Community Homes for Sale in...",
+      "quotes": [
+        "Upon entering the gates of Encanterra Country Club, expansive golf course views, swaying palms and sparkling lakes welcome you to this like-new, move-..."
+      ]
+    },
+    {
+      "id": "S178",
+      "url": "https://www.azdreamhomeproperties.com/queen-creek-az-homes-for-sale/",
+      "title": "Queen Creek, AZ Real Estate",
+      "quotes": [
+        "Enjoy a private foyer entrance, custom lighting, and low-maintenance landscaping with high-quality artificial turf and desert-friendly plants.\n\n"
+      ]
+    },
+    {
+      "id": "S179",
+      "url": "https://www.argohomesaz.com/queen-creek/encanterra/",
+      "title": "Homes for Sale Encanterra- Search all homes for sale in Queen Creek AZ",
+      "quotes": [
+        "This refined, nearly-new Captivate sits on a generous **7,722 sq ft golf-course lot**, with breathtaking mountain and fairway views.\n\n"
+      ]
+    },
+    {
+      "id": "S180",
+      "url": "http://www.encanterragolf.com/encanterra/images/content/golf_guest_information_sheet.pdf",
+      "title": "Encanterragolf",
+      "quotes": [
+        "The easiest route\n\nfrom most areas of the Valley is Interstate 60 East and then South on Ironwood Road. "
+      ]
+    }
+  ],
+  "research": {
+    "zips": [
+      "85140",
+      "85142",
+      "85143"
+    ],
+    "suburbs": [
+      {
+        "name": "Gilbert",
+        "slug": "gilbert-az",
+        "neighbors": [
+          "mesa-az",
+          "chandler-az",
+          "san-tan-valley",
+          "chandler-heights"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Haboob dust storms move through Gilbert during monsoon season.",
+            "implication": "Expect heavy dust buildup on window sills, blinds, and HVAC filters after storms, requiring extra dusting and filter attention."
+          },
+          {
+            "copySafe": true,
+            "condition": "Many Gilbert neighborhoods are gated, HOA-governed master-planned communities such as Power Ranch, Seville, Val Vista Lakes and The Islands.",
+            "implication": "Cleaning crews need to plan for gate access codes and follow HOA vendor/guest rules when servicing these communities."
+          },
+          {
+            "copySafe": false,
+            "condition": "Median household income in Gilbert is $122,551 per year.",
+            "implication": "Higher household incomes in the area support demand for recurring professional cleaning services."
+          }
+        ],
+        "subdivisions": [
+          "Morrison Ranch",
+          "Downtown Gilbert (Heritage District)",
+          "Power Ranch",
+          "Layton Lakes",
+          "Val Vista Lakes",
+          "Agritopia",
+          "Seville",
+          "The Islands"
+        ],
+        "housingCharacter": "Gilbert homes have a median construction year of 2003 and a median size of about 2,121 square feet, and most remaining new construction is concentrated in southeast parcels near the Queen Creek border."
+      },
+      {
+        "name": "Mesa",
+        "slug": "mesa-az",
+        "neighbors": [
+          "gilbert-az",
+          "chandler-az",
+          "apache-junction-az",
+          "gold-canyon-az"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Monsoon-season haboobs send giant dust walls rolling across the Mesa landscape.",
+            "implication": "Homes need prompt dusting of sills, ceiling fans, and entry floors after dust storms."
+          }
+        ],
+        "subdivisions": [
+          "Eastmark",
+          "Las Sendas",
+          "Red Mountain Ranch",
+          "Hawes Crossing",
+          "Dobson Ranch",
+          "Augusta Ranch",
+          "Kleinman Park",
+          "Leisure World",
+          "The Estates"
+        ],
+        "housingCharacter": ""
+      },
+      {
+        "name": "Chandler",
+        "slug": "chandler-az",
+        "neighbors": [
+          "gilbert-az",
+          "mesa-az",
+          "sun-lakes-az",
+          "chandler-heights"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Hard Valley water, lake-area mineral spray, heavy pollen, and desert dust are present in Chandler.",
+            "implication": "Windows and screens get dirty fast and need frequent cleaning to remove mineral spotting, pollen film and dust buildup."
+          },
+          {
+            "copySafe": true,
+            "condition": "Monsoon-season haboobs (massive dust walls) move through Chandler.",
+            "implication": "Homes accumulate fine dust on window sills, floors and surfaces after each storm, requiring extra wipe-downs following monsoon events."
+          },
+          {
+            "copySafe": true,
+            "condition": "Chandler has an HOA lakeside community with roughly 120 waterfront homes requiring coordination with waterways maintenance providers.",
+            "implication": "Lakeside homes need extra attention to mineral deposits and organic residue near water features, and scheduling may need to coordinate with waterway maintenance teams."
+          },
+          {
+            "copySafe": true,
+            "condition": "Desert shade trees are planted across Chandler and require ongoing trimming and canopy care.",
+            "implication": "Leaf litter and tree debris from maintained shade trees can accumulate on patios and exteriors, requiring regular debris removal during cleaning visits."
+          }
+        ],
+        "subdivisions": [
+          "Ocotillo",
+          "Clemente Ranch",
+          "Arrowhead Meadows",
+          "Fulton Ranch",
+          "Crescent Falls",
+          "Cooper Commons",
+          "Andersen Springs",
+          "Circle G Ranches",
+          "Layton Lakes",
+          "Sun Groves",
+          "Earnhardt Ranch"
+        ],
+        "housingCharacter": "Chandler's housing stock has a median construction year of about 1997, with properties ranging from homes built as early as 1952 to new construction, and the majority built in the early-to-mid 2000s; homes average roughly 2,250 to 2,280 square feet, mostly one- or two-story, and many master-planned communities and newer subdivisions carry HOA fees."
+      },
+      {
+        "name": "San Tan Valley",
+        "slug": "san-tan-valley",
+        "neighbors": [
+          "gilbert-az",
+          "apache-junction-az",
+          "chandler-heights",
+          "encanterra"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "San Tan Valley's open terrain creates severe dust problems from March through June.",
+            "implication": "Homes need more frequent dusting and window cleaning during the spring dust season."
+          },
+          {
+            "copySafe": true,
+            "condition": "San Tan Valley experiences haboob dust storms that sweep through the area.",
+            "implication": "Haboobs coat homes in dust, requiring extra cleaning of window sills, floors, and surfaces after storms."
+          }
+        ],
+        "subdivisions": [
+          "Johnson Ranch",
+          "San Tan Heights",
+          "Copper Basin",
+          "Circle Cross Ranch",
+          "Pecan Creek",
+          "Rancho Bella Vista",
+          "Skyline Ranch",
+          "Soleo"
+        ],
+        "housingCharacter": "Most San Tan Valley homes were built in the early 2000s (median year built 2005, roughly 2,063 sq ft), with many established communities dating from 1998 to 2012; some areas offer large lots with no HOA, and newer single-family subdivisions continue to be built on open desert terrain."
+      },
+      {
+        "name": "Apache Junction",
+        "slug": "apache-junction-az",
+        "neighbors": [
+          "mesa-az",
+          "san-tan-valley",
+          "gold-canyon-az",
+          "encanterra"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Monsoon-season dust storms are common in Apache Junction.",
+            "implication": "Homes accumulate wind-blown dust quickly, requiring more frequent dusting, window cleaning, and attention to window sills and ceiling fans."
+          },
+          {
+            "copySafe": false,
+            "condition": "Flash flooding can impact low-lying roads and washes during storms.",
+            "implication": "Scheduling and site access for cleaning visits may need to account for temporary flooding and road washouts after storms."
+          },
+          {
+            "copySafe": true,
+            "condition": "Homeowners favor low-water, xeriscaped yards with artificial turf, rock, and desert landscaping to handle the heat and dust.",
+            "implication": "Dust and grit from rock and decomposed-granite yards gets tracked indoors, increasing the need for entryway and floor cleaning."
+          },
+          {
+            "copySafe": true,
+            "condition": "The Superstition Mountains and their extensive trail system sit directly behind many homes, and residents hike the trails weekly.",
+            "implication": "Trail dust and dirt get tracked into homes regularly, adding to floor and entryway cleaning needs."
+          },
+          {
+            "copySafe": false,
+            "condition": "Much of Apache Junction, especially older single-family and manufactured-home subdivisions, has no HOA or only loose HOA rules, and newer subdivisions have less restrictive HOAs than Gilbert or Chandler.",
+            "implication": "Fewer HOA restrictions mean more flexibility for scheduling, parking service vehicles, and working in these neighborhoods."
+          }
+        ],
+        "subdivisions": [
+          "Goldfield Ranch",
+          "Radiance at Superstition Vistas",
+          "Superstition Vistas",
+          "Blossom Rock",
+          "Superstition Vista",
+          "Portalis",
+          "Apache Villa",
+          "Meridian Manor",
+          "Bel Agave",
+          "Sunrise RV Resort",
+          "Superstition Foothills",
+          "Sun Valley"
+        ],
+        "housingCharacter": "Homes in Apache Junction are generally older than much of the East Valley, with a median construction year of about 1994–1998 and roughly 45% built between 1990 and 2000, alongside smaller shares from the 1980s and earlier decades. Many properties are single-family or manufactured homes, and older single-family and manufactured-home subdivisions typically carry no HOA or only loose restrictions."
+      },
+      {
+        "name": "Gold Canyon",
+        "slug": "gold-canyon-az",
+        "neighbors": [
+          "mesa-az",
+          "apache-junction-az",
+          "san-tan-valley",
+          "encanterra"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Many Gold Canyon neighborhoods are gated golf-course or 55+ age-restricted communities such as MountainBrook Village and Superstition Mountain.",
+            "implication": "Cleaning crews need gate codes or HOA-coordinated access arranged before they can reach the home for a visit."
+          },
+          {
+            "copySafe": true,
+            "condition": "Some home lots in Gold Canyon range from 63,000 to 109,000 square feet.",
+            "implication": "Larger properties mean more patio, driveway and hardscape surface area for a cleaning service to cover."
+          }
+        ],
+        "subdivisions": [
+          "Superstition Foothills",
+          "Peralta Trail Estates",
+          "Peralta Canyon",
+          "MountainBrook Village",
+          "Superstition Mountain"
+        ],
+        "housingCharacter": "Gold Canyon homes include gated golf-course communities such as Superstition Mountain, Superstition Foothills, and Peralta Trail Estates alongside the 55+ active-adult MountainBrook Village, with established neighborhoods like Hermosa Hills built between 1988 and 2007 and some lots as large as 109,000 square feet."
+      },
+      {
+        "name": "Sun Lakes",
+        "slug": "sun-lakes-az",
+        "neighbors": [
+          "chandler-az",
+          "gilbert-az",
+          "chandler-heights"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Three of the five Sun Lakes neighborhoods (Palo Verde, Ironwood, and Oakwood) have 24/7 guard gates, while Cottonwood and Sun Lakes Country Club are non-gated.",
+            "implication": "Cleaning crews need to arrange gate clearance or resident sponsorship for guarded neighborhoods, while non-gated neighborhoods allow direct access."
+          },
+          {
+            "copySafe": true,
+            "condition": "Sun Lakes' Riggs Road position places it close to the agricultural-fringe character of southeast Chandler and Queen Creek.",
+            "implication": "Proximity to adjacent farmland can increase dust and dirt tracked into homes, requiring more frequent exterior and window cleaning."
+          }
+        ],
+        "subdivisions": [
+          "Sun Lakes Country Club",
+          "Cottonwood",
+          "Palo Verde",
+          "Ironwood",
+          "Oakwood"
+        ],
+        "housingCharacter": "Sun Lakes is a 55+ active adult master-planned community of about 9,960 homes, offering single-family homes, attached villas, townhomes and manufactured homes ranging roughly from 1,000 to 3,500 square feet, with resale listings averaging about 1,932 square feet."
+      },
+      {
+        "name": "Chandler Heights",
+        "slug": "chandler-heights",
+        "neighbors": [
+          "gilbert-az",
+          "san-tan-valley",
+          "chandler-az",
+          "sun-lakes-az"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Large irrigated horse properties with flood irrigation on many lots",
+            "implication": "Tracked-in mud, hay and dirt from pastures and flood-irrigated yards mean more frequent floor and entryway cleaning."
+          },
+          {
+            "copySafe": true,
+            "condition": "Dirt roads and a more open, less densely developed rural character",
+            "implication": "Homes near unpaved roads accumulate dust indoors faster and need more frequent dusting and window cleaning."
+          }
+        ],
+        "subdivisions": [
+          "Chandler Heights Citrus",
+          "Chandler Heights Ranches",
+          "Ranchos Jardines",
+          "Circle G"
+        ],
+        "housingCharacter": ""
+      },
+      {
+        "name": "Encanterra",
+        "slug": "encanterra",
+        "neighbors": [
+          "san-tan-valley",
+          "gold-canyon-az",
+          "apache-junction-az"
+        ],
+        "conditions": [
+          {
+            "copySafe": true,
+            "condition": "Encanterra is fully gated with multiple guard-secured entrances.",
+            "implication": "Cleaning crews need advance scheduling or gate codes arranged with residents or the community gatehouse to reach homes."
+          },
+          {
+            "copySafe": true,
+            "condition": "Many homes sit on golf-course or lake-view lots within the Encanterra Golf & Country Club grounds.",
+            "implication": "Irrigation overspray and lawn clippings from adjacent golf turf and lakes can add to window, patio and exterior grime, calling for extra attention during cleanings."
+          },
+          {
+            "copySafe": true,
+            "condition": "Villa-style homes offer lock-and-leave living with landscaping included by the community.",
+            "implication": "Exterior yard upkeep is typically handled outside the cleaning contract, so service can focus on interior cleaning for these units."
+          }
+        ],
+        "subdivisions": [
+          "Trilogy at Encanterra"
+        ],
+        "housingCharacter": "Encanterra is a gated, golf-and-country-club master-planned community with both 55+ and all-ages neighborhoods; homes range from about 1,342 to 2,758 square feet, including single-level homes in the age-restricted sections, one- and two-level homes in the non-age-restricted neighborhoods, and villa-style townhomes built for low-maintenance, lock-and-leave living."
+      }
+    ],
+    "conditions": [
+      {
+        "copySafe": true,
+        "condition": "Hot desert climate (Köppen BWh) with long extremely hot summers (~3.8 months, daily highs above 97°F, July average high 104°F/low 80°F) and mild winters (January average low 42°F, hard freezes rare)",
+        "implication": "Drives near-universal, year-round central AC use so HVAC vents and ceiling fans run constantly and need regular dusting; homeowners keep the house sealed up for months, concentrating dust and pet hair indoors rather than it blowing back outside."
+      },
+      {
+        "copySafe": true,
+        "condition": "Monsoon season (mid-June through September, NWS dates June 15–Sept 30) brings strong winds and dust storms, including haboobs that can coat window sills, ceiling fans and entry floors overnight",
+        "implication": "A single storm event can require an unscheduled deep-dust visit covering sills, fans, floors, and blinds."
+      },
+      {
+        "copySafe": true,
+        "condition": "Monsoon season brings humidity spikes, and a leak left wet for 48 hours is enough to start mold/mildew growth even in the desert",
+        "implication": "The brief humidity spike is enough to encourage mold/mildew around any damp spot such as shower corners or under sinks that wouldn't be an issue the rest of the year."
+      },
+      {
+        "copySafe": true,
+        "condition": "Winters are mild, with hard freezes (28°F or below) rare, happening only every couple of years on average",
+        "implication": "There's no real 'closed house' winter season the way colder climates have — dust and outdoor debris keep coming in nearly year-round, just at a lower intensity than summer/monsoon months."
+      },
+      {
+        "copySafe": true,
+        "condition": "Very hard water — the Town lists hardness at roughly 6 to 17 grains per gallon (anything above 10.5 counts as very hard), with other local sources citing 18 to 22 gpg, among the hardest in the East Valley",
+        "implication": "Shower glass, faucets, and chrome fixtures develop mineral spotting and scale fast, often faster than owners expect, so glass and fixture de-scaling needs to be a standing line item rather than an occasional extra."
+      },
+      {
+        "copySafe": true,
+        "condition": "Hard water from sprinklers or irrigation systems leaves mineral deposits (white streaks/spots) on stucco, siding, or concrete",
+        "implication": "Exterior-adjacent surfaces like patio doors and window sills facing sprinklers can pick up the same white mineral spotting seen on interior fixtures."
+      },
+      {
+        "copySafe": true,
+        "condition": "Predominantly newer-build housing stock (median construction year 2012; building stock concentrated in the 2000s–2010s), with sand-finish stucco exteriors, tile roofing, and dual-pane windows as common standards",
+        "implication": "Exteriors are fairly uniform and durable, but many homes are now old enough (10–20+ years) that fixtures and grout lines are showing wear from the hard-water conditions."
+      },
+      {
+        "copySafe": true,
+        "condition": "Tile is the dominant flooring choice, often wood-look plank tile in main living areas with carpet reserved for bedrooms, and luxury vinyl plank (LVP) also appearing in newer spec homes",
+        "implication": "Large expanses of hard tile flooring mean grout lines are a major, recurring cleaning surface, and combined with hard water, grout haze/mineral buildup is a bigger recurring issue here than in carpet-heavy markets."
+      },
+      {
+        "copySafe": false,
+        "condition": "Homes are slab-on-grade with plumbing run through the slab and tile frequently set directly on it; extremely hard water accelerates corrosion of copper supply lines, and homes approaching 10–15 years old are reaching the age for accelerated water heater failure, pressure regulator issues, and pinhole leaks",
+        "implication": "Slab leaks and water-heater failures are common enough in homes of this age that a damp spot under tile or a musty corner may be worth flagging to a homeowner rather than just wiped and ignored."
+      }
+    ],
+    "mapEmbedUrl": null
+  },
+  "sections": {
+    "about.story": [
+      "Ivy Cleans started cleaning homes for Queen Creek, Arizona, residents in 2023. Our Queen Creek crew is four people, led by Camila. So far, we have cleaned 230 homes in Queen Creek. That number means a lot to us, because every one of those homes belongs to someone who let us in and trusted us with it.",
+      "Would you like Camila's crew to clean your Queen Creek home? Reach out to Ivy Cleans at any time and we'll talk through what you need. Your home could be the next one on our count."
+    ],
+    "suburb.mesa-az.homes": "The houses here range wider than most people expect. Dobson Ranch has older single-story homes on established streets, where decades of hard water have had time to work on fixtures and grout. Eastmark and Hawes Crossing are newer builds with open great rooms, wood-look plank tile running through the living areas, and carpet kept to the bedrooms. Up in Las Sendas and Red Mountain Ranch, larger homes mean long stretches of tile, tall windows, and more bathrooms to keep ahead of. Across most of Mesa, homes from the 2000s and 2010s are now old enough that grout lines are dulling and shower glass is clouding. We plan our time around that: grout haze and mineral buildup on tile floors get real attention on every visit.",
+    "suburb.mesa-az.intro": "Ivy Cleans offers residential house cleaning in Mesa, and you get a crew that shows up ready for desert dust and some of the hardest water in the East Valley. We've served Queen Creek since 2023, and our team of 4, led by Camila, has cleaned 230 homes in this market. Here the work is shaped by monsoon haboobs that can leave a fine layer of grit on every sill and fan blade overnight, so that's where we start.",
+    "suburb.mesa-az.local": "Monsoon haboobs are the big one. When a dust wall rolls through Mesa between mid-June and September, it pushes grit past door sweeps and window tracks and drops it on sills, ceiling fan blades, blinds, and the tile just inside the entry, and one storm can call for an extra visit. The same season brings humidity spikes, so we check shower corners and the cabinet under the sink for damp spots that could start mildew. Through the long summer, the AC runs for months with the house sealed, so dust and pet hair circulate indoors and settle on vents and fans. Hard water spots shower glass, chrome, and patio doors facing the sprinklers, and we descale those as a standing part of the job.",
+    "services.cards.window": "Window cleaning in Queen Creek starts with the back of the house. Large sliding doors and patio windows face pools and yards, so they collect pool splash, pet nose prints, and dust that blows in off open land. Low winter sun shows every streak. Our window cleaning covers panes, frames, screens, and the slider tracks that fill with sand, so your view of the yard comes back clear.",
+    "services.serviceIntro": [
+      "Queen Creek homeowners and renters can turn to Ivy Cleans for regular housekeeping, a thorough deep clean, or an empty-house cleaning before a move. We serve nearby areas too. Camila's crew arrives with its own supplies, using products suited to travertine, granite, and porcelain tile. Many local households leave early and commute long distances, so you can pick a weekly, biweekly, or monthly appointment, or arrange a single visit. A rental apartment and a large house on an acre lot get the same thorough work.",
+      "Dusting matters in Queen Creek because the desert keeps dust in the air most of the year, and monsoon storms push it through door seals and attic vents each summer. Fields, construction, and gravel yards add more. We dust ceiling fans, shutters, and high ledges first, then work down to the furniture.",
+      "Vacuuming matters here because grit from desert landscaping and dirt trails comes indoors on shoes, paws, and pool towels. Summer means more time inside with the AC running, and winter brings guests through the front door. We vacuum carpets, rugs, and tile edges, and get under the furniture where sand collects.",
+      "Queen Creek's hard water can leave chalky deposits around bathroom taps, shower doors, and drains in only a few days. We break down that scale, scrub grout and toilets, and disinfect handles and counters. That leaves a safe, healthy bathroom with fewer germs on the surfaces you touch.",
+      "Window cleaning matters here because dust storms coat the glass, and monsoon rain hitting that dust dries into a spotted film. Sprinklers leave hard water marks on the lower panes. We clean glass, sills, and tracks, so the desert light comes back in and the home feels brighter."
+    ],
+    "services.cards.dusting": "Dusting in a Queen Creek home is steady work. After a haboob rolls across the valley, a tan film shows up on window sills, picture frames, and the tops of kitchen cabinets, and the AC keeps circulating it all summer. Fan blades run most of the year and throw that buildup back into the room. Our dusting lifts it off with microfiber instead of spreading it, so there's less in the air you breathe.",
+    "services.cards.bathroom": "Bathroom cleaning in Queen Creek is mostly a fight with minerals. The local tap water carries enough calcium to crust a showerhead and cloud a glass door in short order, and dry desert air turns every splash into a spot. Our bathroom cleaning dissolves that buildup, polishes chrome, and scrubs tub surrounds and tile, then sanitizes the toilet and sink so the room is clean where it counts.",
+    "services.heroParagraphs": [
+      "Camila's Ivy Cleans crew does residential house cleaning in Queen Creek, Arizona. In houses, condos, apartments, and rental homes, we clean kitchens and bathrooms, mop tile, and vacuum carpets. We also remove the desert dust that gathers on fans, shutters, and sills. Our insured local team has worked here since 2023. We take on recurring visits, one-time deep cleans, and move-out cleaning for renters and sellers. By the end of our visit, counters are tidy, shower doors are free of mineral spots, the floors are done edge to edge, and your home is ready to live in.",
+      "Our Queen Creek crew is four people, led by Camila, and we've cleaned 230 homes in this market. Each of those got the same standard, whether it was a two-bedroom apartment or a five-bedroom stucco house with a casita and a pool. Before the visit, we tell you what's included. During it, if we find etched glass, stained grout, or anything that needs a closer look, we tell you rather than work around it. Then we finish the job and walk the rooms before we leave.",
+      "How much monsoon dust is on my ceiling fans? Can my shower glass come clean of those hard water spots? Will the house be ready before family arrives for the winter?",
+      "Call our professional house cleaning company today and request a quote for your Queen Creek home.",
+      "Call Ivy Cleans today, tell us about your house, and we'll put together an estimate for the work."
+    ],
+    "suburb.encanterra.homes": "Homes here run from about 1,342 to 2,758 square feet, a range our four-person crew, led by Camila, knows well. Trilogy at Encanterra is the 55+ side, where every house is single level and one long run of tile carries from the entry through the kitchen and living areas. The all-ages neighborhoods mix one- and two-level plans, and the villa-style townhomes are built for lock-and-leave living, with the community handling landscaping so our time goes entirely to the interior. Most went up in the 2000s and 2010s, with wood-look plank tile in the main rooms and carpet kept to the bedrooms. Now ten to twenty years in, grout and chrome fixtures are showing the hard water.",
+    "suburb.encanterra.intro": "Ivy Cleans offers residential house cleaning in Encanterra, with dusted vents and fans, clear shower glass, and tile floors cleaned down into the grout. We've served Queen Creek since 2023, and the gates here shape how we start. Every entrance is guard-secured, so before your first clean we arrange access with you or the community gatehouse and keep those details on file. That way the day of your appointment is spent inside your home, not sorting things out at the gate.",
+    "suburb.encanterra.local": "Many homes here sit on golf-course or lake-view lots in the Encanterra Golf & Country Club, and irrigation overspray from that turf leaves white mineral spots on patio doors and sills, so we work that glass and its tracks along with clippings carried in onto the tile. That mineral-heavy water quickly coats bathroom glass and taps, so across the 230 homes we've cleaned in this market, descaling has stayed a standing part of every visit. After a monsoon haboob coats sills, blinds, fans, and entry floors overnight, we can come out for a dust-down, and we check shower corners and under sinks, where that brief humidity spike lets mildew start. Year round, the AC never rests, so we dust vents and ceiling fans each time.",
+    "suburb.gilbert-az.homes": "The typical house here was built around 2003 and runs about 2,121 square feet, which means a lot of Gilbert homes have now passed twenty years. In Morrison Ranch, Agritopia and Layton Lakes that age shows in the bathrooms first, as chrome dulled by scale and grout gone dark along the paths everyone walks. Floors follow a familiar pattern: wood-look plank tile through the kitchen and great room, carpet in the bedrooms. That's a lot of grout per house, and we clean it line by line instead of mopping over it. New construction is mostly in the southeast parcels near the Queen Creek border, where luxury vinyl plank shows up more often. If you're moving into one, a move-in clean clears the builder dust off sills and shelves.",
+    "suburb.gilbert-az.intro": "Ivy Cleans provides residential house cleaning in Gilbert from ceiling fans down to tile grout. Our four-person crew, led by Camila, operates out of neighboring Queen Creek and has completed 230 local home visits since 2023. Gilbert's hard municipal water shapes every appointment here, spotting shower doors and kitchen faucets faster than homeowners expect, so mineral de-scaling is built into every visit.",
+    "suburb.gilbert-az.local": "A haboob rolling through Gilbert during monsoon season can leave a fine layer of grit on window sills, blinds and entry floors by morning, and it pulls into the HVAC return. After a big storm we work sills, fans and blinds by hand and check whether your filter needs changing. Many homes in Power Ranch, Seville, Val Vista Lakes and The Islands sit behind gates, so we keep your access code on file and follow your HOA's vendor rules. The rest of the year the AC runs nearly nonstop, the house stays sealed, and dust and pet hair stay inside, so vents and ceiling fans get attention every visit. Monsoon humidity also lets mildew start in damp shower corners and under sinks, so we check there.",
+    "services.cards.vacuuming": "Vacuuming carries a lot of the load in Queen Creek houses. Backyards here are often rock and decomposed granite, so fine sand rides in on sandals, kids' sneakers, and dogs coming in from the yard. It grinds into carpet fibers and gathers in the grout lines of large tile floors. Our vacuuming pulls it from rugs, stairs, and corners, which slows carpet wear and leaves floors clean underfoot.",
+    "suburb.chandler-az.homes": "Most Chandler homes went up in the early-to-mid 2000s, with a median build year around 1997, though a few date back to 1952 and new construction is still going in. In Ocotillo, Fulton Ranch, Clemente Ranch, and Cooper Commons, the house we walk into is usually one or two stories and about 2,250 square feet, with wood-look plank tile through the great room and carpet in the bedrooms. That means long runs of grout, and after a couple of decades of hard water the grout, shower doors, and chrome show it. We work haze out of grout lines and scale off fixtures without scrubbing tired finishes thinner. Newer spec homes often have luxury vinyl plank, which we clean with a lighter hand on water.",
+    "suburb.chandler-az.intro": "Book residential house cleaning in Chandler when you want clean tile floors, scrubbed baths, and tidy kitchens without spending your weekend on chores. Camila leads our four-cleaner local team, which has served 230 East Valley households since 2023. Hard water drives our checklist in Chandler, leaving white scale on shower glass, taps, and sprinkler-facing patio doors, so we de-scale fixtures on every stop.",
+    "suburb.chandler-az.local": "Windows and screens take the first hit in Chandler. Hard water, lake-area mineral spray, pollen, and desert dust leave a spotted film on glass that we clear often. After a monsoon haboob, fine dust coats sills, blinds, fans, and entry floors overnight, so we add a wipe-down pass after each storm. In the lakeside HOA community of roughly 120 waterfront homes, we watch for mineral deposits and organic residue near the water and coordinate with the waterways maintenance crews when needed. Shade trees drop leaves and debris on patios, which we clear during visits. Through 104°F Julys the AC never stops, so we dust vents and fans every visit, and monsoon humidity sends us checking shower corners and under sinks for mildew.",
+    "services.cards.upholstery": "Upholstery cleaning earns its place in Queen Creek, where sofas and sectionals sit in sunny great rooms and get heavy use through the long summer indoors. Fine dust works into the weave, and sunscreen, sweat, and pet hair from afternoons by the pool end up on cushions. Our upholstery cleaning vacuums seams and crevices and lifts everyday soil from the fabric, so your furniture looks fresh and feels good to sit on.",
+    "suburb.sun-lakes-az.homes": "About 9,960 homes make up Sun Lakes, and they aren't all one type. Single-family houses, attached villas, townhomes, and manufactured homes share the community, ranging from roughly 1,000 to 3,500 square feet, with resale listings averaging about 1,932. Whether you're in Palo Verde, Oakwood, or Sun Lakes Country Club, we plan your visit around your actual square footage, because a 1,000 square foot home and a 3,500 square foot home are very different jobs. Most houses we walk into have tile through the main living areas, often wood-look plank, with carpet kept to the bedrooms. That means long runs of grout. In homes that have lived with this water for years, faucets, shower glass, and grout lines carry mineral wear that takes patient work to lift.",
+    "suburb.sun-lakes-az.intro": "Our Queen Creek crew handles residential house cleaning in Sun Lakes with local gate procedures already mapped out. Before arriving at Palo Verde, Ironwood, or Oakwood, Camila's four-person team coordinates visitor clearance with you so the guardhouse expects us. In Cottonwood and Sun Lakes Country Club, we head straight to your door and deliver the same room-by-room residential clean.",
+    "suburb.sun-lakes-az.local": "Riggs Road puts Sun Lakes close to the farmland edge of southeast Chandler and Queen Creek, and that field dust lands on entry tile, patio door tracks, and window sills. Monsoon haboobs can coat sills, ceiling fans, and blinds overnight, which is when a one-off deep clean makes sense, and the brief humidity spike lets mildew start in a damp shower corner or under a sink. The AC runs most of the year with the house shut, so dust and pet hair stay inside and we dust vents and fan blades every visit. The water is very hard, and sprinkler overspray spots patio glass the same way it spots your shower. We've served Queen Creek since 2023, and after 230 homes in this market, de-scaling glass and chrome is routine for us.",
+    "service.deep-cleaning.local": "Hard water shapes every deep clean in Queen Creek. With local hardness ranging from 6 to 17 grains per gallon, chalky mineral scale collects around faucets, drains, and shower glass fast, so we de-scale fixtures on every deep visit as standard work. Wood-look plank tile across living spaces is the second priority: routine mopping spreads mineral haze into grout lines, and our team scrubs each line clear. Since 2023, our four-cleaner Queen Creek crew has completed 230 residential jobs from homes in Encanterra to East Valley houses in Mesa.",
+    "suburb.gold-canyon-az.homes": "Housing here ranges from the gated golf-course homes of Superstition Mountain, Superstition Foothills and Peralta Trail Estates to MountainBrook Village, the 55+ active-adult community. Some established streets were built between 1988 and 2007, so plenty of houses have well over a decade of hard water behind their faucets, shower doors and grout. Lots can stretch to 109,000 square feet, which means long driveways, wide patios and big sliding doors where desert grit comes in. Inside, wood-look plank tile usually covers the main living areas, with carpet kept to the bedrooms. On that much tile, grout lines are most of the job. We work them by hand where mineral haze has settled, and we treat de-scaling chrome and glass as part of a regular cleaning.",
+    "suburb.gold-canyon-az.intro": "We provide residential house cleaning in Gold Canyon, with a crew of 4 people led by Camila. Much of the work here starts before we touch a broom, because so many homes sit behind gates in golf-course and 55+ communities. We set up gate codes or HOA access with you ahead of the first visit. That way the crew arrives cleared and ready to start on your floors and fixtures, without waiting at the gate.",
+    "suburb.gold-canyon-az.local": "Gold Canyon's wide lots put expanses of patio, driveway, and desert hardscape right outside your doors, and monsoon winds from mid-June through September push fine grit straight indoors. One haboob can dust sills, fan blades, and entry tile overnight, making an extra deep-dust visit worthwhile after a major storm. Summer humidity also invites mildew in shower corners and under sinks, while months of sealed-up AC coat vents and ceiling fans and sprinklers spot patio glass. Our team plans every Gold Canyon cleaning around those exact desert conditions.",
+    "suburb.san-tan-valley.homes": "Most of the houses we clean here went up between 1998 and 2012, and the typical one is about 2,000 square feet. In Johnson Ranch, San Tan Heights, or Copper Basin you'll usually find sand-finish stucco outside and wood-look plank tile inside, through the great room and kitchen, with carpet kept for the bedrooms. After fifteen or twenty years of hard water, those grout lines often turn gray and hazy, so we scrub them, along with the scale on original faucets and shower doors, instead of mopping over them. Big no-HOA lots track in more yard dirt, and newer subdivisions on open desert bring luxury vinyl plank and fine construction dust that lingers after move-in day.",
+    "suburb.san-tan-valley.intro": "Ivy Cleans delivers room-by-room residential house cleaning in San Tan Valley with a four-person crew led by Camila. Active in the Queen Creek market since 2023 with 230 homes cleaned, our team tailors visits to the open desert surrounding local subdivisions. From March through June, windblown dust from vacant parcels coats sills, blinds, and baseboards, so spring visits focus heavily on detail dusting.",
+    "suburb.san-tan-valley.local": "From March through June, wind lifts dust off the open desert around San Tan Valley and pushes it through door gaps and window tracks, so sills, blinds, and glass need cleaning more often. When a haboob rolls through, entry floors and ceiling fans can wear a gray film by morning, and we work top down, fans and blinds before floors, so nothing falls on a clean surface. Through the long summer the AC runs nonstop with the house shut tight, which keeps dust and pet hair circulating indoors, so we dust vents and fan blades every visit. Monsoon humidity can start mildew in shower corners and under sinks, and the hard water leaves white spotting on glass and fixtures that we de-scale as routine.",
+    "service.airbnb-cleaning.local": "Short-term rental guests notice hard-water spots in the bathroom before almost anything else. Just a few stays in Queen Creek can leave shower doors hazy and faucets rimmed in white calcium, so every turnover includes fixture de-scaling before check-in. Monsoon dust storms create a second turnover risk by coating patio sliders, ceiling fans, and entry tile overnight; when a haboob hits between bookings, we schedule a targeted dust pass ahead of your next arrival. Our four-person crew, led by Camila, has serviced 230 local properties since 2023, including vacation rentals in Gold Canyon and short-term stays in Apache Junction.",
+    "suburb.chandler-heights.homes": "Homes in Chandler Heights Ranches, Ranchos Jardines, Circle G, and Chandler Heights Citrus mostly sit on big lots, with sand-finish stucco, tile roofs, and dual-pane windows, and a lot of them went up in the 2000s and 2010s. Inside, wood-look plank tile usually runs through the main living space with carpet kept to the bedrooms, and some newer spec homes have luxury vinyl plank instead. That much hard flooring means grout lines are a real job, and we work them on every visit. Many houses are now 10 to 20 years old, so the original faucets, shower doors, and grout are showing hard-water wear, and we treat those surfaces carefully so they come up clean without being scratched.",
+    "suburb.chandler-heights.intro": "Homeowners rely on Ivy Cleans for residential house cleaning in Chandler Heights on weekly, biweekly, or one-time schedules. Camila's four-person crew has cleaned 230 homes across the Queen Creek area since 2023, and visits out here start at the back entry. Flood-irrigated horse lots track mud, hay, and pasture grit indoors on boots and paws, so we give entryways and main floors extra attention.",
+    "suburb.chandler-heights.local": "Dirt roads and open land around Chandler Heights send fine dust indoors faster than paved streets do, and it settles on window sills, blinds, and glass, so we dust and wipe those more often. Through the long summer the AC runs constantly with the house sealed, and vents and ceiling fans gather dust and pet hair that we clear each visit. A monsoon haboob can coat sills, fans, and entry floors overnight, and a deep cleaning visit afterward clears it from the blinds down. That season's humidity also lets mildew start in shower corners and under sinks, so we check there. Very hard water spots shower glass and chrome fast, and sprinkler overspray leaves white marks on patio doors, so de-scaling is a standing part of our work.",
+    "service.standard-cleaning.local": "Queen Creek tap water ranks among the hardest in the East Valley, reaching up to 17 grains per gallon according to Town figures, so chrome and shower glass spot quickly after each rinse. Every recurring visit treats fixture de-scaling as a routine step instead of an occasional add-on. Most local homes run wood-look plank tile across main living areas, where hard-water mopping leaves a cloudy film in grout joints; we finish with a clean rinse so buildup never takes hold. Camila and her four-person team have cleaned 230 local residences since 2023 across town, neighborhoods in Gilbert, and homes in San Tan Valley.",
+    "suburb.apache-junction-az.homes": "We've served Queen Creek since 2023, cleaned 230 homes in this market, and the older houses here are their own kind of job. Our visits run from Goldfield Ranch and Sun Valley to Apache Villa and Meridian Manor, and much of it was built in the 1990s, with some streets older still. Single-family houses and manufactured homes share the area, many with no HOA or only loose rules, so carports, add-ons, and layouts change from lot to lot. Decades of hard water show in dulled faucets, clouded shower doors, and grout that has darkened with age. Manufactured homes often have vinyl wall panels and laminate counters, so we use cleaners that won't lift edges or leave film. In a home this age, a first deep cleaning pays off.",
+    "suburb.apache-junction-az.intro": "We clean houses, manufactured homes, and rentals across Apache Junction, and you get a home that's dusted, scrubbed, and mopped top to bottom by Camila and our crew of four. The Superstition Mountains sit right behind a lot of backyards here, and that shapes our work more than anything. Trail dust comes in on hiking boots, rock yards send grit through the front door, and a monsoon wind can leave a fine layer on every sill. We plan each visit around that dust.",
+    "suburb.apache-junction-az.local": "Dust is the main event here. Monsoon storms roll across the open desert and push fine grit past window seals, so sills, blinds, and ceiling fan blades can be gray the morning after. Rock and decomposed-granite yards add their own grit at every door, and weekly hikes in the Superstition Foothills bring trail dirt in on boots and dog paws. We start at the entry, vacuum tracks and sills before we wipe, and dust fans from the top down. Through the long summer the house stays shut with the AC running, so dust settles on vents instead of blowing back out. Very hard water spots glass and chrome fast, and monsoon humidity can start mildew in a damp shower corner, so we check those every visit.",
+    "service.apartment-cleaning.local": "Compact apartment and condo bathrooms show East Valley hard water right away. One glass shower door and chrome faucet can turn cloudy with white scale in a few weeks, so we de-scale bath fixtures during every appointment rather than waiting for a deep clean. Summer monsoon haboobs bring the second challenge, pushing fine desert grit into sliding tracks, window sills, and blinds across smaller floor plans. Camila's four-person team has handled 230 residential cleanings in this area since 2023, covering units in Queen Creek, apartments and condos in Chandler, and smaller rentals in Gilbert.",
+    "service.pre-listing-cleaning.local": "Buyers touring a Queen Creek home spot hard-water scale in listing photos immediately. Chalky buildup on shower glass, faucets, and chrome dulls an otherwise updated bathroom, so fixture de-scaling is built into every pre-listing appointment. Grout haze comes second: homes built in the 2000s and 2010s often have plank tile through main rooms, where years of mineral residue read as wear during showings. We scrub those lines bright before photography day. Camila and our crew of four have completed 230 residential visits locally since 2023, preparing listings in Sun Lakes and homes going on the market in Mesa.",
+    "service.post-construction-cleaning.local": "After a Queen Creek remodel, construction dust settles straight into the flooring. Because most homes here feature wood-look plank tile in main rooms, our first focus is clearing drywall dust, thinset smears, and leftover grout haze from every joint. Next we tackle new bathroom glass and chrome: if hard tap water dried on fixtures during contractor work, white mineral spots lock onto the surface until properly de-scaled. Since 2023, Camila's crew of four has cleaned 230 East Valley homes, from new builds in San Tan Valley to custom homes in Chandler Heights."
+  },
+  "phoneHref": "tel:5206144596",
+  "stateName": "Arizona",
+  "phoneDisplay": "(520) 614-4596",
+  "hasSuburbPages": true
+}
