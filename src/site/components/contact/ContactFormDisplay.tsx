@@ -3,6 +3,7 @@
 import { useState } from "react";
 import type { ContactData } from "@/site/data/contact";
 import { submitLeadAction } from "@/app/(sites)/[city]/actions";
+import { captureFormSubmitted } from "@/lib/posthog";
 
 // contact.html form 30bda89. No method/name; submit is intercepted client-side with a honeypot, like BookingForm.
 // Fields verbatim: Name + Email side by side, then Phone, project select, message. reCAPTCHA not reproduced.
@@ -66,6 +67,7 @@ export default function ContactFormDisplay({
         const data = new FormData(e.currentTarget);
         const outcome = await submitLeadAction("contact", cityKey, data);
         if (outcome.ok) {
+          captureFormSubmitted("contact_form_submitted", "contact");
           setResult("success");
           return;
         }
