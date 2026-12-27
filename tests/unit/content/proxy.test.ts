@@ -106,6 +106,11 @@ describe('proxy — console branch, wired end to end', () => {
     expect(res).toBeUndefined()
   })
 
+  it('leaves the PostHog ingest path unrewritten so the next.config proxy can answer', async () => {
+    const res = await proxy(request('http://localhost:3100/ingest/e/', 'localhost:3100'))
+    expect(res?.headers.get('x-middleware-rewrite')).toBeNull()
+  })
+
   it('never touches the cookie helpers for a non-admin path', async () => {
     const res = await proxy(request('http://localhost:3100/home', 'localhost:3100'))
 

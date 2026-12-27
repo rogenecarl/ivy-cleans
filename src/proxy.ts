@@ -60,5 +60,5 @@ export async function proxy(req: NextRequest) {
 
 // keep static assets from paying for the hop; matcher values must be literals
 export const config = {
-  matcher: ["/((?!api|_next/static|_next/image|images|icons|.*\\..*).*)"],
+  matcher: ["/((?!api|ingest|_next/static|_next/image|images|icons|.*\\..*).*)"],
 };
