@@ -70,7 +70,11 @@ export default async function Home({ params }: { params: CityParams }) {
         priorityHeading={clone ? undefined : `How Ivy Cleans works in ${c.city}`}
       />
       <ServiceTypes services={services} />
-      <CtaBand site={site} bits={bits} />
+      <CtaBand
+        site={site}
+        bits={bits}
+        heading={clone ? undefined : `Request a house cleaning quote in ${c.city}`}
+      />
       <Packages
         packagesIntro={packagesIntro}
         packages={packages}
@@ -88,11 +92,19 @@ export default async function Home({ params }: { params: CityParams }) {
         areaHeading={clone ? undefined : `Where does Ivy Cleans clean in ${c.city}?`}
       />
       <Values bits={bits} />
-      <CtaBand site={site} bits={bits} />
+      <CtaBand
+        site={site}
+        bits={bits}
+        heading={clone ? undefined : `Book a cleaning visit for your ${c.city} home`}
+      />
       <BeforeAfter site={site} />
       <Reviews reviews={c.ops?.reviews ?? []} />
       <Faq heading={clone ? undefined : `What do ${c.city} customers ask before booking?`} items={faqs} />
-      <CtaBand site={site} bits={bits} />
+      <CtaBand
+        site={site}
+        bits={bits}
+        heading={clone ? undefined : `Ready to schedule house cleaning in ${c.city}?`}
+      />
       <BlogPreview c={c} posts={posts} />
       {recruit && <RecruitBand band={recruit} />}
       <JsonLd data={localBusinessJsonLd(c)} />

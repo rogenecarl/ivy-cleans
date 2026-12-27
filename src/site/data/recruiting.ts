@@ -345,23 +345,34 @@ export type RecruitFormField = {
 }
 
 /** The form's fields as plain data, so the client component never imports the server's zod schema. */
-export function recruitFormFields(kind: ApplicationKind): RecruitFormField[] {
+export function recruitFormFields(kind: ApplicationKind, c?: CityContent): RecruitFormField[] {
   return applicationFields(kind).map((f) => {
     const { rule } = f
     const type: RecruitFormField['type'] =
       rule.kind === 'choice' ? 'select' : rule.kind === 'email' ? 'email' : rule.kind === 'count' ? 'number' : f.name === 'phone' ? 'tel' : 'text'
+    const placeholder =
+      f.name === 'serviceArea' && c && !isMinneapolis(c)
+        ? serviceAreaPlaceholder(c)
+        : f.placeholder
     return {
       name: f.name,
       label: f.label,
       required: f.required,
       type,
       ...(rule.kind === 'choice' ? { options: [...rule.options] } : {}),
-      ...(f.placeholder ? { placeholder: f.placeholder } : {}),
+      ...(placeholder ? { placeholder } : {}),
       ...(f.autoComplete ? { autoComplete: f.autoComplete } : {}),
       limits: fieldLimits(f),
       half: !(rule.kind === 'text' && rule.max > 200) && rule.kind !== 'choice',
     }
   })
+}
+
+function serviceAreaPlaceholder(c: CityContent): string {
+  const areas = c.research.suburbs.slice(0, 2).map((s) => shortAreaName(s.name))
+  const zip = c.research.zips[0] ?? c.ops?.zips?.[0]
+  const example = [...areas, zip].filter(Boolean).join(', ')
+  return example ? `e.g. ${example}` : `e.g. ${c.city}`
 }
 
 export const RECRUIT_FORM_COPY = {

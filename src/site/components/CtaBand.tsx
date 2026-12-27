@@ -38,9 +38,11 @@ export function CtaCompact({
 export default function CtaBand({
   site,
   bits,
+  heading,
 }: {
   site: SiteData["site"];
   bits: TokenSource;
+  heading?: string;
 }) {
   return (
     <section
@@ -51,7 +53,7 @@ export default function CtaBand({
         {/* b165434/022049e/24e2e95: widget-container margin-bottom -1rem below 768px */}
         {/* a <p>: this band repeats on the front page */}
         <p className="mb-[1rem] text-center text-[2.8rem] leading-[1.2em] font-bold text-white md:mb-[2rem] md:text-[4rem] lg:text-[4.5rem]">
-          {t("Ready For a Sparkling Clean House? Book Your Cleaning Service {city}", bits)}
+          {heading ?? t("Ready For a Sparkling Clean House? Book Your Cleaning Service {city}", bits)}
         </p>
         <CtaCompact site={site} light />
       </div>

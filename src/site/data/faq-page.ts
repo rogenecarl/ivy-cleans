@@ -3,7 +3,7 @@
 
 import type { CityContent } from "@/server/content/types";
 import { t } from "@/server/content/interpolate";
-import { isAustin, isMinneapolis } from "./clone-city";
+import { isAlexandria, isAustin, isMinneapolis } from "./clone-city";
 
 // our SEO copy, not the live page's (live: "FAQ - Ivy Cleans" / "Do you accept online bookings?")
 export const faqPageMeta = (c: CityContent) => ({
@@ -88,6 +88,47 @@ const austinFaqPageItems: FaqPageItem[] = [
   },
 ];
 
+const alexandriaFaqPageItems: FaqPageItem[] = [
+  {
+    q: "How do free quotes work?",
+    a: "Quotes are free. We price each home from the bedroom and bathroom count, the home type, the current condition, whether pets live there, and the visit you want. We do not publish a fixed price list. Send the booking form or call (703) 831-2654 and we will reply with a quote.",
+  },
+  {
+    q: "Should the first visit be a standard clean or a deep clean?",
+    a: "A standard cleaning keeps kitchens, baths, floors, and reachable surfaces in shape. If baseboards, vents, grout, or shower glass have been left for months, book a deep cleaning as the first visit so the house is reset. After that, recurring standard visits are usually enough.",
+  },
+  {
+    q: "Do you clean homes with pets?",
+    a: "Yes. Tell us about dogs, cats, or other pets when you request a quote so we can plan time for hair, tracked-in grit, and the rooms the animals use. We clean homes, condos, and rentals.",
+  },
+  {
+    q: "Do I need to be home during the cleaning?",
+    a: "You can be home or away. If you will be out, tell us how the crew should get in when you book. If someone will be home, we work around occupied rooms as we go.",
+  },
+  {
+    q: "Do you bring supplies and equipment?",
+    a: "Yes. Our cleaners bring the vacuums, cloths, and products needed for a house cleaning visit. If you want a specific product used on a surface, tell us before the visit and have it ready.",
+  },
+  {
+    q: "When do I pay, and do you take cash?",
+    a: "Payment is by debit or credit card after the visit. We do not take cash or checks. The card details collected at booking are charged after the cleaning is finished.",
+  },
+  {
+    q: "Do you offer carpet cleaning or window cleaning?",
+    a: "We offer house cleaning only. Standalone carpet cleaning and standalone window cleaning are not part of the visit. Reachable interior glass is wiped as part of a house clean, and we vacuum upholstery in the rooms we clean.",
+  },
+  {
+    q: "What hours are you available?",
+    a: "We are available 8:00 AM to 5:00 PM daily. Send the booking form or call and we will confirm a time that fits the home.",
+  },
+  {
+    q: "Which Alexandria areas do you serve?",
+    a: "We clean homes in Alexandria and nearby areas, including Old Town, Del Ray, Rosemont, Belle Haven, Mount Vernon, Franconia, Kingstowne, Springfield, and Arlington. Open the areas we serve page for each neighborhood.",
+  },
+];
+
 export function faqPageItemsFor(c: CityContent): FaqPageItem[] {
-  return isAustin(c) ? austinFaqPageItems : faqPageItems;
+  if (isAustin(c)) return austinFaqPageItems;
+  if (isAlexandria(c)) return alexandriaFaqPageItems;
+  return faqPageItems;
 }
