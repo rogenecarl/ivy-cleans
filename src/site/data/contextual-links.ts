@@ -98,7 +98,7 @@ export function contextualLinkGraph(c: CityContent): ContextualGraph {
 
   // booking + contact + faq + about + blog
   add('/faq', cityHref(c, '/contact'), 'Contact Us')
-  if (c.city === 'Austin' || c.city === 'Alexandria') {
+  if (c.city === 'Austin' || c.city === 'Alexandria' || c.city === 'Bowie') {
     add('/faq', cityHref(c, '/cleaning-services'), `${c.city} house cleaning packages`)
     add('/faq', cityHref(c, '/areas-we-serve'), `${c.city} neighborhoods we serve`)
     add('/faq', cityHref(c, '/book-now'), `request a free ${c.city} cleaning quote`)
@@ -111,9 +111,19 @@ export function contextualLinkGraph(c: CityContent): ContextualGraph {
     const about = aboutData(c)
     add('/about', about.contact.contactHref, 'Contact Us')
     add('/about', about.contact.bookHref, 'Book Now')
+    if (c.city === 'Bowie') {
+      add('/about', cityHref(c, '/areas-we-serve'), 'Bowie neighborhoods we serve')
+      add('/about', cityHref(c, '/faq'), 'Bowie house cleaning FAQ')
+      add('/about', cityHref(c, '/blog'), 'Bowie cleaning blog')
+    }
   }
   add('/blog', cityHref(c, '/cleaning-services'), 'house cleaning services')
   add('/blog', cityHref(c, '/book-now'), 'book a visit')
+  if (c.city === 'Bowie') {
+    add('/blog', cityHref(c, '/about'), 'about Ivy Cleans in Bowie')
+    add('/blog', cityHref(c, '/areas-we-serve'), 'Bowie neighborhoods we serve')
+    add('/blog', cityHref(c, '/faq'), 'Bowie house cleaning FAQ')
+  }
   const guide = cityGuide(c)
   if (guide) {
     add('/blog', cityHref(c, guide.path), guide.h1)
@@ -125,6 +135,11 @@ export function contextualLinkGraph(c: CityContent): ContextualGraph {
     for (const area of hub.areas) add(AREAS_HUB_PATH, area.href, area.name)
     add(AREAS_HUB_PATH, hub.servicesHref, 'cleaning services')
     add(AREAS_HUB_PATH, hub.bookHref, 'book now')
+    if (c.city === 'Bowie') {
+      add(AREAS_HUB_PATH, cityHref(c, '/about'), 'about Ivy Cleans in Bowie')
+      add(AREAS_HUB_PATH, cityHref(c, '/faq'), 'Bowie house cleaning FAQ')
+      add(AREAS_HUB_PATH, cityHref(c, '/blog'), 'Bowie cleaning blog')
+    }
   }
   const contactRecruit = contactRecruitLine(c)
   if (contactRecruit) add('/contact', contactRecruit.link.href, contactRecruit.link.label)

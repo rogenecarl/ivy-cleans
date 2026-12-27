@@ -6,7 +6,7 @@
 import type { CityContent } from "@/server/content/types";
 import { cityHref, t } from "@/server/content/interpolate";
 import { allServices } from "./services/registry";
-import { isAustin, isMinneapolis } from "./clone-city";
+import { isAustin, isBowie, isMinneapolis } from "./clone-city";
 import { BOOKING_FIELDS, browserLimits, type BrowserLimits } from "@/server/leads/schema";
 
 export type BookField =
@@ -66,6 +66,7 @@ export type BookData = {
 
 export function bookData(c: CityContent): BookData {
   const austin = isAustin(c);
+  const bowie = isBowie(c);
   const clone = isMinneapolis(c);
   return {
     // our SEO copy, not the live pages' ("Book Now - Ivy Cleans" with no description, "Book - Ivy Cleans")
@@ -121,7 +122,9 @@ export function bookData(c: CityContent): BookData {
           },
           {
             value: austin ? "Very Dirty" : "Very Diry",
-            label: "Very Dirty (It’s a nightmare, please save me)",
+            label: bowie
+              ? "Very Dirty (The home needs a thorough reset)"
+              : "Very Dirty (It’s a nightmare, please save me)",
           },
         ],
       },
