@@ -1110,7 +1110,20 @@ describe('drafts store', () => {
     it('does not throw and still returns exactly the live cities with a populated _drafts dir present', async () => {
       await expect(listLiveCityKeys()).resolves.not.toThrow
       const keys = await listLiveCityKeys()
-      expect(keys.sort()).toEqual(['alexandria', 'austin', 'bowie', 'minneapolis'])
+      expect(keys.sort()).toEqual([
+        'alexandria',
+        'austin',
+        'bowie',
+        'castle-rock',
+        'downers-grove',
+        'frisco',
+        'goodyear',
+        'mckinney',
+        'minneapolis',
+        'queen-creek',
+        'rio-rancho',
+        'rockwall',
+      ])
     })
   })
 
