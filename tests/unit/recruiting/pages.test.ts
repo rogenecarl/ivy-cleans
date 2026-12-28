@@ -18,6 +18,8 @@ import { sitePaths } from '@/site/data/routes'
 import { linkGraph } from '@/site/data/link-graph'
 import type { ListSection } from '@/site/data/recruiting'
 import { recruitingCity, SETTINGS } from './fixture'
+import { getCity } from '@/server/content/store'
+import type { CityContent } from '@/server/content/types'
 
 const text = (sections: ListSection[]) => sections.flatMap((s) => [s.heading, ...s.paragraphs, ...(s.items ?? [])]).join('\n')
 
@@ -60,6 +62,77 @@ describe('JobPosting markup', () => {
     const expired = recruitingCity({ openingValidThrough: '2020-01-01' })
     const er = recruitingFor(expired)!
     expect(jobPostingJsonLd(expired, er, null)).toBeNull()
+  })
+
+  it('emits baseSalary from the per-job pay range and the Minneapolis street address ZIP', () => {
+    const c = recruitingCity()
+    const r = recruitingFor(c)!
+    const ld = jobPostingJsonLd(c, r, 'https://www.ivycleans.com/cleaning-jobs/minneapolis-mn')!
+    expect(ld.baseSalary).toEqual({
+      '@type': 'MonetaryAmount',
+      currency: 'USD',
+      value: { '@type': 'QuantitativeValue', minValue: 90, maxValue: 140, unitText: 'JOB' },
+    })
+    expect(ld.jobLocation).toEqual({
+      '@type': 'Place',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: '5821 Cedar Lake Road, West Unit 208',
+        addressLocality: 'Minneapolis',
+        addressRegion: 'MN',
+        postalCode: '55416',
+        addressCountry: 'US',
+      },
+    })
+  })
+
+  it('uses a generated city ZIP for postalCode and omits streetAddress on a service-area site', async () => {
+    const downers = await getCity('downers-grove')
+    const c: CityContent = {
+      ...downers,
+      ops: { ...(downers.ops ?? {}), recruiting: { ...SETTINGS, payPerJobLow: 50, payPerJobHigh: 125 } },
+    }
+    const r = recruitingFor(c)!
+    const ld = jobPostingJsonLd(c, r, 'https://www.ivycleansdownersgrove.com/cleaning-jobs/downers-grove-il')!
+    expect(ld.baseSalary).toMatchObject({
+      currency: 'USD',
+      value: { minValue: 50, maxValue: 125, unitText: 'JOB' },
+    })
+    const address = (ld.jobLocation as { address: Record<string, unknown> }).address
+    expect(address).toMatchObject({
+      addressLocality: 'Downers Grove',
+      addressRegion: 'IL',
+      postalCode: downers.ops?.zips?.[0] ?? downers.research.zips[0],
+      addressCountry: 'US',
+    })
+    expect(address).not.toHaveProperty('streetAddress')
+  })
+
+  it('falls back to research ZIPs when the operator has not entered ops.zips', () => {
+    const c = recruitingCity()
+    c.address = 'Testville, MN'
+    c.ops = { ...(c.ops ?? {}), zips: undefined }
+    c.research = { ...c.research, zips: ['55401', '55402'] }
+    const r = recruitingFor(c)!
+    const address = (jobPostingJsonLd(c, r, null)!.jobLocation as { address: { postalCode?: string } }).address
+    expect(address.postalCode).toBe('55401')
+  })
+
+  it('omits postalCode when the city has no stored ZIP and no street address', () => {
+    const c = recruitingCity()
+    c.address = 'Testville, MN'
+    c.research = { ...c.research, zips: [] }
+    c.ops = { ...(c.ops ?? {}), zips: [] }
+    const r = recruitingFor(c)!
+    const address = (jobPostingJsonLd(c, r, null)!.jobLocation as { address: Record<string, unknown> }).address
+    expect(address).not.toHaveProperty('postalCode')
+    expect(address).not.toHaveProperty('streetAddress')
+  })
+
+  it('omits baseSalary when pay is a percentage of each job', () => {
+    const c = recruitingCity({ payModel: 'percent_of_job', payPercent: 45, payPerJobLow: undefined, payPerJobHigh: undefined })
+    const r = recruitingFor(c)!
+    expect(jobPostingJsonLd(c, r, null)).not.toHaveProperty('baseSalary')
   })
 })
 
@@ -135,7 +208,11 @@ describe('area job pages (programmatic, one per area)', () => {
   it('gives each area page its own JobPosting location', () => {
     const page = r.areaPages.find((p) => p.area.name === 'Edina')!
     const ld = jobPostingJsonLd(c, r, null, page)!
-    expect((ld.jobLocation as { address: { addressLocality: string } }).address.addressLocality).toBe('Edina')
+    const address = (ld.jobLocation as { address: Record<string, unknown> }).address
+    expect(address.addressLocality).toBe('Edina')
+    expect(address).not.toHaveProperty('streetAddress')
+    expect(address).not.toHaveProperty('postalCode')
+    expect(ld.baseSalary).toMatchObject({ currency: 'USD', value: { minValue: 90, maxValue: 140 } })
   })
 
   it('keeps every area page text distinct', () => {
