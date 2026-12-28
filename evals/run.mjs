@@ -172,6 +172,9 @@ async function runFixture(client, name) {
     research: { ...research, mapEmbedUrl: null },
     sections: draft.sections,
     ...(draft.facts.ops ? { ops: draft.facts.ops } : {}),
+    ...(draft.areaSeo ? { areaSeo: draft.areaSeo } : {}),
+    ...(draft.guide ? { guide: draft.guide } : {}),
+    ...(draft.links ? { links: draft.links } : {}),
   }
 
   return {

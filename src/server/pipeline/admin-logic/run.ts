@@ -67,7 +67,7 @@ export async function pendingItemsLogic(key: string, stage: ItemStage): Promise<
     }
     const items = (draft.research?.suburbs ?? [])
       .filter(isWritableArea)
-      .filter((s) => owed(suburbSlots(s.slug)))
+      .filter((s) => owed(suburbSlots(s.slug)) || draft.areaSeo?.[s.slug] === undefined)
       .map((s) => ({ slug: s.slug, name: s.name }))
     return { ok: true, items }
   } catch (err) {
@@ -114,7 +114,8 @@ export async function getProgressLogic(key: string): Promise<ProgressSnapshot> {
     const areas = (draft.research?.suburbs ?? []).filter(isWritableArea).map((s) => ({
       slug: s.slug,
       name: s.name,
-      written: suburbSlots(s.slug).every((slot) => isWrittenSlot(draft.sections[slot])),
+      written:
+        suburbSlots(s.slug).every((slot) => isWrittenSlot(draft.sections[slot])) && draft.areaSeo?.[s.slug] !== undefined,
     }))
     return { ok: true, events, done: draft.done, research, costUsd: costUsd(draft.usage), areas }
   } catch (err) {

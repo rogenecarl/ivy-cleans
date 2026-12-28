@@ -4380,5 +4380,58 @@
   "stateName": "Texas",
   "phoneDisplay": "(512) 273-3392",
   "contactAddress": "We are a service-area cleaning business and do not operate a staffed office. Our cleaners come directly to your home.",
-  "hasSuburbPages": true
+  "hasSuburbPages": true,
+  "guide": {
+    "meta": {
+      "title": "Austin Cleaning Tips for Cedar, Oak, and Hard Water",
+      "description": "How cedar pollen, oak pollen, Edwards Aquifer hard water, and morning humidity affect Austin homes, and which house cleaning visit helps. Read the guide."
+    },
+    "h1": "Austin Cleaning Tips for Cedar, Oak, and Hard Water",
+    "intro": "Austin houses deal with cedar pollen in winter, oak pollen in spring, hard Edwards Aquifer water, and damp mornings. New-build dust adds grit in growing neighborhoods. This guide answers the questions we hear from local households, then points you to the visit that matches the problem.",
+    "hubLead": "For cedar pollen, oak pollen, hard water, and humidity",
+    "faqs": [
+      {
+        "q": "Why is there yellow dust on furniture in Austin every winter?",
+        "a": "Cedar, also called juniper, pollen peaks from December through February, and January is usually the worst stretch. The fine grains settle on dark furniture, sills, and window tracks within days, even with the windows closed."
+      },
+      {
+        "q": "How does oak pollen show up in Austin homes in spring?",
+        "a": "Oak pollen follows cedar in spring and coats sills, screens, and floors. It rides in on shoes and pets, then the AC moves it onto shelves, blinds, and vent covers."
+      },
+      {
+        "q": "Why does Austin shower glass stay cloudy?",
+        "a": "Austin tap water comes from the Edwards Aquifer and is hard. Minerals dry as white spots on shower glass, faucets, and fixtures. Ordinary glass cleaner often smears that film. A remover made for mineral deposits is what lifts it."
+      },
+      {
+        "q": "Why do Austin bathrooms stay damp in the morning?",
+        "a": "Morning humidity in Austin is often high, so showers and grout dry slowly. That damp stretch lets soap film start in tracks and corners, especially in a bath with a weak fan or no window."
+      },
+      {
+        "q": "Why is there grit in a new Austin house months after move-in?",
+        "a": "New builds and remodels leave fine drywall and limestone dust in window tracks, vents, and cabinet corners. The grit keeps showing up after the crew leaves, which is why a first visit is often a deep clean."
+      },
+      {
+        "q": "Which Ivy Cleans visit helps with pollen, hard water, and dust?",
+        "a": "A standard cleaning keeps pollen, grit, and bathroom film from building week to week. A deep cleaning is the better first visit when grout, tracks, vents, and hard-water scale have sat for months. Compare the packages, then request a quote."
+      }
+    ],
+    "links": [
+      {
+        "label": "Standard cleaning for weekly pollen and dust",
+        "href": "/services/standard-cleaning"
+      },
+      {
+        "label": "Deep cleaning for hard-water scale and tracks",
+        "href": "/services/deep-cleaning"
+      },
+      {
+        "label": "Compare Austin house cleaning packages",
+        "href": "/cleaning-services"
+      },
+      {
+        "label": "Request an Austin cleaning quote",
+        "href": "/book-now"
+      }
+    ]
+  }
 }

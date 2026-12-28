@@ -30,6 +30,7 @@ import { getCity, listLiveCityKeys, revalidateCity } from '@/server/content/stor
 import { validateCityContent } from '@/server/content/validate'
 import type { ResearchOutput } from '@/server/pipeline/schemas'
 import { STAGE_IDS } from '@/server/content/slots'
+import { liveCityKeysFromRegistry } from '../content/live-cities'
 
 const CONTENT_DIR = path.join(process.cwd(), 'content')
 const DRAFTS_DIR = path.join(CONTENT_DIR, '_drafts')
@@ -1110,20 +1111,7 @@ describe('drafts store', () => {
     it('does not throw and still returns exactly the live cities with a populated _drafts dir present', async () => {
       await expect(listLiveCityKeys()).resolves.not.toThrow
       const keys = await listLiveCityKeys()
-      expect(keys.sort()).toEqual([
-        'alexandria',
-        'austin',
-        'bowie',
-        'castle-rock',
-        'downers-grove',
-        'frisco',
-        'goodyear',
-        'mckinney',
-        'minneapolis',
-        'queen-creek',
-        'rio-rancho',
-        'rockwall',
-      ])
+      expect(keys.sort()).toEqual(await liveCityKeysFromRegistry())
     })
   })
 

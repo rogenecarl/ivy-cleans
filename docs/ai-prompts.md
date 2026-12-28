@@ -4,7 +4,7 @@ This document shows, word for word, the instructions the AI receives at each ste
 
 If you want the AI to research differently or write differently, this is the document to mark up — every change you suggest here maps to exactly one place in the system.
 
-There are four skills. Research runs first and feeds the other three.
+There are five skills. Research runs first and feeds the other four.
 
 ---
 
@@ -105,7 +105,7 @@ After every page is written, code reads it back: if it names an area, neighbourh
 
 ---
 
-## The shared voice guide (all three writing skills)
+## The shared voice guide (all four writing skills)
 
 Every writing skill starts from this same instruction block:
 
@@ -295,7 +295,7 @@ The brief it receives, for one area at a time:
 > OTHER AREAS this branch serves, each with its own page. Do NOT write anything that would sit equally well on one of theirs:
 > [THE NAMES OF EVERY OTHER AREA THIS CITY HAS]
 >
-> Produce three paragraphs.
+> Produce the area page.
 >
 > 1. intro: 60 to 90 words. That we clean homes in [AREA], and one concrete thing about the place that shapes the work. Do not open with the area name followed by a comma. Do not open with a question.
 >
@@ -306,7 +306,17 @@ The brief it receives, for one area at a time:
 >    STRUCTURAL EXAMPLE: note only the movement, condition to what it does indoors to the cleaning. Write entirely different sentences and carry over no Houston detail:
 >    Gulf humidity keeps bathrooms and closets damp enough for mildew to settle in, the air conditioning runs nearly year round and pushes dust through every room, and spring oak pollen coats windowsills and blinds.
 >
-> 4. links: up to three phrases you have ALREADY WRITTEN in the three paragraphs above that naturally describe a service this branch offers. For each, give the paragraph it sits in (intro, homes or local), the phrase word for word as it appears there, and the service it belongs to, one of: [THE SEVEN SERVICE SLUGS]. At least three words, at most sixty characters, and it must read as something a reader would click. Do not write a phrase in order to link it. If nothing fits, return an empty list.
+> 4. links: up to three phrases you have ALREADY WRITTEN in the three paragraphs above that naturally describe a service this branch offers. For each, give the paragraph it sits in (intro, homes or local), the phrase word for word as it appears there, and the service it belongs to, one of: [THE SEVEN SERVICE SLUGS]. Three to seven words, at most sixty characters, and it must read as something a reader would click. Do not write a phrase in order to link it. If nothing fits, return an empty list.
+>
+> 5. title: the page title lead, including [CITY]. Do not add the brand name.
+>
+> 6. h1: the heading place line, including [CITY].
+>
+> 7. description: one unique meta description of 135 to 155 characters. Name [AREA] and [CITY].
+>
+> 8. neighborLinks: one { slug, label } per neighbouring area. The label is 3 to 7 words and names the neighbour.
+>
+> 9. faqs: exactly four local questions and answers about cleaning a home in [AREA]. Each sentence is at most 30 words.
 
 **On the links.** The model only chooses; code decides. A phrase is kept only if it appears word for word in that paragraph, is at least three words, and is not a second link to the same service or the same phrase twice — anything else is dropped and the page is still valid without it. At most three per area page. The accepted ones render as links to the service page on this same site, never anywhere else.
 
@@ -315,6 +325,39 @@ The brief it receives, for one area at a time:
 The conditions list is built by filtering OUT anything marked `copySafe: false` — household income, poverty, crime, flood risk, property values, collected during research only to judge whether a market is worth working — before the list is ever turned into text. That filtering happens before this brief exists, not inside it, so there is no wording in this document that could leak one of those facts onto a page; the guarantee is structural, not a request the model is trusted to honour.
 
 The structural example is deliberately NOT the live Savage, Minnesota page that the original area-page template was built from — that page is one of the twenty-four that earned twenty-three clicks. It is instead the best paragraph this pipeline has actually generated (for a Houston-area page), shown only for its movement — name a real condition, say what it does inside a house, land on the cleaning — with an explicit instruction to carry over none of its Houston-specific detail.
+
+---
+
+## Skill 5: Cleaning-Tips Guide ✍️
+
+This skill writes the city-specific `/cleaning-tips` page: the local conditions that dirty a house here, and which residential visit matches each one. It runs once per city, after research.
+
+Added to the voice guide:
+
+> STAGE: the city's cleaning-tips guide. You are writing one local guide that answers the questions homeowners in this city actually ask about pollen, humidity, hard water, dust, salt, clay, or whatever the research says dirties a house here. This is not a service page and not an area page.
+
+The brief it receives:
+
+> Write the /cleaning-tips guide for the Ivy Cleans website serving [CITY], [STATE NAME].
+>
+> [FACTS ABOUT THIS BRANCH, IF ANY]
+>
+> LOCAL CONDITIONS in [CITY], with what each one means for cleaning:
+> [THE METRO-WIDE CONDITIONS, FILTERED TO copySafe: true]
+>
+> AREAS this branch serves:
+> [THE RESEARCHED SUBURBS]
+>
+> This guide answers the questions homeowners in [CITY] ask about what dirties a house here, then points them to the residential visit that matches. We clean homes only. Hours are 8 AM to 5 PM daily. Do not mention reviews unless FACTS ABOUT THIS BRANCH listed real ones. Do not name any other Ivy Cleans city.
+>
+> Produce:
+> 1. title: the page title, including [CITY]. Do not add the brand name.
+> 2. description: a meta description of 135 to 155 characters.
+> 3. h1: the page heading, including [CITY].
+> 4. intro: two or three sentences introducing the local conditions.
+> 5. hubLead: a short line for the areas hub, starting with "For ".
+> 6. faqs: six local questions and answers. Each answer is two to four sentences, each sentence at most 30 words.
+> 7. links: exactly four items, one for each target: standard-cleaning, deep-cleaning, cleaning-services, book-now. Each label is 3 to 7 words.
 
 ---
 

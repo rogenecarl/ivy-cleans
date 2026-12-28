@@ -3722,5 +3722,58 @@
   "phoneHref": "tel:5206144596",
   "stateName": "Arizona",
   "phoneDisplay": "(520) 614-4596",
-  "hasSuburbPages": true
+  "hasSuburbPages": true,
+  "guide": {
+    "meta": {
+      "title": "Queen Creek Cleaning Tips: Dust, Hard Water & Tile",
+      "description": "How monsoon haboob dust, East Valley hard water, and plank tile grout affect Queen Creek homes, and which house cleaning visit helps. Read the guide."
+    },
+    "h1": "Queen Creek Cleaning Tips: Dust, Hard Water & Tile",
+    "intro": "Queen Creek homes deal with very hard East Valley tap water, summer monsoon haboob dust, fine desert grit from gravel yards and nearby construction, and mineral haze in wood-look plank tile grout. This guide answers the questions local homeowners ask most, then points you to the residential cleaning visit that matches the job.",
+    "hubLead": "For monsoon dust, hard water, plank tile, and desert grit",
+    "faqs": [
+      {
+        "q": "Why does Queen Creek water leave white spots on shower glass and faucets?",
+        "a": "Town of Queen Creek water hardness runs roughly 6 to 17 grains per gallon, carrying dissolved calcium and magnesium that dry into a chalky film on shower glass, chrome taps, and drains within days. Sprinklers leave the same white scale on lower patio sliders. Standard glass cleaner smears mineral buildup; an acid-safe descaler applied routinely lifts it before it etches the glass."
+      },
+      {
+        "q": "How do monsoon haboob dust storms affect indoor cleaning in Queen Creek?",
+        "a": "From mid-June through September, monsoon haboobs push fine desert dust through door seals, sliding tracks, and attic vents overnight. Once inside, year-round air conditioning recirculates that dust onto ceiling fan blades, shutters, blinds, and return vents. Starting high on fans and sills before vacuuming floors stops grit from resettling."
+      },
+      {
+        "q": "Why does wood-look plank tile grout turn gray or hazy in East Valley homes?",
+        "a": "Many Queen Creek homes built in the 2000s and 2010s have wood-look plank tile across main living areas. Mopping with untreated hard tap water leaves behind a dull mineral residue that settles into textured grout lines along with tracked-in desert sand. Rinsing with clean water and scrubbing grout joints restores the floor without damaging the tile."
+      },
+      {
+        "q": "How can I keep desert dust and hard-water spots down between visits?",
+        "a": "Squeegee shower glass after use, wipe standing water off dark faucets, and replace HVAC filters more often during spring wind and summer monsoon months. Use washable walk-off mats at garage and patio doors so gravel grit and backyard dust stay off main tile floors."
+      },
+      {
+        "q": "What should gated or HOA homeowners prepare before a cleaning visit?",
+        "a": "Communities like Encanterra, Sun Lakes, and gated Gilbert subdivisions require guardhouse clearance or entry codes. Sharing gate instructions when you book lets our crew head straight to your door at your appointment time without delays at the entrance."
+      },
+      {
+        "q": "Which Ivy Cleans visit fits desert dust, hard water, and grout buildup?",
+        "a": "A standard cleaning keeps weekly dust, floor grit, and light bathroom scale under control. A deep cleaning is the better starting point when shower glass, window tracks, blinds, ceiling fans, and tile grout have months of buildup. Move-out or post-construction cleaning covers empty homes and remodel dust. We clean residential homes only and quote every visit for the home."
+      }
+    ],
+    "links": [
+      {
+        "label": "Standard cleaning for weekly desert dust and hard water",
+        "href": "/services/standard-cleaning"
+      },
+      {
+        "label": "Deep cleaning for hard-water scale, tracks, and grout",
+        "href": "/services/deep-cleaning"
+      },
+      {
+        "label": "Compare Queen Creek house cleaning packages",
+        "href": "/cleaning-services"
+      },
+      {
+        "label": "Request a Queen Creek cleaning quote",
+        "href": "/book-now"
+      }
+    ]
+  }
 }

@@ -2,6 +2,7 @@
 
 import {
   FrontSectionsSchema,
+  GuideCopySchema,
   ServiceCopySchema,
   SuburbCopySchema,
   type ResearchOutput,
@@ -26,12 +27,15 @@ import { serviceBySlug } from '@/site/data/services/registry'
 import { MAX_SERVICE_LINKS, MAX_SUBURB_LINKS, acceptLinks } from '@/server/content/links'
 import {
   FRONT_SYSTEM,
+  GUIDE_SYSTEM,
   SERVICE_SYSTEM,
   SUBURB_SYSTEM,
   buildFrontPrompt,
+  buildGuidePrompt,
   buildServiceLocalPrompt,
   buildSuburbPrompt,
 } from './prompts'
+import type { AreaSeo, CityGuideContent } from '@/server/content/types'
 import { MODEL_KEYS } from './research'
 
 // written copy that names a place the check did not accept is refused before any of it is saved
@@ -149,7 +153,12 @@ async function executeStage(
         const [introSlot, homesSlot, localSlot] = suburbSlots(suburb.slug)
 
         // already written: skip. A blank string is NOT written.
-        if (isWrittenSlot(draft.sections[introSlot]) && isWrittenSlot(draft.sections[homesSlot]) && isWrittenSlot(draft.sections[localSlot])) {
+        if (
+          isWrittenSlot(draft.sections[introSlot]) &&
+          isWrittenSlot(draft.sections[homesSlot]) &&
+          isWrittenSlot(draft.sections[localSlot]) &&
+          draft.areaSeo?.[suburb.slug]
+        ) {
           continue
         }
 
@@ -170,10 +179,28 @@ async function executeStage(
           prompt: buildSuburbPrompt(facts, research, suburb),
         })
 
-        refuseBlockedNames(draft, `the ${suburb.name} page`, [out.intro, out.homes, out.local])
+        refuseBlockedNames(draft, `the ${suburb.name} page`, [
+          out.intro,
+          out.homes,
+          out.local,
+          out.title,
+          out.h1,
+          out.description,
+          ...out.faqs.flatMap((f) => [f.q, f.a]),
+          ...out.neighborLinks.map((l) => l.label),
+        ])
         draft.sections[introSlot] = out.intro
         draft.sections[homesSlot] = out.homes
         draft.sections[localSlot] = out.local
+        const neighborSlugs = new Set(suburb.neighbors ?? [])
+        const areaSeo: AreaSeo = {
+          title: out.title,
+          h1: out.h1,
+          description: out.description,
+          neighborLinks: out.neighborLinks.filter((l) => neighborSlugs.has(l.slug)),
+          faqs: out.faqs,
+        }
+        draft.areaSeo = { ...(draft.areaSeo ?? {}), [suburb.slug]: areaSeo }
 
         const slotOf = { intro: introSlot, homes: homesSlot, local: localSlot } as const
         for (const slot of [introSlot, homesSlot, localSlot]) delete draft.links?.[slot]
@@ -278,6 +305,57 @@ async function executeStage(
       }
       break
     }
+    case 'guide': {
+      const research = requireResearch(draft, key, stage)
+      if (draft.guide) break
+      await appendProgress(key, {
+        stage: 'guide',
+        kind: 'start',
+        label: `Writing the ${facts.city} cleaning-tips guide`,
+      })
+      const out = await client.generate({
+        schema: GuideCopySchema,
+        key: MODEL_KEYS.guide,
+        system: GUIDE_SYSTEM,
+        prompt: buildGuidePrompt(facts, research),
+      })
+      refuseBlockedNames(draft, 'the cleaning-tips guide', [
+        out.title,
+        out.description,
+        out.h1,
+        out.intro,
+        out.hubLead,
+        ...out.faqs.flatMap((f) => [f.q, f.a]),
+        ...out.links.map((l) => l.label),
+      ])
+      const hrefOf = {
+        'standard-cleaning': '/services/standard-cleaning',
+        'deep-cleaning': '/services/deep-cleaning',
+        'cleaning-services': '/cleaning-services',
+        'book-now': '/book-now',
+      } as const
+      const seen = new Set<string>()
+      const links = out.links.flatMap((l) => {
+        if (seen.has(l.target)) return []
+        seen.add(l.target)
+        return [{ label: l.label, href: hrefOf[l.target] }]
+      })
+      const guide: CityGuideContent = {
+        meta: { title: out.title, description: out.description },
+        h1: out.h1,
+        intro: out.intro,
+        hubLead: out.hubLead,
+        faqs: out.faqs,
+        links,
+      }
+      draft.guide = guide
+      await appendProgress(key, {
+        stage: 'guide',
+        kind: 'done',
+        label: `${out.faqs.length} local cleaning-tips answers`,
+      })
+      break
+    }
     default: {
       const exhaustive: never = stage
       throw new Error(`unknown stage "${String(exhaustive)}"`)
@@ -293,6 +371,12 @@ async function executeStage(
 function stageComplete(draft: DraftDoc, stage: StageId): boolean {
   if (stage === 'research') return draft.research !== undefined
   if (stage === 'verify') return !(draft.claims ?? []).some((c) => c.status === 'pending')
+  if (stage === 'guide') return draft.guide !== undefined
+  if (stage === 'suburb') {
+    const slotsOk = stageSlots(draft.research)[stage].every((slot) => isWrittenSlot(draft.sections[slot]))
+    const areas = (draft.research?.suburbs ?? []).filter(isWritableArea)
+    return slotsOk && areas.every((s) => draft.areaSeo?.[s.slug] !== undefined)
+  }
   // stageSlots already excludes un-writable areas, so this and finalize's
   // requiredSlotsFor now demand exactly the same set — the whole point.
   return stageSlots(draft.research)[stage].every((slot) => isWrittenSlot(draft.sections[slot]))
@@ -324,6 +408,8 @@ function clearStageOutputs(draft: DraftDoc, stage: StageId): void {
     delete draft.sections[slot]
     delete draft.links?.[slot]
   }
+  if (stage === 'suburb') delete draft.areaSeo
+  if (stage === 'guide') delete draft.guide
   if (stage === 'research') {
     delete draft.research
     delete draft.findings
@@ -342,7 +428,8 @@ export async function clearStage(key: string, stage: StageId): Promise<void> {
   const draft = await loadDraft(key)
 
   // downstream first, while draft.research still says which slots they own
-  const targets: StageId[] = stage === 'research' ? ['verify', 'front', 'suburb', 'service', 'research'] : [stage]
+  const targets: StageId[] =
+    stage === 'research' ? ['verify', 'front', 'suburb', 'service', 'guide', 'research'] : [stage]
   for (const target of targets) clearStageOutputs(draft, target)
   for (const target of targets) await clearProgress(key, target)
 

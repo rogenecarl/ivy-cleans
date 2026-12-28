@@ -5,7 +5,7 @@ import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { Source_Serif_4 } from "next/font/google";
 import { faqPageMeta, faqPageHeader, faqPageH1, faqPageItemsFor } from "@/site/data/faq-page";
-import { isAlexandria, isAustin, isBowie } from "@/site/data/clone-city";
+import { isMinneapolis } from "@/site/data/clone-city";
 import JsonLd from "@/site/components/JsonLd";
 import { faqPageJsonLd } from "@/site/data/structured-data";
 import FaqAccordion from "@/site/components/faq-page/FaqAccordion";
@@ -45,7 +45,7 @@ export default async function FaqPage({ params }: { params: CityParams }) {
         <div className="mx-auto max-w-[119rem]">
           <div className="rounded-[4px] border border-[#86C6B0] bg-white pt-[1rem] pr-[2rem] pb-[2rem] pl-[2rem] md:pt-[2rem] md:pr-[3rem] md:pb-[3rem] md:pl-[3rem] lg:pt-[2.8rem] lg:pr-[4.8rem] lg:pb-[4.8rem] lg:pl-[4.8rem]">
             <FaqAccordion answerClassName={sourceSerif.className} items={items} />
-            {(isAustin(c) || isAlexandria(c) || isBowie(c)) && (
+            {!isMinneapolis(c) && (
               <p className="mt-[3rem] text-[1.7rem] leading-[1.5] text-[#333]">
                 Compare{" "}
                 <Link href={cityHref(c, "/cleaning-services")} className="text-rust underline">

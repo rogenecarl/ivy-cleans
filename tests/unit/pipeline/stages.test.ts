@@ -85,7 +85,7 @@ describe('pipeline stages', () => {
     // — its generation isn't implemented until Task 16, but the stage id,
     // label and slot ownership are structural and land here.
     it('the home stage no longer exists and the suburb stage does', () => {
-      expect(STAGES.map((s) => s.id)).toEqual(['research', 'verify', 'front', 'suburb', 'service'])
+      expect(STAGES.map((s) => s.id)).toEqual(['research', 'verify', 'front', 'suburb', 'service', 'guide'])
       for (const stage of STAGES) expect(stage.label.length).toBeGreaterThan(10)
     })
 
@@ -237,12 +237,13 @@ describe('pipeline stages', () => {
         'generate:verify.fixture-heights-cleaning-services',
         'generate:verify._city',
         'generate:front',
+        'generate:guide',
       ])
     })
 
     it('records every stage as done and stores the research object', async () => {
       const draft = await loadDraft(KEY)
-      expect(draft.done).toEqual(['research', 'verify', 'front'])
+      expect(draft.done).toEqual(['research', 'verify', 'front', 'guide'])
       expect(draft.research?.zips).toEqual(['55401', '55402'])
       // Fixture Heights (0 researched, everything blank) is a 'skip' verdict
       // under the uniqueness gate wired into the research stage — only the
@@ -324,7 +325,7 @@ describe('pipeline stages', () => {
       // 'front' was removed from the middle and re-appended on completion —
       // proof the resume picks up exactly the missing stage, not just "the
       // next one in STAGES order".
-      expect(after.done).toEqual(['research', 'verify', 'front'])
+      expect(after.done).toEqual(['research', 'verify', 'guide', 'front'])
       expect((after.sections['services.heroParagraphs'] as string[])[0]).toMatch(/Stubville/)
     })
 
@@ -351,7 +352,7 @@ describe('pipeline stages', () => {
 
       expect(client.calls).toEqual(['generate:front'])
       const draft = await loadDraft(KEY)
-      expect(draft.done).toEqual(['research', 'verify', 'front'])
+      expect(draft.done).toEqual(['research', 'verify', 'guide', 'front'])
       expect(draft.sections['services.cards.dusting']).toMatch(/Stubville/)
     })
 
@@ -429,9 +430,9 @@ describe('pipeline stages', () => {
       const client = newClient()
       for (const stage of RUNNABLE_STAGES) await runStage(client, KEY, stage.id)
 
-      expect(client.calls.filter((c) => !c.startsWith('generate:verify.'))).toEqual(['generate:front'])
+      expect(client.calls.filter((c) => !c.startsWith('generate:verify.'))).toEqual(['generate:front', 'generate:guide'])
       const draft = await loadDraft(KEY)
-      expect(draft.done).toEqual(['research', 'verify', 'front'])
+      expect(draft.done).toEqual(['research', 'verify', 'front', 'guide'])
       expect(Object.keys(draft.sections)).toHaveLength(7)
     })
   })
@@ -768,7 +769,7 @@ describe('pipeline stages', () => {
 
   describe('stage id typing', () => {
     it('runStage accepts only the five known ids', async () => {
-      const ids: StageId[] = ['research', 'verify', 'front', 'suburb', 'service']
+      const ids: StageId[] = ['research', 'verify', 'front', 'suburb', 'service', 'guide']
       expect(ids).toEqual(STAGES.map((s) => s.id))
     })
   })
@@ -998,6 +999,15 @@ describe('pipeline stages', () => {
       draft.sections[introSlot] = 'already written intro'
       draft.sections[homesSlot] = 'already written homes'
       draft.sections[localSlot] = 'already written local'
+      draft.areaSeo = {
+        [NORTH]: {
+          title: 'House Cleaning in North Stubville',
+          h1: 'North Stubville',
+          description: 'Already written.',
+          neighborLinks: [],
+          faqs: [],
+        },
+      }
       await saveDraft(KEY, draft)
 
       const client = newClient()

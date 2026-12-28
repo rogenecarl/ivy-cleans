@@ -29,6 +29,7 @@ export const MODEL_KEYS = {
   front: 'front',
   suburb: (slug: string) => `suburb.${slug}`,
   service: (slug: string) => `service.${slug}`,
+  guide: 'guide',
 } as const
 
 // slugs become URLs, so normalise in code: lowercase, non-alphanumerics to hyphens, trimmed

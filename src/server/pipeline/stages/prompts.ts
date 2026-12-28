@@ -88,6 +88,10 @@ THE TEST. Read back what you wrote and ask whether a single paragraph of it woul
 
 DO NOT reuse sentence constructions from any example you were shown. Match what an example does, never how it says it. If an example paragraph is short enough that matching its shape would mean reproducing it, write something different instead.`
 
+export const GUIDE_SYSTEM = `${SYSTEM_BASE}
+
+STAGE: the city's cleaning-tips guide. You are writing one local guide that answers the questions homeowners in this city actually ask about pollen, humidity, hard water, dust, salt, clay, or whatever the research says dirties a house here. This is not a service page and not an area page.`
+
 export const SERVICE_SYSTEM = `${SYSTEM_BASE}
 
 STAGE: the local section of ONE service page. The page already explains what the service is, what it includes and how it is priced, and that copy is shared word-for-word by every city. You are writing the one part that is not shared.
@@ -372,6 +376,16 @@ export function buildSuburbPrompt(
     .map((s) => s.name)
     .join(', ')
 
+  const neighborLines = (suburb.neighbors ?? [])
+    .map((slug) => research.suburbs.find((s) => s.slug === slug))
+    .filter((s): s is Suburb => s !== undefined)
+    .map((s) => `- ${s.slug}: ${s.name}`)
+    .join('\n')
+  const neighborsSection =
+    neighborLines === ''
+      ? ''
+      : `\n\nNEIGHBOURING AREAS, each with its slug. Write one link label per neighbour, 3 to 7 words, naming that neighbour. Do not reuse a label:\n${neighborLines}`
+
   // omit an empty section: a bare header invites invention
   const housingSection =
     suburb.housingCharacter.trim() === ''
@@ -389,9 +403,9 @@ NAMED DEVELOPMENTS AND NEIGHBORHOODS in ${suburb.name}. Use at least ${nameCount
 ${suburb.subdivisions.map((s) => `- ${s}`).join('\n')}${housingSection}${conditionsSection}
 
 OTHER AREAS this branch serves, each with its own page. Do NOT write anything that would sit equally well on one of theirs:
-${siblings}
+${siblings}${neighborsSection}
 
-Produce three paragraphs.
+Produce the area page.
 
 1. intro: 60 to 90 words. That we clean homes in ${suburb.name}, and one concrete thing about the place that shapes the work. Do not open with the area name followed by a comma. Do not open with a question.
 
@@ -402,7 +416,46 @@ Produce three paragraphs.
    STRUCTURAL EXAMPLE: note only the movement, condition to what it does indoors to the cleaning. Write entirely different sentences and carry over no Houston detail:
    ${EXEMPLAR_LOCAL}
 
-4. links: up to three phrases you have ALREADY WRITTEN in the three paragraphs above that naturally describe a service this branch offers. For each, give the paragraph it sits in (intro, homes or local), the phrase word for word as it appears there, and the service it belongs to, one of: ${SERVICE_SLUGS.join(', ')}. At least three words, at most sixty characters, and it must read as something a reader would click. Do not write a phrase in order to link it. If nothing fits, return an empty list.`
+4. links: up to three phrases you have ALREADY WRITTEN in the three paragraphs above that naturally describe a service this branch offers. For each, give the paragraph it sits in (intro, homes or local), the phrase word for word as it appears there, and the service it belongs to, one of: ${SERVICE_SLUGS.join(', ')}. Three to seven words, at most sixty characters, and it must read as something a reader would click. Do not write a phrase in order to link it. If nothing fits, return an empty list.
+
+5. title: the page title lead, including ${facts.city}. Example shape: "House Cleaning in ${suburb.name} ${facts.city}". Do not add the brand name.
+
+6. h1: the heading place line, including ${facts.city}. Example shape: "${suburb.name} ${facts.city}" or "${suburb.name}, ${facts.state}".
+
+7. description: one unique meta description of 135 to 155 characters. Name ${suburb.name} and ${facts.city}. End with a complete sentence. Do not mention reviews, ratings, prices, or hours other than 8 AM to 5 PM daily.
+
+8. neighborLinks: one { slug, label } per neighbouring area listed above. The slug must match. The label is 3 to 7 words and names the neighbour. Empty list if no neighbours were listed.
+
+9. faqs: exactly four local questions and answers about cleaning a home in ${suburb.name}. Each answer is two or three sentences, each sentence at most 30 words. Do not invent reviews, prices, or a phone number.`
+}
+
+/** City-wide cleaning-tips guide: pollen, humidity, hard water, and the visit that matches. */
+export function buildGuidePrompt(facts: Facts, research: ResearchOutput): string {
+  const conditionLines = research.conditions
+    .filter((c) => c.copySafe)
+    .map((c) => `- ${c.condition}: ${c.implication}`)
+    .join('\n')
+  const conditionsSection =
+    conditionLines === ''
+      ? ''
+      : `\n\nLOCAL CONDITIONS in ${facts.city}, with what each one means for cleaning:\n${conditionLines}`
+  const areaNames = research.suburbs.map((s) => s.name)
+  const areasSection =
+    areaNames.length === 0 ? '' : `\n\nAREAS this branch serves:\n${areaNames.join(', ')}`
+
+  return `Write the /cleaning-tips guide for the Ivy Cleans website serving ${facts.city}, ${facts.stateName}.
+${opsBlock(facts)}${conditionsSection}${areasSection}
+
+This guide answers the questions homeowners in ${facts.city} ask about what dirties a house here, then points them to the residential visit that matches. We clean homes only. Hours are 8 AM to 5 PM daily. Do not mention reviews unless FACTS ABOUT THIS BRANCH listed real ones. Do not name any other Ivy Cleans city.
+
+Produce:
+1. title: the page title, including ${facts.city}. Do not add the brand name.
+2. description: a meta description of 135 to 155 characters.
+3. h1: the page heading, including ${facts.city}.
+4. intro: two or three sentences introducing the local conditions.
+5. hubLead: a short line for the areas hub, starting with "For ".
+6. faqs: six local questions and answers. Each answer is two to four sentences, each sentence at most 30 words.
+7. links: exactly four items, one for each target: standard-cleaning, deep-cleaning, cleaning-services, book-now. Each label is 3 to 7 words.`
 }
 
 /** Prompts read as prose to the model, so a small count is spelled out. */

@@ -301,6 +301,61 @@ export function validateCityContent(raw: unknown): CityContent {
     errors.push('hasSuburbPages must be a boolean')
   }
 
+  const isFaq = (v: unknown): boolean =>
+    isObj(v) && isString((v as Record<string, unknown>).q) && isString((v as Record<string, unknown>).a)
+
+  if (doc.areaSeo !== undefined) {
+    if (doc.areaSeo === null || typeof doc.areaSeo !== 'object' || Array.isArray(doc.areaSeo)) {
+      errors.push('areaSeo must be an object keyed by area slug when present')
+    } else {
+      for (const [slug, value] of Object.entries(doc.areaSeo as Record<string, unknown>)) {
+        const row = value as Record<string, unknown>
+        const linksOk =
+          Array.isArray(row?.neighborLinks) &&
+          row.neighborLinks.every(
+            (link) => isObj(link) && isString(link.slug) && isString(link.label),
+          )
+        const faqsOk = Array.isArray(row?.faqs) && row.faqs.every(isFaq)
+        if (
+          !isObj(value) ||
+          !isString(row.title) ||
+          !isString(row.h1) ||
+          !isString(row.description) ||
+          !linksOk ||
+          !faqsOk
+        ) {
+          errors.push(
+            `areaSeo.${slug} must be { title, h1, description, neighborLinks: { slug, label }[], faqs: { q, a }[] }`,
+          )
+        }
+      }
+    }
+  }
+
+  if (doc.guide !== undefined) {
+    const g = doc.guide as Record<string, unknown>
+    const meta = g?.meta as Record<string, unknown> | undefined
+    const linksOk =
+      Array.isArray(g?.links) &&
+      g.links.every((link) => isObj(link) && isString(link.label) && isString(link.href) && /^\/(?!\/)/.test(link.href))
+    const faqsOk = Array.isArray(g?.faqs) && g.faqs.every(isFaq)
+    if (
+      !isObj(doc.guide) ||
+      !isObj(meta) ||
+      !isString(meta.title) ||
+      !isString(meta.description) ||
+      !isString(g.h1) ||
+      !isString(g.intro) ||
+      !isString(g.hubLead) ||
+      !faqsOk ||
+      !linksOk
+    ) {
+      errors.push(
+        'guide must be { meta: { title, description }, h1, intro, hubLead, faqs: { q, a }[], links: { label, href }[] } when present',
+      )
+    }
+  }
+
   if (errors.length > 0) {
     throw new Error('invalid city document: ' + errors.join('; '))
   }

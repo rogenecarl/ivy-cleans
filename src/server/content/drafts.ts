@@ -16,7 +16,7 @@ import {
   serviceSlots,
   stageSlots,
 } from './slots'
-import type { CityContent, SlotLink } from './types'
+import type { AreaSeo, CityContent, CityGuideContent, SlotLink } from './types'
 import { citySlug, isServiceAreaBusiness, localityAddress, pendingAddress } from './interpolate'
 import { checkCity, findInvisibleChars } from './similarity'
 import { checkQuality } from './quality'
@@ -48,6 +48,8 @@ export type DraftDoc = {
   geocodes?: Record<string, GeoPoint | null>
   sections: Record<string, string | string[]>
   links?: Record<string, SlotLink[]>
+  areaSeo?: Record<string, AreaSeo>
+  guide?: CityGuideContent
   done: string[]
   /** ISO timestamp, set once at creation by createDraft(). */
   createdAt: string
@@ -241,6 +243,8 @@ export async function finalizeDraft(key: string): Promise<void> {
   // the evidence outlives the sidecar, which publish deletes
   if (draft.claims?.length) doc.claims = draft.claims
   if (draft.sources?.length) doc.sources = draft.sources
+  if (draft.areaSeo && Object.keys(draft.areaSeo).length > 0) doc.areaSeo = draft.areaSeo
+  if (draft.guide) doc.guide = draft.guide
   if (published?.domain !== undefined) {
     doc.domain = published.domain
   }
