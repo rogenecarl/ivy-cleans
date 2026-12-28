@@ -47,22 +47,36 @@ export function breadcrumbs(
   }
 }
 
-/** BreadcrumbList for a trail. Live cities emit absolute items; drafts keep the preview path. */
+const ABSOLUTE_HTTPS = /^https:\/\/[a-z0-9.-]+(?::\d+)?(?:[/?#][^\s]*)?$/i
+
+/** Absolute https URL for a crumb, or undefined when the city has no live origin (draft preview). */
+export function breadcrumbItemUrl(href: string, origin?: string): string | undefined {
+  if (ABSOLUTE_HTTPS.test(href)) return href
+  if (!origin || !ABSOLUTE_HTTPS.test(origin.endsWith('/') ? origin.slice(0, -1) : origin)) return undefined
+  const base = origin.replace(/\/$/, '')
+  if (href === '/' || href === '') return `${base}/`
+  const path = href.startsWith('/') ? href : `/${href}`
+  return `${base}${path}`
+}
+
+/**
+ * BreadcrumbList for a trail. Live cities emit absolute https items.
+ * The last crumb omits `item` (Google uses the containing page URL).
+ * Drafts without an origin omit `item` rather than emit a relative path, which Search Console rejects.
+ */
 export function breadcrumbListJsonLd(trail: Crumb[], origin?: string): Record<string, unknown> {
-  const itemUrl = (href: string) => {
-    if (!origin) return href
-    if (/^https?:\/\//i.test(href)) return href
-    if (href === '/') return origin
-    return `${origin}${href.startsWith('/') ? href : `/${href}`}`
-  }
+  const last = trail.length - 1
   return {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
-    itemListElement: trail.map((crumb, i) => ({
-      '@type': 'ListItem',
-      position: i + 1,
-      name: crumb.label,
-      item: itemUrl(crumb.href),
-    })),
+    itemListElement: trail.map((crumb, i) => {
+      const item = i === last ? undefined : breadcrumbItemUrl(crumb.href, origin)
+      return {
+        '@type': 'ListItem',
+        position: i + 1,
+        name: crumb.label,
+        ...(item ? { item } : {}),
+      }
+    }),
   }
 }

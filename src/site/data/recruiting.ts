@@ -3,11 +3,12 @@
 // for cleaning businesses, both named after the site's own city. Cleaners are independent contractors: every string
 // here passes src/server/recruiting/wording.ts (pinned by a test).
 import type { CityContent, Suburb } from '@/server/content/types'
-import { cityHref } from '@/server/content/interpolate'
-import { jobPath, partnerPath, payLine, recruitingFor, type AreaJobPage, type Recruiting } from '@/server/recruiting/config'
+import { cityHref, realAddress } from '@/server/content/interpolate'
+import { jobPath, partnerPath, payLine, recruitingFor, type AreaJobPage, type Recruiting, type RecruitingOps } from '@/server/recruiting/config'
 import { applicationFields, fieldLimits, type FieldLimits } from '@/server/recruiting/schema'
 import type { ApplicationKind } from '@/server/recruiting/types'
 import { fitTitle, isMinneapolis, shortAreaName } from './clone-city'
+import { postalAddress } from './structured-data'
 
 export const PROVIDER_LINK_LABEL = 'Become a Cleaning Provider'
 
@@ -300,11 +301,61 @@ export function partnerPageData(c: CityContent, r: Recruiting): PartnerPageData 
   }
 }
 
+const US_ZIP = /^\d{5}(?:-\d{4})?$/
+
+/** Operator ZIPs win; research ZIPs are the fallback, matching finalizeDraft and the publish checklist. */
+function configuredZips(c: CityContent): string[] {
+  const raw = c.ops?.zips?.length ? c.ops.zips : c.research.zips
+  return raw.filter((z) => US_ZIP.test(z))
+}
+
+/** Per-job dollar range from ops.recruiting. Percentage pay has no MonetaryAmount, so baseSalary is omitted. */
+function jobBaseSalary(s: RecruitingOps): Record<string, unknown> | undefined {
+  if (s.payModel !== 'per_job' || s.payPerJobLow === undefined || s.payPerJobHigh === undefined) return undefined
+  return {
+    '@type': 'MonetaryAmount',
+    currency: 'USD',
+    value: {
+      '@type': 'QuantitativeValue',
+      minValue: s.payPerJobLow,
+      maxValue: s.payPerJobHigh,
+      unitText: 'JOB', // matches the per-job amounts on the page; a time unit would invent a different rate
+    },
+  }
+}
+
+function jobPostalAddress(c: CityContent, page?: AreaJobPage): Record<string, unknown> {
+  const address: Record<string, unknown> = {
+    '@type': 'PostalAddress',
+    addressLocality: page ? page.area.name : c.city,
+    addressRegion: c.state,
+    addressCountry: 'US',
+  }
+  // Area pages name the suburb; the office street and the city's ZIP are not that suburb's location.
+  if (page) return address
+  const street = realAddress(c.address)
+  if (street) {
+    const parsed = postalAddress(c, street)
+    if (typeof parsed.streetAddress === 'string' && parsed.streetAddress.trim() !== '') {
+      address.streetAddress = parsed.streetAddress
+    }
+    if (typeof parsed.postalCode === 'string' && US_ZIP.test(parsed.postalCode)) {
+      address.postalCode = parsed.postalCode
+    }
+  }
+  if (address.postalCode === undefined) {
+    const zip = configuredZips(c)[0]
+    if (zip) address.postalCode = zip
+  }
+  return address
+}
+
 /** JobPosting markup, only while the opening is live; null otherwise (spec: never on a list-only or partner page). */
 export function jobPostingJsonLd(c: CityContent, r: Recruiting, pageUrl: string | null, page?: AreaJobPage): Record<string, unknown> | null {
   const s = r.settings
   if (!r.jobs || !r.open || !s.openingValidThrough || !s.openingPostedOn) return null
   const pay = payLine(s)
+  const salary = jobBaseSalary(s)
   return {
     '@context': 'https://schema.org',
     '@type': 'JobPosting',
@@ -321,8 +372,9 @@ export function jobPostingJsonLd(c: CityContent, r: Recruiting, pageUrl: string 
     },
     jobLocation: {
       '@type': 'Place',
-      address: { '@type': 'PostalAddress', addressLocality: page ? page.area.name : c.city, addressRegion: c.state, addressCountry: 'US' },
+      address: jobPostalAddress(c, page),
     },
+    ...(salary ? { baseSalary: salary } : {}),
     ...(pageUrl ? { url: pageUrl } : {}),
   }
 }

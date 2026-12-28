@@ -9,7 +9,7 @@ import { describe, expect, it } from 'vitest'
 import { renderToStaticMarkup } from 'react-dom/server'
 import Breadcrumbs from '@/site/components/inner/Breadcrumbs'
 import ServiceArea from '@/site/components/ServiceArea'
-import { AREAS_PATH, breadcrumbListJsonLd, breadcrumbs } from '@/site/data/breadcrumbs'
+import { AREAS_PATH, breadcrumbItemUrl, breadcrumbListJsonLd, breadcrumbs } from '@/site/data/breadcrumbs'
 import { areasData } from '@/site/data/areas'
 import { cityBits, getCity } from '@/server/content/store'
 import { loadCityFixture } from '../../fixtures/cities/load'
@@ -58,11 +58,33 @@ describe('breadcrumbs()', () => {
 
   it('the JSON-LD is the same list, positioned from 1', () => {
     const trail = breadcrumbs(minneapolis, { kind: 'service', slug: 'standard-cleaning' })
-    const ld = breadcrumbListJsonLd(trail) as { '@type': string; itemListElement: { position: number; name: string; item: string }[] }
+    const ld = breadcrumbListJsonLd(trail, 'https://www.ivycleans.com') as {
+      '@type': string
+      itemListElement: { position: number; name: string; item?: string }[]
+    }
     expect(ld['@type']).toBe('BreadcrumbList')
     expect(ld.itemListElement.map((i) => i.position)).toEqual([1, 2, 3])
     expect(ld.itemListElement.map((i) => i.name)).toEqual(trail.map((c) => c.label))
-    expect(ld.itemListElement.map((i) => i.item)).toEqual(trail.map((c) => c.href))
+    expect(ld.itemListElement[0].item).toBe('https://www.ivycleans.com/')
+    expect(ld.itemListElement[1].item).toBe('https://www.ivycleans.com/cleaning-services')
+    expect(ld.itemListElement[2]).not.toHaveProperty('item')
+  })
+
+  it('never emits a relative or non-https item URL', () => {
+    expect(breadcrumbItemUrl('/contact', 'https://www.ivycleansorlando.com')).toBe('https://www.ivycleansorlando.com/contact')
+    expect(breadcrumbItemUrl('/', 'https://www.ivycleansorlando.com')).toBe('https://www.ivycleansorlando.com/')
+    expect(breadcrumbItemUrl('/#areas', 'https://www.ivycleansorlando.com')).toBe('https://www.ivycleansorlando.com/#areas')
+    expect(breadcrumbItemUrl('/contact')).toBeUndefined()
+    expect(breadcrumbItemUrl('/contact', 'http://www.ivycleansorlando.com')).toBeUndefined()
+    const trail = breadcrumbs(minneapolis, { kind: 'page', label: 'Contact', path: '/contact' })
+    const live = breadcrumbListJsonLd(trail, 'https://www.ivycleansorlando.com') as {
+      itemListElement: { item?: string }[]
+    }
+    for (const el of live.itemListElement) {
+      if (el.item !== undefined) expect(el.item).toMatch(/^https:\/\//)
+    }
+    const draft = breadcrumbListJsonLd(trail) as { itemListElement: { item?: string }[] }
+    for (const el of draft.itemListElement) expect(el).not.toHaveProperty('item')
   })
 })
 
@@ -85,8 +107,9 @@ describe('<Breadcrumbs>', () => {
     expect(m).not.toBeNull()
     const ld = JSON.parse(m![1])
     expect(ld).toEqual(breadcrumbListJsonLd(trail, 'https://www.ivycleans.com'))
-    expect(ld.itemListElement[0].item).toBe('https://www.ivycleans.com')
-    expect(ld.itemListElement[2].item).toBe('https://www.ivycleans.com/house-cleaning-edina')
+    expect(ld.itemListElement[0].item).toBe('https://www.ivycleans.com/')
+    expect(ld.itemListElement[1].item).toBe('https://www.ivycleans.com/areas-we-serve')
+    expect(ld.itemListElement[2]).not.toHaveProperty('item')
   })
 
   it('cannot be broken out of by a title containing </script>', () => {
