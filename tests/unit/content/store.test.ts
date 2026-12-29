@@ -13,6 +13,7 @@ import {
   revalidateCity,
   type DomainsIndex,
 } from "@/server/content/store";
+import { liveCityKeysFromRegistry } from "./live-cities";
 
 describe("getCity", () => {
   it("resolves to a validated CityContent doc for a known key", async () => {
@@ -41,20 +42,7 @@ describe("resolveCityKey", () => {
 
 describe("listLiveCityKeys", () => {
   it("resolves to the keys of cities whose status is live", async () => {
-    expect((await listLiveCityKeys()).sort()).toEqual([
-      "alexandria",
-      "austin",
-      "bowie",
-      "castle-rock",
-      "downers-grove",
-      "frisco",
-      "goodyear",
-      "mckinney",
-      "minneapolis",
-      "queen-creek",
-      "rio-rancho",
-      "rockwall",
-    ]);
+    expect((await listLiveCityKeys()).sort()).toEqual(await liveCityKeysFromRegistry());
   });
 });
 

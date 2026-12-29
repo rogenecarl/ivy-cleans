@@ -107,7 +107,7 @@
     "suburb.princeton.local": [
       {
         "href": "/services/move-in-move-out-cleaning",
-        "anchor": "a move-out cleaning handles the house you’re leaving"
+        "anchor": "a move-out cleaning handles the house you\u2019re leaving"
       }
     ],
     "suburb.craig-ranch.homes": [
@@ -403,7 +403,7 @@
       "id": "allen:condition:western-allen-s-ongoing-residential-development-adds-construction-dust-cement-chalk-and-disturbed-clay-to-the-air-and-homes-near-active-construction-see-faster-particulate-buildup-than-those-in-established-central-allen",
       "area": "allen",
       "kind": "condition",
-      "text": "Western Allen's ongoing residential development adds construction dust — cement, chalk, and disturbed clay — to the air, and homes near active construction see faster particulate buildup than those in established central Allen.",
+      "text": "Western Allen's ongoing residential development adds construction dust \u2014 cement, chalk, and disturbed clay \u2014 to the air, and homes near active construction see faster particulate buildup than those in established central Allen.",
       "status": "confirmed",
       "sources": [
         "S39"
@@ -1000,7 +1000,7 @@
       "id": "prosper:housing:housing-in-prosper-is-overwhelmingly-new-construction-with-average-home-sizes-consistently-around-3-500-3-600-square-feet-and-a-typical-home-built-around-2019-development-is-concentrated-west-of-preston-road-in-large-master-planned-communities-while-areas-east-of-preston-and-around-prosper-town-center-mix-older-brick-homes-pockets-of-acreage-properties-and-mature-trees-reflecting-the-town-s-agricultural-past",
       "area": "prosper",
       "kind": "housing",
-      "text": "Housing in Prosper is overwhelmingly new construction, with average home sizes consistently around 3,500–3,600 square feet and a typical home built around 2019. Development is concentrated west of Preston Road in large master-planned communities, while areas east of Preston and around Prosper Town Center mix older brick homes, pockets of acreage properties, and mature trees reflecting the town's agricultural past.",
+      "text": "Housing in Prosper is overwhelmingly new construction, with average home sizes consistently around 3,500\u20133,600 square feet and a typical home built around 2019. Development is concentrated west of Preston Road in large master-planned communities, while areas east of Preston and around Prosper Town Center mix older brick homes, pockets of acreage properties, and mature trees reflecting the town's agricultural past.",
       "reason": "West-of-Preston concentration, typical 2019 build year, and older brick homes near Town Center are stated, but \"overwhelmingly\" new and the 2015 size figure are not fully shown in the quoted lines.",
       "status": "unconfirmed",
       "sources": [
@@ -1325,7 +1325,7 @@
       "id": "princeton:housing:princeton-s-housing-stock-has-exploded-in-recent-years-with-sprawling-new-single-family-subdivisions-and-master-planned-communities-homes-range-from-older-ranch-style-properties-to-newer-new-traditional-designs-and-the-median-home-price-runs-around-325-000-345-000-well-below-nearby-mckinney-and-frisco",
       "area": "princeton",
       "kind": "housing",
-      "text": "Princeton's housing stock has exploded in recent years, with sprawling new single-family subdivisions and master-planned communities; homes range from older ranch-style properties to newer New Traditional designs, and the median home price runs around $325,000–$345,000, well below nearby McKinney and Frisco.",
+      "text": "Princeton's housing stock has exploded in recent years, with sprawling new single-family subdivisions and master-planned communities; homes range from older ranch-style properties to newer New Traditional designs, and the median home price runs around $325,000\u2013$345,000, well below nearby McKinney and Frisco.",
       "status": "confirmed",
       "sources": [
         "S104",
@@ -1350,7 +1350,7 @@
       "id": "princeton:condition:typical-home-values-in-princeton-around-325-000-345-000-are-notably-lower-than-in-nearby-mckinney-about-500-000-or-frisco-about-685-000",
       "area": "princeton",
       "kind": "condition",
-      "text": "Typical home values in Princeton (around $325,000–$345,000) are notably lower than in nearby McKinney (about $500,000) or Frisco (about $685,000).",
+      "text": "Typical home values in Princeton (around $325,000\u2013$345,000) are notably lower than in nearby McKinney (about $500,000) or Frisco (about $685,000).",
       "status": "unchecked",
       "sources": [
         "S104",
@@ -1392,7 +1392,7 @@
       "id": "historic-downtown-mckinney:housing:homes-near-the-square-are-a-mix-of-victorian-era-cottages-craftsman-bungalows-and-folk-victorian-houses-many-with-large-front-porches-built-largely-between-the-1880s-and-1940s-interspersed-with-newer-infill-houses-and-downtown-lofts-and-condominiums-lot-sizes-range-from-modest-in-town-lots-to-a-quarter-acre-or-more-but-mature-shade-trees-are-a-constant-across-the-grid-of-small-city-blocks",
       "area": "historic-downtown-mckinney",
       "kind": "housing",
-      "text": "Homes near the square are a mix of Victorian-era cottages, Craftsman bungalows and Folk Victorian houses—many with large front porches—built largely between the 1880s and 1940s, interspersed with newer infill houses and downtown lofts and condominiums; lot sizes range from modest in-town lots to a quarter acre or more, but mature shade trees are a constant across the grid of small city blocks.",
+      "text": "Homes near the square are a mix of Victorian-era cottages, Craftsman bungalows and Folk Victorian houses\u2014many with large front porches\u2014built largely between the 1880s and 1940s, interspersed with newer infill houses and downtown lofts and condominiums; lot sizes range from modest in-town lots to a quarter acre or more, but mature shade trees are a constant across the grid of small city blocks.",
       "status": "confirmed",
       "sources": [
         "S121",
@@ -1839,7 +1839,7 @@
       "id": "_city:condition:mckinney-has-a-humid-subtropical-climate-with-hot-humid-summers-and-mild-winters-though-record-extremes-range-from-118-f-to-7-f-showing-occasional-hard-freezes-despite-the-mild-winter-reputation",
       "area": null,
       "kind": "condition",
-      "text": "McKinney has a humid subtropical climate with hot, humid summers and mild winters, though record extremes range from 118°F to -7°F showing occasional hard freezes despite the mild-winter reputation",
+      "text": "McKinney has a humid subtropical climate with hot, humid summers and mild winters, though record extremes range from 118\u00b0F to -7\u00b0F showing occasional hard freezes despite the mild-winter reputation",
       "status": "confirmed",
       "sources": [
         "S1",
@@ -1898,7 +1898,7 @@
       "id": "_city:condition:mckinney-has-a-long-overlapping-pollen-season-rather-than-a-single-spring-allergy-season-cedar-pollen-december-through-february-oak-elm-ash-through-march-april-grass-into-may-and-cedar-oak-grass-ragweed-overlapping-february-through-november-leaving-virtually-no-pollen-free-period",
       "area": null,
       "kind": "condition",
-      "text": "McKinney has a long, overlapping pollen season rather than a single spring allergy season—cedar pollen December through February, oak/elm/ash through March-April, grass into May, and cedar/oak/grass/ragweed overlapping February through November—leaving virtually no pollen-free period",
+      "text": "McKinney has a long, overlapping pollen season rather than a single spring allergy season\u2014cedar pollen December through February, oak/elm/ash through March-April, grass into May, and cedar/oak/grass/ragweed overlapping February through November\u2014leaving virtually no pollen-free period",
       "status": "confirmed",
       "sources": [
         "S14",
@@ -1917,8 +1917,8 @@
       "title": "McKinney, Texas",
       "quotes": [
         "**McKinney is considered part of the humid subtropical region**. ",
-        "On average, the warmest month is July. The highest recorded temperature was 118 °F (48 °C) in 1936. ",
-        "- The lowest recorded temperature was −7 °F (−22 °C) in 1930.\n"
+        "On average, the warmest month is July. The highest recorded temperature was 118 \u00b0F (48 \u00b0C) in 1936. ",
+        "- The lowest recorded temperature was \u22127\u00a0\u00b0F (\u221222\u00a0\u00b0C) in 1930.\n"
       ]
     },
     {
@@ -2046,7 +2046,7 @@
       "url": "https://turfcleaningdallasfortworth.com/blog/artificial-turf-allergen-removal-summer-2026-guide-for-mckinney-residents",
       "title": "Artificial turf allergen removal: Summer 2026",
       "quotes": [
-        "**From February through November, we deal with cedar**, oak, grass, and ragweed pollen—often overlapping seasons that create nearly continuous allerge..."
+        "**From February through November, we deal with cedar**, oak, grass, and ragweed pollen\u2014often overlapping seasons that create nearly continuous allerge..."
       ]
     },
     {
@@ -2123,8 +2123,8 @@
       "url": "https://dustinpitts.com/relocation-guides/where-should-you-live-in-allen-tx/",
       "title": "Where Should You Live in Allen TX",
       "quotes": [
-        "**Twin Creeks is one of Allen’s best-known master-planned communities**, known for its tree-lined streets, walking trails, and golf course setting.\n\n",
-        "## Understanding the Layout of Allen\n\nThe town developed in layers—older neighborhoods east of Highway 75 and larger planned communities on the west s..."
+        "**Twin Creeks is one of Allen\u2019s best-known master-planned communities**, known for its tree-lined streets, walking trails, and golf course setting.\n\n",
+        "## Understanding the Layout of Allen\n\nThe town developed in layers\u2014older neighborhoods east of Highway 75 and larger planned communities on the west s..."
       ]
     },
     {
@@ -2132,7 +2132,7 @@
       "url": "https://www.ntxpropertysearch.com/guide/allen/",
       "title": "Allen",
       "quotes": [
-        "Wimberly Place within Twin Creeks is Allen’s only gated community featuring custom homes held to a high design standard.\n\n",
+        "Wimberly Place within Twin Creeks is Allen\u2019s only gated community featuring custom homes held to a high design standard.\n\n",
         "Montgomery Farm\n\n**Montgomery Farm** is a community based on the preservation of the environment through energy efficiency, parks, and homes that are ..."
       ]
     },
@@ -2174,7 +2174,7 @@
       "url": "https://www.texava.com/cities/allen",
       "title": "Living in Allen, TX: Neighborhoods, Schools & Taxes",
       "quotes": [
-        "Explore →Lost Creek Ranch An east Allen neighborhood of early 2000s homes and duplexes, built around three ponds, shaded trails, parks and a community..."
+        "Explore \u2192Lost Creek Ranch An east Allen neighborhood of early 2000s homes and duplexes, built around three ponds, shaded trails, parks and a community..."
       ]
     },
     {
@@ -2225,7 +2225,7 @@
       "url": "https://www.homes.com/property/1237-harbor-hills-dr-allen-tx/c8p5vcmkpymsp/",
       "title": "1237 Harbor Hills Dr, Allen, TX 75013",
       "quotes": [
-        "HOA Fees: **$158 Monthly HOA Fees** · Home Details: Home Type · Single Family · Year Built · **Built in 2024 | New Construction** · 7,100 Sq Ft Lot\n\nP..."
+        "HOA Fees: **$158 Monthly HOA Fees** \u00b7 Home Details: Home Type \u00b7 Single Family \u00b7 Year Built \u00b7 **Built in 2024 | New Construction** \u00b7 7,100 Sq Ft Lot\n\nP..."
       ]
     },
     {
@@ -2243,7 +2243,7 @@
       "title": "Artificial Turf Cleaning Allen TX",
       "quotes": [
         "## Common Turf Problems in Allen\nAllen sits on Collin County's Blackland Prairie soil, which produces fine, dark clay particles that become airborne d...",
-        "**Western Allen's ongoing residential development adds construction dust — cement, chalk, and disturbed clay** — to the ambient particulate load.\n\n",
+        "**Western Allen's ongoing residential development adds construction dust \u2014 cement, chalk, and disturbed clay** \u2014 to the ambient particulate load.\n\n",
         "Properties in western Allen near active construction experience significantly faster infill contamination rates than homes in the established central ..."
       ]
     },
@@ -2268,8 +2268,8 @@
       "url": "https://www.dallasluxuryliving.com/explore/fairview/",
       "title": "Fairview Luxury Real Estate",
       "quotes": [
-        "- **Oakwood Estates** – Custom estates with mature trees and acreage lots\n- **Heritage Ranch** – Active adult golf course community with luxury amenit...",
-        "Notable Luxury Neighborhoods in Fairview: **Chamberlain Place – Gated community with custom builds** on large lots · Wellington Park Estates – Estate ..."
+        "- **Oakwood Estates** \u2013 Custom estates with mature trees and acreage lots\n- **Heritage Ranch** \u2013 Active adult golf course community with luxury amenit...",
+        "Notable Luxury Neighborhoods in Fairview: **Chamberlain Place \u2013 Gated community with custom builds** on large lots \u00b7 Wellington Park Estates \u2013 Estate ..."
       ]
     },
     {
@@ -2277,7 +2277,7 @@
       "url": "https://exploretexas.com/relocation-guide/fairview-texas/",
       "title": "Fairview Texas Relocation Guide",
       "quotes": [
-        "Top Neighborhoods in Fairview: **Heritage Ranch** – A premier 55+ gated golf community with amenities like a clubhouse, tennis courts, and social acti...",
+        "Top Neighborhoods in Fairview: **Heritage Ranch** \u2013 A premier 55+ gated golf community with amenities like a clubhouse, tennis courts, and social acti...",
         "It sits between **Allen to the west**, **McKinney to the north**, and **Lucas to the south**, offering the perfect balance of **tranquil living and me..."
       ]
     },
@@ -2289,7 +2289,7 @@
         "# New Construction Homes in Fairview, TX\n- 1.08 Acres\n  - $462,465 per Acre\n  Chamberlain Place is a sought-after luxury development with only 45 home...",
         "**Flat lot lined with mature trees** for natural privacy.\n\n",
         "- 1.02 Acres\n  - $581,055 per Acre\n  One acre residential lot that is heavily wooded with beautiful mature trees on a rolling terrain. Offering a park...",
-        "Previous home fully demolished, permits closed — saving time and cost. "
+        "Previous home fully demolished, permits closed \u2014 saving time and cost. "
       ]
     },
     {
@@ -2299,7 +2299,7 @@
       "quotes": [
         "**Stone Creek Estates is one of the most coveted neighborhoods**, with properties going for well over $1 million. ",
         "## Luxury, townhouse and active senior living in Fairview\nProperties here are stately and often custom-built from brick. Lot sizes of a quarter to one...",
-        "Lot sizes of a quarter to one acre are standard, but it’s also possible to find a home on two acres or more. "
+        "Lot sizes of a quarter to one acre are standard, but it\u2019s also possible to find a home on two acres or more. "
       ]
     },
     {
@@ -2353,8 +2353,8 @@
       "url": "https://grisak.com/neighborhoods/fairview",
       "title": "Fairview, Texas Homes for Sale",
       "quotes": [
-        "- **Fairview Feels Like Country**\n\nFairview is only 8.8 square miles in size with approximately 11,000 residents.  The north Dallas sprawl has already...",
-        "But the east side abuts Lake Lavon, a 748,200 acre feet lake.  That plus the 29,450 acres surrounding the lake and owned by the Army Corps of Engineer..."
+        "- **Fairview Feels Like Country**\n\nFairview is only 8.8 square miles in size with approximately 11,000 residents.\u00a0 The north Dallas sprawl has already...",
+        "But the east side abuts Lake Lavon, a 748,200 acre feet lake.\u00a0 That plus the 29,450 acres surrounding the lake and owned by the Army Corps of Engineer..."
       ]
     },
     {
@@ -2362,8 +2362,8 @@
       "url": "https://dfwrealtor.ai/best-neighborhoods-frisco-tx",
       "title": "The Best Neighborhoods in Frisco, TX (2026 Local Realtor's Guide)",
       "quotes": [
-        "**Phillips Creek Ranch is one of Frisco’s most popular master-planned communities**, located in west Frisco near Stonebrook Parkway and Lebanon Road. ",
-        "Starwood is one of Frisco’s more established neighborhoods, with mature trees, a strong neighborhood association, and a polished residential feel that...",
+        "**Phillips Creek Ranch is one of Frisco\u2019s most popular master-planned communities**, located in west Frisco near Stonebrook Parkway and Lebanon Road. ",
+        "Starwood is one of Frisco\u2019s more established neighborhoods, with mature trees, a strong neighborhood association, and a polished residential feel that...",
         "Hollyhock is a master-planned community on the north side of Frisco, expected to reach about 850 homes at build-out.\n\n",
         "Panther Creek is a large, family-friendly master-planned community with parks, playgrounds, trails, and a practical north Frisco location.\n\n"
       ]
@@ -2373,7 +2373,7 @@
       "url": "https://turfcleaningdallasfortworth.com/service-areas/frisco-tx",
       "title": "Artificial Turf Cleaning Frisco TX",
       "quotes": [
-        "## Frisco Neighborhoods We Serve\n**Phillips Creek Ranch** — Frisco's most prestigious gated community — features estate homes on large lots with some ..."
+        "## Frisco Neighborhoods We Serve\n**Phillips Creek Ranch** \u2014 Frisco's most prestigious gated community \u2014 features estate homes on large lots with some ..."
       ]
     },
     {
@@ -2381,7 +2381,7 @@
       "url": "https://dustinpitts.com/neighborhood-guides/best-neighborhoods-in-frisco-tx/",
       "title": "Best Neighborhoods in Frisco, TX (2026 Local Guide)",
       "quotes": [
-        "**The Grove represents one of Frisco’s newer master-planned communities**, situated at the southeast edge of the city between Custer and Independence....",
+        "**The Grove represents one of Frisco\u2019s newer master-planned communities**, situated at the southeast edge of the city between Custer and Independence....",
         "**Richwoods is a master-planned, gated community in the heart of Frisco** near Independence and Rolater.\n\n",
         "# Best Neighborhoods in Frisco, TX (2026 Local Guide)\n## What to Know About Frisco\n\nGrowth has steadily moved east over the past decade, leading to a ...",
         "## How to Choose the Right Area in Frisco\n\nWestside neighborhoods like Starwood and Chapel Creek offer more mature landscaping, larger lots, and estab..."
@@ -2395,13 +2395,13 @@
         "## Frisco examples that show the range\n### The Grove Frisco overview\nThe Grove Frisco is a 735-acre master-planned community with 102 acres of program...",
         "### Edgestone at Legacy overview\nEdgestone at Legacy is a 307-acre master-planned community with 664 single-family homes, multiple builders, a fitness...",
         "## How Frisco plans these neighborhoods\n\nFrisco says it has more than 200 HOAs, which gives you a sense of how common association-managed communities ...",
-        "Frisco’s 2040 Comprehensive Plan describes suburban neighborhoods as the city’s primary residential pattern, with housing that can range from estates ..."
+        "Frisco\u2019s 2040 Comprehensive Plan describes suburban neighborhoods as the city\u2019s primary residential pattern, with housing that can range from estates ..."
       ]
     },
     {
       "id": "S56",
       "url": "https://seekrealestatetx.com/blog/guide-to-master-planned-communities-in-frisco",
-      "title": "Frisco Master-Planned Communities: A 2026 Buyer’s Guide",
+      "title": "Frisco Master-Planned Communities: A 2026 Buyer\u2019s Guide",
       "quotes": [
         "Starwood: Vibe: Established, guard-gated address with mature trees and rolling topography. ",
         "Newman Village: Price/HOA note: Amenity-rich, **compact gated** experience; confirm current dues and any transfer fees. "
@@ -2421,15 +2421,15 @@
       "url": "https://landonhomes.com/new-home-masterplan-communities/lexington-frisco/",
       "title": "Luxury Homes in Frisco TX",
       "quotes": [
-        "Community Features: **HOA for 74' Product $2,100/yr, Gated Sections** · Low Tax Rate of 1.69%\n\n# Lexington Frisco\n### Why you will love this community..."
+        "Community Features: **HOA for 74' Product $2,100/yr, Gated Sections** \u00b7 Low Tax Rate of 1.69%\n\n# Lexington Frisco\n### Why you will love this community..."
       ]
     },
     {
       "id": "S59",
       "url": "https://market.nailandkey.com/frisco",
-      "title": "Frisco Housing Market · Nail & Key",
+      "title": "Frisco Housing Market \u00b7 Nail & Key",
       "quotes": [
-        "Little Elm\n\n1,087 sold · 51 days · $175/sqft\n\n$395,000\n\nThe Colony\n\n518 sold · 32 days · $216/sqft\n\n$439,450\n\nMcKinney\n\n## What a typical Frisco home ...",
+        "Little Elm\n\n1,087 sold \u00b7 51 days \u00b7 $175/sqft\n\n$395,000\n\nThe Colony\n\n518 sold \u00b7 32 days \u00b7 $216/sqft\n\n$439,450\n\nMcKinney\n\n## What a typical Frisco home ...",
         "4\n\nSquare feet\n\n3,049\n\nBuilt around\n\n2009\n\nPer square foot\n\n$230\n\nMedians across every Frisco sale in the window. "
       ]
     },
@@ -2444,9 +2444,9 @@
     {
       "id": "S61",
       "url": "https://city-stats.com/texas/frisco/",
-      "title": "Frisco, TX Population 210,238 — Demographics & Statistics",
+      "title": "Frisco, TX Population 210,238 \u2014 Demographics & Statistics",
       "quotes": [
-        "# Frisco, TX — City Data, Demographics & Statistics\n## Housing & Real Estate\nThe housing stock is relatively new—the median year built is 2009—with mo..."
+        "# Frisco, TX \u2014 City Data, Demographics & Statistics\n## Housing & Real Estate\nThe housing stock is relatively new\u2014the median year built is 2009\u2014with mo..."
       ]
     },
     {
@@ -2470,7 +2470,7 @@
       "url": "https://www.homes.com/local-guide/frisco-tx/",
       "title": "Frisco, TX City Guide",
       "quotes": [
-        "# Frisco\n## Frisco Housing Trends\n### Area Facts\n- Number of Homes 49,326 · Number of Homes for Sale 1,420\n- Median Year Built 2005 · Months of Supply..."
+        "# Frisco\n## Frisco Housing Trends\n### Area Facts\n- Number of Homes 49,326 \u00b7 Number of Homes for Sale 1,420\n- Median Year Built 2005 \u00b7 Months of Supply..."
       ]
     },
     {
@@ -2494,7 +2494,7 @@
       "url": "https://cleanflow360.com/service-areas/frisco-tx",
       "title": "Cleaning Services in Frisco, TX",
       "quotes": [
-        "Post-construction dust in new builds and more — what Frisco homes actually need, with flat\n\n# Professional Cleaning Services in Frisco, TX\n## Cleaning..."
+        "Post-construction dust in new builds and more \u2014 what Frisco homes actually need, with flat\n\n# Professional Cleaning Services in Frisco, TX\n## Cleaning..."
       ]
     },
     {
@@ -2504,7 +2504,7 @@
       "quotes": [
         "## Why homeowners in Frisco call us\n\nFrisco was open blackland prairie farmland a generation ago. Less canopy shelter means more wind-driven dust and ...",
         "# Window & Gutter Cleaning in Frisco, TX\n## Local Window & Gutter Cleaning in Frisco\n\nHOA communities in Frisco are serious about exterior appearances...",
-        "…Ranch communities tend to have newer gutter systems, but North Texas wind carries enough dust and debris to pack them within months without guards — ...",
+        "\u2026Ranch communities tend to have newer gutter systems, but North Texas wind carries enough dust and debris to pack them within months without guards \u2014 ...",
         "Stonebriar and the Plantation Resort area are where we get the most gutter calls in Frisco. Larger lots with mature landscaping mean gutters collect s..."
       ]
     },
@@ -2531,7 +2531,7 @@
       "url": "https://hygienemaids.com/locations/frisco-tx",
       "title": "House Cleaning in Frisco, TX",
       "quotes": [
-        "**Move-In Cleaning in Frisco**: Frisco move-ins are frequently into recent construction, and new does not mean clean — sheetrock dust settles into ven..."
+        "**Move-In Cleaning in Frisco**: Frisco move-ins are frequently into recent construction, and new does not mean clean \u2014 sheetrock dust settles into ven..."
       ]
     },
     {
@@ -2549,7 +2549,7 @@
       "url": "https://www.nitinguptadfw.com/post/the-10-best-neighborhoods-to-live-in-prosper-tx-in-2025",
       "title": "The 10 Best Neighborhoods to Live in Prosper, TX in 2025",
       "quotes": [
-        "**Windsong Ranch is Prosper’s flagship master-planned community**, known for its resort-style amenities and vibrant lifestyle.\n\n"
+        "**Windsong Ranch is Prosper\u2019s flagship master-planned community**, known for its resort-style amenities and vibrant lifestyle.\n\n"
       ]
     },
     {
@@ -2557,7 +2557,7 @@
       "url": "https://www.ondemanddfw.com/blog/Top-10-Best-Neighborhoods-in-Prosper--Texas--2026-Guide-to-the-Most-Desirable-Communities--Luxury-Homes--and-Master-Planned-Living-in-Prosper-TX-",
       "title": "Top 10 Best Neighborhoods in Prosper, Texas (2026 Guide to the Most...",
       "quotes": [
-        "**Windsong Ranch – Prosper, Texas**\n\n- Luxury master-planned communities near Frisco\n\n**Star Trail – Prosper, Texas**\n\nStar Trail is one of the premie..."
+        "**Windsong Ranch \u2013 Prosper, Texas**\n\n- Luxury master-planned communities near Frisco\n\n**Star Trail \u2013 Prosper, Texas**\n\nStar Trail is one of the premie..."
       ]
     },
     {
@@ -2573,8 +2573,8 @@
       "url": "https://www.nitinguptadfw.com/post/prosper-tx-real-estate-guide-2026-master-planned-communities-schools-and-dfw-s-fastest-growing-lu",
       "title": "How to Interview a Relocation Specialist Before Your Move to Texas",
       "quotes": [
-        "**Lakes of Prosper** — Established community near downtown Prosper. ",
-        "**Light Farms** — Community on the Prosper/Celina border. Homes from $400K–$700K. **Important: Some addresses are Celina ISD, not Prosper ISD. Verify ..."
+        "**Lakes of Prosper**\u00a0\u2014 Established community near downtown Prosper. ",
+        "**Light Farms**\u00a0\u2014 Community on the Prosper/Celina border. Homes from $400K\u2013$700K. **Important: Some addresses are Celina ISD, not Prosper ISD. Verify ..."
       ]
     },
     {
@@ -2583,7 +2583,7 @@
       "title": "Prosper, Texas: Neighborhoods, Homes, and Local Insights",
       "quotes": [
         "**Lakes Of La Cima:** Large master-planned development with multiple phases, lakes, and parks.\n\n",
-        "The majority of Prosper’s residential development is concentrated west of Preston Road, where you’ll find larger master-planned communities and newer ...",
+        "The majority of Prosper\u2019s residential development is concentrated west of Preston Road, where you\u2019ll find larger master-planned communities and newer ...",
         "While Prosper is known for new construction, there are also some established areas with mature trees and homes built in the early 2000s.\n\n",
         "## Housing in Prosper\nThere are also select pockets of custom homes and estate properties, particularly in neighborhoods like Gentle Creek Estates and...",
         "## Living in Prosper, Texas\n\nProsper is situated north of Frisco and west of McKinney, with easy access to the Dallas North Tollway and US-380.\n\n"
@@ -2608,7 +2608,7 @@
     {
       "id": "S80",
       "url": "https://www.360realestatedfw.com/prosper-tx-real-estate-a-comprehensive-analysis-of-the-2015-single-family-residential-housing-market/",
-      "title": "Prosper, TX Real Estate: A Comprehensive Analysis of the 2015 Single-Family Residential Housing Market - Oleg Sedletsky, Realtor®",
+      "title": "Prosper, TX Real Estate: A Comprehensive Analysis of the 2015 Single-Family Residential Housing Market - Oleg Sedletsky, Realtor\u00ae",
       "quotes": [
         "## Property Size and Features\n- **Bedrooms** (average): 4\n- **Bathrooms** (average): 4, including 3 full and 1 half bath\n- **Square Footage (Avg)**: 3..."
       ]
@@ -2616,17 +2616,17 @@
     {
       "id": "S81",
       "url": "https://www.360realestatedfw.com/prosper-tx-real-estate-a-comprehensive-analysis-of-the-2020-single-family-residential-housing-market/",
-      "title": "Prosper, TX Real Estate: A Comprehensive Analysis of the 2020 Single-Family Residential Housing Market - Oleg Sedletsky, Realtor®",
+      "title": "Prosper, TX Real Estate: A Comprehensive Analysis of the 2020 Single-Family Residential Housing Market - Oleg Sedletsky, Realtor\u00ae",
       "quotes": [
-        "Average Bedrooms: 4 · Average Bathrooms (Full + Half): 4 · **Average Square Footage: 3,552 sq**. "
+        "Average Bedrooms: 4 \u00b7 Average Bathrooms (Full + Half): 4 \u00b7 **Average Square Footage: 3,552 sq**. "
       ]
     },
     {
       "id": "S82",
       "url": "https://www.360realestatedfw.com/prosper-tx-real-estate-a-comprehensive-analysis-of-the-2024-single-family-residential-housing-market/",
-      "title": "Prosper, TX Real Estate: A Comprehensive Analysis of the 2024 Single-Family Residential Housing Market - Oleg Sedletsky, Realtor®",
+      "title": "Prosper, TX Real Estate: A Comprehensive Analysis of the 2024 Single-Family Residential Housing Market - Oleg Sedletsky, Realtor\u00ae",
       "quotes": [
-        "Average Bedrooms: 4 · Average Bathrooms: 4 · **Average Square Footage: 3,611 sqft** · Average Lot Size Area: 0.304 acres The data indicates consistent..."
+        "Average Bedrooms: 4 \u00b7 Average Bathrooms: 4 \u00b7 **Average Square Footage: 3,611 sqft** \u00b7 Average Lot Size Area: 0.304 acres The data indicates consistent..."
       ]
     },
     {
@@ -2650,7 +2650,7 @@
       "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/prospertx-meet-a1c25f4f08e741479608cb0ff2d57d51/ITEM-Attachment-001-56619ea6f6be4b2397863616dc002eba.pdf",
       "title": "PROSPER COMPREHENSIVE PLAN August 1, 2023",
       "quotes": [
-        "When examining the Town’s historical growth patterns, it becomes apparent\n\nthat Prosper fits into a rapid growth pattern. In 1970, the community\n\nBetw...",
+        "When examining the Town\u2019s historical growth patterns, it becomes apparent\n\nthat Prosper fits into a rapid growth pattern. In 1970, the community\n\nBetw...",
         "The Town has entered into **boundary agreements with Frisco, McKinney**, Celina, and Little Elm and has no plans to expand west of FM 1385.\n\nThe Town ..."
       ]
     },
@@ -2668,7 +2668,7 @@
       "title": "Welcome to Mirabella: The Gated Luxury Community in Prosper, TX That Has Serious Buyers Paying Attention",
       "quotes": [
         "Mirabella is a planned 190-acre gated luxury residential community in Prosper, Texas, developed by Tellus Group and built out primarily by Highland Ho...",
-        "It’s a car-dependent suburban community with large lots and a gated perimeter.\n\n"
+        "It\u2019s a car-dependent suburban community with large lots and a gated perimeter.\n\n"
       ]
     },
     {
@@ -2718,7 +2718,7 @@
     {
       "id": "S92",
       "url": "https://omegamejiarealestate.com/areas/melissa",
-      "title": "Melissa TX Neighborhoods & Real Estate · Omega Mejia",
+      "title": "Melissa TX Neighborhoods & Real Estate \u00b7 Omega Mejia",
       "quotes": [
         "- Meadow Run Meadow Run is a Pacesetter Homes community in Melissa ISD, north of McKinney.\n",
         "- **Legacy Ranch (Bloomfield Homes).** A Bloomfield Homes community in Melissa.\n"
@@ -2774,7 +2774,7 @@
     {
       "id": "S98",
       "url": "https://nycholebaxter.com/melissa/",
-      "title": "Melissa, TX Real Estate: A Local REALTOR®'s Guide to a Fast-Growing US-75 Town",
+      "title": "Melissa, TX Real Estate: A Local REALTOR\u00ae's Guide to a Fast-Growing US-75 Town",
       "quotes": [
         "Older in-town Melissa The original town core near downtown and the older grid, with more established homes on larger lots and a quieter pace than the ..."
       ]
@@ -2844,7 +2844,7 @@
       "url": "https://www.newhomesource.com/communities/tx/tyler-area/princeton",
       "title": "New Construction Homes in Princeton, TX",
       "quotes": [
-        "Princeton Heights - Princeton, TX · Popular Housing Developments in Princeton, TX: **Monticello Park** · **Simpson Crossing** · Whitewing Trails\n\n# Ne..."
+        "Princeton Heights - Princeton, TX \u00b7 Popular Housing Developments in Princeton, TX: **Monticello Park** \u00b7 **Simpson Crossing** \u00b7 Whitewing Trails\n\n# Ne..."
       ]
     },
     {
@@ -2852,13 +2852,13 @@
       "url": "https://www.knoxre.com/princeton-tx/lavon-estates/",
       "title": "Lavon Estates Homes for Sale",
       "quotes": [
-        "…in Lavon Estates were built around 2021, the neighborhood contains homes with **living areas ranging in size from 1800 to 2659 square feet, with an o..."
+        "\u2026in Lavon Estates were built around 2021, the neighborhood contains homes with **living areas ranging in size from 1800 to 2659 square feet, with an o..."
       ]
     },
     {
       "id": "S108",
       "url": "https://dentonrc.com/news/state/the-fastest-growing-city-in-the-u-s-is-in-texas-and-it-s-not/article_fbbc1829-8f26-444f-be1a-e360fd7b0f3a.html",
-      "title": "The fastest-growing city in the U.S. is in Texas, and it’s not the one you’re thinking of",
+      "title": "The fastest-growing city in the U.S. is in Texas, and it\u2019s not the one you\u2019re thinking of",
       "quotes": [
         "Princeton added twice as many homes between 2020 and 2023 as it did in the entire previous decade, Census data shows. Sprawling single-family subdivis..."
       ]
@@ -2868,8 +2868,8 @@
       "url": "https://www.texasnewhomerebates.com/listing/21273285-9390-lakeridge-drive-princeton-tx-75407/",
       "title": "Beautiful Residential Listing Located at 9390 Lakeridge Drive, Princeton,TX, in LAKERIDGE FARMS Subdivision",
       "quotes": [
-        "Payment** /m\n- **Cumulative Days on Market** Unlock\n- **MLS® #**21273285\n- **Bedrooms** 4\n- **Bathrooms** 3.00\n- **Square Footage** 2,936\n- **Acres** ...",
-        "Payment /m · Cumulative Days on Market Unlock · MLS® #21273285 · Bedrooms 4 · Bathrooms 3.00 · **Square Footage 2,936** · Acres 12.27\n\n### Login using...",
+        "Payment** /m\n- **Cumulative Days on Market** Unlock\n- **MLS\u00ae #**21273285\n- **Bedrooms** 4\n- **Bathrooms** 3.00\n- **Square Footage** 2,936\n- **Acres** ...",
+        "Payment /m \u00b7 Cumulative Days on Market Unlock \u00b7 MLS\u00ae #21273285 \u00b7 Bedrooms 4 \u00b7 Bathrooms 3.00 \u00b7 **Square Footage 2,936** \u00b7 Acres 12.27\n\n### Login using...",
         "This gated property is fully fenced and cross-fenced, surrounded by a private tree-lined perimeter, and offers a rare combination of privacy, recreati..."
       ]
     },
@@ -2878,16 +2878,16 @@
       "url": "https://search.pjzaji.com/idx/details/listing/d018/21007955",
       "title": "Residential for sale in Princeton, Texas, 21007955",
       "quotes": [
-        "NO HOA. Located in a quiet, small community just minutes from Allen’s shopping and dining.\n\n",
-        "Located in a quiet, small community just minutes from Allen’s shopping and dining.\n\n"
+        "NO HOA. Located in a quiet, small community just minutes from Allen\u2019s shopping and dining.\n\n",
+        "Located in a quiet, small community just minutes from Allen\u2019s shopping and dining.\n\n"
       ]
     },
     {
       "id": "S111",
       "url": "https://www.allyrealestate.com/listing/21334447-4535-county-road-894-princeton-texas-75407-5213/",
-      "title": "4535 County Road 894, Princeton Property Listing: MLS® #21334447",
+      "title": "4535 County Road 894, Princeton Property Listing: MLS\u00ae #21334447",
       "quotes": [
-        "Features of 4535 County Road 894: MLS® #: 21334447 · Price: $425,000 · Bedrooms: 5 · Bathrooms: 3.00 · Full Baths: 3 · **Square Footage: 1,736** · Acr..."
+        "Features of 4535 County Road 894: MLS\u00ae #: 21334447 \u00b7 Price: $425,000 \u00b7 Bedrooms: 5 \u00b7 Bathrooms: 3.00 \u00b7 Full Baths: 3 \u00b7 **Square Footage: 1,736** \u00b7 Acr..."
       ]
     },
     {
@@ -2945,7 +2945,7 @@
       "title": "Historic McKinney Neighborhoods & Downtown Homes Guide",
       "quotes": [
         "### Mill District and East Louisiana\nOn the east side of downtown, older mill and grain buildings have seen new life as restaurants, breweries, and cr...",
-        "Many blocks around the square fall within McKinney’s local Historic Overlay, also known as the “H” overlay.\n\n"
+        "Many blocks around the square fall within McKinney\u2019s local Historic Overlay, also known as the \u201cH\u201d overlay.\n\n"
       ]
     },
     {
@@ -2990,7 +2990,7 @@
       "url": "https://maligariani.com/guides/mckinney/neighborhoods/historic-downtown-mckinney",
       "title": "Historic Downtown McKinney, McKinney TX",
       "quotes": [
-        "Historic single-family, Victorian and Craftsman, Downtown lofts and apartments, Infill new construction\n\nYear Built\n\nLargely 1880s–1940s, with modern ...",
+        "Historic single-family, Victorian and Craftsman, Downtown lofts and apartments, Infill new construction\n\nYear Built\n\nLargely 1880s\u20131940s, with modern ...",
         "Downtown lofts and condominium buildings do, and those dues can be significant. ",
         "It is one of very few places in the northern suburbs where daily life on foot is genuinely possible.\n\n"
       ]
@@ -3015,7 +3015,7 @@
     {
       "id": "S126",
       "url": "https://www.discoverdfw.com/city/mckinney/historic-downtown",
-      "title": "Historic Downtown — McKinney, TX Neighborhood Guide & Homes",
+      "title": "Historic Downtown \u2014 McKinney, TX Neighborhood Guide & Homes",
       "quotes": [
         "Housing around Historic Downtown McKinney is a sampler of the last century-plus: Victorian-era cottages, Craftsman bungalows with the original shiplap...",
         "Lots are modest, **trees are not**, and no two facades match. ",
@@ -3028,7 +3028,7 @@
       "url": "https://activerain.com/blogsview/635293/mckinney-historical-district",
       "title": "McKinney Historical District",
       "quotes": [
-        "They built on much bigger lots in the historic district and many homes have ¼ acre or more with **full grown trees** compared to the small planned sub..."
+        "They built on much bigger lots in the historic district and many homes have \u00bc acre or more with **full grown trees** compared to the small planned sub..."
       ]
     },
     {
@@ -3116,7 +3116,7 @@
       "url": "https://www.neighborhoods.com/stonebridge-ranch-mckinney-tx",
       "title": "Stonebridge Ranch - McKinney, TX Homes for Sale & Real Estate",
       "quotes": [
-        "), Single-Family Home · Age:: 1990 to 2015 · Sq. Ft.:: **1781 to 5320** Sq. ",
+        "), Single-Family Home \u00b7 Age:: 1990 to 2015 \u00b7 Sq. Ft.:: **1781 to 5320** Sq. ",
         "Ft.:: **1781 to 5320** Sq. ",
         "Ft.:**: 1781 to 5320 Sq. Ft."
       ]
@@ -3126,7 +3126,7 @@
       "url": "https://mckinneytxrealestate.com/neighborhoods",
       "title": "McKinney TX Neighborhoods Guide",
       "quotes": [
-        "…master-planned community at 5,200+ acres, developed by Toll Brothers across multiple phases with championship golf. "
+        "\u2026master-planned community at 5,200+ acres, developed by Toll Brothers across multiple phases with championship golf. "
       ]
     },
     {
@@ -3142,7 +3142,7 @@
     {
       "id": "S140",
       "url": "https://www.greysq.com/blog/mckinney-texas-real-estate-guide-2026",
-      "title": "What Does It Actually Cost to Live in McKinney, Texas in 2026? — Grey Square",
+      "title": "What Does It Actually Cost to Live in McKinney, Texas in 2026? \u2014 Grey Square",
       "quotes": [
         "The city spans five distinct sub-markets: Stonebridge Ranch (established master-planned, $400K-$900K+), Trinity Falls and Painted Tree (active new con..."
       ]
@@ -3185,7 +3185,7 @@
       "url": "https://www.homes.com/local-guide/mckinney-tx/stonebridge-ranch-neighborhood/",
       "title": "Stonebridge Ranch Neighborhood Guide",
       "quotes": [
-        "Nearby Neighborhoods: Family-oriented suburb close to U.S. Route 75 into Dallas · **Craig Ranch**\n\nStonebridge Ranch Neighborhood Guide. "
+        "Nearby Neighborhoods: Family-oriented suburb close to U.S. Route 75 into Dallas \u00b7 **Craig Ranch**\n\nStonebridge Ranch Neighborhood Guide. "
       ]
     },
     {
@@ -3201,9 +3201,9 @@
       "url": "https://www.texasnewhomerebates.com/craig-ranch-new-homes.php?p=2",
       "title": "New Homes for Sale in Craig Ranch, McKinney, Texas",
       "quotes": [
-        "**Craig Ranch North**: The original phase at Craig Ranch, located north of Stacy Road, is huge, established neighborhood of single-family homes.\n\n",
+        "**Craig Ranch North**: The original phase at Craig Ranch, located\u00a0north of Stacy Road, is huge, established neighborhood of single-family homes.\n\n",
         "**The Settlement at Craig Ranch**: Bordering the TPC Craig Ranch private course and wood parks and trails, The Settlement offers a combination of sing...",
-        "**Residences at 17 Green**: The ultra-luxury community of 17 Green sits within the TPC Craig Ranch Private Golf Club.\n\n"
+        "**Residences at 17 Green**:\u00a0The ultra-luxury community of 17 Green sits within the TPC Craig Ranch Private Golf Club.\n\n"
       ]
     },
     {
@@ -3211,7 +3211,7 @@
       "url": "https://dustinpitts.com/dallas-suburbs/mckinney-neighborhoods/grove-at-craig-ranch/",
       "title": "Grove At Craig Ranch Neighborhood in McKinney",
       "quotes": [
-        "5204 Tuscarora Trail McKinney, TX 75070 **Grove At Craig Ranch Ph 2, The Subdivision** · 5609 Acoma Lane McKinney, TX 75070 **Grove At Craig Ranch Ph ...",
+        "5204 Tuscarora Trail McKinney, TX 75070 **Grove At Craig Ranch Ph 2, The Subdivision** \u00b7 5609 Acoma Lane McKinney, TX 75070 **Grove At Craig Ranch Ph ...",
         "Grove At Craig Ranch is located in southwest McKinney, just east of Custer Road and south of Stacy Road.\n\n"
       ]
     },
@@ -3255,7 +3255,7 @@
       "title": "Craig Ranch - McKinney, TX Homes for Sale & Real Estate",
       "quotes": [
         "Named after renown developer David Craig, this community will boast over 3,700 single-family homes upon completion with plans for about 3,000 apartmen...",
-        "Quick Facts: Age:: 2002 to 2023 · Sq. Ft.:: 1212 to 4310 Sq. Ft.\n\n# Craig Ranch\n2. "
+        "Quick Facts: Age:: 2002 to 2023 \u00b7 Sq. Ft.:: 1212 to 4310 Sq. Ft.\n\n# Craig Ranch\n2. "
       ]
     },
     {
@@ -3290,7 +3290,7 @@
       "title": "Craig Ranch, McKinney TX",
       "quotes": [
         "Property Types\n\nMaster-planned single-family, New construction resale, Golf-course estate homes\n\n## What makes Craig Ranch stand out\n- TPC Craig Ranch...",
-        "Property Types · Master-planned single-family, **New construction resale, Golf-course** estate homes\n\n# Craig Ranch\nGolf-course master-plan on the McK...",
+        "Property Types \u00b7 Master-planned single-family, **New construction resale, Golf-course** estate homes\n\n# Craig Ranch\nGolf-course master-plan on the McK...",
         "TPC Craig Ranch membership is separate and additional, and tournament week brings closures, traffic and crowds.\n\n"
       ]
     },
@@ -3331,9 +3331,9 @@
     {
       "id": "S162",
       "url": "https://images3.loopnet.com/d2/kXCRfTBZqBPCFKJvfTwtdbgb7eT8jiX4orVU-Z0rMcg/document.pdf",
-      "title": "CRAIG RANCH AMMENITY SUMMARY  Residential Developments ",
+      "title": "CRAIG RANCH AMMENITY SUMMARY \uf0b7 Residential Developments \uf0b7",
       "quotes": [
-        "Gated/Controlled Access/ Includes TPC & Cooper Memberships Prices Ranging between $600,000 - $2.5M · Lots are on west side of the world -class TPC Cra..."
+        "Gated/Controlled Access/ Includes TPC & Cooper Memberships Prices Ranging between $600,000 - $2.5M \u00b7 Lots are on west side of the world -class TPC Cra..."
       ]
     },
     {
@@ -3357,7 +3357,7 @@
       "url": "https://brayreg.com/blog/historic-downtown-mckinney-vs-new-subdivisions-how-to-choose",
       "title": "Historic Downtown McKinney vs New Subdivisions",
       "quotes": [
-        "Trinity Falls is a 2,000-acre master-planned community in McKinney’s 380 corridor. ",
+        "Trinity Falls is a 2,000-acre master-planned community in McKinney\u2019s 380 corridor. ",
         "Trinity Falls shows available homes ranging from roughly 1,200 to 4,100 square feet, with 2- to 5-bedroom options and 1- to 2-story layouts.\n\n"
       ]
     },
@@ -3386,7 +3386,7 @@
       "url": "https://www.trinityfalls.com/",
       "title": "New Homes for Sale in McKinney, TX at Trinity Falls",
       "quotes": [
-        "# VIEW NEW HOMES FOR SALE IN MCKINNEY, TX STARTING IN THE 400’s\n\nTrinity Falls is a vibrant 2,000-acre master-planned community by Johnson Development...",
+        "# VIEW NEW HOMES FOR SALE IN MCKINNEY, TX STARTING IN THE 400\u2019s\n\nTrinity Falls is a vibrant 2,000-acre master-planned community by Johnson Development...",
         "There, residents can **hike authentic nature trails**, enjoying the calls of birds in the trees while searching for footprints of small animals. There..."
       ]
     },
@@ -3405,7 +3405,7 @@
       "url": "https://maligariani.com/guides/mckinney/neighborhoods/trinity-falls",
       "title": "Trinity Falls, McKinney TX",
       "quotes": [
-        "New construction single-family, Resale from earlier phases, Townhomes in some phases\n\nYear Built\n\n2014–present\n\nHOA: Community-wide association fundin..."
+        "New construction single-family, Resale from earlier phases, Townhomes in some phases\n\nYear Built\n\n2014\u2013present\n\nHOA: Community-wide association fundin..."
       ]
     },
     {
@@ -3431,7 +3431,7 @@
       "url": "https://ppi-homeinspection.com/mckinney-tx.html",
       "title": "Home Inspector McKinney, TX",
       "quotes": [
-        "**Brand-new construction** in Painted Tree, Trinity Falls, and Erwin Farms — even from quality builders — routinely has framing shortcuts, drainage pr...",
+        "**Brand-new construction** in Painted Tree, Trinity Falls, and Erwin Farms \u2014 even from quality builders \u2014 routinely has framing shortcuts, drainage pr...",
         "McKinney's brutal summers and clay soils reveal new construction defects within the first year. Catch them all before your builder warranty expires.\n\n"
       ]
     },
@@ -3450,7 +3450,7 @@
       "url": "https://www.highlandhomes.com/dfw/mckinney/trinity-falls",
       "title": "Trinity Falls New Home Community",
       "quotes": [
-        "…of the Trinity River in McKinney, the master-planned community of Trinity Falls includes more than 1,700 acres of beautifully landscaped boulevards, ..."
+        "\u2026of the Trinity River in McKinney, the master-planned community of Trinity Falls includes more than 1,700 acres of beautifully landscaped boulevards, ..."
       ]
     },
     {
@@ -3485,7 +3485,7 @@
           },
           {
             "copySafe": true,
-            "condition": "Western Allen's ongoing residential development adds construction dust — cement, chalk, and disturbed clay — to the air, and homes near active construction see faster particulate buildup than those in established central Allen.",
+            "condition": "Western Allen's ongoing residential development adds construction dust \u2014 cement, chalk, and disturbed clay \u2014 to the air, and homes near active construction see faster particulate buildup than those in established central Allen.",
             "implication": "Homes in actively developing western Allen need more frequent dusting, window cleaning, and air-filter attention than homes in older, established parts of the city."
           }
         ],
@@ -3602,7 +3602,7 @@
           {
             "copySafe": true,
             "condition": "Several named developments are explicitly gated (Park Place, Mirabella, Quail Lake)",
-            "implication": "Crews will need gate codes, resident authorization, or guard-visitor-list coordination before arrival — build extra scheduling buffer for gate entry."
+            "implication": "Crews will need gate codes, resident authorization, or guard-visitor-list coordination before arrival \u2014 build extra scheduling buffer for gate entry."
           },
           {
             "copySafe": true,
@@ -3678,7 +3678,7 @@
           },
           {
             "copySafe": false,
-            "condition": "Typical home values in Princeton (around $325,000–$345,000) are notably lower than in nearby McKinney (about $500,000) or Frisco (about $685,000).",
+            "condition": "Typical home values in Princeton (around $325,000\u2013$345,000) are notably lower than in nearby McKinney (about $500,000) or Frisco (about $685,000).",
             "implication": "Lower average home values suggest smaller average job sizes and more price-sensitive customers than in neighboring higher-end markets."
           }
         ],
@@ -3690,7 +3690,7 @@
           "Lavon Estates",
           "Lakeridge Farms"
         ],
-        "housingCharacter": "Princeton's housing stock has exploded in recent years, with sprawling new single-family subdivisions and master-planned communities; homes range from older ranch-style properties to newer New Traditional designs, and the median home price runs around $325,000–$345,000, well below nearby McKinney and Frisco."
+        "housingCharacter": "Princeton's housing stock has exploded in recent years, with sprawling new single-family subdivisions and master-planned communities; homes range from older ranch-style properties to newer New Traditional designs, and the median home price runs around $325,000\u2013$345,000, well below nearby McKinney and Frisco."
       },
       {
         "name": "Historic Downtown McKinney",
@@ -3715,7 +3715,7 @@
         "subdivisions": [
           "Mill District"
         ],
-        "housingCharacter": "Homes near the square are a mix of Victorian-era cottages, Craftsman bungalows and Folk Victorian houses—many with large front porches—built largely between the 1880s and 1940s, interspersed with newer infill houses and downtown lofts and condominiums; lot sizes range from modest in-town lots to a quarter acre or more, but mature shade trees are a constant across the grid of small city blocks."
+        "housingCharacter": "Homes near the square are a mix of Victorian-era cottages, Craftsman bungalows and Folk Victorian houses\u2014many with large front porches\u2014built largely between the 1880s and 1940s, interspersed with newer infill houses and downtown lofts and condominiums; lot sizes range from modest in-town lots to a quarter acre or more, but mature shade trees are a constant across the grid of small city blocks."
       },
       {
         "name": "Stonebridge Ranch",
@@ -3815,7 +3815,7 @@
     "conditions": [
       {
         "copySafe": true,
-        "condition": "McKinney has a humid subtropical climate with hot, humid summers and mild winters, though record extremes range from 118°F to -7°F showing occasional hard freezes despite the mild-winter reputation",
+        "condition": "McKinney has a humid subtropical climate with hot, humid summers and mild winters, though record extremes range from 118\u00b0F to -7\u00b0F showing occasional hard freezes despite the mild-winter reputation",
         "implication": "Seasonal extremes mean cooling and heating systems run hard much of the year, and homes experience both summer humidity buildup and occasional winter freeze stress"
       },
       {
@@ -3835,7 +3835,7 @@
       },
       {
         "copySafe": true,
-        "condition": "McKinney has a long, overlapping pollen season rather than a single spring allergy season—cedar pollen December through February, oak/elm/ash through March-April, grass into May, and cedar/oak/grass/ragweed overlapping February through November—leaving virtually no pollen-free period",
+        "condition": "McKinney has a long, overlapping pollen season rather than a single spring allergy season\u2014cedar pollen December through February, oak/elm/ash through March-April, grass into May, and cedar/oak/grass/ragweed overlapping February through November\u2014leaving virtually no pollen-free period",
         "implication": "Pollen settles on horizontal surfaces, window sills, blinds, and works into HVAC vents and upholstery; because the season is nearly year-round, homes need consistent attention to sills, blinds, ceiling fans, and vents, and dry-dusting these areas tends to re-circulate pollen rather than remove it"
       }
     ],
@@ -3843,67 +3843,376 @@
   },
   "sections": {
     "about.story": [
-      "Since 2023, McKinney, Texas, households have been able to book home cleaning with Ivy Cleans. In that time we have cleaned 280 homes in McKinney. Each one has been someone’s own place, and we are grateful to everyone who has let us in to look after it.",
-      "Our McKinney crew is four people, led by Elena. It is a small crew, and that suits us. If your McKinney household could use some cleaning help, Elena’s team would be pleased to talk. Get in touch whenever it suits you, and tell us a little about your home and what would help."
+      "Since 2023, McKinney, Texas, households have been able to book home cleaning with Ivy Cleans. In that time we have cleaned 280 homes in McKinney. Each one has been someone\u2019s own place, and we are grateful to everyone who has let us in to look after it.",
+      "Our McKinney crew is four people, led by Elena. It is a small crew, and that suits us. If your McKinney household could use some cleaning help, Elena\u2019s team would be pleased to talk. Get in touch whenever it suits you, and tell us a little about your home and what would help."
     ],
-    "suburb.allen.homes": "The median Allen house went up around 2003, and the city splits along US-75. East of the highway, near downtown, you’ll find 1980s brick homes with older tile, original cabinetry, and grout that has had decades to darken. West of it, Twin Creeks, Montgomery Farm, and StarCreek fill out the larger master-planned streets, and a typical Allen house runs around 2,891 square feet. Those homes mean tall entry ceilings, long runs of wood-look flooring, and big primary bathrooms with glass showers. Newer floor plans have trimmed down to roughly 1,986 square feet, with open kitchens that flow into the living area, so a spill or a film of clay dust shows across the whole room. We plan each visit around which side of the highway your house is on.",
-    "suburb.allen.intro": "Ivy Cleans delivers residential house cleaning in Allen, and what you get is a crew that knows what this ground does to a floor. Allen sits on Blackland Prairie clay, and the fine, dark dust it sheds rides in on shoes and paws and settles along every baseboard. We’ve served McKinney since 2023, and Elena leads our crew of 4 professional house cleaners, who have cleaned 280 homes in this market.",
+    "suburb.allen.homes": "The median Allen house went up around 2003, and the city splits along US-75. East of the highway, near downtown, you\u2019ll find 1980s brick homes with older tile, original cabinetry, and grout that has had decades to darken. West of it, Twin Creeks, Montgomery Farm, and StarCreek fill out the larger master-planned streets, and a typical Allen house runs around 2,891 square feet. Those homes mean tall entry ceilings, long runs of wood-look flooring, and big primary bathrooms with glass showers. Newer floor plans have trimmed down to roughly 1,986 square feet, with open kitchens that flow into the living area, so a spill or a film of clay dust shows across the whole room. We plan each visit around which side of the highway your house is on.",
+    "suburb.allen.intro": "Ivy Cleans delivers residential house cleaning in Allen, and what you get is a crew that knows what this ground does to a floor. Allen sits on Blackland Prairie clay, and the fine, dark dust it sheds rides in on shoes and paws and settles along every baseboard. We\u2019ve served McKinney since 2023, and Elena leads our crew of 4 professional house cleaners, who have cleaned 280 homes in this market.",
     "suburb.allen.local": "Blackland Prairie clay is the first thing we fight in Allen. It dries into a fine, dark dust that tracks in from yards and driveways, leaving a dark line along baseboards and entryway corners. When the soil shrinks in late summer, slab and grout cracks add more grit. Western Allen gets a second layer from active building: cement, chalk, and stirred-up clay coat window sills and clog air filters faster than in established central Allen, so we dust and wipe glass more often there. From May through September, humid air keeps showers damp and feeds grout mildew, while pollen lands on blinds, fan blades, and vents nearly all year. We damp-wipe those surfaces so pollen stays off the air, and families listing a home in Twin Creeks or StarCreek often pair that pass with a pre-listing clean.",
     "suburb.frisco.homes": "Nearly half the homes in Frisco went up since 2010, so most of the houses we walk into have newer fixtures and builder finishes that still look close to new. In Phillips Creek Ranch and Newman Village that usually means a master-planned single-family home with an open kitchen and living area, where one long run of flooring collects everything tracked in from the garage. Stonebriar and the Plantation Resort area are different, with larger lots under mature landscaping and bigger homes with more rooms and more glass to cover. Elena plans those visits around the size of the house so our crew of 4 never rushes the last bathroom. Newer finishes reward gentle products and steady upkeep over hard scrubbing.",
-    "suburb.frisco.intro": "We provide residential house cleaning in Frisco, sending our crew down from McKinney, where we’ve served homeowners since 2023, to keep your kitchens, bathrooms, floors, and bedrooms clean on a schedule that suits your household. Most of the city was open blackland prairie farmland not long ago, and there still isn’t much tree canopy to break the wind. That wind pushes fine dust into window tracks, door thresholds, and sills, so those spots get real attention on every visit.",
+    "suburb.frisco.intro": "We provide residential house cleaning in Frisco, sending our crew down from McKinney, where we\u2019ve served homeowners since 2023, to keep your kitchens, bathrooms, floors, and bedrooms clean on a schedule that suits your household. Most of the city was open blackland prairie farmland not long ago, and there still isn\u2019t much tree canopy to break the wind. That wind pushes fine dust into window tracks, door thresholds, and sills, so those spots get real attention on every visit.",
     "suburb.frisco.local": "Frisco sat on open Blackland Prairie farmland before the subdivisions arrived, and with little mature tree canopy to break the wind, dust blows onto sills, window tracks, and back patios faster than homeowners expect. New construction is still active across the city, so even brand-new homes collect sheetrock dust in vents, closets, and window channels long after closing. That is why many calls here start with our move-in cleaning or our post-construction cleaning before the furniture goes in. In Stonebriar and Plantation Resort, larger lots and mature landscaping track more yard grit through back doors. From May through September, humidity slows shower drying and feeds mildew on grout, while short-term rental hosts near the sports venues book our Airbnb cleaning between bookings.",
     "suburb.melissa.homes": "Most houses in Melissa are new. The median home here was built in 2015, and more than half the single-family homes went up in 2020 or later. In Liberty, Legacy Ranch, and Meadow Run, we mostly clean original fixtures, builder-grade counters, and wide runs of luxury vinyl plank or tile. New construction averages roughly 2,668 square feet, with open kitchens that flow into family rooms and often a bathroom or two upstairs. Fresh finishes scratch fast under abrasive pads, so we use soft microfiber on new glass shower doors and matte fixtures. Moving into a new build leaves construction dust inside cabinets and closets. The older in-town core near downtown is different, with established homes on larger lots and more yard dirt carried in.",
-    "suburb.melissa.intro": "Ivy Cleans handles residential house cleaning in Melissa, with our four-person crew led by Elena following the same room-by-room standard on every visit. We’ve served McKinney since 2023 and cleaned 280 homes in this market. Out here the work is shaped by the ground itself. The old Blackland Prairie farmland that once grew cotton and hay now sits under new neighborhoods, and its fine clay dust finds its way through every door.",
+    "suburb.melissa.intro": "Ivy Cleans handles residential house cleaning in Melissa, with our four-person crew led by Elena following the same room-by-room standard on every visit. We\u2019ve served McKinney since 2023 and cleaned 280 homes in this market. Out here the work is shaped by the ground itself. The old Blackland Prairie farmland that once grew cotton and hay now sits under new neighborhoods, and its fine clay dust finds its way through every door.",
     "suburb.melissa.local": "New streets are still going in across Melissa, so construction dust drifts in on the wind and settles on window tracks, sills, and the floor inside the garage door. The Blackland Prairie clay adds its own fine powder, and after a summer storm it comes in as mud on shoes and paws. That clay also swells and shrinks under every slab, so by late summer we find drywall dust and grout grit along baseboards and in corners, and we clean those edges by hand. The humid stretch from May through September lets mildew start in shower grout, and the drier fall is the easier window for a deep clean. Pollen lands nearly year round, so we wipe blinds, fan blades, and vents damp rather than dry.",
     "suburb.prosper.homes": "Much of Prosper is newer construction in master-planned sections like Windsong Ranch, Star Trail, and Lakes of Prosper. These large two-story plans pair an open kitchen and family room with tall ceilings, a foyer staircase, and long runs of wood-look tile or engineered hardwood that show every footprint from the garage. Fittings are mostly recent: quartz or granite counters, frameless glass showers, and matte fixtures that show water spots right away. High fan blades and ledges take extension tools, and the baseboards run a long way. In the newest phases, houses hold drywall dust inside vents and window channels, so a move-in clean means working top to bottom before the furniture arrives.",
-    "suburb.prosper.intro": "We provide residential house cleaning in Prosper, and every visit is handled by our own local team. Elena leads our crew of 4 people, and we’ve cleaned 280 homes in this market since we started serving McKinney in 2023. One thing about Prosper shapes our day before we lift a cloth. Park Place, Mirabella, and Quail Lake are gated, so we line up gate codes, resident authorization, or a spot on the guard’s visitor list ahead of time and leave room in the schedule for entry.",
+    "suburb.prosper.intro": "We provide residential house cleaning in Prosper, and every visit is handled by our own local team. Elena leads our crew of 4 people, and we\u2019ve cleaned 280 homes in this market since we started serving McKinney in 2023. One thing about Prosper shapes our day before we lift a cloth. Park Place, Mirabella, and Quail Lake are gated, so we line up gate codes, resident authorization, or a spot on the guard\u2019s visitor list ahead of time and leave room in the schedule for entry.",
     "suburb.prosper.local": "Homes backing onto the water at Lakes of La Cima, Lakes at Legacy, and Quail Lake pick up a film on back windows and patio doors from damp air and waterfowl, and shoreline grit comes in on shoes, so we pay attention to glass, door tracks, and the floor inside the back door. Under the mature trees on older streets, leaf litter reaches entryways faster than on the open, newly landscaped lots. Humid weather from May to September prevents Prosper showers from drying quickly, allowing soap residue and mildew to collect. Shifting clay under the slabs leaves fine grit along baseboards by late summer. Pollen arrives nearly year round, so we wipe sills, blinds, fans, and vents damp instead of dry dusting, which only stirs it back up.",
     "services.cards.window": "Window cleaning makes a visible difference in McKinney, where big two-story windows take long hours of Texas sun. Pollen, storm spatter, and sprinkler spray leave spots and haze that the late afternoon light shows off. Our window cleaning covers the glass, the sills, and the tracks, clearing out the dead bugs and grit that collect there, so your rooms look brighter and the view outside is clear again.",
     "services.serviceIntro": [
-      "Ivy Cleans cleans homes across McKinney and surrounding cities. Arrange ongoing visits, order a deep clean, or have the house cleaned when a lease ends or before a sale. Elena’s crew brings its own supplies and treats granite counters, wood floors, and tile with products appropriate to each. For busy households, we offer weekly and biweekly plans as well as monthly or one-off appointments. A newer build in Trinity Falls and an older house near downtown get the same full pass.",
+      "Ivy Cleans cleans homes across McKinney and surrounding cities. Arrange ongoing visits, order a deep clean, or have the house cleaned when a lease ends or before a sale. Elena\u2019s crew brings its own supplies and treats granite counters, wood floors, and tile with products appropriate to each. For busy households, we offer weekly and biweekly plans as well as monthly or one-off appointments. A newer build in Trinity Falls and an older house near downtown get the same full pass.",
       "Dusting matters in McKinney because the air conditioning runs from late spring into fall with the house closed up, pulling fine dust through the vents and onto every flat surface. Spring tree pollen and dust from nearby construction add to it. We dust from ceiling fans and vent covers down to the baseboards.",
-      "After rain, McKinney’s black clay turns into sticky mud and dries into fine grit that tracks across carpet. Summer brings grass clippings, pool days, and dogs coming in from the heat. We vacuum the grit out of carpets and rugs, along stairs, and beside the walls.",
+      "After rain, McKinney\u2019s black clay turns into sticky mud and dries into fine grit that tracks across carpet. Summer brings grass clippings, pool days, and dogs coming in from the heat. We vacuum the grit out of carpets and rugs, along stairs, and beside the walls.",
       "Bathroom cleaning matters in McKinney because the water here is hard and the humid summer air keeps showers slow to dry. Scale builds on glass and faucets, and grout stays damp. We scrub tile, glass, and fixtures and disinfect the surfaces hands touch, leaving a healthier room with fewer germs and safer footing.",
       "McKinney windows collect spring pollen, lawn sprinklers leave mineral spots on lower panes, and storm rain dries into streaks. We clean the panes, sills, and tracks so the haze comes off and the daylight comes back in. The house feels brighter the same afternoon."
     ],
-    "suburb.fairview.homes": "Most houses we clean here are custom brick homes, larger than what you’ll find in the neighboring cities and set on lots from a quarter acre to an acre or more. In custom builds like those in Wellington Park Estates and Stone Creek Estates, we often work around tall ceilings, wide entry halls, and long runs of baseboard, so we plan time for high ledges and light fixtures. On the bigger acreage in Tranquility Farms, a long drive and a wide yard mean more dirt reaches the back door. The town also mixes newer planned streets with established neighborhoods, from Heritage Ranch to Villas in the Park, so the finishes we see range from original custom millwork to recent remodels.",
-    "suburb.fairview.intro": "We clean houses across Fairview, and the first thing our crew checks at a new home is the water. Some properties here run on well water instead of city lines, and it deposits a pale residue on bathroom glass and hardware that a standard routine won’t lift. Elena leads our crew of four. We’ve served McKinney since 2023 and have cleaned 280 homes in this market. We bring hard-water products on the first visit so we can start on that film from day one.",
-    "suburb.fairview.local": "Well water is the first thing we plan around in Fairview. Its minerals leave spotting on glass, faucets, and tile that hardens into crust if it sits, so we bring descaling products made for hard water. Mature trees on wooded lots drop leaves and debris that ride in on shoes, so entryways and mudrooms get extra time. Between May and September, Fairview’s muggy air slows drying in showers and lets mildew grow between tiles. As the clay soil shifts under the slab, fine grit collects along baseboards by late summer. Cedar, oak, and grass pollen settles on sills, blinds, and fan blades nearly every month, so we wipe those with damp cloths rather than dry dusting. The drier fall months are a good time for a deep clean, and sellers preparing acreage homes often book a pre-listing clean before photos.",
+    "suburb.fairview.homes": "Most houses we clean here are custom brick homes, larger than what you\u2019ll find in the neighboring cities and set on lots from a quarter acre to an acre or more. In custom builds like those in Wellington Park Estates and Stone Creek Estates, we often work around tall ceilings, wide entry halls, and long runs of baseboard, so we plan time for high ledges and light fixtures. On the bigger acreage in Tranquility Farms, a long drive and a wide yard mean more dirt reaches the back door. The town also mixes newer planned streets with established neighborhoods, from Heritage Ranch to Villas in the Park, so the finishes we see range from original custom millwork to recent remodels.",
+    "suburb.fairview.intro": "We clean houses across Fairview, and the first thing our crew checks at a new home is the water. Some properties here run on well water instead of city lines, and it deposits a pale residue on bathroom glass and hardware that a standard routine won\u2019t lift. Elena leads our crew of four. We\u2019ve served McKinney since 2023 and have cleaned 280 homes in this market. We bring hard-water products on the first visit so we can start on that film from day one.",
+    "suburb.fairview.local": "Well water is the first thing we plan around in Fairview. Its minerals leave spotting on glass, faucets, and tile that hardens into crust if it sits, so we bring descaling products made for hard water. Mature trees on wooded lots drop leaves and debris that ride in on shoes, so entryways and mudrooms get extra time. Between May and September, Fairview\u2019s muggy air slows drying in showers and lets mildew grow between tiles. As the clay soil shifts under the slab, fine grit collects along baseboards by late summer. Cedar, oak, and grass pollen settles on sills, blinds, and fan blades nearly every month, so we wipe those with damp cloths rather than dry dusting. The drier fall months are a good time for a deep clean, and sellers preparing acreage homes often book a pre-listing clean before photos.",
     "services.cards.dusting": "Dusting in a McKinney home is a year-round job. With the windows shut and the air conditioning cycling for months, fine particles settle on blinds, shelves, picture frames, and the blades of every ceiling fan. In March and April a yellow-green film of tree pollen joins it, and a house near an active building site picks up a gritty layer on top. Our dusting takes all of it off, so allergy season is easier indoors.",
     "suburb.princeton.homes": "Much of what we clean in Whitewing Trails, Simpson Crossing, Sicily, and Lakeridge Farms is newer construction in the New Traditional style: open kitchens that flow into the living room, tall windows, and hard flooring across most of the main level. New homes come with their own mess, like builder residue on faucets, grit packed into sliding door tracks, and dust inside cabinets nobody has opened yet. Mixed in among the new streets are older ranch-style houses with smaller rooms, lower ceilings, and bathroom fixtures that need patient scrubbing rather than a quick wipe. Having cleaned 280 homes around McKinney, our crew has learned to plan each visit around which kind of house you have, because a big open floor plan and a compact ranch take different hours.",
-    "suburb.princeton.intro": "We provide residential house cleaning in Princeton, and you get a clean home from a crew that knows how new most of these houses are. The city has more than doubled since 2020, so many of the homes we walk into still have fine drywall dust in the vents, on window tracks, and along the tops of baseboards. We’ve served McKinney since 2023, and Elena leads the crew of 4 people who do this work.",
-    "suburb.princeton.local": "With whole subdivisions still going up, construction dust doesn’t stop at the property line. It drifts in from neighboring lots and settles on sills and blinds. If your home just closed, a post-construction cleaning clears the drywall powder the builder left behind, and a move-out cleaning handles the house you’re leaving. The Blackland Prairie clay under every slab swells and shrinks, and by late summer we find fine grit along baseboards and in corners, so we work those edges by hand. From May through September, bathrooms stay damp between showers and mildew reaches grout fast. Storm season tracks mud into entryways, and pollen runs nearly all year, so we wipe sills, blinds, fan blades, and vents with damp cloths instead of dusting it back into the air.",
-    "services.cards.bathroom": "Bathroom cleaning is where McKinney’s hard water shows first. Minerals leave a white crust on shower heads, faucets, and glass doors, and the sticky summer air means towels and grout rarely dry out completely. Left alone, that damp invites mildew. Our bathroom cleaning breaks down scale, scrubs grout and tub surrounds, and disinfects toilets, sinks, and handles, so the room your family uses every morning is sanitary.",
+    "suburb.princeton.intro": "We provide residential house cleaning in Princeton, and you get a clean home from a crew that knows how new most of these houses are. The city has more than doubled since 2020, so many of the homes we walk into still have fine drywall dust in the vents, on window tracks, and along the tops of baseboards. We\u2019ve served McKinney since 2023, and Elena leads the crew of 4 people who do this work.",
+    "suburb.princeton.local": "With whole subdivisions still going up, construction dust doesn\u2019t stop at the property line. It drifts in from neighboring lots and settles on sills and blinds. If your home just closed, a post-construction cleaning clears the drywall powder the builder left behind, and a move-out cleaning handles the house you\u2019re leaving. The Blackland Prairie clay under every slab swells and shrinks, and by late summer we find fine grit along baseboards and in corners, so we work those edges by hand. From May through September, bathrooms stay damp between showers and mildew reaches grout fast. Storm season tracks mud into entryways, and pollen runs nearly all year, so we wipe sills, blinds, fan blades, and vents with damp cloths instead of dusting it back into the air.",
+    "services.cards.bathroom": "Bathroom cleaning is where McKinney\u2019s hard water shows first. Minerals leave a white crust on shower heads, faucets, and glass doors, and the sticky summer air means towels and grout rarely dry out completely. Left alone, that damp invites mildew. Our bathroom cleaning breaks down scale, scrubs grout and tub surrounds, and disinfects toilets, sinks, and handles, so the room your family uses every morning is sanitary.",
     "services.heroParagraphs": [
-      "Ivy Cleans provides residential house cleaning in McKinney, Texas, for single-family homes, apartments, condos, and rental properties from Historic Downtown McKinney to Stonebridge Ranch. Our local, insured crew scrubs kitchens and baths, vacuums floors, wipes baseboards and ceiling fans, and clears the AC vents that circulate dust across McKinney homes most of the year. After spring storms, we pull tracked-in black clay grit from entryways and rugs so rooms feel fresh again. Tell us what your McKinney home needs, and we’ll send a free quote.",
-      "We’ve served McKinney since 2023, and we’ve cleaned 280 homes here. Elena leads our crew of 4 people. Before the visit, you’ll hear what’s included, roughly how long the job runs, and anything that needs a closer look, like scale building on a glass shower door. We clean every McKinney home to one standard, regardless of how many bedrooms it has. We dust from the top of the room down, clean under what we can move, and walk every room before we leave.",
+      "Ivy Cleans provides residential house cleaning in McKinney, Texas, for single-family homes, apartments, condos, and rental properties from Historic Downtown McKinney to Stonebridge Ranch. Our local, insured crew scrubs kitchens and baths, vacuums floors, wipes baseboards and ceiling fans, and clears the AC vents that circulate dust across McKinney homes most of the year. After spring storms, we pull tracked-in black clay grit from entryways and rugs so rooms feel fresh again. Tell us what your McKinney home needs, and we\u2019ll send a free quote.",
+      "We\u2019ve served McKinney since 2023, and we\u2019ve cleaned 280 homes here. Elena leads our crew of 4 people. Before the visit, you\u2019ll hear what\u2019s included, roughly how long the job runs, and anything that needs a closer look, like scale building on a glass shower door. We clean every McKinney home to one standard, regardless of how many bedrooms it has. We dust from the top of the room down, clean under what we can move, and walk every room before we leave.",
       "Why is every windowsill yellow again each April? Can anyone get the hard water spots off my shower glass? Will that black clay ever come out of my entry rug?",
       "Call our professional house cleaning company today and request a quote for your McKinney home.",
-      "Call Ivy Cleans today, tell us about your house, and we’ll get you an estimate."
+      "Call Ivy Cleans today, tell us about your house, and we\u2019ll get you an estimate."
     ],
     "services.cards.vacuuming": "Vacuuming earns its place in McKinney homes because the soil here is heavy clay. After a thunderstorm it sticks to shoes and paws, then dries into a fine powder that works deep into carpet fibers and rug pile. Summer adds sand from the playground and cut grass from the yard. Our vacuuming pulls it out of carpets, area rugs, stairs, and corners, so the floors you walk on barefoot feel clean.",
-    "suburb.craig-ranch.homes": "Most houses are young. Building began around 2012 and new phases are still going up, so in Craig Ranch North, The Settlement at Craig Ranch, and Grove At Craig Ranch you’ll find new fixtures, builder tile in the baths, and hard flooring through open living areas that shows every footprint. Sizes run from roughly 1,200 square feet to 4,310, on lots from about a tenth of an acre to half an acre. The golf-course homes in The Estates at Craig Ranch sit at the large end, with tall ceilings, more bathrooms, and big kitchens that take our crew longer to finish. Of the 280 homes we’ve cleaned in this market, the newest builds remain a source of shedding construction dust, especially around vents and inside cabinets, for months after move-in.",
+    "suburb.craig-ranch.homes": "Most houses are young. Building began around 2012 and new phases are still going up, so in Craig Ranch North, The Settlement at Craig Ranch, and Grove At Craig Ranch you\u2019ll find new fixtures, builder tile in the baths, and hard flooring through open living areas that shows every footprint. Sizes run from roughly 1,200 square feet to 4,310, on lots from about a tenth of an acre to half an acre. The golf-course homes in The Estates at Craig Ranch sit at the large end, with tall ceilings, more bathrooms, and big kitchens that take our crew longer to finish. Of the 280 homes we\u2019ve cleaned in this market, the newest builds remain a source of shedding construction dust, especially around vents and inside cabinets, for months after move-in.",
     "suburb.craig-ranch.intro": "Ivy Cleans handles residential house cleaning in Craig Ranch, with our four-person crew led by Elena cleaning your kitchen, baths, floors, and rooms on the schedule you choose. We have served McKinney since 2023 and cleaned 280 local homes. Much of our work here sits near TPC Craig Ranch, so during tournament week we plan around street closures and confirm your arrival window ahead of time.",
-    "suburb.craig-ranch.local": "Access shapes the first part of the job. The Estates at Craig Ranch and other controlled-access sections tied to TPC and Cooper memberships need gate codes or prior registration, so we collect those when you book and keep them with your visit notes. Inside, the McKinney climate takes over. From May through September the air stays humid enough that showers and grout lines grow mildew and soap scum faster than you’d expect, and we scrub them rather than wipe. Blackland Prairie clay moves the slabs under these homes, leaving fine grit along baseboards and corners by late summer, so we vacuum edges before mopping. Pollen lands nearly year round, and we damp-wipe sills, blinds, fan blades, and vents so it leaves the house instead of drifting back.",
+    "suburb.craig-ranch.local": "Access shapes the first part of the job. The Estates at Craig Ranch and other controlled-access sections tied to TPC and Cooper memberships need gate codes or prior registration, so we collect those when you book and keep them with your visit notes. Inside, the McKinney climate takes over. From May through September the air stays humid enough that showers and grout lines grow mildew and soap scum faster than you\u2019d expect, and we scrub them rather than wipe. Blackland Prairie clay moves the slabs under these homes, leaving fine grit along baseboards and corners by late summer, so we vacuum edges before mopping. Pollen lands nearly year round, and we damp-wipe sills, blinds, fan blades, and vents so it leaves the house instead of drifting back.",
     "services.cards.upholstery": "Upholstery cleaning matters in McKinney homes because so much of summer is spent indoors, out of the heat. Sofas, sectionals, and dining chairs soak up pet hair, spilled drinks, and the same pollen and dust that settle everywhere else in the house. We vacuum cushions and seams, lift surface stains, and freshen the fabric, so the furniture you sit on every evening looks cared for and smells clean.",
-    "suburb.trinity-falls.homes": "Most houses here went up in the last ten years or so, since building started in 2014 and hasn’t stopped. You’ll find townhomes around 1,200 square feet, two-story family homes past 4,000, build-to-rent houses, and a handful of bigger places on acreage outside the HOA. Inside, that usually means open kitchens running into living rooms, high ceiling fans, long runs of tile and plank flooring, and fixtures still in their first finish. In Del Webb at Trinity Falls, the gated 55+ neighborhood, we clean a lot of single-story plans, so the whole house sits on one level and more of our time goes to kitchens, baths, and shower glass. Because the finishes are new, we skip abrasive pads and harsh cleaners that would dull them.",
+    "suburb.trinity-falls.homes": "Most houses here went up in the last ten years or so, since building started in 2014 and hasn\u2019t stopped. You\u2019ll find townhomes around 1,200 square feet, two-story family homes past 4,000, build-to-rent houses, and a handful of bigger places on acreage outside the HOA. Inside, that usually means open kitchens running into living rooms, high ceiling fans, long runs of tile and plank flooring, and fixtures still in their first finish. In Del Webb at Trinity Falls, the gated 55+ neighborhood, we clean a lot of single-story plans, so the whole house sits on one level and more of our time goes to kitchens, baths, and shower glass. Because the finishes are new, we skip abrasive pads and harsh cleaners that would dull them.",
     "suburb.trinity-falls.intro": "We provide residential house cleaning in Trinity Falls, with a crew that knows these streets are still being built. Our team of 4, led by Elena, has served McKinney since 2023 and has cleaned 280 homes in this market. Out here the biggest factor in the work is the construction itself. Builders are still finishing sections across the community, so even a house that closed last year can carry drywall dust in its vents and fine grit along every baseboard.",
-    "suburb.trinity-falls.local": "With crews still framing and pouring nearby, the dust out here comes from two directions. Recently closed homes often hold drywall dust and sawdust in the HVAC returns, which blows back onto vents, sills, and baseboards for months, so a first visit here usually looks more like a post-construction clean. Unfinished lots send fine grit through entryways on shoes. Homes backing onto the ponds and trails pick up pollen, algae residue, and insects at the patio doors and back entries. In Del Webb at Trinity Falls we arrange gate access with you ahead of time. Beyond that, McKinney’s humid May through September keeps showers damp and grout mildewing, and pollen lands nearly year round, so we wipe blinds, fans, and vents with damp cloths instead of dry-dusting.",
-    "service.deep-cleaning.local": "We’ve handled deep cleaning in McKinney since 2023, and after 280 homes our four-person crew led by Elena knows where grit hides. Blackland Prairie clay swells and shrinks under nearly every slab here, shedding fine drywall dust and grout grit along baseboards, door frames, and corners. Late summer into fall, we work those edges by hand instead of trusting a vacuum pass. From May through September, humid air keeps showers in Stonebridge Ranch, Craig Ranch, and Prosper homes damp long enough for mildew to settle into grout lines. Fall and winter bring drier air that lets scrubbed grout dry out completely, making those months the ideal window to request a quote for a full reset.",
-    "service.airbnb-cleaning.local": "McKinney barely has a pollen-free month. Cedar starts in December, oak and elm follow in spring, and grass and ragweed run into November, so a short-term rental near the Historic Downtown square or in Craig Ranch collects a fine film on sills, blinds, and fan blades between stays. We wipe those surfaces damp on every turnover so the next guest walks into clean air. From May through September, humid air keeps showers wet long after checkout, so we dry glass and grout lines before locking up. Elena’s four-person team has served McKinney since 2023 and turns over rentals across Frisco, Allen, and central McKinney.",
+    "suburb.trinity-falls.local": "With crews still framing and pouring nearby, the dust out here comes from two directions. Recently closed homes often hold drywall dust and sawdust in the HVAC returns, which blows back onto vents, sills, and baseboards for months, so a first visit here usually looks more like a post-construction clean. Unfinished lots send fine grit through entryways on shoes. Homes backing onto the ponds and trails pick up pollen, algae residue, and insects at the patio doors and back entries. In Del Webb at Trinity Falls we arrange gate access with you ahead of time. Beyond that, McKinney\u2019s humid May through September keeps showers damp and grout mildewing, and pollen lands nearly year round, so we wipe blinds, fans, and vents with damp cloths instead of dry-dusting.",
+    "service.deep-cleaning.local": "We\u2019ve handled deep cleaning in McKinney since 2023, and after 280 homes our four-person crew led by Elena knows where grit hides. Blackland Prairie clay swells and shrinks under nearly every slab here, shedding fine drywall dust and grout grit along baseboards, door frames, and corners. Late summer into fall, we work those edges by hand instead of trusting a vacuum pass. From May through September, humid air keeps showers in Stonebridge Ranch, Craig Ranch, and Prosper homes damp long enough for mildew to settle into grout lines. Fall and winter bring drier air that lets scrubbed grout dry out completely, making those months the ideal window to request a quote for a full reset.",
+    "service.airbnb-cleaning.local": "McKinney barely has a pollen-free month. Cedar starts in December, oak and elm follow in spring, and grass and ragweed run into November, so a short-term rental near the Historic Downtown square or in Craig Ranch collects a fine film on sills, blinds, and fan blades between stays. We wipe those surfaces damp on every turnover so the next guest walks into clean air. From May through September, humid air keeps showers wet long after checkout, so we dry glass and grout lines before locking up. Elena\u2019s four-person team has served McKinney since 2023 and turns over rentals across Frisco, Allen, and central McKinney.",
     "suburb.stonebridge-ranch.homes": "Houses here run from about 1,781 square feet to about 5,320, and that spread can show up inside a short drive. Across Paradiso Valle, the Village of Ballantrae, and the streets around Kings Lake, a smaller plan and a large one ask very different things of a crew: more bathrooms, more stairs, more floor to cover. These homes went up over roughly twenty-five years, so plenty of you have original fixtures in one bathroom and a remodel in the next. Older tub surrounds and faucets hold years of soap film, while newer tile and countertops need gentler products. In Adriatica and every other village, we check what each surface is before anything goes on it, and we plan the visit around the size of your house.",
-    "suburb.stonebridge-ranch.intro": "We clean houses in Stonebridge Ranch, and the trees shape a lot of how we work. Most of these villages went up between 1990 and 2015, so the landscaping has had years to fill in: shade over the back of the house, leaves blowing in whenever the door opens, and window glass under the canopy that stays damp and streaky longer than you’d expect. Elena leads our crew of 4 here. We’ve served McKinney since 2023 and have cleaned 280 homes in this market.",
+    "suburb.stonebridge-ranch.intro": "We clean houses in Stonebridge Ranch, and the trees shape a lot of how we work. Most of these villages went up between 1990 and 2015, so the landscaping has had years to fill in: shade over the back of the house, leaves blowing in whenever the door opens, and window glass under the canopy that stays damp and streaky longer than you\u2019d expect. Elena leads our crew of 4 here. We\u2019ve served McKinney since 2023 and have cleaned 280 homes in this market.",
     "suburb.stonebridge-ranch.local": "Homes backing onto a fairway, a pond, or Kings Lake catch irrigation overspray and grass clippings on back windows and patio doors, and damp air off the water films that glass faster than the street side. Under the mature trees, leaf grit rides in on shoes and packs into entry tile and door tracks. Across McKinney, the humid stretch from May through September keeps showers wet between uses, so soap scum and mildew reach the grout early, and the drier months after are the better time for a deep clean. Pollen settles almost all year on sills, blinds, and fan blades, so we wipe them damp rather than dry dusting. Late summer clay movement under the slab leaves fine grit along baseboards, and we clean those by hand.",
-    "service.standard-cleaning.local": "Most McKinney homes sit on slab foundations over Blackland Prairie clay, which swells and shrinks with rainfall. As the slab shifts, fine drywall dust and grout grit collect along baseboards and corners, worst from late summer into fall, so our standard clean works those edges by hand instead of letting a vacuum skim past them. Pollen here barely takes a month off, with cedar in winter and grass and ragweed into November, so we damp-wipe sills, blinds, and fan blades so dust stays out of the air. Elena’s crew of four has cleaned 280 homes across McKinney since 2023, serving weekly and biweekly households in Allen, Fairview, and Historic Downtown McKinney.",
-    "service.apartment-cleaning.local": "Many apartment and condo bathrooms in McKinney have only an exhaust fan and no window, and from May through September high humidity keeps tile damp for hours after a shower. Soap scum and mildew start early on the grout line, so our crew scrubs that seam by hand instead of doing a quick spray and wipe. Pollen is the other constant: cedar, oak, grass, and ragweed overlap from February into November, collecting on balcony door tracks, blinds, and return vents. We wipe those surfaces damp so pollen does not circulate back indoors. Elena’s crew has cleaned 280 local residences since 2023, from apartments in Craig Ranch and Frisco to lofts near downtown McKinney.",
-    "service.pre-listing-cleaning.local": "Before a McKinney home hits the market, our crew spends extra time at the floor line. Blackland Prairie clay under local slabs swells and shrinks with the seasons, shedding fine drywall dust and grout grit into corners and along baseboards where buyers look first during showings. We wipe those edges by hand instead of rushing past them. Because pollen runs nearly all year, we damp-wipe sills, blinds, and fan blades so listing photos never catch a yellow film. Serving McKinney since 2023 across 280 homes, Elena’s crew prepares listings from Stonebridge Ranch and Fairview to Prosper and downtown McKinney.",
-    "suburb.historic-downtown-mckinney.homes": "Most of what stands around the square went up between the 1880s and 1940s: Victorian cottages, Craftsman bungalows and Folk Victorian houses, many fronted by deep porches that collect leaves from the old shade trees. Inside, rooms tend to be smaller and broken up, with tall baseboards, window trim, built-ins and older hardware that need a hand cloth rather than a quick wipe. Floors and finishes can be original or recently redone, and we treat aged wood and old tile with care. Mixed in are newer infill homes and downtown lofts and condos, including around the Mill District, where open layouts and big windows trade carved trim for long stretches of glass and hard flooring. Elena’s crew of 4 plans around whichever home you have.",
-    "suburb.historic-downtown-mckinney.intro": "We clean houses, lofts and condos in Historic Downtown McKinney, and our crew learned early that no two homes on these blocks are alike. A Craftsman bungalow from the 1920s can sit beside a Folk Victorian from the 1890s and a new infill house, each with different floors, trim and quirks. So we walk through every home before the first clean and plan it room by room. We’ve served McKinney since 2023, and that habit hasn’t changed.",
-    "suburb.historic-downtown-mckinney.local": "Many blocks near the square fall inside the city’s Historic Overlay, and some houses carry preservation designations that govern exterior work. Inside, each house ages differently. Blackland Prairie clay swells and shrinks under these homes, sticking doors and leaving fine grit along baseboards and corners, which we clear by hand in late summer and fall. From May through September, humidity keeps tile and grout damp, so showers are where mildew shows first. Storm-season mud tracks in off deep porches, giving entry floors extra passes. Pollen runs nearly all year, so we wipe sills, blinds, and fan blades damp rather than dusting it back into the air. Hosts running guest cottages near the square also rely on our Airbnb turnover cleaning between weekend stays.",
-    "service.post-construction-cleaning.local": "Nearly every house we clean in McKinney sits on a concrete slab over Blackland Prairie clay, and that soil shifts seasonally. After a build or remodel, fine drywall dust and grout grit settle where baseboards meet the slab, in corners, and along thresholds, so we clean those edges by hand instead of relying on a vacuum pass. Year-round pollen mixes with construction dust inside HVAC vents, so we damp-wipe registers, sills, and blinds. Since 2023, Elena’s crew has cleaned 280 local homes, handling post-remodel and new-build handoffs across Trinity Falls, Melissa, Princeton, and Stonebridge Ranch."
+    "service.standard-cleaning.local": "Most McKinney homes sit on slab foundations over Blackland Prairie clay, which swells and shrinks with rainfall. As the slab shifts, fine drywall dust and grout grit collect along baseboards and corners, worst from late summer into fall, so our standard clean works those edges by hand instead of letting a vacuum skim past them. Pollen here barely takes a month off, with cedar in winter and grass and ragweed into November, so we damp-wipe sills, blinds, and fan blades so dust stays out of the air. Elena\u2019s crew of four has cleaned 280 homes across McKinney since 2023, serving weekly and biweekly households in Allen, Fairview, and Historic Downtown McKinney.",
+    "service.apartment-cleaning.local": "Many apartment and condo bathrooms in McKinney have only an exhaust fan and no window, and from May through September high humidity keeps tile damp for hours after a shower. Soap scum and mildew start early on the grout line, so our crew scrubs that seam by hand instead of doing a quick spray and wipe. Pollen is the other constant: cedar, oak, grass, and ragweed overlap from February into November, collecting on balcony door tracks, blinds, and return vents. We wipe those surfaces damp so pollen does not circulate back indoors. Elena\u2019s crew has cleaned 280 local residences since 2023, from apartments in Craig Ranch and Frisco to lofts near downtown McKinney.",
+    "service.pre-listing-cleaning.local": "Before a McKinney home hits the market, our crew spends extra time at the floor line. Blackland Prairie clay under local slabs swells and shrinks with the seasons, shedding fine drywall dust and grout grit into corners and along baseboards where buyers look first during showings. We wipe those edges by hand instead of rushing past them. Because pollen runs nearly all year, we damp-wipe sills, blinds, and fan blades so listing photos never catch a yellow film. Serving McKinney since 2023 across 280 homes, Elena\u2019s crew prepares listings from Stonebridge Ranch and Fairview to Prosper and downtown McKinney.",
+    "suburb.historic-downtown-mckinney.homes": "Most of what stands around the square went up between the 1880s and 1940s: Victorian cottages, Craftsman bungalows and Folk Victorian houses, many fronted by deep porches that collect leaves from the old shade trees. Inside, rooms tend to be smaller and broken up, with tall baseboards, window trim, built-ins and older hardware that need a hand cloth rather than a quick wipe. Floors and finishes can be original or recently redone, and we treat aged wood and old tile with care. Mixed in are newer infill homes and downtown lofts and condos, including around the Mill District, where open layouts and big windows trade carved trim for long stretches of glass and hard flooring. Elena\u2019s crew of 4 plans around whichever home you have.",
+    "suburb.historic-downtown-mckinney.intro": "We clean houses, lofts and condos in Historic Downtown McKinney, and our crew learned early that no two homes on these blocks are alike. A Craftsman bungalow from the 1920s can sit beside a Folk Victorian from the 1890s and a new infill house, each with different floors, trim and quirks. So we walk through every home before the first clean and plan it room by room. We\u2019ve served McKinney since 2023, and that habit hasn\u2019t changed.",
+    "suburb.historic-downtown-mckinney.local": "Many blocks near the square fall inside the city\u2019s Historic Overlay, and some houses carry preservation designations that govern exterior work. Inside, each house ages differently. Blackland Prairie clay swells and shrinks under these homes, sticking doors and leaving fine grit along baseboards and corners, which we clear by hand in late summer and fall. From May through September, humidity keeps tile and grout damp, so showers are where mildew shows first. Storm-season mud tracks in off deep porches, giving entry floors extra passes. Pollen runs nearly all year, so we wipe sills, blinds, and fan blades damp rather than dusting it back into the air. Hosts running guest cottages near the square also rely on our Airbnb turnover cleaning between weekend stays.",
+    "service.post-construction-cleaning.local": "Nearly every house we clean in McKinney sits on a concrete slab over Blackland Prairie clay, and that soil shifts seasonally. After a build or remodel, fine drywall dust and grout grit settle where baseboards meet the slab, in corners, and along thresholds, so we clean those edges by hand instead of relying on a vacuum pass. Year-round pollen mixes with construction dust inside HVAC vents, so we damp-wipe registers, sills, and blinds. Since 2023, Elena\u2019s crew has cleaned 280 local homes, handling post-remodel and new-build handoffs across Trinity Falls, Melissa, Princeton, and Stonebridge Ranch."
   },
   "phoneHref": "tel:9724359239",
   "stateName": "Texas",
   "phoneDisplay": "(972) 435-9239",
-  "hasSuburbPages": true
+  "hasSuburbPages": true,
+  "areaSeo": {
+    "allen": {
+      "title": "House Cleaning in Allen, TX",
+      "h1": "Allen, TX",
+      "description": "House cleaning in Allen, TX for Twin Creeks, StarCreek, and east-side homes. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote.",
+      "neighborLinks": [
+        {
+          "slug": "fairview",
+          "label": "Allen neighbors Fairview"
+        },
+        {
+          "slug": "craig-ranch",
+          "label": "Allen neighbors Craig Ranch"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which Allen neighborhoods do you serve?",
+          "a": "We clean residential homes across Allen, including Twin Creeks, StarCreek, Watters Crossing, and established east-side neighborhoods."
+        },
+        {
+          "q": "Can I book a deep clean before starting recurring service in Allen?",
+          "a": "Yes. Many Allen homeowners start with a deep clean to clear grout, baseboards, blinds, and mineral buildup, then move to biweekly standard visits."
+        }
+      ]
+    },
+    "fairview": {
+      "title": "House Cleaning in Fairview, TX",
+      "h1": "Fairview, TX",
+      "description": "House cleaning in Fairview, TX for wooded acreage and custom brick homes, including well-water scale care. Recurring and deep visits. Get a quote.",
+      "neighborLinks": [
+        {
+          "slug": "allen",
+          "label": "Fairview neighbors Allen"
+        },
+        {
+          "slug": "historic-downtown-mckinney",
+          "label": "Fairview neighbors Historic Downtown McKinney"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you handle heavier well-water mineral scale in Fairview?",
+          "a": "Yes. Properties on private wells often see thicker calcium buildup on shower glass and faucets, and we treat those fixtures with surface-safe descalers."
+        },
+        {
+          "q": "How do you quote larger custom homes on acreage in Fairview?",
+          "a": "Every Fairview home is quoted by square footage, number of baths, and current condition so our crew brings enough time for wide entries, mudrooms, and living areas."
+        }
+      ]
+    },
+    "frisco": {
+      "title": "House Cleaning in Frisco, TX",
+      "h1": "Frisco, TX",
+      "description": "House cleaning in Frisco, TX for Stonebriar, Phillips Creek Ranch, and new builds. Standard, deep, and move-in visits from Ivy Cleans. Get a quote.",
+      "neighborLinks": [
+        {
+          "slug": "prosper",
+          "label": "Frisco neighbors Prosper"
+        },
+        {
+          "slug": "craig-ranch",
+          "label": "Frisco neighbors Craig Ranch"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you serve Frisco neighborhoods from your McKinney crew?",
+          "a": "Yes. We clean homes in Stonebriar, Phillips Creek Ranch, and surrounding Frisco subdivisions with standard, deep, and move-in or move-out visits."
+        },
+        {
+          "q": "How do you keep Blackland Prairie clay dust off Frisco floors?",
+          "a": "We vacuum hard floors and entry mats thoroughly before damp mopping so fine clay grit is lifted instead of smeared across tile and wood."
+        }
+      ]
+    },
+    "prosper": {
+      "title": "House Cleaning in Prosper, TX",
+      "h1": "Prosper, TX",
+      "description": "House cleaning in Prosper, TX for Windsong Ranch, Star Trail, and two-story homes. Recurring, deep, and move-in visits from Ivy Cleans. Get a quote.",
+      "neighborLinks": [
+        {
+          "slug": "frisco",
+          "label": "Prosper neighbors Frisco"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you clean large two-story homes in Windsong Ranch and Star Trail?",
+          "a": "Yes. We clean spacious Prosper layouts including game rooms, media rooms, butler's pantries, and multiple baths on recurring or one-time visits."
+        },
+        {
+          "q": "Can you remove construction grit from a new Prosper build?",
+          "a": "Yes. We wipe cabinet interiors, window tracks, vents, and baseboards so your new Prosper home is clean before furniture arrives."
+        }
+      ]
+    },
+    "melissa": {
+      "title": "House Cleaning in Melissa, TX",
+      "h1": "Melissa, TX",
+      "description": "House cleaning in Melissa, TX for Liberty, Legacy Ranch, and new builds. Recurring, deep, and move-in visits from Ivy Cleans. Request a free quote.",
+      "neighborLinks": [
+        {
+          "slug": "princeton",
+          "label": "Melissa neighbors Princeton"
+        },
+        {
+          "slug": "trinity-falls",
+          "label": "Melissa neighbors Trinity Falls"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you clean newer subdivisions like Liberty and Legacy Ranch in Melissa?",
+          "a": "Yes. We serve Melissa homeowners with weekly, biweekly, deep, and move-in cleanings tailored to growing neighborhoods."
+        },
+        {
+          "q": "How do you handle pollen and clay dust tracked indoors in Melissa?",
+          "a": "We start high on reachable fans, sills, and blinds with damp microfiber, then vacuum entryways and hard floors thoroughly before mopping."
+        }
+      ]
+    },
+    "princeton": {
+      "title": "House Cleaning in Princeton, TX",
+      "h1": "Princeton, TX",
+      "description": "House cleaning in Princeton, TX for newer subdivisions and established homes. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote.",
+      "neighborLinks": [
+        {
+          "slug": "melissa",
+          "label": "Princeton neighbors Melissa"
+        },
+        {
+          "slug": "historic-downtown-mckinney",
+          "label": "Princeton neighbors Historic Downtown McKinney"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What residential cleaning services are available in Princeton?",
+          "a": "We offer standard recurring cleaning, deep cleaning, move-in and move-out cleaning, post-construction cleaning, and pre-listing cleaning for Princeton homes."
+        },
+        {
+          "q": "How do I get a quote for my Princeton house?",
+          "a": "Request a free quote online or call (972) 435-9239 daily from 8:00 AM to 5:00 PM with your home size and cleaning goals."
+        }
+      ]
+    },
+    "historic-downtown-mckinney": {
+      "title": "House Cleaning in Historic Downtown McKinney, TX",
+      "h1": "Historic Downtown McKinney, TX",
+      "description": "House cleaning in Historic Downtown McKinney, TX for Victorian cottages, Craftsman bungalows, and lofts. Recurring, deep, and move-out. Get a quote.",
+      "neighborLinks": [
+        {
+          "slug": "stonebridge-ranch",
+          "label": "Historic Downtown McKinney neighbors Stonebridge Ranch"
+        },
+        {
+          "slug": "fairview",
+          "label": "Historic Downtown McKinney neighbors Fairview"
+        },
+        {
+          "slug": "princeton",
+          "label": "Historic Downtown McKinney neighbors Princeton"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do you care for older wood floors and trim near Historic Downtown McKinney?",
+          "a": "We use gentle, non-abrasive cleaners and soft microfiber cloths on original hardwood, painted trim, and vintage fixtures so finishes stay intact."
+        },
+        {
+          "q": "Do you clean lofts and cottages around the downtown square?",
+          "a": "Yes. Whether you live in a Victorian cottage, Craftsman bungalow, or second-story loft, we tailor the quote to your layout and parking setup."
+        }
+      ]
+    },
+    "stonebridge-ranch": {
+      "title": "Stonebridge Ranch Cleaning in McKinney, TX",
+      "h1": "Stonebridge Ranch, McKinney",
+      "description": "House cleaning in Stonebridge Ranch, McKinney, TX for golf-course and lake homes. Recurring, deep, and move-out visits from Ivy Cleans. Get a quote.",
+      "neighborLinks": [
+        {
+          "slug": "craig-ranch",
+          "label": "Stonebridge Ranch neighbors Craig Ranch"
+        },
+        {
+          "slug": "historic-downtown-mckinney",
+          "label": "Stonebridge Ranch neighbors Historic Downtown McKinney"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you clean larger two-story homes in Stonebridge Ranch?",
+          "a": "Yes. We quote Stonebridge Ranch homes by square footage, rooms, and condition, covering staircases, tall baseboards, kitchens, and master baths."
+        },
+        {
+          "q": "How do you handle hard-water spots on Stonebridge Ranch shower glass?",
+          "a": "North Texas Municipal Water District tap water leaves mineral film quickly on frameless glass and dark fixtures. We use non-abrasive descalers to lift scale without scratching."
+        }
+      ]
+    },
+    "craig-ranch": {
+      "title": "Craig Ranch House Cleaning in McKinney, TX",
+      "h1": "Craig Ranch, McKinney",
+      "description": "House cleaning in Craig Ranch, McKinney, TX for townhomes, apartments, and estates near TPC Craig Ranch. Recurring, deep, and move-in. Get a quote.",
+      "neighborLinks": [
+        {
+          "slug": "allen",
+          "label": "Craig Ranch neighbors Allen"
+        },
+        {
+          "slug": "frisco",
+          "label": "Craig Ranch neighbors Frisco"
+        },
+        {
+          "slug": "stonebridge-ranch",
+          "label": "Craig Ranch neighbors Stonebridge Ranch"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you clean townhomes and apartments near TPC Craig Ranch?",
+          "a": "Yes. We clean single-family homes, multi-level townhomes, and apartments across Craig Ranch on weekly, biweekly, monthly, or one-time schedules."
+        },
+        {
+          "q": "Can you clear builder dust from newer Craig Ranch homes?",
+          "a": "Yes. Our deep and move-in visits vacuum window tracks, damp-wipe baseboards and cabinetry, and clear fine drywall grit left behind by nearby construction."
+        }
+      ]
+    },
+    "trinity-falls": {
+      "title": "Trinity Falls House Cleaning in McKinney, TX",
+      "h1": "Trinity Falls, McKinney",
+      "description": "House cleaning in Trinity Falls, McKinney, TX for new builds and Del Webb homes. Recurring, deep, and post-construction cleans. Request a quote.",
+      "neighborLinks": [
+        {
+          "slug": "melissa",
+          "label": "Trinity Falls neighbors Melissa"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Why do Trinity Falls homes collect dust so fast?",
+          "a": "Active framing and grading on nearby lots send fine clay and construction dust through entries and garage doors. Damp microfiber wiping and thorough vacuuming keep it from resettling."
+        },
+        {
+          "q": "Do you offer post-construction or move-in cleaning in Trinity Falls?",
+          "a": "Yes. We clean newly built and Del Webb homes before move-in, covering cabinets, closets, window sills, baseboards, baths, and floors."
+        }
+      ]
+    }
+  },
+  "guide": {
+    "meta": {
+      "title": "McKinney Cleaning Tips for Clay, Pollen, Hard Water",
+      "description": "How Blackland Prairie clay, year-round pollen, hard water, and summer humidity affect McKinney homes, and which house cleaning visit helps. Read now."
+    },
+    "h1": "McKinney Cleaning Tips for Clay, Pollen, Hard Water",
+    "intro": "McKinney homes deal with expansive Blackland Prairie clay dust, overlapping pollen almost every month, moderately hard to very hard tap water, and sticky May-through-September humidity. Active new construction in Trinity Falls, Melissa, and Craig Ranch adds drywall grit, while older cottages around Historic Downtown McKinney need gentle care on original trim and floors. This guide answers the questions local homeowners ask most and points you to the right residential cleaning visit.",
+    "hubLead": "For Blackland Prairie clay, pollen, hard water, and summer humidity",
+    "faqs": [
+      {
+        "q": "Why does fine dust keep showing up along baseboards in McKinney homes?",
+        "a": "McKinney sits on expansive Blackland Prairie clay that swells after rain and shrinks in dry summer heat. Because most local houses rest on concrete slab foundations, that seasonal shift works fine drywall dust and grout grit into corners, door frames, and the seam where baseboards meet the floor. A quick vacuum pass skims past that seam, so wiping baseboards and thresholds by hand in late summer and fall keeps the grit from building up."
+      },
+      {
+        "q": "When is pollen season worst inside McKinney homes?",
+        "a": "McKinney has overlapping pollen nearly year-round: mountain cedar runs from December through February, oak, elm, and ash peak in March and April, and grass and ragweed carry through November. With air conditioning cycling for months behind closed windows, pollen settles on window sills, blinds, ceiling fan blades, and return vents. Wipe those surfaces with a damp microfiber cloth rather than a dry duster, which only sends pollen back into the room."
+      },
+      {
+        "q": "Why does McKinney tap water leave white spots on shower glass and faucets?",
+        "a": "McKinney receives treated surface water through the North Texas Municipal Water District, which runs moderately hard to very hard (roughly 96 to 200 mg/L). Dissolved calcium and magnesium dry into a chalky film on frameless shower doors, dark tile, and matte fixtures, and lawn sprinklers leave the same mineral haze on lower windows. In neighboring Fairview, private well water can leave even heavier scale. Squeegeeing shower glass after use and using a non-abrasive descaler stops crust from etching the glass."
+      },
+      {
+        "q": "How does McKinney summer humidity cause shower mildew?",
+        "a": "From May through September, relative humidity in McKinney averages 59% to 76%, with May being both the wettest and most humid month. Windowless guest and apartment bathrooms stay damp for hours after a shower, giving soap scum and mildew a head start on grout lines and door tracks. Run the exhaust fan during and for 20 minutes after every shower, leave the door cracked so air moves, and schedule a full grout scrub during drier fall or winter months when tile dries completely."
+      },
+      {
+        "q": "How do I deal with black clay mud tracked indoors after McKinney storms?",
+        "a": "McKinney averages about 40 inches of rain a year, and wet Blackland Prairie clay sticks to shoes and dog paws before drying into a dark powder that works deep into carpet pile and entry rugs. Place heavy-duty scraper mats outside and washable runners inside garage and porch entries, let wet clay dry before vacuuming so it does not smear into fibers, and vacuum entryways slowly along edges and stairs."
+      },
+      {
+        "q": "Why do new builds in Trinity Falls, Melissa, and Craig Ranch stay dusty after move-in?",
+        "a": "Active framing and grading on nearby lots send disturbed clay, cement, and sawdust through entries and open garage doors, while sheetrock dust from construction lingers inside HVAC return ducts, cabinets, and window tracks for months after closing. Swap HVAC filters more often during your first year, damp-wipe vent covers and window channels, and book a top-to-bottom post-construction or move-in clean before unpacking."
+      },
+      {
+        "q": "Which house cleaning visit matches my McKinney home?",
+        "a": "Book standard cleaning on a weekly, biweekly, or monthly schedule to stay ahead of year-round pollen, clay dust, and everyday kitchen and bath upkeep. Choose deep cleaning when hard-water scale, shower grout mildew, or baseboard grit has built up, or move-in and post-construction cleaning for a newly built or recently remodeled home. Request a free quote online or call (972) 435-9239 and we will match the visit to your home."
+      }
+    ],
+    "links": [
+      {
+        "label": "Standard cleaning for weekly pollen and clay dust",
+        "href": "/services/standard-cleaning"
+      },
+      {
+        "label": "Deep cleaning for hard-water scale and shower grout",
+        "href": "/services/deep-cleaning"
+      },
+      {
+        "label": "Compare McKinney house cleaning packages",
+        "href": "/cleaning-services"
+      },
+      {
+        "label": "Request a McKinney house cleaning quote",
+        "href": "/book-now"
+      }
+    ]
+  }
 }

@@ -4225,5 +4225,66 @@
   "phoneHref": "tel:7204668102",
   "stateName": "Colorado",
   "phoneDisplay": "(720) 466-8102",
-  "hasSuburbPages": true
+  "hasSuburbPages": true,
+  "guide": {
+    "meta": {
+      "title": "Castle Rock Cleaning Tips for Dust, Salt, and Hard Water",
+      "description": "How Front Range dust, winter road salt, Castle Rock hard water, and spring pollen affect local homes, and which house cleaning visit helps."
+    },
+    "h1": "Castle Rock Cleaning Tips for Dust, Salt, and Hard Water",
+    "intro": "Castle Rock homes deal with 6,224-foot dry winter air, Front Range wind dust, winter road salt, hard municipal and well water, and spring cottonwood and pine pollen. New residential construction adds fine grit in growing neighborhoods. This guide answers the questions local homeowners ask most, then points you to the cleaning visit that fits.",
+    "hubLead": "For Front Range dust, road salt, hard water, and pollen",
+    "faqs": [
+      {
+        "q": "Why does dust come back so fast in Castle Rock homes?",
+        "a": "Castle Rock sits at 6,224 feet on the Palmer Divide, where dry Front Range wind blows fine dirt off open space and active residential construction sites. In winter, indoor humidity often drops below 15 percent without a humidifier, so static electricity pulls dust straight onto blinds, wood trim, ceiling fans, and electronics. Wiping high surfaces with damp microfiber and vacuuming with a HEPA filter keeps that fine grit from resettling."
+      },
+      {
+        "q": "How do I remove winter road salt and spring clay mud from Castle Rock floors?",
+        "a": "Winter de-icer and sand ride in from driveways and garages onto entry tile, hardwood, and walk-out basement stairs, drying into a white chalky film. When April and May swing from 70-degree afternoons to wet snowstorms in the same week, yards turn into sticky Douglas County clay mud. Dry-vacuum the grit first so it does not scratch the finish, then damp-mop entry tile with a neutral cleaner rather than flooding wood seams."
+      },
+      {
+        "q": "Why does Castle Rock water leave white spots on shower glass and chrome?",
+        "a": "Castle Rock municipal water carries dissolved calcium and magnesium, officially rated moderately hard to hard at 6.6 to 10.8 grains per gallon, with some neighborhoods such as The Meadows and private wells in Larkspur and Sedalia testing higher. Dry altitude air evaporates droplets quickly and bakes mineral rings onto frameless shower glass, faucets, and dark tile. Soap alone will not lift scale; fixtures need a dedicated descaling step and a quick squeegee habit between visits."
+      },
+      {
+        "q": "When is pollen season worst for Castle Rock households?",
+        "a": "Spring brings cottonwood and native grass pollen across Douglas County, while ponderosa pines in Castle Pines, Larkspur, and Franktown shed needles and sticky sap through much of the year. Fine pollen drifts through window screens and patio sliders, packing into window tracks, sills, and ceiling fan blades. Vacuuming tracks with a crevice attachment and running a HEPA-filtered vacuum helps allergy-sensitive homes stay ahead of the buildup."
+      },
+      {
+        "q": "Why does dust keep reappearing along baseboards in newer Castle Rock subdivisions?",
+        "a": "More than 70 percent of Castle Rock homes were built since 2000 over Douglas County expansive clay soil, which swells and shrinks with seasonal moisture. Small slab and foundation shifts create hairline gaps between baseboards and flooring where fine dust collects and works back out. Running a crevice tool along wall-floor joints during regular cleanings removes trapped grit that a standard mop pushes deeper."
+      },
+      {
+        "q": "How should I clean up new-build or renovation dust in Crystal Valley Ranch and The Meadows?",
+        "a": "Drywall dust and fine construction grit settle inside return vents, above kitchen cabinets, on light fixtures, and in window tracks long after contractors leave. Wiping vents and tracks before vacuuming the room only spreads the dust again. Start high with dry and damp microfiber, finish with a HEPA vacuum, and descale brand-new shower glass that trade crews rinsed with hard tap water."
+      },
+      {
+        "q": "What does summer wildfire smoke leave inside a Castle Rock house?",
+        "a": "From June through September, drifting Front Range wildfire smoke can leave a faint ash haze on windowpanes, sills, and flat horizontal surfaces even when windows stay shut. The strong sun at elevation highlights streaks on large glass expanses. Wipe sills and flat surfaces with a damp microfiber cloth, clean interior glass and tracks, and check HVAC filters after smoky weeks."
+      },
+      {
+        "q": "Should I book standard cleaning or deep cleaning for a Castle Rock home?",
+        "a": "Book deep cleaning when hard-water scale has built up on shower glass, baseboards and window tracks hold packed grit, or the home has not had a detailed clean in several months. Once the heavy mineral film and high-surface dust are cleared, weekly, biweekly, or monthly standard cleaning keeps kitchens, baths, and entry floors under control year-round."
+      }
+    ],
+    "links": [
+      {
+        "label": "Standard cleaning for weekly dust and entry floors",
+        "href": "/services/standard-cleaning"
+      },
+      {
+        "label": "Deep cleaning for hard-water scale and window tracks",
+        "href": "/services/deep-cleaning"
+      },
+      {
+        "label": "Compare Castle Rock house cleaning packages",
+        "href": "/cleaning-services"
+      },
+      {
+        "label": "Request a Castle Rock cleaning quote",
+        "href": "/book-now"
+      }
+    ]
+  }
 }

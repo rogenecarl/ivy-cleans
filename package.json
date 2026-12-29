@@ -12,7 +12,9 @@
     "test:unit": "vitest run tests/unit",
     "test:integration": "vitest run tests/integration",
     "check:duplication": "node scripts/checks/check-duplication.mjs",
-    "check:links": "node scripts/checks/check-links.mjs"
+    "check:links": "node scripts/checks/check-links.mjs",
+    "check:content-drift": "node scripts/ops/sync-content.mjs",
+    "sync:content": "node scripts/ops/sync-content.mjs --sync"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.116.0",

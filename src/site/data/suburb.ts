@@ -1,48 +1,14 @@
 // Area-page copy. hero/houseCleaning/benefits read the generated suburb.<slug>.intro/.homes/.local slots
 // and fall back to the template when absent. Closing CTAs name the suburb, not the metro.
 
-import type { CityContent, MarketPhoto, SlotLink, Suburb } from '@/server/content/types'
+import type { AreaSeo, CityContent, MarketPhoto, SlotLink, Suburb } from '@/server/content/types'
 import { slotLinks } from '@/server/content/links'
 import { cityHref, t } from '@/server/content/interpolate'
 import { sOpt, suburbSlots } from '@/server/content/slots'
 import { suburbMetaDescription } from './meta'
 import { pickOtherServices } from './other-services'
 import { serviceBySlug } from './services/registry'
-import {
-  fitTitle,
-  isAlexandria,
-  isBowie,
-  isDownersGrove,
-  isFrisco,
-  isGoodyear,
-  isMcKinney,
-  isMinneapolis,
-  isRioRancho,
-  isRockwall,
-  shortAreaName,
-} from './clone-city'
-import { alexandriaAreaSeo } from './alexandria-areas'
-import { bowieAreaSeo } from './bowie-areas'
-import { downersGroveAreaSeo } from './downers-grove-areas'
-import { friscoAreaSeo } from './frisco-areas'
-import { goodyearAreaSeo } from './goodyear-areas'
-import { mckinneyAreaSeo } from './mckinney-areas'
-import { rioRanchoAreaSeo } from './rio-rancho-areas'
-import { rockwallAreaSeo } from './rockwall-areas'
-
-type LocalAreaSeo = { titleLead: string; h1Place?: string; description: string; faqs: Faq[] }
-
-function localAreaSeo(c: CityContent, slug: string): LocalAreaSeo | undefined {
-  if (isAlexandria(c)) return alexandriaAreaSeo(slug)
-  if (isBowie(c)) return bowieAreaSeo(slug)
-  if (isFrisco(c)) return friscoAreaSeo(slug)
-  if (isDownersGrove(c)) return downersGroveAreaSeo(slug)
-  if (isRioRancho(c)) return rioRanchoAreaSeo(slug)
-  if (isMcKinney(c)) return mckinneyAreaSeo(slug)
-  if (isGoodyear(c)) return goodyearAreaSeo(slug)
-  if (isRockwall(c)) return rockwallAreaSeo(slug)
-  return undefined
-}
+import { fitTitle, isMinneapolis, shortAreaName } from './clone-city'
 import type { Faq } from './faqs'
 
 export type SuburbRef = { name: string; slug: string }
@@ -108,18 +74,22 @@ function uniqueAreaLinks(links: { label: string; href: string }[]): { label: str
   })
 }
 
+function areaSeoOf(c: CityContent, slug: string): AreaSeo | undefined {
+  if (isMinneapolis(c)) return undefined
+  return c.areaSeo?.[slug]
+}
+
 function suburbTitle(c: CityContent, name: string, slug: string): string {
   if (isMinneapolis(c)) return `House Cleaning Service in ${name}, ${c.state} | Ivy Cleans`
-  const local = localAreaSeo(c, slug)
-  if (local) return fitTitle(local.titleLead)
+  const local = areaSeoOf(c, slug)
+  if (local?.title) return fitTitle(local.title)
   return fitTitle(`House Cleaning in ${shortAreaName(name)}, ${c.state}`)
 }
 
 function suburbH1(c: CityContent, name: string, slug: string): [string, string] {
   if (isMinneapolis(c)) return ['House Cleaning in', `${name}, ${c.state}`]
-  if (isAlexandria(c)) return ['House Cleaning in', `${shortAreaName(name)} Alexandria`]
-  const local = localAreaSeo(c, slug)
-  if (local?.h1Place) return ['House Cleaning in', local.h1Place]
+  const local = areaSeoOf(c, slug)
+  if (local?.h1) return ['House Cleaning in', local.h1]
   return ['House Cleaning in', `${shortAreaName(name)}, ${c.state}`]
 }
 
@@ -131,10 +101,27 @@ function areaHook(c: CityContent, slug: string): string | undefined {
   return hook.length <= 42 ? hook.charAt(0).toLowerCase() + hook.slice(1) : undefined
 }
 
+function nearbyLinks(c: CityContent, suburb: SuburbRef, clone: boolean, short: string): { label: string; href: string }[] {
+  if (!c.hasSuburbPages) return []
+  const seo = areaSeoOf(c, suburb.slug)
+  const neighbors = c.research.suburbs.find((s) => s.slug === suburb.slug)?.neighbors ?? []
+  return neighbors
+    .map((slug) => c.research.suburbs.find((s) => s.slug === slug))
+    .filter((s): s is Suburb => s !== undefined)
+    .map((s) => {
+      const stored = seo?.neighborLinks.find((link) => link.slug === s.slug)
+      return {
+        label: clone ? s.name : (stored?.label ?? `${short} neighbors ${shortAreaName(s.name)}`),
+        href: cityHref(c, `/${s.slug}`),
+      }
+    })
+}
+
 export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
   const { name } = suburb
   const short = shortAreaName(name)
   const clone = isMinneapolis(c)
+  const seo = areaSeoOf(c, suburb.slug)
   const [introSlot, homesSlot, localSlot] = suburbSlots(suburb.slug)
   const intro = sOpt(c, introSlot)
   const homes = sOpt(c, homesSlot)
@@ -145,8 +132,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
     suburbMeta: {
       title: suburbTitle(c, name, suburb.slug),
       description:
-        localAreaSeo(c, suburb.slug)?.description ??
-        suburbMetaDescription(clone ? name : short, c.state, areaHook(c, suburb.slug)),
+        seo?.description ?? suburbMetaDescription(clone ? name : short, c.state, areaHook(c, suburb.slug)),
     },
 
     // dump lines 17-21. `intro` (suburb.<slug>.intro) is Task 16's generated
@@ -198,19 +184,7 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
     // the areas next to this one, linked only when their pages exist
     nearby: {
       heading: clone ? 'Nearby areas we also serve' : 'Which nearby areas do we also serve?',
-      links: c.hasSuburbPages
-        ? (c.research.suburbs.find((s) => s.slug === suburb.slug)?.neighbors ?? [])
-            .map((slug) => c.research.suburbs.find((s) => s.slug === slug))
-            .filter((s): s is Suburb => s !== undefined)
-            .map((s) => ({
-              label: clone
-                ? s.name
-                : isAlexandria(c) || isBowie(c)
-                  ? `House cleaning in ${shortAreaName(s.name)}`
-                  : `${short} neighbors ${shortAreaName(s.name)}`,
-              href: cityHref(c, `/${s.slug}`),
-            }))
-        : [],
+      links: nearbyLinks(c, suburb, clone, short),
     },
 
     // three services chosen from this area's research, so sibling pages differ
@@ -242,6 +216,6 @@ export function suburbData(c: CityContent, suburb: SuburbRef): SuburbData {
       ctaLabel: CTA_LABEL,
     },
 
-    faqs: localAreaSeo(c, suburb.slug)?.faqs ?? [],
+    faqs: seo?.faqs ?? [],
   }
 }

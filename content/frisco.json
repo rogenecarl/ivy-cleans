@@ -485,7 +485,7 @@
       "id": "plano:housing:plano-s-overall-housing-stock-is-mature-with-a-median-year-built-around-1991-1993-citywide-east-plano-s-established-neighborhoods-date-to-the-1960s-and-70s-while-individual-homes-across-the-city-range-from-older-builds-like-1986-to-newer-construction-as-recent-as-2016",
       "area": "plano",
       "kind": "housing",
-      "text": "Plano's overall housing stock is mature, with a median year built around 1991–1993 citywide; East Plano's established neighborhoods date to the 1960s and 70s, while individual homes across the city range from older builds like 1986 to newer construction as recent as 2016.",
+      "text": "Plano's overall housing stock is mature, with a median year built around 1991\u20131993 citywide; East Plano's established neighborhoods date to the 1960s and 70s, while individual homes across the city range from older builds like 1986 to newer construction as recent as 2016.",
       "status": "confirmed",
       "sources": [
         "S29",
@@ -893,7 +893,7 @@
       "id": "prosper:housing:prosper-s-housing-stock-is-young-with-roughly-11-900-units-and-a-median-year-built-around-2014-2016-about-89-are-single-family-detached-homes-with-average-sizes-in-the-low-to-mid-3-000s-square-feet-most-large-master-planned-development-sits-west-of-preston-road-alongside-some-pockets-of-custom-and-estate-homes",
       "area": "prosper",
       "kind": "housing",
-      "text": "Prosper's housing stock is young, with roughly 11,900+ units and a median year built around 2014–2016; about 89% are single-family detached homes, with average sizes in the low-to-mid 3,000s square feet. Most large master-planned development sits west of Preston Road, alongside some pockets of custom and estate homes.",
+      "text": "Prosper's housing stock is young, with roughly 11,900+ units and a median year built around 2014\u20132016; about 89% are single-family detached homes, with average sizes in the low-to-mid 3,000s square feet. Most large master-planned development sits west of Preston Road, alongside some pockets of custom and estate homes.",
       "status": "confirmed",
       "sources": [
         "S66",
@@ -1782,7 +1782,7 @@
       "id": "stonebriar-district:condition:homes-sit-on-large-lots-from-zero-lot-line-townhomes-up-to-multi-acre-estates-with-mature-trees-and-extensive-landscaping",
       "area": "stonebriar-district",
       "kind": "condition",
-      "text": "Homes sit on large lots—from zero-lot-line townhomes up to multi-acre estates—with mature trees and extensive landscaping",
+      "text": "Homes sit on large lots\u2014from zero-lot-line townhomes up to multi-acre estates\u2014with mature trees and extensive landscaping",
       "status": "confirmed",
       "sources": [
         "S153",
@@ -1805,7 +1805,7 @@
       "id": "_city:condition:frisco-has-a-humid-subtropical-climate-k-ppen-cfa-with-no-dry-season",
       "area": null,
       "kind": "condition",
-      "text": "Frisco has a humid subtropical climate (Köppen Cfa) with no dry season",
+      "text": "Frisco has a humid subtropical climate (K\u00f6ppen Cfa) with no dry season",
       "status": "confirmed",
       "sources": [
         "S1",
@@ -1827,7 +1827,7 @@
       "id": "_city:condition:summers-are-extreme-lows-of-34-f-in-january-to-highs-of-96-f-in-july-with-uncomfortably-humid-conditions-june-through-august-driving-continuous-air-conditioning-use",
       "area": null,
       "kind": "condition",
-      "text": "Summers are extreme (lows of 34°F in January to highs of 96°F in July) with uncomfortably humid conditions June through August, driving continuous air conditioning use",
+      "text": "Summers are extreme (lows of 34\u00b0F in January to highs of 96\u00b0F in July) with uncomfortably humid conditions June through August, driving continuous air conditioning use",
       "reason": "The temperatures and humid summer discomfort match, but the quoted lines are cut off and do not mention continuous air conditioning use.",
       "status": "unconfirmed",
       "sources": [
@@ -1838,8 +1838,8 @@
       "id": "_city:condition:winters-are-mild-lows-around-38-5-f-highs-in-the-mid-50s-but-still-humid-with-relative-humidity-sitting-between-65-and-70",
       "area": null,
       "kind": "condition",
-      "text": "Winters are mild (lows around 38.5°F, highs in the mid-50s) but still humid, with relative humidity sitting between 65% and 70%",
-      "reason": "The 38.5°F January low is stated, but the mid-50s highs and 65-70% humidity range are not visible in the quoted lines.",
+      "text": "Winters are mild (lows around 38.5\u00b0F, highs in the mid-50s) but still humid, with relative humidity sitting between 65% and 70%",
+      "reason": "The 38.5\u00b0F January low is stated, but the mid-50s highs and 65-70% humidity range are not visible in the quoted lines.",
       "status": "unconfirmed",
       "sources": [
         "S2"
@@ -1925,7 +1925,7 @@
       "title": "Yearly & Monthly weather - Frisco, TX",
       "quotes": [
         "It is a subtropical climate without a dry season and is **prone to high humidity levels**. The geographical positioning of Frisco results in a blend o...",
-        "#### Winter weather in Frisco\nWinter in Frisco commences in December and lasts until February. Low temperatures reach 38.5°F (3.6°C) in January while ..."
+        "#### Winter weather in Frisco\nWinter in Frisco commences in December and lasts until February. Low temperatures reach 38.5\u00b0F (3.6\u00b0C) in January while ..."
       ]
     },
     {
@@ -1941,15 +1941,15 @@
       "url": "https://myperfectweather.com/api/cityinfo/48085Fri/degF/Average-Weather-in-Frisco-Texas-United-States-Year-Round",
       "title": "Frisco, Texas, United States, Average Monthly Weather",
       "quotes": [
-        "Frisco experiences temperatures ranging from an average low of 34°F in January to an average high of 96°F in July. In Frisco, the **air can feel uncom..."
+        "Frisco experiences temperatures ranging from an average low of 34\u00b0F in January to an average high of 96\u00b0F in July. In Frisco, the **air can feel uncom..."
       ]
     },
     {
       "id": "S5",
       "url": "https://city-stats.com/texas/frisco/#government",
-      "title": "Frisco, TX Population 210,238 — Demographics & Statistics",
+      "title": "Frisco, TX Population 210,238 \u2014 Demographics & Statistics",
       "quotes": [
-        "The housing stock is relatively **new—the median year built is 2009—with** most homes being single-family residences (73%), and about two-thirds of re..."
+        "The housing stock is relatively **new\u2014the median year built is 2009\u2014with** most homes being single-family residences (73%), and about two-thirds of re..."
       ]
     },
     {
@@ -2011,7 +2011,7 @@
       "url": "https://plumbertrueservices.com/frisco",
       "title": "Plumber in Frisco, TX",
       "quotes": [
-        "## Frisco water: moderately hard, and what that does to equipment\nThe City of Frisco buys treated water from the North Texas Municipal Water District’..."
+        "## Frisco water: moderately hard, and what that does to equipment\nThe City of Frisco buys treated water from the North Texas Municipal Water District\u2019..."
       ]
     },
     {
@@ -2019,7 +2019,7 @@
       "url": "https://poolburg.com/new-to-texas-pool/",
       "title": "10 Every New to Texas Pool Owner Needs to Survive the Intense DFW Summer Heat",
       "quotes": [
-        "- Hard Water: Our water in Frisco and Plano is loaded with calcium from limestone-rich soil. If you are new to Texas pool ownership, you’ll notice whi..."
+        "- Hard Water: Our water in Frisco and Plano is loaded with calcium from limestone-rich soil. If you are new to Texas pool ownership, you\u2019ll notice whi..."
       ]
     },
     {
@@ -2045,7 +2045,7 @@
       "url": "https://www.socialexplorer.com/places/texas/frisco-city",
       "title": "Frisco, TX Population & Demographics (2025)",
       "quotes": [
-        "Frisco’s median household income is $158,768 (±$20,800), higher than both Texas ($82,625) and the US ($84,780), and its median age is 38.2 (±2.2), acc..."
+        "Frisco\u2019s median household income is $158,768 (\u00b1$20,800), higher than both Texas ($82,625) and the US ($84,780), and its median age is 38.2 (\u00b12.2), acc..."
       ]
     },
     {
@@ -2073,7 +2073,7 @@
       "url": "https://www.whereig.com/usa/cities/frisco-location-map-tx.html",
       "title": "Where is Frisco, TX, USA?",
       "quotes": [
-        "Nearby Cities to Frisco, Texas: Plano, Texas - South - 10 mi · **The Colony, Texas - Southwest - 7 mi** · Little Elm, Texas - West - 8 mi · Prosper, T..."
+        "Nearby Cities to Frisco, Texas: Plano, Texas - South - 10 mi \u00b7 **The Colony, Texas - Southwest - 7 mi** \u00b7 Little Elm, Texas - West - 8 mi \u00b7 Prosper, T..."
       ]
     },
     {
@@ -2081,17 +2081,17 @@
       "url": "https://en.wikipedia.org/wiki/Frisco,_Texas",
       "title": "Frisco, Texas",
       "quotes": [
-        "[urban area](https://en.wikipedia.org/wiki/Urban_area) of northern Dallas-area suburbs that are separated from the Dallas–Fort Worth urban area, with ..."
+        "[urban area](https://en.wikipedia.org/wiki/Urban_area) of northern Dallas-area suburbs that are separated from the Dallas\u2013Fort Worth urban area, with ..."
       ]
     },
     {
       "id": "S22",
       "url": "https://friscostyle.com/2017/07/26/346910/the-newcomers-guide-to-frisco-",
-      "title": "The Newcomers’ Guide to Frisco! - Frisco Style",
+      "title": "The Newcomers\u2019 Guide to Frisco! - Frisco Style",
       "quotes": [
         "THE CENTER CITY DISTRICTrThe Center City District is in the heart of Frisco and runs along the Dallas North Tollway and Main Street, roughly between S...",
         "THE DOWNTOWN DISTRICTrDowntown Frisco, located primarily along Main Street, between the Dallas North Tollway and Preston Road, is where the roots of o...",
-        "THE STONEBRIAR DISTRICTrThe Stonebriar District is where much of the city’s hustle and bustle takes place! This pop- ular section of the city sits alo..."
+        "THE STONEBRIAR DISTRICTrThe Stonebriar District is where much of the city\u2019s hustle and bustle takes place! This pop- ular section of the city sits alo..."
       ]
     },
     {
@@ -2099,7 +2099,7 @@
       "url": "https://www.summitcoloradorealty.com/frisco/downtown-frisco-historic-main-street",
       "title": "Downtown Frisco / Historic Main Street, Frisco, CO Real Estate & Living Guide",
       "quotes": [
-        "## Location, Recreation, Schools & Airport Access\n\n| Historic Main Street | Immediate to nearby access | Central street running through Frisco’s histo..."
+        "## Location, Recreation, Schools & Airport Access\n\n| Historic Main Street | Immediate to nearby access | Central street running through Frisco\u2019s histo..."
       ]
     },
     {
@@ -2127,7 +2127,7 @@
       "url": "https://www.partybusplano.com/blog/plano-neighborhood-guide/",
       "title": "Explore Plano Best Neighborhoods",
       "quotes": [
-        "Legacy West One of Plano’s newest and most popular developments is Legacy West. This 250-acre master-planned neighborhood was introduced in\n\n# Explore..."
+        "Legacy West One of Plano\u2019s newest and most popular developments is Legacy West. This 250-acre master-planned neighborhood was introduced in\n\n# Explore..."
       ]
     },
     {
@@ -2155,10 +2155,10 @@
       "url": "https://www.homes.com/local-guide/plano-tx/",
       "title": "Plano, TX City Guide",
       "quotes": [
-        "## Neighborhoods in Plano\nPreston Park comprises several small subdivisions built across the 1980s and ‘90s. The Preston Lakes subdivision features no...",
+        "## Neighborhoods in Plano\nPreston Park comprises several small subdivisions built across the 1980s and \u201890s. The Preston Lakes subdivision features no...",
         "# Plano\n## Plano Housing Trends\n### Area Facts\nNumber of Homes 68,490\nNumber of Homes for Sale 678\nMedian Year Built 1991\nMonths of Supply 3.30\nAvg. S...",
-        "Russell Creek’s quiet, tree-lined suburban streets lead to traditional brick ranch-style homes and stately larger two-story brick homes. Most homes we...",
-        "Russell Creek’s quiet, tree-lined suburban streets lead to traditional brick ranch-style homes and stately larger two-story brick homes. "
+        "Russell Creek\u2019s quiet, tree-lined suburban streets lead to traditional brick ranch-style homes and stately larger two-story brick homes. Most homes we...",
+        "Russell Creek\u2019s quiet, tree-lined suburban streets lead to traditional brick ranch-style homes and stately larger two-story brick homes. "
       ]
     },
     {
@@ -2166,7 +2166,7 @@
       "url": "https://www.planohomeinspection.com/guides/buying/",
       "title": "Buying a House in Plano: Age, Soil and Records",
       "quotes": [
-        "The American Community Survey's 2020–2024 five-year estimates put Plano's housing stock at 117,686 units, with a **median year built of 1993** — so th..."
+        "The American Community Survey's 2020\u20132024 five-year estimates put Plano's housing stock at 117,686 units, with a **median year built of 1993** \u2014 so th..."
       ]
     },
     {
@@ -2182,7 +2182,7 @@
       "url": "https://www.homes.com/property/2556-history-ln-plano-tx/6c2kmb5fmdjjc/",
       "title": "2556 History Ln, Plano, TX 75075",
       "quotes": [
-        "Home Details: Home Type · Single Family · Year Built · Built in **2016** · **6,621 Sq Ft** Lot\n\nPriced at $777,976 - 2556 History Ln, Plano, TX 75075 ..."
+        "Home Details: Home Type \u00b7 Single Family \u00b7 Year Built \u00b7 Built in **2016** \u00b7 **6,621 Sq Ft** Lot\n\nPriced at $777,976 - 2556 History Ln, Plano, TX 75075 ..."
       ]
     },
     {
@@ -2214,7 +2214,7 @@
       "url": "https://thecolonytx.us/",
       "title": "The Colony, TX",
       "quotes": [
-        "Neighborhoods: The Tribute · **Austin Ranch** · Stewart Peninsula · **Cascades at The Colony** · The Legends · North Colony · All Neighborhoods →\n\n# T...",
+        "Neighborhoods: The Tribute \u00b7 **Austin Ranch** \u00b7 Stewart Peninsula \u00b7 **Cascades at The Colony** \u00b7 The Legends \u00b7 North Colony \u00b7 All Neighborhoods \u2192\n\n# T...",
         "## The Colony, Texas\nStretching along State Highway 121 and FM 423, it connects 45,200+ residents across 6 distinct master-planned neighborhoods and l..."
       ]
     },
@@ -2227,7 +2227,7 @@
         "## Neighborhoods in The Colony\nAustin Ranch\n\nAustin Ranch is one of The Colony's serene communities, close to nature preserves and a convenient commer...",
         "Less-pricey master-planned communities include Legends, with homes priced from around $400,000 to the mid-$500,000s.\n\n",
         "## Homes for Sale\nBeautifully maintained home nestled on a quiet cul-de-sac in the desirable Ridgepoint subdivision of The Colony!\n\n",
-        "# The Colony\n## The Colony Housing Trends\n### Area Facts\n- Number of Homes 12,645 · Number of Homes for Sale 172\n- Median Year Built 1987 · Months of ...",
+        "# The Colony\n## The Colony Housing Trends\n### Area Facts\n- Number of Homes 12,645 \u00b7 Number of Homes for Sale 172\n- Median Year Built 1987 \u00b7 Months of ...",
         "# The Colony\n## Waterfront properties in The Tribute community\nThe median home price in The Colony is $460,000, but modest homes built in the 1970s an...",
         "Properties, which include townhouses and single-family homes built in the late 2000s, range from around $500,000 to over $2 million for those with wat..."
       ]
@@ -2246,7 +2246,7 @@
       "url": "https://www.redfin.com/city/18511/TX/The-Colony/land",
       "title": "The Colony, TX Land for Sale -- Acerage, Cheap Land & Lots for Sale",
       "quotes": [
-        "# Land for Sale in The Colony, TX\n- ABOUT THIS HOME Land for sale in The Colony, TX: Improved and cleared lot in Garza Lake Estates — build your dream...",
+        "# Land for Sale in The Colony, TX\n- ABOUT THIS HOME Land for sale in The Colony, TX: Improved and cleared lot in Garza Lake Estates \u2014 build your dream...",
         "This terrific, cleared and improved lot sits in the growing Garza Lake Estates community with NO HOA and an abundance of new construction underway. "
       ]
     },
@@ -2298,15 +2298,15 @@
     {
       "id": "S45",
       "url": "https://thecolonyedc.org/grandscape-now-has-a-lake-and-a-cheddars/",
-      "title": "Grandscape now has a lake and a Cheddar’s",
+      "title": "Grandscape now has a lake and a Cheddar\u2019s",
       "quotes": [
-        "# Grandscape now has a lake and a Cheddar’s\nBerkshire Hathaway is making progress on its $1.5 billion Grandscape development anchored by Nebraska Furn..."
+        "# Grandscape now has a lake and a Cheddar\u2019s\nBerkshire Hathaway is making progress on its $1.5 billion Grandscape development anchored by Nebraska Furn..."
       ]
     },
     {
       "id": "S46",
       "url": "https://www.greysq.com/blog/the-colony-texas-grandscape-market-spotlight-2026",
-      "title": "What's Driving Home Prices in The Colony, Texas Right Now? · Grey Square",
+      "title": "What's Driving Home Prices in The Colony, Texas Right Now? \u00b7 Grey Square",
       "quotes": [
         "Little Elm, directly north along the same lake, has followed a similar trajectory to Frisco in recent years. "
       ]
@@ -2414,7 +2414,7 @@
       "url": "https://www.firsttexashomes.com/communities/Valencia-on-The-Lake-102951",
       "title": "New Homes for Sale in Valencia on The Lake, Little Elm, TX",
       "quotes": [
-        "Homes in Valencia on The Lake currently range from $539,950 to $729,950 (2,122–3,924 sq.\n\n"
+        "Homes in Valencia on The Lake currently range from $539,950 to $729,950 (2,122\u20133,924 sq.\n\n"
       ]
     },
     {
@@ -2456,7 +2456,7 @@
       "url": "https://www.texasrealestatesource.com/blog/best-neighborhoods-prosper-tx/",
       "title": "8 Best Neighborhoods in Prosper: Where to Live in Prosper TX",
       "quotes": [
-        "# 8 Best Neighborhoods in Prosper: Where to Live in Prosper TX\n\n**Among the most unique and sought-after residential developments in the Dallas–Fort W...",
+        "# 8 Best Neighborhoods in Prosper: Where to Live in Prosper TX\n\n**Among the most unique and sought-after residential developments in the Dallas\u2013Fort W...",
         "Just west of the town center is the **Prosper neighborhood of Star Trail, a master-planned community** developed by the owners of the Dallas Cowboys.\n...",
         "Best Neighborhoods in Prosper: Whitley Place\n\n**Gentle Creek Estates is among the first master-planned communities in Prosper, dating back to the earl..."
       ]
@@ -2476,7 +2476,7 @@
       "url": "https://www.ondemanddfw.com/blog/Top-10-Best-Neighborhoods-in-Prosper--Texas--2026-Guide-to-the-Most-Desirable-Communities--Luxury-Homes--and-Master-Planned-Living-in-Prosper-TX-",
       "title": "Top 10 Best Neighborhoods in Prosper, Texas (2026 Guide to the Most...",
       "quotes": [
-        "**Windsong Ranch – Prosper, Texas**\n\n- Luxury master-planned communities near Frisco\n\n**Star Trail – Prosper, Texas**\n\nStar Trail is one of the premie..."
+        "**Windsong Ranch \u2013 Prosper, Texas**\n\n- Luxury master-planned communities near Frisco\n\n**Star Trail \u2013 Prosper, Texas**\n\nStar Trail is one of the premie..."
       ]
     },
     {
@@ -2486,7 +2486,7 @@
       "quotes": [
         "**Lakes Of La Cima:** Large master-planned development with multiple phases, lakes, and parks.\n\n",
         "## Housing in Prosper\nThere are also select pockets of custom homes and estate properties, particularly in neighborhoods like Gentle Creek Estates and...",
-        "The majority of Prosper’s residential development is concentrated west of Preston Road, where you’ll find larger master-planned communities and newer ..."
+        "The majority of Prosper\u2019s residential development is concentrated west of Preston Road, where you\u2019ll find larger master-planned communities and newer ..."
       ]
     },
     {
@@ -2494,7 +2494,7 @@
       "url": "https://remediaterenovation.com/prosper",
       "title": "Prosper, TX: first repairs for newer homes",
       "quotes": [
-        "The Census Bureau's 2020–2024 American Community Survey counts 11,921 housing units in the Town of Prosper, with a **median year built of 2014**.\n\n",
+        "The Census Bureau's 2020\u20132024 American Community Survey counts 11,921 housing units in the Town of Prosper, with a **median year built of 2014**.\n\n",
         "By its year-built table, 2,393 units, about one in five, went up in 2020 or later, and about 72 percent date from 2010 on.\n\n",
         "### Detached and owner-occupied\nThe Census units-in-structure table shows 10,583 single-family detached homes, about 89 percent of the total, and its ...",
         "This page covers what is particular to Prosper: attic water heaters and high water pressure, irrigation lines in winter, roads without curbs, clay und...",
@@ -2507,23 +2507,23 @@
       "title": "Prosper, TX City Guide",
       "quotes": [
         "# Prosper\n## Prosper Housing Trends\n### Area Facts\n11,916\n\nNumber of Homes for Sale\n\n994\n\nMedian Year Built\n\n2016\n\nMonths of Supply\n\n11.90\n\nAverage Si...",
-        "Median **Year Built** · Fully furnished and move-in ready, this exceptional retreat offers resort-style living on a rare 1.9-acre lot with no HOA.\n\n"
+        "Median **Year Built** \u00b7 Fully furnished and move-in ready, this exceptional retreat offers resort-style living on a rare 1.9-acre lot with no HOA.\n\n"
       ]
     },
     {
       "id": "S69",
       "url": "https://www.360realestatedfw.com/prosper-tx-real-estate-a-comprehensive-analysis-of-the-2024-single-family-residential-housing-market/",
-      "title": "Prosper, TX Real Estate: A Comprehensive Analysis of the 2024 Single-Family Residential Housing Market - Oleg Sedletsky, Realtor®",
+      "title": "Prosper, TX Real Estate: A Comprehensive Analysis of the 2024 Single-Family Residential Housing Market - Oleg Sedletsky, Realtor\u00ae",
       "quotes": [
-        "Average Bedrooms: 4 · Average Bathrooms: 4 · **Average Square Footage: 3,611 sqft** · Average Lot Size Area: 0.304 acres The data indicates consistent..."
+        "Average Bedrooms: 4 \u00b7 Average Bathrooms: 4 \u00b7 **Average Square Footage: 3,611 sqft** \u00b7 Average Lot Size Area: 0.304 acres The data indicates consistent..."
       ]
     },
     {
       "id": "S70",
       "url": "https://www.360realestatedfw.com/prosper-tx-real-estate-a-comprehensive-analysis-of-the-2017-single-family-residential-housing-market/",
-      "title": "Prosper, TX Real Estate: A Comprehensive Analysis of the 2017 Single-Family Residential Housing Market - Oleg Sedletsky, Realtor® + Mortgage Loan Officer",
+      "title": "Prosper, TX Real Estate: A Comprehensive Analysis of the 2017 Single-Family Residential Housing Market - Oleg Sedletsky, Realtor\u00ae + Mortgage Loan Officer",
       "quotes": [
-        "Property Size and Features: Square Footage: From 876 to 8,477 sq. ft. **(average 3,470 sq. ft., median 3,501)** · Lot Size Area: Varied from .000 to 9..."
+        "Property Size and Features: Square Footage: From 876 to 8,477 sq. ft. **(average 3,470 sq. ft., median 3,501)** \u00b7 Lot Size Area: Varied from .000 to 9..."
       ]
     },
     {
@@ -2539,7 +2539,7 @@
       "url": "https://www.nitinguptadfw.com/post/prosper-texas-new-construction-everything-you-need-to-know-in-2026-prosper-relocation-realtor",
       "title": "Prosper Texas New Construction: Everything You Need to Know in 2026 - Prosper Relocation REALTOR",
       "quotes": [
-        "Housing Market Statistics: **Average Home Size: 3,200 sq ft** · Average Lot Width: 65 feet · Days on Market (New Construction): 45–90 · Current Availa..."
+        "Housing Market Statistics: **Average Home Size: 3,200 sq ft** \u00b7 Average Lot Width: 65 feet \u00b7 Days on Market (New Construction): 45\u201390 \u00b7 Current Availa..."
       ]
     },
     {
@@ -2556,7 +2556,7 @@
       "url": "https://celinacitytexas.com/roundup-6-new-development-updates-in-prosper-celina/",
       "title": "Roundup: 6 New Development Updates in Prosper & Celina - Celina City Texas",
       "quotes": [
-        "Whether you’re a family, a retiree, or someone who just really wants a dog park, these updates show the future here is big, bright, and full of constr...",
+        "Whether you\u2019re a family, a retiree, or someone who just really wants a dog park, these updates show the future here is big, bright, and full of constr...",
         "3, construction began for **Mirabella**, a **190-acre gated community**.\n\n"
       ]
     },
@@ -2595,7 +2595,7 @@
     {
       "id": "S79",
       "url": "https://nycholebaxter.com/celina/",
-      "title": "Celina, TX Real Estate: A Local REALTOR®'s Buying & Selling Guide",
+      "title": "Celina, TX Real Estate: A Local REALTOR\u00ae's Buying & Selling Guide",
       "quotes": [
         "Celina by neighborhood: **Light Farms Celina's flagship master-planned community**: lakes, miles of trails, amenity centers and a wide range of new ho...",
         "South Celina, near Prosper Southern neighborhoods near the Prosper line, some zoned to Prosper ISD, popular with buyers who want a shorter drive south..."
@@ -2653,7 +2653,7 @@
       "url": "https://www.mihomes.com/new-homes/texas/dallas-fort-worth-metroplex/celina/lilybrooke-at-legacy-hills",
       "title": "New Construction Homes in Celina, TX",
       "quotes": [
-        "Overview: Sq. Footage: **1,517 - 3,504** · School District: Celina ISD · Home Types: Single Family Homes\n\n# Celina, TX Homes for Sale\n### Overview\n**C..."
+        "Overview: Sq. Footage: **1,517 - 3,504** \u00b7 School District: Celina ISD \u00b7 Home Types: Single Family Homes\n\n# Celina, TX Homes for Sale\n### Overview\n**C..."
       ]
     },
     {
@@ -2661,7 +2661,7 @@
       "url": "https://www.newhomesource.com/communities/tx/dallas-area/celina/builder-grand-homes-176",
       "title": "Grand Homes Celina, TX Communities",
       "quotes": [
-        "Wellspring Estates: 3-4 Beds · 2-4 Baths · 2,377 - **4,787 SqFt** · Community in Celina, TX 75009 · By Grand Homes\n\n# Grand Homes Communities in Celin..."
+        "Wellspring Estates: 3-4 Beds \u00b7 2-4 Baths \u00b7 2,377 - **4,787 SqFt** \u00b7 Community in Celina, TX 75009 \u00b7 By Grand Homes\n\n# Grand Homes Communities in Celin..."
       ]
     },
     {
@@ -2669,7 +2669,7 @@
       "url": "https://www.newhomesource.com/communitydetail/builder-4917/community-138353",
       "title": "Wellspring Estates in Celina, Texas - First Texas Homes",
       "quotes": [
-        "Edgewood Creek: 4-6 Beds · 2-4 Baths · 2,122 - **3,744 SqFt** · Community in Celina, TX 75009 · By First Texas Homes\n\n# Wellspring Estates\n- 4-6 Beds\n..."
+        "Edgewood Creek: 4-6 Beds \u00b7 2-4 Baths \u00b7 2,122 - **3,744 SqFt** \u00b7 Community in Celina, TX 75009 \u00b7 By First Texas Homes\n\n# Wellspring Estates\n- 4-6 Beds\n..."
       ]
     },
     {
@@ -2687,7 +2687,7 @@
       "title": "3928 Infinity Ln, Celina, TX 75078 (Price Cut)",
       "quotes": [
         "Price reduced by $71K to $538,000 - 3928 Infinity Ln, Celina, TX 75078 - **2,273 sqft home** built in 2026. ",
-        "Home Details: **4,792 Sq Ft** Lot · HOA Fees\n\nPrice reduced by $71K to $538,000 - 3928 Infinity Ln, Celina, TX 75078 - 2,273 sqft home built in 2026.\n..."
+        "Home Details: **4,792 Sq Ft** Lot \u00b7 HOA Fees\n\nPrice reduced by $71K to $538,000 - 3928 Infinity Ln, Celina, TX 75078 - 2,273 sqft home built in 2026.\n..."
       ]
     },
     {
@@ -2718,9 +2718,9 @@
     {
       "id": "S93",
       "url": "https://www.livingindallastx.com/a-full-tour-of-dallas-fastest-growing-suburb-celina-tx",
-      "title": "A Full Tour Of Dallas’ Fastest Growing Suburb (Celina Tx)",
+      "title": "A Full Tour Of Dallas\u2019 Fastest Growing Suburb (Celina Tx)",
       "quotes": [
-        "- **Light Farms** – A 1,000-acre community with five pools, 25 miles of trails, and even an 11-acre sandy beach lake."
+        "- **Light Farms** \u2013 A 1,000-acre community with five pools, 25 miles of trails, and even an 11-acre sandy beach lake."
       ]
     },
     {
@@ -2763,9 +2763,9 @@
       "url": "https://mckinneytxrealestate.com/neighborhoods",
       "title": "McKinney TX Neighborhoods Guide",
       "quotes": [
-        "McKinney, TX\n\n$280,000 – $1,000,000+McKinney ISD\n\nMcKinney's largest master-planned community at 5,200+ acres, developed by Toll Brothers across multi...",
-        "McKinney, TX\n\n$300,000 – $1,200,000+McKinney ISD\n\n4,000-acre community recognized as one of the top-selling master-planned developments in America for...",
-        "McKinney, TX\n\n$500,000 – $1,300,000 McKinney ISD\n\nNewer luxury master-planned community near Legacy West and the historic town center with private gat..."
+        "McKinney, TX\n\n$280,000 \u2013 $1,000,000+McKinney ISD\n\nMcKinney's largest master-planned community at 5,200+ acres, developed by Toll Brothers across multi...",
+        "McKinney, TX\n\n$300,000 \u2013 $1,200,000+McKinney ISD\n\n4,000-acre community recognized as one of the top-selling master-planned developments in America for...",
+        "McKinney, TX\n\n$500,000 \u2013 $1,300,000 McKinney ISD\n\nNewer luxury master-planned community near Legacy West and the historic town center with private gat..."
       ]
     },
     {
@@ -2782,7 +2782,7 @@
       "url": "https://www.nitinguptadfw.com/mckinney-craig-ranch-master-planned",
       "title": "McKinney Craig Ranch Master Planned Community - Homes for Sale",
       "quotes": [
-        "# DFW residential real estate » Best Dallas suburbs » McKinney » Neighborhoods » Craig Ranch\nCraig Ranch is a 2,200-acre master-planned, mixed-use dev...",
+        "# DFW residential real estate \u00bb\u00a0Best Dallas\u00a0suburbs\u00a0\u00bb\u00a0McKinney\u00a0\u00bb Neighborhoods \u00bb Craig Ranch\nCraig Ranch is a 2,200-acre master-planned, mixed-use dev...",
         "From single-family and empty nester homes to a variety of luxury homes built on half- and full-acre lots in a **private gated community**, there is a ...",
         "The Craig Ranch in McKinney is a Master-Planned Community with new homes, luxury amenities, mature trees and landscape and beautiful green spaces.\n\n"
       ]
@@ -2800,8 +2800,8 @@
       "url": "https://paintedtreetx.com/",
       "title": "A New Home Community in McKinney, TX",
       "quotes": [
-        "# Painted Tree - McKinney, Texas\n## A WALK INSPIRED\n*Welcome to Painted Tree* New homes from the $300s – $1M+\n\ndriftwood on white background\n\ngroup di...",
-        "There’s always something going on – especially now that **construction is underway** and residents are moving in – so check back often to get the late..."
+        "# Painted Tree - McKinney, Texas\n## A WALK INSPIRED\n*Welcome to Painted Tree* New homes from the $300s \u2013 $1M+\n\ndriftwood on white background\n\ngroup di...",
+        "There\u2019s always something going on \u2013 especially now that **construction is underway** and residents are moving in \u2013 so check back often to get the late..."
       ]
     },
     {
@@ -2812,7 +2812,7 @@
         "Historic downtown McKinney has older, established homes with distinct architecture and walkable access to local shops. ",
         "**Stonebridge Ranch is a large master-planned community** built primarily around newer detached homes and structured HOA amenities. ",
         "# McKinney, TX Neighborhoods: Housing Types, Prices, and Where to Buy\n\nWestern McKinney is largely defined by large master-planned communities, with S...",
-        "South and West McKinney hold most of the city’s established subdivisions, including the golf course communities.\n\n",
+        "South and West McKinney hold most of the city\u2019s established subdivisions, including the golf course communities.\n\n",
         "North McKinney tends toward newer construction with ongoing development still underway. "
       ]
     },
@@ -2830,7 +2830,7 @@
       "url": "https://www.tophap.com/market/MCKINNEY-TX/place/10e4090abbcdd38598fa27a8812d5630",
       "title": "McKinney, TX Housing Market",
       "quotes": [
-        "Median size The middle home size here, measured in square feet.2,441 ft² · McKinney, TX contains 72,496 residential properties, with a **median of 2,4..."
+        "Median size The middle home size here, measured in square feet.2,441 ft\u00b2 \u00b7 McKinney, TX contains 72,496 residential properties, with a **median of 2,4..."
       ]
     },
     {
@@ -2852,9 +2852,9 @@
     {
       "id": "S108",
       "url": "https://intexas.com/mckinney/",
-      "title": "McKinney, TX: Homes, Businesses and Local Guide · InTexas.com",
+      "title": "McKinney, TX: Homes, Businesses and Local Guide \u00b7 InTexas.com",
       "quotes": [
-        "ft.**: $208\nTypical\n**Typical home size**: 2,723 sq. ft.\n**New construction**: 268 homes\n31% of homes for sale · built this year or last\n**Typical yea..."
+        "ft.**: $208\nTypical\n**Typical home size**: 2,723 sq. ft.\n**New construction**: 268 homes\n31% of homes for sale \u00b7 built this year or last\n**Typical yea..."
       ]
     },
     {
@@ -2878,7 +2878,7 @@
       "url": "https://jome.com/search/new-homes/tx/city/mckinney-tx?features=gated-community-174",
       "title": "Gated Community New Homes for Sale in McKinney, TX - Gated Neighborhoods at Jome",
       "quotes": [
-        "Pecan Hill: **Painted Tree 50' Series** by Southgate Homes in McKinney - photo 0 · from $727,990\n\n# New Homes in Gated Communities - McKinney, TX\n## 7..."
+        "Pecan Hill: **Painted Tree 50' Series** by Southgate Homes in McKinney - photo 0 \u00b7 from $727,990\n\n# New Homes in Gated Communities - McKinney, TX\n## 7..."
       ]
     },
     {
@@ -2904,7 +2904,7 @@
       "title": "COORDINATING FACILITATION AND IMPLEMENTATION OF THE LAVON LAKE",
       "quotes": [
         "The majority of the Lavon Lake watershed is undeveloped or agricultural land, but urban\n\ncenters such as McKinney, Frisco, Allen and Prosper are expan...",
-        "The Wilson Creek **Restore the Canopy project planted 1,600 native trees** to help · stabilize soils and prevent erosion along the creek (Figure 19).\n..."
+        "The Wilson Creek **Restore the Canopy project planted 1,600 native trees** to help \u00b7 stabilize soils and prevent erosion along the creek (Figure 19).\n..."
       ]
     },
     {
@@ -2921,8 +2921,8 @@
       "url": "https://dustinpitts.com/relocation-guides/where-should-you-live-in-allen-tx/",
       "title": "Where Should You Live in Allen TX",
       "quotes": [
-        "**Twin Creeks is one of Allen’s best-known master-planned communities**, known for its tree-lined streets, walking trails, and golf course setting.\n\n",
-        "## Understanding the Layout of Allen\n\nThe town developed in layers—older neighborhoods east of Highway 75 and larger planned communities on the west s...",
+        "**Twin Creeks is one of Allen\u2019s best-known master-planned communities**, known for its tree-lined streets, walking trails, and golf course setting.\n\n",
+        "## Understanding the Layout of Allen\n\nThe town developed in layers\u2014older neighborhoods east of Highway 75 and larger planned communities on the west s...",
         "- **Neighborhood Layout:** Planned communities like Twin Creeks or Starcreek are carefully designed with consistent architecture, while older subdivis...",
         "Some want the predictability and polish of master-planned areas; others value diverse architecture and established communities with less HOA oversight...",
         "East Allen includes smaller subdivisions with a variety of architectural styles, offering opportunities for buyers seeking character or manageable lot...",
@@ -2945,7 +2945,7 @@
       "url": "https://www.homes.com/property/406-lakeway-dr-allen-tx/6zh0gre5qq5s5/",
       "title": "406 Lakeway Dr, Allen, TX 75013",
       "quotes": [
-        "# 406 Lakeway Dr Allen, TX 75013\n## About This Home\nAllen’s most luxurious estate in the North Dallas suburb-The Estates of Twin Creeks, a 24-hour gua..."
+        "# 406 Lakeway Dr Allen, TX 75013\n## About This Home\nAllen\u2019s most luxurious estate in the North Dallas suburb-The Estates of Twin Creeks, a 24-hour gua..."
       ]
     },
     {
@@ -2980,7 +2980,7 @@
       "url": "https://themovegenie.com/texas/livinginallen",
       "title": "Living in Allen Texas (2026)",
       "quotes": [
-        "### 🌳 Starcreek\n\n### 🌆 Shaddock Park\nShaddock Park offers a planned community feel with access to Allen's trail network and a housing mix that draws f...",
+        "### \ud83c\udf33 Starcreek\n\n### \ud83c\udf06 Shaddock Park\nShaddock Park offers a planned community feel with access to Allen's trail network and a housing mix that draws f...",
         "# Living in Allen, Texas (2026 Complete Guide)\n## The Allen Housing Market Right Now\n### What the Market Looks Like in Practice\nAllen's neighborhoods ...",
         "Buyers looking for brand-new product have more options along the edges of the city and in nearby McKinney and Frisco, but Allen proper rewards buyers ..."
       ]
@@ -2990,8 +2990,8 @@
       "url": "https://www.texava.com/cities/allen",
       "title": "Living in Allen, TX: Neighborhoods, Schools & Taxes",
       "quotes": [
-        "Explore →The Farm A 135 acre mixed-use district at SH 121 and Alma Drive, planned for 2,400 urban residences, offices, restaurants and lakeside trails...",
-        "Explore →The Reserve at Watters A 124 homesite Southgate Homes community at Watters Drive and Stacy Road, with new luxury homes still selling in 2026...."
+        "Explore \u2192The Farm A 135 acre mixed-use district at SH 121 and Alma Drive, planned for 2,400 urban residences, offices, restaurants and lakeside trails...",
+        "Explore \u2192The Reserve at Watters A 124 homesite Southgate Homes community at Watters Drive and Stacy Road, with new luxury homes still selling in 2026...."
       ]
     },
     {
@@ -3050,8 +3050,8 @@
       "url": "https://www.judiwright.com/what-is-five-star-neighborhood/",
       "title": "Best Frisco Neighborhoods rated Five-Stars - The Judi Wright Team",
       "quotes": [
-        "Central Frisco, TX: Chapel Creek\\* · **Frisco Square Townhomes** · WIllow Pond · The best neighborhoods in Frisco, TX? ",
-        "Frisco city officials developed the **Five Star Neighborhood Program** to recognize Frisco’s best neighborhoods with **exceptional HOAs (Home Owners A..."
+        "Central Frisco, TX: Chapel Creek\\* \u00b7 **Frisco Square Townhomes** \u00b7 WIllow Pond \u00b7 The best neighborhoods in Frisco, TX? ",
+        "Frisco city officials developed the\u00a0**Five Star Neighborhood Program**\u00a0to recognize Frisco\u2019s best neighborhoods with **exceptional HOAs (Home Owners A..."
       ]
     },
     {
@@ -3068,7 +3068,7 @@
       "url": "https://lifestylefrisco.com/topic/frisco-square/",
       "title": "Frisco Square - Events, Location, and Contact Information",
       "quotes": [
-        "Frisco Square is anchored by Frisco’s City Hall and offices for Collin County and is managed by the Frisco Square Property Owners Association and cove...",
+        "Frisco Square is anchored by Frisco\u2019s City Hall and offices for Collin County\u00a0and\u00a0is managed by the Frisco Square Property Owners Association and cove...",
         "**Frisco Square** is a mixed-use commercial/**residential** property located at the intersection of Main Street and Coleman Blvd, in Frisco, TX.\n\n",
         "## Location\n.videoWrapper { position: relative; padding-bottom: 56.25%; /* 16:9 */ padding-top: 25px; height: 0; } .videoWrapper iframe { position: ab...",
         "# Frisco Square\nFrisco Square is also home to a number of restaurants, shops, business offices, apartments, the Cinemark movie theater, Forrest Park M..."
@@ -3094,12 +3094,12 @@
     {
       "id": "S135",
       "url": "https://friscostyle.com/the-newcomers-guide-to-frisco/",
-      "title": "The Newcomers’ Guide to Frisco! - Frisco Style",
+      "title": "The Newcomers\u2019 Guide to Frisco! - Frisco Style",
       "quotes": [
         "THE CENTER CITY DISTRICTrThe Center City District is in the heart of Frisco and runs along the Dallas North Tollway and Main Street, roughly between S...",
         "THE WEST FRISCO **DISTRICTrThe West Frisco District lies just west of the Center City District**. ",
         "The signs are split between defined Stonebriar and Center City Districts.\n\n",
-        "Just as there is no shortage of eclectic dining options in the Center City District, many of Frisco’s most beloved, annual events are held in Frisco S..."
+        "Just as there is no shortage of eclectic dining options in the\u00a0Center City District, many of Frisco\u2019s most beloved, annual events\u00a0are held in Frisco S..."
       ]
     },
     {
@@ -3177,7 +3177,7 @@
       "url": "https://friscostyle.com/residential-renaissance/",
       "title": "Residential Renaissance - Frisco Style",
       "quotes": [
-        "The Almega team has constructed **three Craftsman-style homes with modern farmhouse elements on 6th Street**, just blocks from the Rail District’s ret...",
+        "The Almega team has constructed **three Craftsman-style homes with modern farmhouse elements on 6th Street**, just blocks from the Rail District\u2019s ret...",
         "Featuring many historical markers, and with some of the homes from that era still standing, the Rail District has been in a state of revitalization an..."
       ]
     },
@@ -3212,13 +3212,13 @@
       "url": "https://balerealestategroup.com/frisco-history/",
       "title": "History of Frisco, TX: From Lebanon to Rail District",
       "quotes": [
-        "As the city’s original town center, it keeps the original street grid laid out beside the tracks.\n\n"
+        "As the city\u2019s original town center, it keeps the original street grid laid out beside the tracks.\n\n"
       ]
     },
     {
       "id": "S149",
       "url": "https://www.dallasnews.com/news/article/frisco-s-walkable-downtown-complete-two-years-22469227.php",
-      "title": "Frisco’s walkable downtown makeover is finished after two years of construction",
+      "title": "Frisco\u2019s walkable downtown makeover is finished after two years of construction",
       "quotes": [
         "The city used clay brick pavers as opposed to concrete ones, to create a historic feel. Under the blanket of bricks, a special paving system means tre..."
       ]
@@ -3226,10 +3226,10 @@
     {
       "id": "S150",
       "url": "https://www.visitfrisco.com/blog/friscos-historic-rail-district-all-aboard-4th-street-plaza",
-      "title": "Frisco’s Historic Rail District: All Aboard the 4th Street Plaza",
+      "title": "Frisco\u2019s Historic Rail District: All Aboard the 4th Street Plaza",
       "quotes": [
-        "Beyond Main Street’s shops and restaurants, take a wander along the surrounding residential streets, where **charming older homes reflect different ch...",
-        "Beyond Main Street’s shops and restaurants, take a wander along the surrounding residential streets, where charming older homes reflect different chap..."
+        "Beyond Main Street\u2019s shops and restaurants, take a wander along the surrounding residential streets, where **charming older homes reflect different ch...",
+        "Beyond Main Street\u2019s shops and restaurants, take a wander along the surrounding residential streets, where charming older homes reflect different chap..."
       ]
     },
     {
@@ -3279,7 +3279,7 @@
       "url": "https://housesbyneda.com/stonebriar/",
       "title": "Stonebriar - Houses by Neda Team",
       "quotes": [
-        "HOME CHARACTERISTICS: Age: **Built 1987** to 2021 · **Square Footage: 1,953 to 12,222 sq ft** · Bedrooms: 3 to 7 bedrooms · Bathrooms: 2 to 11 bathroo...",
+        "HOME CHARACTERISTICS: Age: **Built 1987** to 2021 \u00b7 **Square Footage: 1,953 to 12,222 sq ft** \u00b7 Bedrooms: 3 to 7 bedrooms \u00b7 Bathrooms: 2 to 11 bathroo...",
         "- Two championship golf courses (rare in residential communities)\n- Massive community size with approximately 1,200 homes\n- Wide range of home types f...",
         "# STONEBRIAR FRISCO TX -\n### HOA/ASSOCIATION FEES:\nStonebriar, an upscale community in Frisco, TX, encompasses several subdivisions, each with its own...",
         "- Located about 6 miles from downtown Frisco\n- Near intersection of two major toll roads\n- Close to everything\n- Guard-gated subdivisions\n\n### SUBDIVI..."
@@ -3290,7 +3290,7 @@
       "url": "https://homes.judiwright.com/idx/details/listing/d018/21330449",
       "title": "Home for sale in Stonebriar Sec II located in Frisco, Texas",
       "quotes": [
-        "1 Saint Andrews Court in Frisco Texas: **SqFt 5,782** · Acres 0.675 · County Denton · Subdivision Stonebriar Sec II · Year **Built 1990** · Lot Size S..."
+        "1 Saint Andrews Court in Frisco Texas: **SqFt 5,782** \u00b7 Acres 0.675 \u00b7 County Denton \u00b7 Subdivision Stonebriar Sec II \u00b7 Year **Built 1990** \u00b7 Lot Size S..."
       ]
     },
     {
@@ -3307,11 +3307,11 @@
     {
       "id": "S158",
       "url": "https://loganwalter.com/blog/stonebriar-creek-estates-in-frisco-tx-neighborhood-guide",
-      "title": "Stonebriar Creek Estates — Luxury Gated Community in Frisco TX",
+      "title": "Stonebriar Creek Estates \u2014 Luxury Gated Community in Frisco TX",
       "quotes": [
         "Homes were originally built from the 1980s through the early 2000s, though many have undergone extensive luxury renovations.\n\n",
-        "Known for its **1–3+ acre lots**, lush landscaping, winding creeks, and custom-built luxury estates, this community offers a level of seclusion and se...",
-        "## Homes & Architecture\nLot sizes typically range from **1–3+ acres**, creating a rare estate-like atmosphere within city limits.\n\n"
+        "Known for its **1\u20133+ acre lots**, lush landscaping, winding creeks, and custom-built luxury estates, this community offers a level of seclusion and se...",
+        "## Homes & Architecture\nLot sizes typically range from **1\u20133+ acres**, creating a rare estate-like atmosphere within city limits.\n\n"
       ]
     },
     {
@@ -3328,9 +3328,9 @@
     {
       "id": "S160",
       "url": "https://www.ninebp.com/post/selling-in-frisco-tx-stonebriar-vs-east-frisco-what-each-market-actually-looks-like",
-      "title": "Selling in Frisco TX: Stonebriar vs East Frisco — What Each Market Actually Looks Like",
+      "title": "Selling in Frisco TX: Stonebriar vs East Frisco \u2014 What Each Market Actually Looks Like",
       "quotes": [
-        "The established western communities near the Dallas North Tollway — Stonebriar, Ridgemont, Phillips Creek Ranch — have a very different character and ..."
+        "The established western communities near the Dallas North Tollway \u2014 Stonebriar, Ridgemont, Phillips Creek Ranch \u2014 have a very different character and ..."
       ]
     }
   ],
@@ -3366,7 +3366,7 @@
           "Preston Lakes",
           "Russell Creek"
         ],
-        "housingCharacter": "Plano's overall housing stock is mature, with a median year built around 1991–1993 citywide; East Plano's established neighborhoods date to the 1960s and 70s, while individual homes across the city range from older builds like 1986 to newer construction as recent as 2016."
+        "housingCharacter": "Plano's overall housing stock is mature, with a median year built around 1991\u20131993 citywide; East Plano's established neighborhoods date to the 1960s and 70s, while individual homes across the city range from older builds like 1986 to newer construction as recent as 2016."
       },
       {
         "name": "The Colony",
@@ -3478,7 +3478,7 @@
           "Lakes of Prosper",
           "Lakes Of La Cima"
         ],
-        "housingCharacter": "Prosper's housing stock is young, with roughly 11,900+ units and a median year built around 2014–2016; about 89% are single-family detached homes, with average sizes in the low-to-mid 3,000s square feet. Most large master-planned development sits west of Preston Road, alongside some pockets of custom and estate homes."
+        "housingCharacter": "Prosper's housing stock is young, with roughly 11,900+ units and a median year built around 2014\u20132016; about 89% are single-family detached homes, with average sizes in the low-to-mid 3,000s square feet. Most large master-planned development sits west of Preston Road, alongside some pockets of custom and estate homes."
       },
       {
         "name": "Celina",
@@ -3614,7 +3614,7 @@
           },
           {
             "copySafe": true,
-            "condition": "Homes sit on large lots—from zero-lot-line townhomes up to multi-acre estates—with mature trees and extensive landscaping",
+            "condition": "Homes sit on large lots\u2014from zero-lot-line townhomes up to multi-acre estates\u2014with mature trees and extensive landscaping",
             "implication": "Bigger, tree-shaded lots mean more leaves, pollen and dirt tracked indoors, increasing time needed for floor and entryway cleaning."
           }
         ],
@@ -3633,7 +3633,7 @@
     "conditions": [
       {
         "copySafe": true,
-        "condition": "Frisco has a humid subtropical climate (Köppen Cfa) with no dry season",
+        "condition": "Frisco has a humid subtropical climate (K\u00f6ppen Cfa) with no dry season",
         "implication": "Moisture-related buildup (grout haze, soap scum, mildew) is a year-round cleaning concern rather than a seasonal one"
       },
       {
@@ -3713,5 +3713,234 @@
   "phoneHref": "tel:9724359251",
   "stateName": "Texas",
   "phoneDisplay": "(972) 435-9251",
-  "hasSuburbPages": true
+  "hasSuburbPages": true,
+  "areaSeo": {
+    "plano": {
+      "title": "House Cleaning in Plano by Ivy Cleans Frisco",
+      "h1": "Plano, TX",
+      "description": "House cleaning in Plano from Ivy Cleans Frisco. We clean older fixtures and hard-water scale in Willow Bend, Deerfield, and Kings Gate homes.",
+      "neighborLinks": [],
+      "faqs": [
+        {
+          "q": "How do you clean older fixtures in Plano homes?",
+          "a": "We use soft cloths and non-abrasive products on older faucets and tile. Tell us if your kitchen or bathroom still has its original finishes."
+        },
+        {
+          "q": "Do you clean hard-water scale in Plano?",
+          "a": "Yes. We clean mineral spots from faucets, shower glass, and tile during house cleaning visits. If a stain will not come out, we tell you."
+        }
+      ]
+    },
+    "the-colony": {
+      "title": "House Cleaning in The Colony by Ivy Cleans Frisco",
+      "h1": "The Colony, TX",
+      "description": "House cleaning in The Colony from Ivy Cleans Frisco. We clean Lake Lewisville waterfront homes and older houses, including damp sills and shower corners.",
+      "neighborLinks": [
+        {
+          "slug": "little-elm",
+          "label": "The Colony neighbors Little Elm"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you clean Lake Lewisville homes in The Colony?",
+          "a": "Yes. We clean waterfront homes in The Colony, including homes in The Tribute and Stewart Peninsula, and pay attention to damp window sills and bathroom corners."
+        },
+        {
+          "q": "What do you do about water stains in older Colony homes?",
+          "a": "We clean around old leak stains carefully. If the stain looks like damage rather than dirt, we point it out to you."
+        }
+      ]
+    },
+    "little-elm": {
+      "title": "House Cleaning in Little Elm by Ivy Cleans Frisco",
+      "h1": "Little Elm, TX",
+      "description": "House cleaning in Little Elm from Ivy Cleans Frisco. We clean Paloma Creek houses and lakeside townhomes, with close attention to damp bathrooms.",
+      "neighborLinks": [
+        {
+          "slug": "the-colony",
+          "label": "Little Elm neighbors The Colony"
+        },
+        {
+          "slug": "prosper",
+          "label": "Little Elm neighbors Prosper"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you clean both houses and townhomes in Little Elm?",
+          "a": "Yes. We clean single-family homes in Paloma Creek and Frisco Hills as well as townhomes and apartments near the center of Little Elm."
+        },
+        {
+          "q": "What should I include when requesting a Little Elm quote?",
+          "a": "Include the number of floors, bedrooms, and bathrooms, and tell us whether you want recurring, deep, or moving cleaning."
+        }
+      ]
+    },
+    "prosper": {
+      "title": "House Cleaning in Prosper by Ivy Cleans Frisco",
+      "h1": "Prosper, TX",
+      "description": "House cleaning in Prosper from Ivy Cleans Frisco. We clean large Windsong Ranch and Star Trail homes, starting with mud tracked in from the entry.",
+      "neighborLinks": [
+        {
+          "slug": "little-elm",
+          "label": "Prosper neighbors Little Elm"
+        },
+        {
+          "slug": "celina",
+          "label": "Prosper neighbors Celina"
+        },
+        {
+          "slug": "mckinney",
+          "label": "Prosper neighbors McKinney"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you clean large two-story homes in Prosper?",
+          "a": "Yes. We clean two-story homes in Windsong Ranch, Star Trail, and other Prosper neighborhoods, including stairs and upstairs game rooms."
+        },
+        {
+          "q": "Will you tell me if you notice a leak in my Prosper home?",
+          "a": "Yes. If we notice a ceiling stain or water under a sink, we tell you so you can have it checked."
+        }
+      ]
+    },
+    "celina": {
+      "title": "House Cleaning in Celina by Ivy Cleans Frisco",
+      "h1": "Celina, TX",
+      "description": "House cleaning in Celina from Ivy Cleans Frisco. We clear construction dust and road grit from homes in Light Farms, Mustang Lakes, and Cambridge Crossing.",
+      "neighborLinks": [
+        {
+          "slug": "prosper",
+          "label": "Celina neighbors Prosper"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can you clean a newly built home in Celina?",
+          "a": "Yes. Book post-construction cleaning after the builders finish. We remove dust from cabinets, window tracks, vent covers, and floors."
+        },
+        {
+          "q": "How often should I clean a Celina home near construction?",
+          "a": "Weekly or biweekly cleaning helps if nearby building work leaves dust and grit at your doors. You can also book a single visit."
+        }
+      ]
+    },
+    "mckinney": {
+      "title": "House Cleaning in McKinney by Ivy Cleans Frisco",
+      "h1": "McKinney, TX",
+      "description": "House cleaning in McKinney from Ivy Cleans Frisco. We use gentle cleaners on older trim near downtown and clear builder dust from newer Painted Tree homes.",
+      "neighborLinks": [
+        {
+          "slug": "prosper",
+          "label": "McKinney neighbors Prosper"
+        },
+        {
+          "slug": "allen",
+          "label": "McKinney neighbors Allen"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you clean older homes near downtown McKinney?",
+          "a": "Yes. We use pH-neutral cleaner and soft cloths on original wood trim and older finishes."
+        },
+        {
+          "q": "Do you clean newer McKinney homes too?",
+          "a": "Yes. We clean newer homes in areas such as Painted Tree, including dust left in cabinet tracks and window channels."
+        }
+      ]
+    },
+    "allen": {
+      "title": "House Cleaning in Allen by Ivy Cleans Frisco",
+      "h1": "Allen, TX",
+      "description": "House cleaning in Allen from Ivy Cleans Frisco. We clean older tile and grout east of Highway 75 and larger homes in Twin Creeks and StarCreek.",
+      "neighborLinks": [
+        {
+          "slug": "mckinney",
+          "label": "Allen neighbors McKinney"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do you clean Allen homes on both sides of Highway 75?",
+          "a": "Yes. We clean older homes east of Highway 75 and homes west of it in Twin Creeks, StarCreek, and Watters Crossing."
+        },
+        {
+          "q": "How do you clean older grout in Allen?",
+          "a": "We scrub the grout with products suited to the tile and avoid abrasive pads on older finishes."
+        }
+      ]
+    },
+    "stonebriar-district": {
+      "title": "Stonebriar District House Cleaning, Frisco",
+      "h1": "Stonebriar District, Frisco",
+      "description": "House cleaning in Frisco's Stonebriar District. We arrange access at gated communities and clean townhomes and larger homes around Stonebriar Village.",
+      "neighborLinks": [],
+      "faqs": [
+        {
+          "q": "How does Ivy Cleans enter gated Stonebriar communities?",
+          "a": "We confirm your community's gate code or guard check-in process with you before the visit."
+        },
+        {
+          "q": "Do you clean Stonebriar townhomes as well as large houses?",
+          "a": "Yes. We clean townhomes and larger houses in Stonebriar District. Include the bedroom and bathroom count when you request a quote."
+        }
+      ]
+    }
+  },
+  "guide": {
+    "meta": {
+      "title": "Frisco Cleaning Tips for Pollen and Hard Water | Ivy Cleans",
+      "description": "Frisco home cleaning tips for cedar pollen, hard-water spots, humid bathrooms, and black clay mud, plus which Ivy Cleans visit fits each cleaning job."
+    },
+    "h1": "Frisco Cleaning Tips for Pollen and Hard Water",
+    "intro": "Frisco homes collect pollen for much of the year, and hard water leaves spots on glass and faucets between cleanings. This guide explains what to clean in each season and when to book Ivy Cleans for help.",
+    "hubLead": "For Frisco pollen, hard water, and clay mud",
+    "faqs": [
+      {
+        "q": "When does pollen get into Frisco homes?",
+        "a": "Mountain cedar pollen starts in mid-December and lasts through February. Tree pollen follows from March through May, grass pollen runs from April through September, and ragweed lasts from August into November. Wipe sills, blinds, and reachable fan blades with a damp microfiber cloth, starting high and working down."
+      },
+      {
+        "q": "How do I remove hard-water spots from Frisco shower glass?",
+        "a": "Wipe shower glass and faucets dry after use to keep new mineral spots from forming. For existing spots, use a cleaner labeled for that surface and test it on a small hidden area. Avoid vinegar and other acids on natural stone, and never mix cleaning products."
+      },
+      {
+        "q": "How can I keep Frisco bathrooms from getting mildew?",
+        "a": "Frisco's humid air slows drying in every season. Run the bathroom fan during and after a shower, wipe water from the door tracks, and hang towels where they can dry. Clean soap film off grout before it builds into a thicker layer."
+      },
+      {
+        "q": "What is the best way to clean Frisco clay mud off floors?",
+        "a": "Put a mat outside and inside the front door, back door, and garage entry. Let wet clay mud dry on hard floors, then vacuum it up before damp mopping so you do not smear it. Vacuum carpeted stairs and landings after the entry floors."
+      },
+      {
+        "q": "How do I deal with construction dust in a Frisco home?",
+        "a": "Use a damp microfiber cloth or a vacuum instead of a dry feather duster, which puts fine dust back into the air. Check window tracks, baseboards, and return vent covers. If the dust came from a remodel, wait until the contractors finish sanding and painting before booking a full clean."
+      },
+      {
+        "q": "Which Ivy Cleans visit should I book for my Frisco home?",
+        "a": "Choose standard cleaning for weekly, biweekly, or monthly upkeep. Choose deep cleaning when dust, grout buildup, or hard-water spots have accumulated. Choose move-in or move-out cleaning for an empty home. Ivy Cleans cleans homes only, and every visit gets a free quote."
+      }
+    ],
+    "links": [
+      {
+        "label": "Standard cleaning for weekly pollen and dust",
+        "href": "/services/standard-cleaning"
+      },
+      {
+        "label": "Deep cleaning for hard-water scale and shower grout",
+        "href": "/services/deep-cleaning"
+      },
+      {
+        "label": "Compare Frisco house cleaning packages",
+        "href": "/cleaning-services"
+      },
+      {
+        "label": "Request a Frisco cleaning quote",
+        "href": "/book-now"
+      }
+    ]
+  }
 }

@@ -39,7 +39,18 @@ export const BANNED_PHRASES: readonly string[] = [
 // subdivisions a page must name: three, capped at what the area has
 export const SUBDIVISIONS_REQUIRED = 3
 
-export type QualityRule = 'entity-coverage' | 'banned-phrase' | 'slop-pattern' | 'area-code' | 'unknown-place'
+export type QualityRule =
+  | 'entity-coverage'
+  | 'banned-phrase'
+  | 'slop-pattern'
+  | 'area-code'
+  | 'unknown-place'
+  | 'other-city'
+  | 'review-claim'
+  | 'hours'
+  | 'long-sentence'
+  | 'anchor'
+  | 'area-seo'
 
 export interface QualityFinding {
   /** The slot, or the area prefix when the finding spans an area's three slots. */
@@ -204,6 +215,191 @@ function unknownPlaces(doc: CityContent): QualityFinding[] {
   return out
 }
 
+const IVY_CITY_NAMES = [
+  'Minneapolis',
+  'Houston',
+  'Orlando',
+  'Austin',
+  'Alexandria',
+  'Bowie',
+  'Frisco',
+  'Castle Rock',
+  'Rio Rancho',
+  'Queen Creek',
+  'Rockwall',
+  'McKinney',
+  'Goodyear',
+  'Downers Grove',
+] as const
+
+function isCloneCity(doc: CityContent): boolean {
+  return doc.city === 'Minneapolis'
+}
+
+function allCopy(doc: CityContent): { slot: string; text: string }[] {
+  const out: { slot: string; text: string }[] = []
+  for (const [slot, value] of Object.entries(doc.sections)) {
+    out.push({ slot, text: Array.isArray(value) ? value.join(' ') : value })
+  }
+  for (const [slug, seo] of Object.entries(doc.areaSeo ?? {})) {
+    out.push({
+      slot: `areaSeo.${slug}`,
+      text: [seo.title, seo.h1, seo.description, ...seo.faqs.flatMap((f) => [f.q, f.a]), ...seo.neighborLinks.map((l) => l.label)].join(' '),
+    })
+  }
+  if (doc.guide) {
+    const g = doc.guide
+    out.push({
+      slot: 'guide',
+      text: [g.meta.title, g.meta.description, g.h1, g.intro, g.hubLead, ...g.faqs.flatMap((f) => [f.q, f.a]), ...g.links.map((l) => l.label)].join(' '),
+    })
+  }
+  return out
+}
+
+function otherCityLeaks(doc: CityContent): QualityFinding[] {
+  if (isCloneCity(doc)) return []
+  const others = IVY_CITY_NAMES.filter((name) => name.toLowerCase() !== doc.city.toLowerCase())
+  const out: QualityFinding[] = []
+  for (const { slot, text } of allCopy(doc)) {
+    for (const name of others) {
+      const re = new RegExp(`\\b${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i')
+      if (re.test(text)) {
+        out.push({ slot, rule: 'other-city', detail: `mentions ${name}, another Ivy Cleans city`, blocking: false })
+      }
+    }
+  }
+  return out
+}
+
+function reviewClaims(doc: CityContent): QualityFinding[] {
+  if (isCloneCity(doc)) return []
+  if ((doc.ops?.reviews?.length ?? 0) > 0) return []
+  const re = /\b(reviews?|testimonials?|star rating|five[- ]star|\d\.\d\s*stars?)\b/i
+  const out: QualityFinding[] = []
+  for (const { slot, text } of allCopy(doc)) {
+    if (re.test(text)) {
+      out.push({ slot, rule: 'review-claim', detail: 'claims reviews, but this city has none on file', blocking: false })
+    }
+  }
+  return out
+}
+
+function nonstandardHours(doc: CityContent): QualityFinding[] {
+  if (isCloneCity(doc)) return []
+  const re =
+    /\b(monday\s*[-–to]+\s*friday|mon\s*[-–]\s*fri|7\s*(am|a\.m\.)|24\s*\/\s*7|evenings?|after hours|weekdays only)\b/i
+  const out: QualityFinding[] = []
+  for (const { slot, text } of allCopy(doc)) {
+    if (re.test(text)) {
+      out.push({
+        slot,
+        rule: 'hours',
+        detail: 'hours differ from the 8 AM–5 PM daily default',
+        blocking: false,
+      })
+    }
+  }
+  return out
+}
+
+function longSentences(doc: CityContent): QualityFinding[] {
+  if (isCloneCity(doc)) return []
+  const out: QualityFinding[] = []
+  for (const { slot, text } of allCopy(doc)) {
+    for (const sentence of text.split(/(?<=[.!?])\s+/)) {
+      const words = sentence.trim().split(/\s+/).filter(Boolean)
+      if (words.length > 30) {
+        out.push({
+          slot,
+          rule: 'long-sentence',
+          detail: `sentence has ${words.length} words; keep sentences to 30 or fewer`,
+          blocking: false,
+        })
+        break
+      }
+    }
+  }
+  return out
+}
+
+function wordCount(text: string): number {
+  return text.trim().split(/\s+/).filter(Boolean).length
+}
+
+function anchorChecks(doc: CityContent): QualityFinding[] {
+  if (isCloneCity(doc)) return []
+  const out: QualityFinding[] = []
+  const counts = new Map<string, number>()
+  const consider = (slot: string, anchor: string) => {
+    const n = wordCount(anchor)
+    if (n < 3 || n > 7) {
+      out.push({
+        slot,
+        rule: 'anchor',
+        detail: `anchor "${anchor}" is ${n} words; contextual anchors should be 3 to 7 words`,
+        blocking: false,
+      })
+    }
+    const key = anchor.trim().toLowerCase()
+    counts.set(key, (counts.get(key) ?? 0) + 1)
+  }
+  for (const [slot, links] of Object.entries(doc.links ?? {})) {
+    for (const link of links) consider(slot, link.anchor)
+  }
+  for (const [slug, seo] of Object.entries(doc.areaSeo ?? {})) {
+    for (const link of seo.neighborLinks) consider(`areaSeo.${slug}`, link.label)
+  }
+  for (const link of doc.guide?.links ?? []) consider('guide', link.label)
+  for (const [anchor, count] of counts) {
+    if (count > 2) {
+      out.push({
+        slot: 'links',
+        rule: 'anchor',
+        detail: `anchor "${anchor}" is reused ${count} times`,
+        blocking: false,
+      })
+    }
+  }
+  return out
+}
+
+function areaSeoChecks(doc: CityContent): QualityFinding[] {
+  if (isCloneCity(doc) || !doc.areaSeo) return []
+  const out: QualityFinding[] = []
+  const city = doc.city.toLowerCase()
+  for (const suburb of doc.research.suburbs) {
+    const seo = doc.areaSeo[suburb.slug]
+    if (!seo) continue
+    if (!seo.title.toLowerCase().includes(city)) {
+      out.push({
+        slot: `areaSeo.${suburb.slug}`,
+        rule: 'area-seo',
+        detail: `area title is missing the city name ${doc.city}`,
+        blocking: false,
+      })
+    }
+    if (!seo.h1.toLowerCase().includes(city)) {
+      out.push({
+        slot: `areaSeo.${suburb.slug}`,
+        rule: 'area-seo',
+        detail: `area H1 is missing the city name ${doc.city}`,
+        blocking: false,
+      })
+    }
+    const len = seo.description.length
+    if (len < 135 || len > 155) {
+      out.push({
+        slot: `areaSeo.${suburb.slug}`,
+        rule: 'area-seo',
+        detail: `area meta description is ${len} characters; needs 135 to 155`,
+        blocking: false,
+      })
+    }
+  }
+  return out
+}
+
 // every finding, blocking first; [] when clean
 export function checkQuality(doc: CityContent): QualityFinding[] {
   const findings = [
@@ -212,6 +408,12 @@ export function checkQuality(doc: CityContent): QualityFinding[] {
     ...slopPatterns(doc.sections),
     ...areaCode(doc),
     ...unknownPlaces(doc),
+    ...otherCityLeaks(doc),
+    ...reviewClaims(doc),
+    ...nonstandardHours(doc),
+    ...longSentences(doc),
+    ...anchorChecks(doc),
+    ...areaSeoChecks(doc),
   ]
   return [...findings].sort((a, b) => Number(b.blocking) - Number(a.blocking))
 }
