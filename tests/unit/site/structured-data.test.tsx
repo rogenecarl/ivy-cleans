@@ -10,6 +10,7 @@ import { getCity } from '@/server/content/store'
 
 const minneapolis = await getCity('minneapolis')
 const orlando = await getCity('orlando')
+const houston = await getCity('houston')
 const withAddress = { ...orlando, address: '123 Orange Ave, Orlando, FL 32801', contactAddress: undefined }
 
 describe('mapSrc', () => {
@@ -23,34 +24,34 @@ describe('mapSrc', () => {
     )
   })
   it('is null while the address is the placeholder', () => {
-    expect(orlando.address.endsWith('address pending')).toBe(true)
-    expect(mapSrc(orlando, 'front')).toBeNull()
-    expect(mapSrc(orlando, 'contact')).toBeNull()
+    expect(houston.address.endsWith('address pending')).toBe(true)
+    expect(mapSrc(houston, 'front')).toBeNull()
+    expect(mapSrc(houston, 'contact')).toBeNull()
   })
 })
 
 describe('localBusinessJsonLd', () => {
   it('emits a locality-only address when the city has no street address', () => {
-    const node = localBusinessJsonLd(orlando)
+    const node = localBusinessJsonLd(houston)
     expect(node['@type']).toBe('LocalBusiness')
-    expect(node.telephone).toBe(orlando.phoneHref.replace(/^tel:\s*/, ''))
+    expect(node.telephone).toBe(houston.phoneHref.replace(/^tel:\s*/, ''))
     expect(node.address).toEqual({
       '@type': 'PostalAddress',
-      addressLocality: 'Orlando',
-      addressRegion: 'FL',
+      addressLocality: 'Houston',
+      addressRegion: 'TX',
       addressCountry: 'US',
     })
     expect(node.address).not.toHaveProperty('streetAddress')
     expect(node.address).not.toHaveProperty('postalCode')
     expect((node.areaServed as { name: string }[]).map((a) => a.name)).toEqual([
-      'Orlando',
-      ...orlando.research.suburbs.map((s) => s.name),
+      'Houston',
+      ...houston.research.suburbs.map((s) => s.name),
     ])
   })
   it('carries name, phone, address and every area, from the city fields', () => {
     const node = localBusinessJsonLd(withAddress)
     expect(node['@type']).toBe('LocalBusiness')
-    expect(node['@id']).toBe(BUSINESS_ID)
+    expect(node['@id']).toBe('https://www.ivycleansorlando.com/#business')
     expect(node.name).toBe('Ivy Cleans')
     expect(node.telephone).toBe(orlando.phoneHref.replace(/^tel:\s*/, ''))
     expect(node.email).toBe('Support@ivycleans.com')
@@ -67,7 +68,7 @@ describe('localBusinessJsonLd', () => {
       ...orlando.research.suburbs.map((s) => s.name),
     ])
     expect(node.review).toBeUndefined()
-    expect(node.url).toBeUndefined()
+    expect(node.url).toBe('https://www.ivycleansorlando.com')
     expect(node.geo).toBeUndefined()
   })
   it('adds url and geo for Minneapolis from the stored domain and map embed', () => {
@@ -108,7 +109,7 @@ describe('localBusinessJsonLd', () => {
       },
     })
     expect(node.foundingDate).toBe('2024-03')
-    expect(node.image).toEqual(['/images/a.jpg'])
+    expect(node.image).toEqual(['https://www.ivycleansorlando.com/images/a.jpg'])
     expect(node.review).toEqual([
       { '@type': 'Review', reviewBody: 'Spotless.', author: { '@type': 'Person', name: 'Dan' }, datePublished: '2025-06' },
     ])
@@ -122,8 +123,8 @@ describe('serviceJsonLd', () => {
     expect(node['@type']).toBe('Service')
     expect(node.name).toBe('Deep Cleaning')
     expect(node.areaServed).toEqual({ '@type': 'City', name: 'Orlando' })
-    expect(node.provider).toEqual({ '@id': BUSINESS_ID })
-    expect(serviceJsonLd(orlando, deep).provider).toEqual({ '@id': BUSINESS_ID })
+    expect(node.provider).toEqual({ '@id': 'https://www.ivycleansorlando.com/#business' })
+    expect(serviceJsonLd(houston, deep).provider).toEqual({ '@id': BUSINESS_ID })
   })
 })
 

@@ -24,6 +24,8 @@ One Next.js app, two halves: the **public city sites** (a pixel-faithful clone o
 | One test file | `pnpm vitest run tests/unit/auth/access.test.ts` |
 | Cross-city duplication | `pnpm check:duplication` (exits 1 on findings) |
 | Internal link graph | `pnpm check:links` (exits 1 on failure) |
+| Neon content drift | `pnpm check:content-drift` (canonical compare; exits 1 on findings) |
+| Preview a Neon content sync | `pnpm sync:content -- --cities alexandria --fields areaSeo,guide` |
 | Push schema to DB | `pnpm prisma db push` (no migrations dir — never has been) |
 | Create an operator | `SEED_PASSWORD=... node --env-file=.env scripts/ops/seed-user.mjs --email x@y.com --name 'Name' --role admin` |
 | Generate a city, real model | `node scripts/ops/generate-city.mjs` (spends API money) |
@@ -159,6 +161,7 @@ Flow: `/admin/new` (city, facts, ops, About Us inputs) → `createDraftFromField
 - City documents, drafts, progress logs and both indexes go through `src/server/content/entries.ts`, the only place that knows where they live. City documents are validated by `src/server/content/validate.ts` and read through `src/server/content/store.ts`.
 - **The Vercel filesystem is read-only**, so on Vercel (`VERCEL=1`) entries are rows in the `ContentEntry` table, layered over the deployed `content/` files: a row wins, `deleted` hides a file, no row means the file answers. Locally and in tests they are the files. `CONTENT_STORE=db|file` overrides.
 - Once a city has a row, committing its `content/<key>.json` no longer changes production. Public reads fall back to the deployed file when Neon is down; writers throw instead, so a failed read is never mistaken for "no document".
+- `pnpm check:content-drift` compares repo files with Neon canonically and reports content field diffs separately from lifecycle mismatches (live vs draft, deleted, missing). `pnpm sync:content` only previews. A write needs `--write` plus `--cities` or `--all-cities`. It will not demote a live row, resurrect a deleted row, or overwrite Minneapolis unless the matching `--allow-*` flag is passed. Patch selected fields with `--fields areaSeo,guide`.
 - The database has no per-process cache: another server may have changed the city. The proxy cannot read the database, so a new city's preview path and any domain reach it through Global Config: the proxy reads it through `GLOBAL_CONFIG` (the connection string Vercel adds when the store is connected; the older `EDGE_CONFIG` also works), the admin writes it with `VERCEL_TOKEN` + `GLOBAL_CONFIG_ID`. Without them, a new city or domain needs `content/_cities.json` / `_domains.json` and a release.
 
 ## Database (Prisma 7 + Neon)

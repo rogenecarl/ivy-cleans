@@ -2,24 +2,10 @@ import { describe, expect, it } from 'vitest'
 import { getCity } from '@/server/content/store'
 import { llmsTxt, LLMS_POST_LIMIT } from '@/site/data/llms'
 import { SERVICE_SLUGS } from '@/site/data/services/registry'
-import type { CityContent } from '@/server/content/types'
 
-const orlandoFile = await getCity('orlando')
+const orlando = await getCity('orlando')
 const minneapolis = await getCity('minneapolis')
 const austin = await getCity('austin')
-
-/** Local orlando.json is a stale draft; production reads the live Neon row. Overlay the live facts the brief must print. */
-const orlando: CityContent = {
-  ...orlandoFile,
-  status: 'live',
-  domain: 'www.ivycleansorlando.com',
-  phone: '786-460-0225',
-  phoneDisplay: '(786) 460-0225',
-  phoneHref: 'tel:7864600225',
-  address: '120 W Robinson St, Orlando, FL 32801',
-  contactAddress: '120 W Robinson St, Orlando, FL 32801',
-  ops: { ...orlandoFile.ops, servingSince: '2023' },
-}
 
 describe('llmsTxt', () => {
   it('writes an Orlando brief with canonical URLs, residential scope, and every live suburb', () => {

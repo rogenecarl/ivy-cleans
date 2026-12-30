@@ -13,15 +13,17 @@ const testville = await loadCityFixture('testville')
 
 describe('/cleaning-services body links', () => {
   it('lists all seven service pages for a live city', () => {
-    const html = renderToStaticMarkup(<ServiceLinks c={minneapolis} />)
-    expect(csServiceLinks(minneapolis).map((l) => l.href)).toEqual(SERVICE_SLUGS.map((slug) => `/services/${slug}`))
-    for (const slug of SERVICE_SLUGS) {
-      expect(html).toContain(`href="/services/${slug}"`)
+    for (const city of [minneapolis, orlando]) {
+      const html = renderToStaticMarkup(<ServiceLinks c={city} />)
+      expect(csServiceLinks(city).map((l) => l.href)).toEqual(SERVICE_SLUGS.map((slug) => `/services/${slug}`))
+      for (const slug of SERVICE_SLUGS) {
+        expect(html).toContain(`href="/services/${slug}"`)
+      }
     }
   })
 
   it('keeps draft-city links inside the preview prefix', () => {
-    for (const c of [orlando, houston, testville]) {
+    for (const c of [houston, testville]) {
       const prefix = `/${c.city.toLowerCase()}`
       const html = renderToStaticMarkup(<ServiceLinks c={c} />)
       for (const slug of SERVICE_SLUGS) {
