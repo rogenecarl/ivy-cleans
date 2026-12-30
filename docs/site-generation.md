@@ -101,7 +101,10 @@ Hero paragraphs, service intro, five service cards.
 
 ### Stage 4: suburb, one call per area (`buildSuburbPrompt`, Opus)
 Three sections per area: `suburb.<slug>.intro|homes|local`. `isWritableArea()` (one definition in `slots.ts`) decides
-which areas get one.
+which areas get one. The same call also writes `areaSeo.<slug>` (title, H1, meta, neighbor links, four FAQs).
+
+The homepage video is not model-written. Non-Minneapolis cities render a click-to-play preview of YouTube
+`OBgUjubbP88` and emit `VideoObject` JSON-LD. Minneapolis keeps the clone iframe.
 
 ### Stage 5: service (`buildServiceLocalPrompt`, Opus)
 `service.<slug>.local` for each slug in `SERVICE_LOCAL_SLUGS`.

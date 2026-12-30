@@ -78,9 +78,10 @@ describe('generated cities share the Austin SEO templates', () => {
       for (const suburb of city.research.suburbs) {
         const data = suburbData(city, suburb)
         const short = shortAreaName(suburb.name)
-        expect(data.suburbMeta.title.startsWith(`House Cleaning in ${short}, ${city.state}`)).toBe(true)
+        const place = city.areaSeo?.[suburb.slug] ? `${short}, ${city.city}` : `${short}, ${city.state}`
+        expect(data.suburbMeta.title.startsWith(`House Cleaning in ${place}`)).toBe(true)
         expect(data.suburbMeta.title.length).toBeLessThanOrEqual(60)
-        expect(data.hero.titleLines).toEqual(['House Cleaning in', `${short}, ${city.state}`])
+        expect(data.hero.titleLines).toEqual(['House Cleaning in', place])
         expect(data.houseCleaning.heading).toBe(`What does house cleaning in ${short} cover?`)
         expect(data.otherServices.links.some((l) => l.href.includes('/services/apartment-cleaning'))).toBe(true)
         expect(data.otherServices.links.some((l) => l.href.includes('/services/airbnb-cleaning'))).toBe(true)

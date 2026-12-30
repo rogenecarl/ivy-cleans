@@ -31,7 +31,7 @@ export default function Intro({
           </h2>
           {/* the video widget keeps its 2rem trailing margin even as last child */}
           <div className="mb-[2rem]">
-            <IntroVideo bits={bits} />
+            <IntroVideo bits={bits} clickToPlay={Boolean(priorityHeading)} label={priorityHeading} />
           </div>
         </div>
       </section>

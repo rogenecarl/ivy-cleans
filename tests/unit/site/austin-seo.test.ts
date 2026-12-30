@@ -116,9 +116,9 @@ describe('Austin Wave 1 pages', () => {
     expect(sitemapPaths(austin)).toContain('/mueller')
     const mueller = austin.research.suburbs.find((s) => s.slug === 'mueller')!
     const data = suburbData(austin, mueller)
-    expect(data.suburbMeta.title).toBe('House Cleaning in Mueller, TX | Ivy Cleans')
+    expect(data.suburbMeta.title).toBe('House Cleaning in Mueller, Austin | Ivy Cleans')
     expect(data.suburbMeta.title.length).toBeLessThanOrEqual(60)
-    expect(data.hero.titleLines.join(' ')).toBe('House Cleaning in Mueller, TX')
+    expect(data.hero.titleLines.join(' ')).toBe('House Cleaning in Mueller, Austin')
     expect(data.hero.paragraphs[0]).toContain('Mueller')
     expect(areasWeServeData(austin).areas.some((a) => a.href.endsWith('/mueller'))).toBe(true)
     expect(areasWeServeData(austin).areas.some((a) => a.name === 'Mueller')).toBe(true)
