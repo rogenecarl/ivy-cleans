@@ -44,6 +44,8 @@ export const MarketOpsSchema = z
     recruiting: RecruitingOpsSchema.optional(),
     /** True when this branch has no street address and serves a radius instead. */
     serviceAreaBusiness: z.boolean().optional(),
+    /** False hides the default city-level map on a service-area city. */
+    cityMap: z.boolean().optional(),
   })
   .strict()
 export type MarketOps = z.infer<typeof MarketOpsSchema>

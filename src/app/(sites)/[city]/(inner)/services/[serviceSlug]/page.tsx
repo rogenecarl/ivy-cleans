@@ -22,7 +22,7 @@ import ServiceArea from "@/site/components/ServiceArea";
 import Breadcrumbs from "@/site/components/inner/Breadcrumbs";
 import { breadcrumbs } from "@/site/data/breadcrumbs";
 import { areasData } from "@/site/data/areas";
-import { mapSrc } from "@/site/data/maps";
+import { mapSrc, mapTitle } from "@/site/data/maps";
 import { localBusinessJsonLd, serviceJsonLd } from "@/site/data/structured-data";
 import JsonLd from "@/site/components/JsonLd";
 import { cityBits } from "@/server/content/store";
@@ -109,6 +109,7 @@ function WhereWeDoIt({ c, entry }: { c: CityContent; entry: ServiceEntry }) {
       }
       bits={cityBits(c)}
       mapSrc={mapSrc(c, "front")}
+      mapTitle={mapTitle(c, "Ivy Cleans 5821")}
       hasSuburbPages={c.hasSuburbPages}
       heading={{ title: `Where we do ${entry.name} in ${c.city}` }}
     />

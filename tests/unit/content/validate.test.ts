@@ -85,6 +85,12 @@ describe('validateCityContent', () => {
       /ops\.homesCleaned/,
     )
     expect(() => validateCityContent({ ...validDoc(), ops: { zips: '00000' } })).toThrow(/ops\.zips/)
+    expect(() => validateCityContent({ ...validDoc(), ops: { cityMap: 'yes' } })).toThrow(/ops\.cityMap/)
+  })
+
+  test('accepts ops.cityMap when it is a boolean', () => {
+    const doc = { ...validDoc(), ops: { cityMap: false } }
+    expect(validateCityContent(doc)).toEqual(doc)
   })
 
   test('throws when a review is missing the attribution that makes it checkable', () => {

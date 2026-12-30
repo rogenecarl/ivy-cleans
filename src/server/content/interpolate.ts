@@ -55,7 +55,7 @@ export function pendingAddress(city: string): string {
   return `${city} — address pending`
 }
 
-/** Locality line for a service-area business: city and state, no street number, so maps stay hidden. */
+/** Locality line for a service-area business: city and state, no street number. */
 export function localityAddress(city: string, state: string): string {
   return `${city}, ${state}`
 }

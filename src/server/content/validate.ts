@@ -121,6 +121,9 @@ export function validateCityContent(raw: unknown): CityContent {
       if (o.serviceAreaBusiness !== undefined && typeof o.serviceAreaBusiness !== 'boolean') {
         errors.push('ops.serviceAreaBusiness must be a boolean when present')
       }
+      if (o.cityMap !== undefined && typeof o.cityMap !== 'boolean') {
+        errors.push('ops.cityMap must be a boolean when present')
+      }
       for (const field of ['servingSince', 'crewLead', 'insurance'] as const) {
         if (o[field] !== undefined && !isString(o[field])) {
           errors.push(`ops.${field} must be a string when present`)
