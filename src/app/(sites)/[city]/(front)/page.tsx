@@ -12,7 +12,7 @@ import BeforeAfter from "@/site/components/BeforeAfter";
 import Reviews from "@/site/components/Reviews";
 import Faq from "@/site/components/Faq";
 import JsonLd from "@/site/components/JsonLd";
-import { faqPageJsonLd, localBusinessJsonLd } from "@/site/data/structured-data";
+import { faqPageJsonLd, introVideoJsonLd, localBusinessJsonLd } from "@/site/data/structured-data";
 import { faqsFor } from "@/site/data/faqs";
 import { mapSrc, mapTitle } from "@/site/data/maps";
 import BlogPreview from "@/site/components/BlogPreview";
@@ -110,6 +110,7 @@ export default async function Home({ params }: { params: CityParams }) {
       {recruit && <RecruitBand band={recruit} />}
       <JsonLd data={localBusinessJsonLd(c)} />
       <JsonLd data={faqPageJsonLd(faqs)} />
+      <JsonLd data={introVideoJsonLd(c)} />
     </main>
   );
 }

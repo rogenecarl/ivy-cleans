@@ -412,7 +412,7 @@
       "id": "lisle:housing:lisle-s-housing-stock-dates-mostly-from-the-early-1980s-with-a-median-construction-year-around-1981-1983-and-includes-a-mix-of-single-family-homes-townhouses-and-condos-along-with-some-new-construction",
       "area": "lisle",
       "kind": "housing",
-      "text": "Lisle's housing stock dates mostly from the early 1980s, with a median construction year around 1981\u20131983, and includes a mix of single-family homes, townhouses, and condos along with some new construction.",
+      "text": "Lisle's housing stock dates mostly from the early 1980s, with a median construction year around 1981–1983, and includes a mix of single-family homes, townhouses, and condos along with some new construction.",
       "status": "confirmed",
       "sources": [
         "S40",
@@ -1239,7 +1239,7 @@
       "id": "lombard:housing:lombard-s-housing-ranges-from-early-20th-century-bungalows-tudors-and-american-foursquares-near-downtown-and-lilacia-park-to-postwar-subdivisions-with-townhomes-and-condos-clustered-near-transit-yorktown-retail-and-commercial-corridors-the-village-s-overall-median-construction-year-is-around-1971-though-some-neighborhoods-have-much-newer-median-build-years-2002-2006",
       "area": "lombard",
       "kind": "housing",
-      "text": "Lombard's housing ranges from early-20th-century bungalows, Tudors, and American foursquares near downtown and Lilacia Park to postwar subdivisions, with townhomes and condos clustered near transit, Yorktown retail, and commercial corridors; the village's overall median construction year is around 1971, though some neighborhoods have much newer median build years (2002\u20132006).",
+      "text": "Lombard's housing ranges from early-20th-century bungalows, Tudors, and American foursquares near downtown and Lilacia Park to postwar subdivisions, with townhomes and condos clustered near transit, Yorktown retail, and commercial corridors; the village's overall median construction year is around 1971, though some neighborhoods have much newer median build years (2002–2006).",
       "status": "confirmed",
       "sources": [
         "S94",
@@ -1395,7 +1395,7 @@
       "id": "clarendon-hills:housing:clarendon-hills-has-a-mix-of-older-housing-vintage-cottages-early-village-homes-and-mid-century-ranches-alongside-two-story-colonials-and-newly-built-luxury-homes-with-about-40-of-homes-built-1940-1969-35-from-1970-1999-and-20-in-2000-or-later",
       "area": "clarendon-hills",
       "kind": "housing",
-      "text": "Clarendon Hills has a mix of older housing \u2014 vintage cottages, early village homes, and mid-century ranches \u2014 alongside two-story colonials and newly built luxury homes, with about 40% of homes built 1940-1969, 35% from 1970-1999, and 20% in 2000 or later.",
+      "text": "Clarendon Hills has a mix of older housing — vintage cottages, early village homes, and mid-century ranches — alongside two-story colonials and newly built luxury homes, with about 40% of homes built 1940-1969, 35% from 1970-1999, and 20% in 2000 or later.",
       "status": "confirmed",
       "sources": [
         "S109",
@@ -1761,8 +1761,8 @@
       "id": "_city:condition:hot-summers-july-average-high-84-f-low-66-f-and-cold-winters-january-average-low-18-f-high-31-f-with-record-extremes-of-105-f-and-26-f",
       "area": null,
       "kind": "condition",
-      "text": "Hot summers (July average high 84\u00b0F, low 66\u00b0F) and cold winters (January average low 18\u00b0F, high 31\u00b0F), with record extremes of 105\u00b0F and \u221226\u00b0F",
-      "reason": "The July high of 84\u00b0F, low of 66\u00b0F, and record extremes of 105\u00b0F and -26\u00b0F are stated, but the January average low of 18\u00b0F and high of 31\u00b0F are not in the quoted lines.",
+      "text": "Hot summers (July average high 84°F, low 66°F) and cold winters (January average low 18°F, high 31°F), with record extremes of 105°F and −26°F",
+      "reason": "The July high of 84°F, low of 66°F, and record extremes of 105°F and -26°F are stated, but the January average low of 18°F and high of 31°F are not in the quoted lines.",
       "status": "unconfirmed",
       "sources": [
         "S1",
@@ -1785,7 +1785,7 @@
       "id": "_city:condition:substantial-year-round-precipitation-38-7-inches-annual-rainfall-120-4-rainy-days-annually-combined-with-warm-humid-summers-average-highs-in-the-low-80s-f",
       "area": null,
       "kind": "condition",
-      "text": "Substantial year-round precipitation (38.7 inches annual rainfall, 120.4 rainy days annually) combined with warm, humid summers (average highs in the low 80s\u00b0F)",
+      "text": "Substantial year-round precipitation (38.7 inches annual rainfall, 120.4 rainy days annually) combined with warm, humid summers (average highs in the low 80s°F)",
       "status": "confirmed",
       "sources": [
         "S4",
@@ -1796,7 +1796,7 @@
       "id": "_city:condition:older-mixed-vintage-housing-stock-with-a-median-year-built-of-1974-about-63-9-built-in-1979-or-earlier-roughly-9-pre-1940-and-32-from-1940-1969-including-nearly-150-sears-catalog-homes-built-1908-1940",
       "area": null,
       "kind": "condition",
-      "text": "Older, mixed-vintage housing stock with a median year built of 1974, about 63.9% built in 1979 or earlier, roughly 9% pre-1940 and 32% from 1940\u20131969, including nearly 150 Sears catalog homes built 1908\u20131940",
+      "text": "Older, mixed-vintage housing stock with a median year built of 1974, about 63.9% built in 1979 or earlier, roughly 9% pre-1940 and 32% from 1940–1969, including nearly 150 Sears catalog homes built 1908–1940",
       "status": "confirmed",
       "sources": [
         "S6",
@@ -1830,7 +1830,7 @@
       "id": "_city:condition:tap-water-is-sourced-from-lake-michigan-via-the-dupage-water-commission-and-is-moderately-hard-around-7-8-grains-per-gallon",
       "area": null,
       "kind": "condition",
-      "text": "Tap water is sourced from Lake Michigan via the DuPage Water Commission and is moderately hard, around 7\u20138 grains per gallon",
+      "text": "Tap water is sourced from Lake Michigan via the DuPage Water Commission and is moderately hard, around 7–8 grains per gallon",
       "status": "confirmed",
       "sources": [
         "S11",
@@ -1860,7 +1860,7 @@
       "title": "Downers Grove, Illinois",
       "quotes": [
         "Downers Grove is in a\n[humid continental climate](https://en.wikipedia.org/wiki/Humid_continental_climate) zone.\n\n",
-        "The record high for Downers Grove was 105 \u00b0F (41 \u00b0C) in July 2005, and the record low of \u221226 \u00b0F (\u221232 \u00b0C) was set in January 1985.\n\n"
+        "The record high for Downers Grove was 105 °F (41 °C) in July 2005, and the record low of −26 °F (−32 °C) was set in January 1985.\n\n"
       ]
     },
     {
@@ -1876,7 +1876,7 @@
       "url": "https://weatherspark.com/y/13330/Average-Weather-in-Downers-Grove-Illinois-United-States-Year-Round",
       "title": "Downers Grove Climate, Weather By Month, Average Temperature (Illinois, United States) - Weather Spark",
       "quotes": [
-        "The hottest month of the year in Downers Grove is July, with an average high of 84\u00b0F and low of 66\u00b0F.\n\nThe coldest month of the year in Downers Grove ...",
+        "The hottest month of the year in Downers Grove is July, with an average high of 84°F and low of 66°F.\n\nThe coldest month of the year in Downers Grove ...",
         "The windiest month of the year in Downers Grove is January, with an average hourly wind speed of 12.7 miles per hour.\n\n"
       ]
     },
@@ -1894,7 +1894,7 @@
       "url": "https://www.localobserverdaily.com/city/illinois/downers-grove/2057",
       "title": "Downers Grove, Illinois Things to Do, Attractions, Known For, Places to Stay & Eat, Weather",
       "quotes": [
-        "**Summers are warm and can be humid, with average highs in the low 80s\u00b0F**. "
+        "**Summers are warm and can be humid, with average highs in the low 80s°F**. "
       ]
     },
     {
@@ -1911,7 +1911,7 @@
       "url": "https://www.dupagekitchenandbathroomremodeling.com/service-areas/downers-grove-kitchen-and-bathroom-remodeling/",
       "title": "Downers Grove Kitchen and Bathroom Remodeling - DuPage Kitchen And Bathroom Remodeling",
       "quotes": [
-        "Census estimates for 2020\u20132024 show **about 9% built before 1940 and 32% between 1940 and 1969, with a median year built of 1974**.\n\n",
+        "Census estimates for 2020–2024 show **about 9% built before 1940 and 32% between 1940 and 1969, with a median year built of 1974**.\n\n",
         "The median owner-occupied value is about $449,800 (ACS 2024).\n\n"
       ]
     },
@@ -1964,7 +1964,7 @@
       "url": "https://proplumberdownersgrove.com/downers-grove-plumbing-faq/",
       "title": "Downers Grove Plumbing FAQ - PRO Plumbers of Downers Grove",
       "quotes": [
-        "**Downers Grove\u2019s water supply is considered moderately hard**, with calcium and magnesium minerals that can build up inside pipes and appliances over...",
+        "**Downers Grove’s water supply is considered moderately hard**, with calcium and magnesium minerals that can build up inside pipes and appliances over...",
         "You may notice white spots on dishes, dry skin, or lower water pressure from showerheads.\n\n"
       ]
     },
@@ -1999,7 +1999,7 @@
       "url": "https://en.m.wikipedia.org/wiki/Downers_Grove_Township,_DuPage_County,_Illinois",
       "title": "Downers Grove Township, Illinois",
       "quotes": [
-        "Lisle Township (west) \u00b7 Lyons Township, Cook County (east) \u00b7 Lemont Township, Cook County (south) \u00b7 Proviso Township, Cook County (northwest) \u00b7 Palos ..."
+        "Lisle Township (west) · Lyons Township, Cook County (east) · Lemont Township, Cook County (south) · Proviso Township, Cook County (northwest) · Palos ..."
       ]
     },
     {
@@ -2007,8 +2007,8 @@
       "url": "https://mapcarta.com/Downers_Grove",
       "title": "Downers Grove Map - DuPage County, Illinois, USA",
       "quotes": [
-        "Also known as: \u201cDowners Grove, IL\u201d, \u201cDowners Grove, Illinois\u201d, and \u201cEast Grove\u201d \u00b7 Postal codes: 60515 and 60516 \u00b7 **Neighbors: Lisle and Woodridge** \u00b7...",
-        "Belmont Neighborhood\n\nClarendon Hills Village, 3 miles east\n\nWoodridge\n\nLisle\n\nDarien Town, 3\u00bd miles southeast"
+        "Also known as: “Downers Grove, IL”, “Downers Grove, Illinois”, and “East Grove” · Postal codes: 60515 and 60516 · **Neighbors: Lisle and Woodridge** ·...",
+        "Belmont Neighborhood\n\nClarendon Hills Village, 3 miles east\n\nWoodridge\n\nLisle\n\nDarien Town, 3½ miles southeast"
       ]
     },
     {
@@ -2025,11 +2025,11 @@
       "title": "About Belmont",
       "quotes": [
         "**The Belmont neighborhood of Downers Grove** sits on the west end of the village, bordering Lisle.\n\n",
-        "\u201cThis area in particular has some of the most affordable housing in all of Downers Grove,\u201d Petranek says. \u201cMany homes were built in the 1940s and post...",
+        "“This area in particular has some of the most affordable housing in all of Downers Grove,” Petranek says. “Many homes were built in the 1940s and post...",
         "Ranches, Cape Cods, Victorians and traditional farmhouses can be found in Belmont, and some homes even border the golf club or sit within the preserve...",
         "More modern homes with 2 car garages and big lots can be found in Belmont.\n\nModest homes with good yard space and well maintained sidewalks are found ...",
         "Split level homes with big yards in quiet neighborhoods can be had in Belmont.\n\nThere is plenty of room in the yards of homes in Belmont to install co...",
-        "**Suburban Neighborhood in Downers Grove, Illinois** \u00b7 **The Belmont neighborhood of Downers Grove sits on the west end of the village, bordering Lisl...",
+        "**Suburban Neighborhood in Downers Grove, Illinois** · **The Belmont neighborhood of Downers Grove sits on the west end of the village, bordering Lisl...",
         "# Belmont\nSuburban Neighborhood in Downers Grove, Illinois\n\nThe Belmont neighborhood of Downers Grove sits on the west end of the village, bordering L..."
       ]
     },
@@ -2038,8 +2038,8 @@
       "url": "https://www.homes.com/local-guide/downers-grove-il/",
       "title": "Downers Grove, IL City Guide",
       "quotes": [
-        "\u201cIt's truly one of the most affordable areas of Downers Grove, which has seen a surge of building focused around the Main Street area of downtown Down...",
-        "Single-family homes alongside condo complexes There aren\u2019t too many single-family homes situated within the **Belmont neighborhood**, with five differ..."
+        "“It's truly one of the most affordable areas of Downers Grove, which has seen a surge of building focused around the Main Street area of downtown Down...",
+        "Single-family homes alongside condo complexes There aren’t too many single-family homes situated within the **Belmont neighborhood**, with five differ..."
       ]
     },
     {
@@ -2061,7 +2061,7 @@
     {
       "id": "S24",
       "url": "https://www.subdiview.com/westmont",
-      "title": "Homes for Sale in Westmont IL \u00b7 Subdiview",
+      "title": "Homes for Sale in Westmont IL · Subdiview",
       "quotes": [
         "~$1,265,000 4 sold last year Featured\n\n- Oakwood A planned 1970s community of 458 single-family homes on the north edge of Westmont, built around a pr...",
         "Westmont neighborhoods: **Fairfield A small, upper-tier enclave of newer custom homes on Westmont's east side**, on quiet cul-de-sac courts that feed ..."
@@ -2073,7 +2073,7 @@
       "title": "Roofing Contractor in Westmont, IL: Roofs & Gutters",
       "quotes": [
         "After World War II, brick houses became popular in the Blackhawk Heights development, and from 1990 on single-family homes began replacing apartments....",
-        "When Westmont's homes were built \u00b7 **median year 1976**\n\n# Roofing contractor in Westmont: roofs, gutters and siding\n## Westmont homes and their roofs..."
+        "When Westmont's homes were built · **median year 1976**\n\n# Roofing contractor in Westmont: roofs, gutters and siding\n## Westmont homes and their roofs..."
       ]
     },
     {
@@ -2145,7 +2145,7 @@
       "quotes": [
         "Four Lakes is located in Lisle, Illinois west of Route 53 and south of Maple Avenue.\n\n",
         "Four Lakes Village is a condo community in Lisle, Illinois.\n\n",
-        "Built in the late 60\u2019s, Beau Bien is located off of Ogden in Lisle, Illinois.\n\n",
+        "Built in the late 60’s, Beau Bien is located off of Ogden in Lisle, Illinois.\n\n",
         "**Arbor Trails is a subdivision of single family homes** built by K. Kovnanian starting in 2013. Arbor Trails is located in Lisle, Illinois west of Co..."
       ]
     },
@@ -2212,7 +2212,7 @@
       "url": "https://www.city-data.com/housing/houses-Lisle-Illinois.html",
       "title": "Lisle, IL (Illinois) Houses, Apartments, Rent, Mortgage Status, Home and Condo Value Estimator, Cars, Bedrooms, Owners, Prices, Averages, Residents Info",
       "quotes": [
-        "Compare current foreclosures in Lisle, IL: Lisle, Illinois Age and Sex of Residents \u00b7 **Median year house/condo built: 1981** Median year apartment bu..."
+        "Compare current foreclosures in Lisle, IL: Lisle, Illinois Age and Sex of Residents · **Median year house/condo built: 1981** Median year apartment bu..."
       ]
     },
     {
@@ -2222,8 +2222,8 @@
       "quotes": [
         "Regional housing data from CMAP puts the **median year a Lisle home was built at about 1982**. Roughly four in ten homes were built between 1980 and 1...",
         "Fewer than one in ten predate 1960.\n\n",
-        "The village\u2019s population grew from about 5,300 in 1970 to about 13,600 in 1980, after Interstates 88 and 355 crossed here and builders put up subdivis...",
-        "Known as \u201cThe Arboretum Village\u201d for its neighbor, The Morton Arboretum, Lisle sits in DuPage County and had about 24,000 residents at the 2020 Census..."
+        "The village’s population grew from about 5,300 in 1970 to about 13,600 in 1980, after Interstates 88 and 355 crossed here and builders put up subdivis...",
+        "Known as “The Arboretum Village” for its neighbor, The Morton Arboretum, Lisle sits in DuPage County and had about 24,000 residents at the 2020 Census..."
       ]
     },
     {
@@ -2231,7 +2231,7 @@
       "url": "https://www.redfin.com/neighborhood/39209/IL/Lisle/Downtown/www.NMLSConsumerAccess.org",
       "title": "www.redfin.com",
       "quotes": [
-        "5500 Hillcrest Ln Unit 129-1L, Lisle, IL 60532Extra storage locker \u2022 Outdoor pool \u2022 In unit laundry\nNEW CONSTRUCTION\n\nNEW CONSTRUCTION\n\n6210 Rivers Ed..."
+        "5500 Hillcrest Ln Unit 129-1L, Lisle, IL 60532Extra storage locker • Outdoor pool • In unit laundry\nNEW CONSTRUCTION\n\nNEW CONSTRUCTION\n\n6210 Rivers Ed..."
       ]
     },
     {
@@ -2257,7 +2257,7 @@
       "url": "https://www.treeserviceaurorail.com/tree-service-lisle-il",
       "title": "Tree Trimming, Removal & Tree Services in Lisle, IL",
       "quotes": [
-        "# Tree Removal Services for Lisle\u2019s Mature Canopy, Tight Lots, and DuPage Soil\nLisle, IL is a well-established DuPage County community where longtime ..."
+        "# Tree Removal Services for Lisle’s Mature Canopy, Tight Lots, and DuPage Soil\nLisle, IL is a well-established DuPage County community where longtime ..."
       ]
     },
     {
@@ -2273,7 +2273,7 @@
       "url": "https://www.neighborhoodscout.com/il/woodridge",
       "title": "Woodridge, IL - 60517 - Real Estate Market Data - NeighborhoodScout",
       "quotes": [
-        "Most Expensive Woodridge Area Neighborhoods: **Seven Bridges Estates / Hobson Creek** \u00b7 Woodcrest / Vicente \u00b7 Water Tower Courts / Dunham Knolls \u00b7 For..."
+        "Most Expensive Woodridge Area Neighborhoods: **Seven Bridges Estates / Hobson Creek** · Woodcrest / Vicente · Water Tower Courts / Dunham Knolls · For..."
       ]
     },
     {
@@ -2301,13 +2301,13 @@
       "url": "https://www.woodridgeil.gov/my_government/community_development/building_permits/residential_housing_starts_and_reinvestment.php",
       "title": "Woodridge, IL",
       "quotes": [
-        "Gallagher & Henry\u2019s Farmingdale Village Unit 26 is a 107-lot subdivision off Heritage Parkway, west of Lemont Road.",
+        "Gallagher & Henry’s Farmingdale Village Unit 26 is a 107-lot subdivision off Heritage Parkway, west of Lemont Road.",
         "Uptown at Seven Bridges is a 94-unit townhome development by Pulte Homes located in the mixed-use Seven Bridges area along Route 53. ",
         "Woodview Townhomes, built by M/I Homes, are 53 units located at the northeast corner of 63^rd Street and I-355.\n\n",
         "Hobson Hill is a 43-lot single-family residential subdivision by Pulte Homes, located southeast of Prentice Drive and Hobson Road.\n\n",
         "Foxwood Estates is a 17-lot subdivision located on the east side of Dunham Road, south of 75^th Street. On the south end of Woodridge, along Bluff Roa...",
         "# Residential Housing Starts and Reinvestment\nSingle-family home construction has been on the rise in Woodridge since 2013. In 2019, the Village issue...",
-        "A majority of the 80 homes were built in three residential developments - Uptown at Seven Bridges, Woodview Townhomes and Hobson Hill.\u00a0 "
+        "A majority of the 80 homes were built in three residential developments - Uptown at Seven Bridges, Woodview Townhomes and Hobson Hill.  "
       ]
     },
     {
@@ -2316,14 +2316,14 @@
       "title": "Villages of Woodridge subdivision in Woodridge, IL - Homes for Sale",
       "quotes": [
         "Villages of Woodridge is a condo and townhouse community in Woodridge, Illinois, built between 1975 and 1986. ",
-        "**New England Village** \u00b7 **Woodridge Club**\n\n# Villages of Woodridge, Woodridge, IL, Real Estate\nVillages of Woodridge is a condo and townhouse commu...",
+        "**New England Village** · **Woodridge Club**\n\n# Villages of Woodridge, Woodridge, IL, Real Estate\nVillages of Woodridge is a condo and townhouse commu...",
         "The homes range in size from 1,025 ft2 to 1,524 ft2. The HOA fees range from $271 to $359 per month. "
       ]
     },
     {
       "id": "S53",
       "url": "http://www.idaillinois.org/digital/api/collection/p16614coll90/id/91304/download",
-      "title": "MICHAEL JORDAN GOLF CLASSIC AUGUST 18.19, 1993 \u2022 3",
+      "title": "MICHAEL JORDAN GOLF CLASSIC AUGUST 18.19, 1993 • 3",
       "quotes": [
         "courses, the Woodiands and the new Mead- County's first Master Planned Development. The Village of Woodridge gained title to than seven at today's Sev..."
       ]
@@ -2333,7 +2333,7 @@
       "url": "https://oneilpropertygroup.com/woodridge/",
       "title": "Woodridge - O'Neil Property Group",
       "quotes": [
-        "Popular Neighborhoods: Seven Bridges \u2022 Woodridge Estates \u2022 Janes Meadow \u2022 Castaldo Park \u2022 Falconridge \u2022 Woodridge Commons\n\n# WOODRIDGE, ILLINOIS\n## Li..."
+        "Popular Neighborhoods: Seven Bridges • Woodridge Estates • Janes Meadow • Castaldo Park • Falconridge • Woodridge Commons\n\n# WOODRIDGE, ILLINOIS\n## Li..."
       ]
     },
     {
@@ -2352,7 +2352,7 @@
       "quotes": [
         "Woodridge is somewhat new compared to other Chicago suburbs in that most homes were built after 1960.",
         "# Woodridge\n## Woodridge Housing Trends\n### Area Facts\nNumber of Homes\n\n4,985\n\nNumber of Homes for Sale\n\n27\n\nMedian Year Built\n\n2016\n\nMonths of Supply...",
-        "## Neighborhoods in Woodridge\n\n\u201cThe oldest homes are from the late 1970s, but they were built ahead of their time as the developer made them energy ef..."
+        "## Neighborhoods in Woodridge\n\n“The oldest homes are from the late 1970s, but they were built ahead of their time as the developer made them energy ef..."
       ]
     },
     {
@@ -2360,7 +2360,7 @@
       "url": "https://www.homearea.com/place/woodridge-village-illinois/1783245/",
       "title": "Woodridge Village, Illinois - Housing, Employment, Education, More",
       "quotes": [
-        "**1978** \u00b7 Woodridge, IL home ownership costs, rental costs, income and poverty, unemployment, commute times, schools, demographics, and more\n\n# Woodr..."
+        "**1978** · Woodridge, IL home ownership costs, rental costs, income and poverty, unemployment, commute times, schools, demographics, and more\n\n# Woodr..."
       ]
     },
     {
@@ -2429,7 +2429,7 @@
       "url": "https://www.bombamancini.com/neighborhood/darien",
       "title": "Darien Homes for Sale",
       "quotes": [
-        "### HINSBROOK\nHinsbrook is one of the subdivisions involved in Darien\u2019s incorporation.\n\n"
+        "### HINSBROOK\nHinsbrook is one of the subdivisions involved in Darien’s incorporation.\n\n"
       ]
     },
     {
@@ -2437,8 +2437,8 @@
       "url": "https://mikebergrealtor.com/darien-club-darien/",
       "title": "Darien Club Darien IL Homes for Sale & Home Values",
       "quotes": [
-        "**Darien Club is one of Darien's established single-family subdivisions** \u2014 two-story homes built primarily from the early 1990s through the early 200...",
-        "Homes here are almost entirely two-story construction, built mostly between 1991 and 2003, ranging from roughly 3,000 to nearly 6,800 square feet \u2014 co...",
+        "**Darien Club is one of Darien's established single-family subdivisions** — two-story homes built primarily from the early 1990s through the early 200...",
+        "Homes here are almost entirely two-story construction, built mostly between 1991 and 2003, ranging from roughly 3,000 to nearly 6,800 square feet — co...",
         "It's a low-turnover, low-HOA neighborhood that draws steady interest from buyers looking for more space than Darien's older quad-level stock offers.\n\n"
       ]
     },
@@ -2455,7 +2455,7 @@
       "url": "https://patch.com/illinois/darien-il/top-10-subdivisions-darien-il",
       "title": "Top 10 Subdivisions in Darien, IL",
       "quotes": [
-        "**Darien Woods**\n\nDarien Woods is a single family home subdivision built in the mid 2010\u2019s. Darien Woods is located in Darien, Illinois on Darien Wood..."
+        "**Darien Woods**\n\nDarien Woods is a single family home subdivision built in the mid 2010’s. Darien Woods is located in Darien, Illinois on Darien Wood..."
       ]
     },
     {
@@ -2472,8 +2472,8 @@
       "url": "https://mikebergrealtor.com/what-is-my-darien-home-worth/",
       "title": "What Is My Darien Home Worth?",
       "quotes": [
-        "Farmingdale Subdivision Layout Premium \u2014 Darien's dominant housing stock, and its **largest subdivision, is quad-level and split-level designs from th...",
-        "Two improvements drive outsized value: removing the wall between the kitchen and upper living room ($35K\u2013$50K added value), and finishing the sub-base..."
+        "Farmingdale Subdivision Layout Premium — Darien's dominant housing stock, and its **largest subdivision, is quad-level and split-level designs from th...",
+        "Two improvements drive outsized value: removing the wall between the kitchen and upper living room ($35K–$50K added value), and finishing the sub-base..."
       ]
     },
     {
@@ -2514,7 +2514,7 @@
       "title": "Darien, Illinois - Wikiwand",
       "quotes": [
         "**Darien is bordered by the cities of Downers Grove, Westmont, Woodridge, Lemont, and Willowbrook**, and it has easy access to the three major thoroug...",
-        "Coordinates: 41\u00b044\u203244\u2033N 87\u00b058\u203252\u2033W\n\n- **Country**: United States\n- **State**: Illinois\n- **County**: DuPage\n- **Township**: Downers Grove\n- **Incorpor..."
+        "Coordinates: 41°44′44″N 87°58′52″W\n\n- **Country**: United States\n- **State**: Illinois\n- **County**: DuPage\n- **Township**: Downers Grove\n- **Incorpor..."
       ]
     },
     {
@@ -2523,7 +2523,7 @@
       "title": "Oak Brook Real Estate Market - Lucid Realty",
       "quotes": [
         "Although Oak Brook does not have a typical community feel due to its collection of disconnected subdivisions, there is a strong sense of community wit...",
-        "**Oak Brook Colony** \u00b7 Oak Brook Towers \u00b7 Royal Hills Club \u00b7 Midwest Club is one of Oak Brooks\u2019s most desirable areas as **it features a gated communi...",
+        "**Oak Brook Colony** · Oak Brook Towers · Royal Hills Club · Midwest Club is one of Oak Brooks’s most desirable areas as **it features a gated communi...",
         "## Homes For Sale In Oak Brook, IL\n1S476 Renaissance Boulevard Oak Brook IL 60523\n\n$15,750,000\n\nLand For Sale\n\nActive\n\nDUPAGE\n\nCOUNTY\n\n1S476 Renaissan..."
       ]
     },
@@ -2532,7 +2532,7 @@
       "url": "https://www.homesindupagecounty.com/oak-brook-homes-for-sale/",
       "title": "Oak Brook IL Homes for Sale",
       "quotes": [
-        "\u2022 **Brook Forest \u2014 Oak Brook's most popular neighborhood by listing volume**, featuring mature trees, winding streets, and homes on generous lots. "
+        "• **Brook Forest — Oak Brook's most popular neighborhood by listing volume**, featuring mature trees, winding streets, and homes on generous lots. "
       ]
     },
     {
@@ -2541,11 +2541,11 @@
       "title": "Best Realtor in Oak Brook IL",
       "quotes": [
         "## Popular Oak Brook Subdivisions\n### Midwest Club\nResidents enjoy tennis and pickleball courts, a pool, walking trails, and a clubhouse, plus over 40...",
-        "## Popular Oak Brook Subdivisions\n\nHunter Trails is widely regarded as Oak Brook's most prestigious gated estate community \u2014 custom single-family home...",
+        "## Popular Oak Brook Subdivisions\n\nHunter Trails is widely regarded as Oak Brook's most prestigious gated estate community — custom single-family home...",
         "### Ginger Creek\nGinger Creek is a highly sought-after subdivision that offers a blend of elegant homes and a family-friendly community. The neighborh...",
         "**Oak Brook Club has gated townhomes and condos** near Oakbrook Center. ",
         "Oak Brook Club has gated townhomes and condos near Oakbrook Center. ",
-        "** The boundary isn't town-shaped \u2014 it reaches into parts of Oak Brook, Hinsdale, Clarendon Hills, Burr Ridge, Westmont, and Willowbrook, and even wit..."
+        "** The boundary isn't town-shaped — it reaches into parts of Oak Brook, Hinsdale, Clarendon Hills, Burr Ridge, Westmont, and Willowbrook, and even wit..."
       ]
     },
     {
@@ -2553,8 +2553,8 @@
       "url": "https://chicagoestatesco.com/best-neighborhoods-in-oak-brook/",
       "title": "Best Neighborhoods in Oak Brook, IL: Estates & Gated Enclaves (2026)",
       "quotes": [
-        "## The value subdivisions\n\n- **Saddle Brook** and **Steeplechase** (roughly $1.5M) \u2014 larger custom homes from the late 1970s onward.\n\n",
-        "** Several of Oak Brook\u2019s premier enclaves are gated with HOA amenities (clubhouse, pool, tennis); others are open subdivisions of large-lot custom ho...",
+        "## The value subdivisions\n\n- **Saddle Brook** and **Steeplechase** (roughly $1.5M) — larger custom homes from the late 1970s onward.\n\n",
+        "** Several of Oak Brook’s premier enclaves are gated with HOA amenities (clubhouse, pool, tennis); others are open subdivisions of large-lot custom ho...",
         "Many other Oak Brook areas, like Ginger Creek, are open large-lot subdivisions.\n\n"
       ]
     },
@@ -2589,9 +2589,9 @@
     {
       "id": "S83",
       "url": "https://www.subdiview.com/oak-brook/york-woods",
-      "title": "1 Home for Sale in York Woods Oak Brook IL \u00b7 Subdiview",
+      "title": "1 Home for Sale in York Woods Oak Brook IL · Subdiview",
       "quotes": [
-        "### At a glance\n\ud83c\udf33\n\nLarge wooded lots\n\nEstate-scale, mature, tree-lined lots consistent with Oak Brook's low-density zoning tradition, with a mix of up...",
+        "### At a glance\n🌳\n\nLarge wooded lots\n\nEstate-scale, mature, tree-lined lots consistent with Oak Brook's low-density zoning tradition, with a mix of up...",
         "This is a car-dependent location with no Metra station in the village, so commuters drive to Elmhurst or Hinsdale stations or into the city."
       ]
     },
@@ -2616,7 +2616,7 @@
       "url": "https://smithbrotherslandscape.com/locations/oak-brook",
       "title": "Luxury Landscaping & Tree Care in Oak Brook, IL",
       "quotes": [
-        "**The mature oak-hickory canopy \u2014 many burr oaks well over a century old** \u2014 is the foundation of the property values. ",
+        "**The mature oak-hickory canopy — many burr oaks well over a century old** — is the foundation of the property values. ",
         "Lots run larger than typical Oak Brook parcels under a heritage white oak canopy now at full maturity.\n\n",
         "Substantial homes sit on generous lots with a mature white oak canopy and open meadows that nod to the riding history."
       ]
@@ -2669,7 +2669,7 @@
       "url": "https://www.homesbymarco.com/subdivisions/townhomes_of_lombard_in_lombard_il",
       "title": "Townhomes Of Lombard subdivision in Lombard, IL - Homes for Sale",
       "quotes": [
-        "**Highland Lakes** \u00b7 Similar Subdivisions in Lombard: Median: $212,500 \u00b7 **Yorktown Condos** \u00b7 Lombard, IL \u00b7 Median: $227,500 \u00b7 St Regis \u00b7 Hidden Vall...",
+        "**Highland Lakes** · Similar Subdivisions in Lombard: Median: $212,500 · **Yorktown Condos** · Lombard, IL · Median: $227,500 · St Regis · Hidden Vall...",
         "Highland Lakes\n\nLombard, IL\n\nMedian: $216,000\n\nRiver Glen\n\nLombard, IL\n\nMedian: $212,500\n\nYorktown Condos\n\nLombard, IL\n\nMedian: $227,500\n\nSt Regis\n\nMe...",
         "The homes range in **size from 696 ft2 to 965 ft2**. ",
         "The homes range in size from 696 ft2 to 965 ft2. ",
@@ -2681,8 +2681,8 @@
       "url": "https://www.homesindupagecounty.com/lombard-homes-for-sale/",
       "title": "Lombard IL Homes for Sale",
       "quotes": [
-        "## Lombard Neighborhoods and Price Ranges\n\u2022\u00a0\u00a0\u00a0\u00a0\u00a0 North Lombard \u2014 Quieter, established neighborhood approximately 14 miles from O'Hare. ",
-        "\u2022\u00a0\u00a0\u00a0\u00a0\u00a0 York Center \u2014 One of Lombard's most desirable neighborhoods, with access to the best-rated schools and convenient Metra proximity.\n\n\u2022\u00a0\u00a0\u00a0\u00a0\u00a0 Flow..."
+        "## Lombard Neighborhoods and Price Ranges\n•      North Lombard — Quieter, established neighborhood approximately 14 miles from O'Hare. ",
+        "•      York Center — One of Lombard's most desirable neighborhoods, with access to the best-rated schools and convenient Metra proximity.\n\n•      Flow..."
       ]
     },
     {
@@ -2708,7 +2708,7 @@
       "url": "https://www.homes.com/local-guide/lombard-il/south-lombard-neighborhood/",
       "title": "South Lombard Neighborhood Guide",
       "quotes": [
-        "Neighborhood Facts: Number of Homes 2,701 \u00b7 Number of Homes for Sale 34 \u00b7 **Median Year Built 2002** \u00b7 Months of Supply 1.50\n\n# South Lombard\n## South..."
+        "Neighborhood Facts: Number of Homes 2,701 · Number of Homes for Sale 34 · **Median Year Built 2002** · Months of Supply 1.50\n\n# South Lombard\n## South..."
       ]
     },
     {
@@ -2716,7 +2716,7 @@
       "url": "https://www.homes.com/local-guide/lombard-il/north-lombard-neighborhood/",
       "title": "North Lombard Neighborhood Guide",
       "quotes": [
-        "Neighborhood Facts: Number of Homes 5,581 \u00b7 Number of Homes for Sale 47 \u00b7 **Median Year Built 2006** \u00b7 Months of Supply 1.70\n\n# North Lombard\n## North..."
+        "Neighborhood Facts: Number of Homes 5,581 · Number of Homes for Sale 47 · **Median Year Built 2006** · Months of Supply 1.70\n\n# North Lombard\n## North..."
       ]
     },
     {
@@ -2732,7 +2732,7 @@
       "url": "https://www.wintercohen.com/subdivision/arboretum-park-lombard-il",
       "title": "Arboretum Park Lombard IL, Townhomes & Condos For Sale & For Rent",
       "quotes": [
-        "**(1,347 ft^2)** Average SQFT \u00b7 Serious about moving to Arboretum Park? "
+        "**(1,347 ft^2)** Average SQFT · Serious about moving to Arboretum Park? "
       ]
     },
     {
@@ -2748,7 +2748,7 @@
       "url": "https://www.alliedemergencyservices.com/emergency-tree-removal/cities/lombard.html",
       "title": "Lombard IL Emergency Tree Removal",
       "quotes": [
-        "The village is famous for its stunning lilac trees \u2014 more than 200 varieties that earned it the nickname \"Lilac Village\" \u2014 and its abundant mature oak...",
+        "The village is famous for its stunning lilac trees — more than 200 varieties that earned it the nickname \"Lilac Village\" — and its abundant mature oak...",
         "Lombard is a mature, tree-rich suburb in the heart of DuPage County, **bordered by Villa Park to the east, Glen Ellyn to the west, Addison to the nort..."
       ]
     },
@@ -2791,7 +2791,7 @@
       "url": "https://patch.com/illinois/hinsdale/top-10-subdivisions-clarendon-hills-il-december-2014",
       "title": "Top 10 Subdivisions in Clarendon Hills, IL - December 2014",
       "quotes": [
-        "**Stonegate is a subdivision of single family homes** built in the 1960\u2019s and 1970\u2019s. Stonegate is located in Clarendon Hills, Illinois backing to the...",
+        "**Stonegate is a subdivision of single family homes** built in the 1960’s and 1970’s. Stonegate is located in Clarendon Hills, Illinois backing to the...",
         "# Top 10 Subdivisions in Clarendon Hills, IL - December 2014\n## Top 10 Subdivisions in Clarendon Hills, IL - December 2014\n###### Marco Amidei/RE/MAX ..."
       ]
     },
@@ -2800,10 +2800,10 @@
       "url": "https://www.hylandhomes.com/real-estate/areas-served/clarendon-hills-illinois-real-estate-and-community-guide/",
       "title": "Clarendon Hills, Illinois Real Estate & Community Guide - Hyland Homes",
       "quotes": [
-        "- Stonegate \u2013 A small enclave of newer homes with luxury finishes and cul-de-sac streets, popular with growing families.\n\n",
-        "- Blackhawk Heights \u2013 Known for its larger lots and newer construction homes, this neighborhood offers a more suburban feel while still being close to...",
-        "**Prospect Park** \u2013 One of the village\u2019s oldest neighborhoods, filled with character homes, tree-lined streets, and walkability to downtown and the Me...",
-        "- Downtown Clarendon Hills \u2013 A walkable village center with condos, townhomes, and charming single-family homes just steps from coffee shops and the t...",
+        "- Stonegate – A small enclave of newer homes with luxury finishes and cul-de-sac streets, popular with growing families.\n\n",
+        "- Blackhawk Heights – Known for its larger lots and newer construction homes, this neighborhood offers a more suburban feel while still being close to...",
+        "**Prospect Park** – One of the village’s oldest neighborhoods, filled with character homes, tree-lined streets, and walkability to downtown and the Me...",
+        "- Downtown Clarendon Hills – A walkable village center with condos, townhomes, and charming single-family homes just steps from coffee shops and the t...",
         "Clarendon Hills homes average around $825,000, with the median home value close to $800,000. "
       ]
     },
@@ -2874,7 +2874,7 @@
     {
       "id": "S115",
       "url": "https://www.clarendonhillshistory.org/gallery",
-      "title": "Gallery \u2014 Clarendon Hills Historical Society",
+      "title": "Gallery — Clarendon Hills Historical Society",
       "quotes": [
         "On October 15th, 1898, the Hinsdale Golf Club, located in Clarendon Hills, was chartered by the State of Illinois.\n\n"
       ]
@@ -2911,7 +2911,7 @@
       "title": "Exploring the Diverse Neighborhoods of Hinsdale, Illinois",
       "quotes": [
         "## Golfview Hills\nEstablished in 1956, Golfview Hills is a luxurious subdivision surrounded by green spaces and a picturesque community of detached ho...",
-        "Key Takeaways \u00b7 Downtown Hinsdale \u00b7 **Southeast Hinsdale** \u00b7 **North Hinsdale** \u00b7 The Woodlands \u00b7 Golfview Hills \u00b7 Hinsdale Meadows \u00b7 The Gables of Hi..."
+        "Key Takeaways · Downtown Hinsdale · **Southeast Hinsdale** · **North Hinsdale** · The Woodlands · Golfview Hills · Hinsdale Meadows · The Gables of Hi..."
       ]
     },
     {
@@ -2946,7 +2946,7 @@
       "url": "https://patch.com/illinois/hinsdale/top-10-subdivisions-hinsdale-il-december-2014",
       "title": "Top 10 Subdivisions in Hinsdale, IL - December 2014",
       "quotes": [
-        "**Graue Mill** - 16 homes for sale (*Avg: $422,000*)\n\nGraue Mill is a condominium community built in the mid to late 1970\u2019s. Graue Mill is located in ..."
+        "**Graue Mill** - 16 homes for sale (*Avg: $422,000*)\n\nGraue Mill is a condominium community built in the mid to late 1970’s. Graue Mill is located in ..."
       ]
     },
     {
@@ -2956,7 +2956,7 @@
       "quotes": [
         "### Where to Look: The Robbins Park Historic District\nAt the heart of Hinsdale's historic charm lies the Robbins Park Historic District. This resident...",
         "**Queen Anne estates, Prairie School originals (including George W. Maher designs), Italianate, Colonial Revival, Tudor Revival, and French Provincial...",
-        "### Modern Living with Historic Flair\nOne recent offering \u2014 a 6,700+ square foot French Provincial estate built in 1917 \u2014 featured manicured gardens, ..."
+        "### Modern Living with Historic Flair\nOne recent offering — a 6,700+ square foot French Provincial estate built in 1917 — featured manicured gardens, ..."
       ]
     },
     {
@@ -2964,7 +2964,7 @@
       "url": "https://www.homes.com/local-guide/hinsdale-il/",
       "title": "Hinsdale, IL City Guide",
       "quotes": [
-        "Average Single Family **Home Size Sq Ft** \u00b7 Architecturally, the homes are Queen Anne, Georgian, Colonial Revival and Tudor Revival.\n\n",
+        "Average Single Family **Home Size Sq Ft** · Architecturally, the homes are Queen Anne, Georgian, Colonial Revival and Tudor Revival.\n\n",
         "Large, stately homes dot historic districts, and a Metra train connects Hinsdale to downtown Chicago and surrounding communities.\n\n"
       ]
     },
@@ -2982,7 +2982,7 @@
       "title": "Hinsdale, Illinois (Suburban Community Example in Urban Geography) - Overview",
       "quotes": [
         "Housing variations range from **grand estates exceeding 10,000 square feet** to more modest mid-century ranches, with median home values soaring into ...",
-        "Hinsdale boasts a picturesque physical landscape defined by low-density development, where single-family homes on expansive lots\u2014often a half-acre or ...",
+        "Hinsdale boasts a picturesque physical landscape defined by low-density development, where single-family homes on expansive lots—often a half-acre or ...",
         "Geographically, Hinsdale covers about 4.6 square miles, gently rolling hills interspersed with preserved green spaces and remnants of original farmlan..."
       ]
     },
@@ -3000,7 +3000,7 @@
       "url": "https://everdryillinois.com/basement-waterproofing-hinsdale-il/",
       "title": "Basement Waterproofing",
       "quotes": [
-        "It is known locally for its beautiful residences and\u00a0teardown\u00a0culture, of which new rebuilds have taken 30% of homes in the village.\n\n"
+        "It is known locally for its beautiful residences and teardown culture, of which new rebuilds have taken 30% of homes in the village.\n\n"
       ]
     },
     {
@@ -3069,7 +3069,7 @@
       "url": "https://www.homes.com/downers-grove-il/belmont-park-neighborhood/",
       "title": "Belmont Park, Downers Grove Real Estate & Homes for Sale - Homes.com",
       "quotes": [
-        "**Belmont Park in Downers Grove, located in Chicago\u2019s western suburbs**, showcases a variety of home styles, from large custom estates to mid-century ..."
+        "**Belmont Park in Downers Grove, located in Chicago’s western suburbs**, showcases a variety of home styles, from large custom estates to mid-century ..."
       ]
     },
     {
@@ -3111,7 +3111,7 @@
     {
       "id": "S142",
       "url": "https://www.subdiview.com/downers-grove/orchard-brook",
-      "title": "Homes for Sale in Orchard Brook Downers Grove IL \u00b7 Subdiview",
+      "title": "Homes for Sale in Orchard Brook Downers Grove IL · Subdiview",
       "quotes": [
         "**Orchard Brook is a 325-home single-family neighborhood in north Downers Grove**, governed by the Orchard Brook Home Association. ",
         "Orchard Brook is a 325-home single-family neighborhood in north Downers Grove, governed by the Orchard Brook Home Association. ",
@@ -3130,7 +3130,7 @@
         "**Orchard Brook is a single family home subdivision built in the 1960's and 1970's**. ",
         "## Averages for Orchard Brook\n- **Taxes:** $7,728\n- **Association Fees:** $64 ($58 - $67)\n- **Home Size:** 2,387 ft2\n- **Lot Size:** 0.28 acres\n- **Ye...",
         "Orchard Brook is located in Downers Grove, Illinois west of Highland Avenue and south of 35th Street.\n\n",
-        "Nearby Communities: Lisle, IL \u00b7 Darien, IL \u00b7 **Woodridge, IL** \u00b7 Hinsdale-Clarendon Hills, IL \u00b7 Oak Brook, IL \u00b7 Glen Ellyn, IL \u00b7 Burr Ridge, IL \u00b7 West..."
+        "Nearby Communities: Lisle, IL · Darien, IL · **Woodridge, IL** · Hinsdale-Clarendon Hills, IL · Oak Brook, IL · Glen Ellyn, IL · Burr Ridge, IL · West..."
       ]
     },
     {
@@ -3138,7 +3138,7 @@
       "url": "https://www.wintercohen.com/subdivision/orchard-brook-downers-grove-il",
       "title": "Orchard Brook Downers Grove IL, Homes For Sale & For Rent",
       "quotes": [
-        "**Orchard Brook is a subdivision of Downers Grove IL** Email Alerts \u00b7 Subscribe to this subdivisions mailing list Get email updates anytime new homes ..."
+        "**Orchard Brook is a subdivision of Downers Grove IL** Email Alerts · Subscribe to this subdivisions mailing list Get email updates anytime new homes ..."
       ]
     },
     {
@@ -3179,7 +3179,7 @@
       "url": "https://www.downers.us/public/docs/board_commission/stormwater_floodplain/Agenda_11-28-22.pdf",
       "title": "Village of Downers Grove",
       "quotes": [
-        "Downers Grove has three main watersheds \u2013 Lacey Creek in the northern section, St. Downers Grove is separated into three main watersheds \u2013 **Lacey Cre..."
+        "Downers Grove has three main watersheds – Lacey Creek in the northern section, St. Downers Grove is separated into three main watersheds – **Lacey Cre..."
       ]
     },
     {
@@ -3263,7 +3263,7 @@
           "Green Trails",
           "Regency Woods"
         ],
-        "housingCharacter": "Lisle's housing stock dates mostly from the early 1980s, with a median construction year around 1981\u20131983, and includes a mix of single-family homes, townhouses, and condos along with some new construction."
+        "housingCharacter": "Lisle's housing stock dates mostly from the early 1980s, with a median construction year around 1981–1983, and includes a mix of single-family homes, townhouses, and condos along with some new construction."
       },
       {
         "name": "Woodridge",
@@ -3430,7 +3430,7 @@
           "York Center",
           "Arboretum Park"
         ],
-        "housingCharacter": "Lombard's housing ranges from early-20th-century bungalows, Tudors, and American foursquares near downtown and Lilacia Park to postwar subdivisions, with townhomes and condos clustered near transit, Yorktown retail, and commercial corridors; the village's overall median construction year is around 1971, though some neighborhoods have much newer median build years (2002\u20132006)."
+        "housingCharacter": "Lombard's housing ranges from early-20th-century bungalows, Tudors, and American foursquares near downtown and Lilacia Park to postwar subdivisions, with townhomes and condos clustered near transit, Yorktown retail, and commercial corridors; the village's overall median construction year is around 1971, though some neighborhoods have much newer median build years (2002–2006)."
       },
       {
         "name": "Clarendon Hills",
@@ -3461,7 +3461,7 @@
           "Burling Court",
           "Clarendon Court"
         ],
-        "housingCharacter": "Clarendon Hills has a mix of older housing \u2014 vintage cottages, early village homes, and mid-century ranches \u2014 alongside two-story colonials and newly built luxury homes, with about 40% of homes built 1940-1969, 35% from 1970-1999, and 20% in 2000 or later."
+        "housingCharacter": "Clarendon Hills has a mix of older housing — vintage cottages, early village homes, and mid-century ranches — alongside two-story colonials and newly built luxury homes, with about 40% of homes built 1940-1969, 35% from 1970-1999, and 20% in 2000 or later."
       },
       {
         "name": "Hinsdale",
@@ -3525,16 +3525,16 @@
       {
         "copySafe": true,
         "condition": "Downers Grove sits in a humid continental climate zone with four distinct seasons",
-        "implication": "Cleaning routines must shift with the seasons \u2014 heavier winter tracking and salt/grit control, summer humidity and mildew control"
+        "implication": "Cleaning routines must shift with the seasons — heavier winter tracking and salt/grit control, summer humidity and mildew control"
       },
       {
         "copySafe": true,
-        "condition": "Substantial year-round precipitation (38.7 inches annual rainfall, 120.4 rainy days annually) combined with warm, humid summers (average highs in the low 80s\u00b0F)",
+        "condition": "Substantial year-round precipitation (38.7 inches annual rainfall, 120.4 rainy days annually) combined with warm, humid summers (average highs in the low 80s°F)",
         "implication": "Keeps bathrooms and lower levels at elevated humidity for much of the year, encouraging mildew on grout, shower glass, and window sills"
       },
       {
         "copySafe": true,
-        "condition": "Older, mixed-vintage housing stock with a median year built of 1974, about 63.9% built in 1979 or earlier, roughly 9% pre-1940 and 32% from 1940\u20131969, including nearly 150 Sears catalog homes built 1908\u20131940",
+        "condition": "Older, mixed-vintage housing stock with a median year built of 1974, about 63.9% built in 1979 or earlier, roughly 9% pre-1940 and 32% from 1940–1969, including nearly 150 Sears catalog homes built 1908–1940",
         "implication": "Crews routinely work with original plaster walls, older trim and window details, and aging kitchen/bath surfaces that need gentler products and more careful dusting, plus non-abrasive techniques for vintage tile and hardwood"
       },
       {
@@ -3544,7 +3544,7 @@
       },
       {
         "copySafe": true,
-        "condition": "Tap water is sourced from Lake Michigan via the DuPage Water Commission and is moderately hard, around 7\u20138 grains per gallon",
+        "condition": "Tap water is sourced from Lake Michigan via the DuPage Water Commission and is moderately hard, around 7–8 grains per gallon",
         "implication": "Routine hard-water spotting and scale on faucets, shower glass, and stainless fixtures is expected, making descaling a standard line item"
       }
     ],
@@ -3555,18 +3555,18 @@
       "Ivy Cleans started its Downers Grove home-cleaning service in 2023. So far we have cleaned 270 homes here, and we are glad to have been trusted with every one of them. We take the work seriously, because your home is where you live your life.",
       "Our Downers Grove crew is 4 people, led by Lauren. It is a small team, and we like it that way. If you'd like Lauren's crew to help with your Downers Grove home, contact us and describe the cleaning you need."
     ],
-    "suburb.lisle.homes": "Most homes here went up in the early 1980s, with the median build year falling between 1981 and 1983, and that age shapes the job. Around Four Lakes and Four Lakes Village, condos and townhouses mean compact kitchens, carpeted stairs, and sliding patio doors that collect fingerprints and grit. On the single-family streets of Green Trails, Arbor Trails, and Regency Woods, many of the houses we see still have original oak cabinets, brass faucets, and vinyl or tile in the entry, so we use gentle, non-abrasive products on surfaces that have been wiped for forty years. Where new construction has gone up, the problem flips: fresh quartz, matte fixtures, and plank flooring show every water spot. We have cleaned 270 homes in this market, and Lisle's mix keeps us switching kits.",
-    "suburb.lisle.intro": "We clean houses, townhouses, and condos in Lisle, and you get a crew of 4 people led by Lauren who works your rooms the same careful way every visit. The Morton Arboretum's 1,700 acres sit on the north side of town, and that tree cover runs down into the streets below it, so we plan for pollen on sills and leaf grit at the back door from spring through fall. We have served Downers Grove since 2023, and Lisle is part of that route.",
-    "suburb.lisle.local": "The Arboretum's canopy doesn't stop at its fence, and on Lisle's tight lots mature trees stand close to the house. Spring pollen settles on window tracks and sills, which we vacuum and wipe, and fall leaf litter gets ground into entry rugs and the bottom stair. Winter swaps that for road salt and grit at the garage door, which we lift from tile and hardwood before it dulls the finish. Add about 120 rainy days a year and humid summers in the low 80s, and bathroom grout and shower glass grow mildew while basements on slow-draining clay turn musty along baseboards and vents. Lake Michigan water from the DuPage Water Commission is moderately hard, so descaling faucets and glass is routine.",
-    "suburb.darien.homes": "Of the 270 homes we've cleaned in this market, many are Darien quad-levels and split-levels, the 1960s and 1970s houses you'll find in Carriage Green, Knottingham, and Hinsbrook alongside ranches, Cape Cods, and two-story colonials. In these homes the work moves in half-flights: carpeted stair runs between levels, a family room a few steps down, bedrooms a few steps up, and kitchen and bath fittings that may be original or one remodel deep. Those older surfaces get gentle products and careful hands. Darien Club is a different job. Its two-story homes date from the early 1990s through early 2000s, sit on 0.3 to 0.5 acre lots, and bring larger rooms, longer hallways, and more floor to cover on every visit.",
-    "suburb.darien.intro": "Ivy Cleans specializes in residential house cleaning in Darien, with a regular visit that leaves your floors, kitchen, and bathrooms clean on a schedule you set. We've served Downers Grove since 2023, and Lauren leads the crew of 4 who come to your door. What shapes our work here is the Waterfall Glen Forest Preserve along the town's entire south edge, where oak leaves, pine needles, and prairie pollen ride in on shoes and paws and settle in every entryway.",
-    "suburb.darien.local": "Houses closest to Waterfall Glen take the most from it. Bits of oak leaf and pine needle come in through fall, savanna and prairie pollen drifts in through spring and summer, and all of it ends up on the lower levels and entry floors of a quad-level. We start with those floors, mats, and baseboards. Winter trades leaves for road salt and grit, which we lift off tile and hardwood before it dulls the finish. Humid summers and slow-draining clay soil keep finished basements and laundry rooms by the sump pump damp, so we clean vents, baseboards, and flooring down there with mildew in mind. Lake Michigan water here is moderately hard, so we descale faucets and shower glass routinely.",
-    "suburb.belmont.homes": "Much of Belmont went up in the 1940s and the postwar years. You'll find ranches and Cape Cods with compact bedrooms and original hardwood, a few Victorians and farmhouses with older trim and window details, and split-levels where half the living space sits a few steps down near the yard. Newer homes with two-car garages and big lots sit alongside them, and the condo complexes have tighter floor plans where the kitchen and bath take most of the wear. In Belmont Woods and along the edges of Belmont Prairie, plenty of homes have good yard space, and some back onto the golf club or sit within the preserve. Older houses get gentler products on plaster walls and vintage tile.",
-    "suburb.belmont.intro": "We provide residential house cleaning in Belmont, with a crew of 4 led by Lauren doing the work in your home. The neighborhood sits against the Belmont Golf Club and the Belmont Prairie preserve at Gelwicks Park, and that shapes our visits more than anything else. Grass clippings, prairie soil and leaf litter get carried indoors by shoes and pets, so we start at the back door and the patio slider before we touch the rest of the house.",
-    "suburb.belmont.local": "Living beside the Belmont Prairie preserve at Gelwicks Park means sharing the edge with foxes, raccoons, opossums and garter snakes, and the golf club next door sends grass and grit toward your back steps. That debris settles first at doorways, patio sliders and ground-floor baseboards, so those get our closest attention. Across Downers Grove, glacial clay drains slowly and keeps many basements damp, so we clean lower-level baseboards, vents and floors with mildew in mind. Humid summers push mildew onto grout and shower glass, winter brings road salt across entry floors, and moderately hard Lake Michigan water leaves scale on faucets and stainless fixtures, so descaling is a standard part of our visit. We've served Downers Grove since 2023 and cleaned 270 homes here.",
-    "suburb.lombard.homes": "Close to downtown and Lilacia Park, the older streets hold early 1900s bungalows, Tudors, and American foursquares with original plaster, deep window trim, and hardwood floors that call for soft cloths and no abrasive pads. Most of the village came later, with a median build year around 1971, so plenty of kitchens and baths in neighborhoods from Lombard Meadows / Old Grove to Arboretum Park still have their first tile or one remodel's worth of updates. The Townhomes Of Lombard and Yorktown Condos fit a household into less floor space, often with carpeted stairs and compact bathrooms that collect dust and soap scum quickly. A few pockets went up between 2002 and 2006, and those open kitchens with stainless appliances show every fingerprint.",
-    "suburb.lombard.intro": "Lauren's Ivy Cleans crew offers residential house cleaning in Lombard, from bungalows near Lilacia Park to condos by Yorktown, and you get a crew that shows up knowing what the Lilac Village does to a house. When the lilacs bloom and the old oaks drop their catkins, pollen and sap ride in on every shoe, so our team spends real time on entryways and floors. Lauren leads our crew of 4, and we've served Downers Grove since 2023.",
-    "suburb.lombard.local": "Over 200 lilac varieties bloom here each spring, then the mature oaks add pollen, sap, and a fall of leaves, so we spend extra time on entry rugs, hard floors, and the first few feet inside each door. Leaves packed in gutters and roof valleys can push water down past window frames, and we clean that staining off sills and trim. Humid summers and frequent rain keep mildew returning to grout and shower glass. Clay soil holds water against foundations, so finished basements and laundry rooms by the sump pump get mildew-aware work on baseboards and vents. We've cleaned 270 homes in this market, and with moderately hard Lake Michigan water spotting faucets and fixtures, descaling is a standard part of our visits.",
+    "suburb.lisle.homes": "Most homes here went up in the early 1980s, with the median build year falling between 1981 and 1983, and that age shapes the job. Around Four Lakes and Four Lakes Village, condos and townhouses mean compact kitchens, carpeted stairs, and sliding patio doors that collect fingerprints and grit. On the single-family streets of Green Trails, Arbor Trails, and Regency Woods, many of the houses we see still have original oak cabinets, brass faucets, and vinyl or tile in the entry. We use gentle, non-abrasive products on surfaces that have been wiped for forty years. Where new construction has gone up, the problem flips: fresh quartz, matte fixtures, and plank flooring show every water spot. We have cleaned 270 homes in this market, and Lisle's mix keeps us switching kits.",
+    "suburb.lisle.intro": "We clean houses, townhouses, and condos in Lisle, and you get a crew of 4 people led by Lauren who works your rooms the same careful way every visit. The Morton Arboretum's 1,700 acres sit on the north side of town. That tree cover runs down into the streets below it, so we plan for pollen on sills and leaf grit at the back door from spring through fall. We have served Downers Grove since 2023, and Lisle is part of that route.",
+    "suburb.lisle.local": "The Arboretum's canopy doesn't stop at its fence, and on Lisle's tight lots mature trees stand close to the house. Spring pollen settles on window tracks and sills, which we vacuum and wipe, and fall leaf litter gets ground into entry rugs and the bottom stair. Winter swaps that for road salt and grit at the garage door, which we lift from tile and hardwood before it dulls the finish. Add about 120 rainy days a year and humid summers in the low 80s. Bathroom grout and shower glass grow mildew while basements on slow-draining clay turn musty along baseboards and vents. Lake Michigan water from the DuPage Water Commission is moderately hard, so descaling faucets and glass is routine.",
+    "suburb.darien.homes": "Of the 270 homes we've cleaned in this market, many are Darien quad-levels and split-levels, the 1960s and 1970s houses you'll find in Carriage Green, Knottingham. Hinsbrook alongside ranches, Cape Cods, and two-story colonials. In these homes the work moves in half-flights: carpeted stair runs between levels, a family room a few steps down, bedrooms a few steps up. Kitchen and bath fittings that may be original or one remodel deep. Those older surfaces get gentle products and careful hands. Darien Club is a different job. Its two-story homes date from the early 1990s through early 2000s, sit on 0.3 to 0.5 acre lots. Bring larger rooms, longer hallways, and more floor to cover on every visit.",
+    "suburb.darien.intro": "Ivy Cleans specializes in residential house cleaning in Darien, with a regular visit that leaves your floors, kitchen, and bathrooms clean on a schedule you set. We've served Downers Grove since 2023, and Lauren leads the crew of 4 who come to your door. What shapes our work here is the Waterfall Glen Forest Preserve along the town's entire south edge, where oak leaves, pine needles. Prairie pollen ride in on shoes and paws and settle in every entryway.",
+    "suburb.darien.local": "Houses closest to Waterfall Glen take the most from it. Bits of oak leaf and pine needle come in through fall, savanna and prairie pollen drifts in through spring and summer. All of it ends up on the lower levels and entry floors of a quad-level. We start with those floors, mats, and baseboards. Winter trades leaves for road salt and grit, which we lift off tile and hardwood before it dulls the finish. Humid summers and slow-draining clay soil keep finished basements and laundry rooms by the sump pump damp, so we clean vents, baseboards, and flooring down there with mildew in mind. Lake Michigan water here is moderately hard, so we descale faucets and shower glass routinely.",
+    "suburb.belmont.homes": "Much of Belmont went up in the 1940s and the postwar years. You'll find ranches and Cape Cods with compact bedrooms and original hardwood, a few Victorians and farmhouses with older trim and window details. Split-levels where half the living space sits a few steps down near the yard. Newer homes with two-car garages and big lots sit alongside them, and the condo complexes have tighter floor plans where the kitchen and bath take most of the wear. In Belmont Woods and along the edges of Belmont Prairie, plenty of homes have good yard space, and some back onto the golf club or sit within the preserve. Older houses get gentler products on plaster walls and vintage tile.",
+    "suburb.belmont.intro": "We provide residential house cleaning in Belmont, with a crew of 4 led by Lauren doing the work in your home. The neighborhood sits against the Belmont Golf Club and the Belmont Prairie preserve at Gelwicks Park, and that shapes our visits more than anything else. Grass clippings, prairie soil and leaf litter get carried indoors by shoes and pets. We start at the back door and the patio slider before we touch the rest of the house.",
+    "suburb.belmont.local": "Living beside the Belmont Prairie preserve at Gelwicks Park means sharing the edge with foxes, raccoons, opossums and garter snakes. The golf club next door sends grass and grit toward your back steps. That debris settles first at doorways, patio sliders and ground-floor baseboards, so those get our closest attention. Across Downers Grove, glacial clay drains slowly and keeps many basements damp, so we clean lower-level baseboards, vents and floors with mildew in mind. Humid summers push mildew onto grout and shower glass, winter brings road salt across entry floors. Moderately hard Lake Michigan water leaves scale on faucets and stainless fixtures, so descaling is a standard part of our visit. We've served Downers Grove since 2023 and cleaned 270 homes here.",
+    "suburb.lombard.homes": "Close to downtown and Lilacia Park, the older streets hold early 1900s bungalows, Tudors. American foursquares with original plaster, deep window trim, and hardwood floors that call for soft cloths and no abrasive pads. Most of the village came later, with a median build year around 1971. Plenty of kitchens and baths in neighborhoods from Lombard Meadows / Old Grove to Arboretum Park still have their first tile or one remodel's worth of updates. The Townhomes Of Lombard and Yorktown Condos fit a household into less floor space, often with carpeted stairs and compact bathrooms that collect dust and soap scum quickly. A few pockets went up between 2002 and 2006, and those open kitchens with stainless appliances show every fingerprint.",
+    "suburb.lombard.intro": "Lauren's Ivy Cleans crew offers residential house cleaning in Lombard, from bungalows near Lilacia Park to condos by Yorktown. You get a crew that shows up knowing what the Lilac Village does to a house. When the lilacs bloom and the old oaks drop their catkins, pollen and sap ride in on every shoe, so our team spends real time on entryways and floors. Lauren leads our crew of 4, and we've served Downers Grove since 2023.",
+    "suburb.lombard.local": "Over 200 lilac varieties bloom here each spring, then the mature oaks add pollen, sap. A fall of leaves, so we spend extra time on entry rugs, hard floors, and the first few feet inside each door. Leaves packed in gutters and roof valleys can push water down past window frames, and we clean that staining off sills and trim. Humid summers and frequent rain keep mildew returning to grout and shower glass. Clay soil holds water against foundations, so finished basements and laundry rooms by the sump pump get mildew-aware work on baseboards and vents. We've cleaned 270 homes in this market, and with moderately hard Lake Michigan water spotting faucets and fixtures, descaling is a standard part of our visits.",
     "services.cards.window": "Window cleaning is where a house shows the most difference in one afternoon. Many homes in Downers Grove sit under big shade trees, and those trees coat the glass with sap and pollen. July thunderstorms splash soil from the flower beds onto the lower panes. We wash the glass inside, wipe the frames and sills, and vacuum out the tracks, so daylight reaches every room without a dull film.",
     "services.serviceIntro": [
       "Downers Grove and nearby communities can hire Ivy Cleans for regular home cleaning, deep cleaning, or preparing a property for its next occupants. Lauren's team brings its own equipment and selects cleaners according to the surface, from hardwood and laminate to tile and stone. Many residents commute out early and come back late, so we offer appointments every week, every other week, once a month, or one time only. An apartment, a condo, and a split-level with a finished basement all get the same thorough clean.",
@@ -3575,19 +3575,19 @@
       "Bathroom cleaning matters in Downers Grove because humid summers keep shower walls damp, and closed-up winters let moisture linger on grout and caulk. Mineral spots build up on faucets and glass. We scrub tile, descale fixtures, and disinfect the surfaces people touch, so germs don't spread and the room stays safe and healthy.",
       "Downers Grove windowpanes pick up sticky pollen in spring, summer storms leave water spots, and winter salt spray from the street films the lower panes. We clean the glass, wipe sills, and clear the tracks where dead bugs and grit collect. Your rooms get noticeably brighter once that haze is gone."
     ],
-    "suburb.hinsdale.homes": "Houses here run to extremes. In the Robbins Park Historic District you'll find Queen Anne, Italianate, and Prairie School homes with original trim, plaster walls, built-in cabinetry, and staircases lined with spindles, and some estates top 10,000 square feet, which can mean a full day for our team. Across North Hinsdale and South Hinsdale, a mid-century ranch can sit beside a brand-new rebuild with wide-plank floors and tall windows, and there are still cottages under 1,200 square feet that need a much shorter visit. From Golfview Hills to Christopher Hills, many homes sit on a half-acre or more of rolling ground, so long driveways and big yards send plenty of dirt to the back door. Original woodwork gets a soft cloth and a gentle cleaner, and vintage tile gets the same patience.",
+    "suburb.hinsdale.homes": "Houses here run to extremes. In the Robbins Park Historic District you'll find Queen Anne, Italianate. Prairie School homes with original trim, plaster walls, built-in cabinetry. Staircases lined with spindles, and some estates top 10,000 square feet, which can mean a full day for our team. Across North Hinsdale and South Hinsdale, a mid-century ranch can sit beside a brand-new rebuild with wide-plank floors and tall windows. There are still cottages under 1,200 square feet that need a much shorter visit. From Golfview Hills to Christopher Hills, many homes sit on a half-acre or more of rolling ground. Long driveways and big yards send plenty of dirt to the back door. Original woodwork gets a soft cloth and a gentle cleaner, and vintage tile gets the same patience.",
     "suburb.hinsdale.intro": "Lauren's crew cleans Hinsdale residences, from the Robbins Park Historic District to Hinsdale Meadows, and the village's teardown habit shapes a lot of our week. About 30% of homes here are new rebuilds, so we walk into plenty of houses where drywall dust is still settling into vents, window tracks, and fresh hardwood. We've served Downers Grove since 2023, and Lauren leads the crew of 4 that handles Hinsdale.",
-    "suburb.hinsdale.local": "With so many teardowns underway, construction dust drifts from the lot next door and settles on sills, ledges, and door frames even in homes that weren't touched, and a freshly finished rebuild needs a full post-construction clean before anyone unpacks. Glacial clay holds water around foundations, so basements and laundry rooms near the sump pump stay damp and musty, and we wipe baseboards and vents there with mildew in mind. Humid summers do the same to grout and shower glass, while winter brings salt and grit across mudroom floors. Lake Michigan water at 7 to 8 grains per gallon leaves scale on faucets and fixtures, so descaling is a regular part of our bathroom work. Across the 270 homes we've cleaned in this market, those are the jobs that repeat.",
-    "suburb.westmont.homes": "Most streets in Oakwood and Fairfield still look the way they did a generation ago: postwar capes, long ranches, and small two-story houses on modest lots. A typical home has three bedrooms somewhere between 1,008 and 1,880 square feet, so kitchens are compact and bedrooms leave just enough room for the bed, the dresser, and the closet door to share. Plenty still have older painted trim, narrow window sills, and bathroom tile that's been regrouted more than once. When a teardown replacement goes up, it sits beside neighbors forty years older. We plan for both: gentle, non-abrasive products on aging tile and finishes, and the patience to move furniture in tight rooms so the baseboards behind it actually get wiped.",
-    "suburb.westmont.intro": "We clean houses in Westmont, and most of what we walk into here was built in the 1970s. That age shapes the job. Much of the village went up around 1978, the cutoff year for federal lead-paint rules, so in older rooms we keep dust down with damp cloths and careful vacuuming instead of dry sweeping old sills and trim. Lauren leads our crew of four, and we have served Downers Grove since 2023.",
-    "suburb.westmont.local": "Westmont's big old trees look wonderful until a storm comes through. Wind and hail strip branches and pack the gutters, and leaves, twigs, and grit ride in on every shoe that crosses the yard, so entry rugs, back-door tracks, and mudroom floors fill up fast after a summer storm. Below grade, the clay soil holds water and keeps basements damp, which shows up as a musty smell, mildew along baseboards and laundry-room vents, and chalky efflorescence near the floor. Upstairs, humid summers leave mildew in grout and on shower glass, and the moderately hard Lake Michigan water leaves scale on faucets. Winter adds salt and grit by the door. Across the 270 homes we've cleaned in this market, descaling and basement wipe-downs are routine work.",
-    "services.cards.dusting": "Our dusting service reaches the places a busy week skips: door frame tops, picture ledges, lamp shades, and the leading edge of every fan blade. Older Downers Grove houses have deep window casings and decorative trim that hold a gray layer, and the tree canopy over most streets sends fresh pollen indoors every April and May. We lift it with microfiber instead of pushing it around, so your rooms stay clearer longer.",
-    "suburb.oak-brook.homes": "Houses here are spread out. York Woods, Brook Forest and Hunter Trails are mostly large custom homes on wooded lots, and the inside matches the land: wide hardwood hallways, several full bathrooms, big kitchens, and finished lower levels that add a whole floor to the job. Plenty of them are a few decades old, so we work around original trim, older window details and tile that needs non-abrasive products. In the gated subdivisions, we sort out gate codes and HOA clearance with you before the first visit. At the other end are the condo and townhome pockets near Oakbrook Center, where a visit works much like an apartment clean, with a tighter footprint and the same care in kitchen and bath.",
-    "suburb.oak-brook.intro": "Ivy Cleans specializes in residential house cleaning in Oak Brook: kitchens, bathrooms, floors and dusting done properly in custom homes, townhomes and condos. We have served Downers Grove since 2023, and our crew of 4, led by Lauren, covers Oak Brook from the same branch. What shapes the work here is the canopy. Century-old burr oaks and hickories shed leaves and pollen across wooded lots for months, and plenty of it comes inside on shoes and settles on sills, window tracks and entry floors.",
-    "suburb.oak-brook.local": "Oak Brook's woodlands, ponds and streams send mud, pollen and bits of leaf in from the paths and lawns, so we spend extra time on mudrooms, back-door runners and the first stretch of hardwood inside. In spring the oak and hickory pollen settles as a yellow film on sills and blinds, and we wipe it damp so it doesn't drift to the next room. The clay soil holds water, which keeps basements and laundry rooms damp, so we clean lower-level baseboards and vents with mildew in mind. Humid summers do the same to grout and shower glass. Lake Michigan water here runs moderately hard, and across the 270 homes we have cleaned in this market, descaling faucets and stainless is standard.",
+    "suburb.hinsdale.local": "With so many teardowns underway, construction dust drifts from the lot next door and settles on sills, ledges. Door frames even in homes that weren't touched, and a freshly finished rebuild needs a full post-construction clean before anyone unpacks. Glacial clay holds water around foundations, so basements and laundry rooms near the sump pump stay damp and musty, and we wipe baseboards and vents there with mildew in mind. Humid summers do the same to grout and shower glass, while winter brings salt and grit across mudroom floors. Lake Michigan water at 7 to 8 grains per gallon leaves scale on faucets and fixtures, so descaling is a regular part of our bathroom work. Across the 270 homes we've cleaned in this market, those are the jobs that repeat.",
+    "suburb.westmont.homes": "Most streets in Oakwood and Fairfield still look the way they did a generation ago: postwar capes, long ranches, and small two-story houses on modest lots. A typical home has three bedrooms somewhere between 1,008 and 1,880 square feet. Kitchens are compact and bedrooms leave just enough room for the bed, the dresser, and the closet door to share. Plenty still have older painted trim, narrow window sills, and bathroom tile that's been regrouted more than once. When a teardown replacement goes up, it sits beside neighbors forty years older. We plan for both: gentle, non-abrasive products on aging tile and finishes, and the patience to move furniture in tight rooms so the baseboards behind it actually get wiped.",
+    "suburb.westmont.intro": "We clean houses in Westmont, and most of what we walk into here was built in the 1970s. That age shapes the job. Much of the village went up around 1978, the cutoff year for federal lead-paint rules. In older rooms we keep dust down with damp cloths and careful vacuuming instead of dry sweeping old sills and trim. Lauren leads our crew of four, and we have served Downers Grove since 2023.",
+    "suburb.westmont.local": "Westmont's big old trees look wonderful until a storm comes through. Wind and hail strip branches and pack the gutters, and leaves, twigs, and grit ride in on every shoe that crosses the yard. Entry rugs, back-door tracks, and mudroom floors fill up fast after a summer storm. Below grade, the clay soil holds water and keeps basements damp, which shows up as a musty smell, mildew along baseboards and laundry-room vents, and chalky efflorescence near the floor. Upstairs, humid summers leave mildew in grout and on shower glass, and the moderately hard Lake Michigan water leaves scale on faucets. Winter adds salt and grit by the door. Across the 270 homes we've cleaned in this market, descaling and basement wipe-downs are routine work.",
+    "services.cards.dusting": "Our dusting service reaches the places a busy week skips: door frame tops, picture ledges, lamp shades, and the leading edge of every fan blade. Older Downers Grove houses have deep window casings and decorative trim that hold a gray layer. The tree canopy over most streets sends fresh pollen indoors every April and May. We lift it with microfiber instead of pushing it around, so your rooms stay clearer longer.",
+    "suburb.oak-brook.homes": "Houses here are spread out. York Woods, Brook Forest and Hunter Trails are mostly large custom homes on wooded lots. The inside matches the land: wide hardwood hallways, several full bathrooms, big kitchens, and finished lower levels that add a whole floor to the job. Plenty of them are a few decades old, so we work around original trim, older window details and tile that needs non-abrasive products. In the gated subdivisions, we sort out gate codes and HOA clearance with you before the first visit. At the other end are the condo and townhome pockets near Oakbrook Center, where a visit works much like an apartment clean, with a tighter footprint and the same care in kitchen and bath.",
+    "suburb.oak-brook.intro": "Ivy Cleans specializes in residential house cleaning in Oak Brook: kitchens, bathrooms, floors and dusting done properly in custom homes, townhomes and condos. We have served Downers Grove since 2023, and our crew of 4, led by Lauren, covers Oak Brook from the same branch. What shapes the work here is the canopy. Century-old burr oaks and hickories shed leaves and pollen across wooded lots for months. Plenty of it comes inside on shoes and settles on sills, window tracks and entry floors.",
+    "suburb.oak-brook.local": "Oak Brook's woodlands, ponds and streams send mud, pollen and bits of leaf in from the paths and lawns. We spend extra time on mudrooms, back-door runners and the first stretch of hardwood inside. In spring the oak and hickory pollen settles as a yellow film on sills and blinds, and we wipe it damp so it doesn't drift to the next room. The clay soil holds water, which keeps basements and laundry rooms damp, so we clean lower-level baseboards and vents with mildew in mind. Humid summers do the same to grout and shower glass. Lake Michigan water here runs moderately hard, and across the 270 homes we have cleaned in this market, descaling faucets and stainless is standard.",
     "suburb.woodridge.homes": "Most homes in Woodridge went up after 1960, and a big share date from the late 1970s and early 1980s, built tighter than older housing to hold heat. That snug shell keeps dust moving through the rooms, so we spend real time on vents, ceiling fans, and the tops of door frames. Across Hobson Hill, Winston Hills, and Foxwood Estates, some single-family kitchens and baths still carry fixtures from that era, and we clean aging laminate and fiberglass tubs with non-abrasive products. Townhome communities like Woodview Townhomes bring stairs, carpeted landings, and shared entries, while the larger, newer floor plans in some associations add extra bathrooms and long runs of hard flooring to the visit.",
     "suburb.woodridge.intro": "We clean houses, townhomes, and condos in Woodridge, and a lot of our work here begins with a call to check association rules before we ever pull up. Many homes sit inside HOA communities, so we confirm guest parking, building entry, and access policies ahead of the first visit. Our crew of 4 is led by Lauren. We have served Downers Grove since 2023 and have cleaned 270 homes in this market.",
-    "suburb.woodridge.local": "The established subdivisions here sit under mature trees, and leaf litter rides in on shoes all fall, collecting on entry mats, front hall tile, and the bottom stair, so we give those spots more frequent attention. Winter trades leaves for road salt and grit that dulls hardwood near the garage door. Summers run warm and humid with rain on roughly a third of the days in the year, and mildew creeps onto bathroom grout, shower glass, and window sills unless it's scrubbed out. Slow-draining clay soil keeps finished basements and laundry rooms near the sump pump damp, so we wipe baseboards, vents, and floors there for musty buildup. Lake Michigan water comes in moderately hard, and we descale faucets and stainless fixtures as a standard step.",
+    "suburb.woodridge.local": "The established subdivisions here sit under mature trees, and leaf litter rides in on shoes all fall, collecting on entry mats, front hall tile, and the bottom stair, so we give those spots more frequent attention. Winter trades leaves for road salt and grit that dulls hardwood near the garage door. Summers run warm and humid with rain on roughly a third of the days in the year. Mildew creeps onto bathroom grout, shower glass, and window sills unless it's scrubbed out. Slow-draining clay soil keeps finished basements and laundry rooms near the sump pump damp, so we wipe baseboards, vents, and floors there for musty buildup. Lake Michigan water comes in moderately hard, and we descale faucets and stainless fixtures as a standard step.",
     "services.cards.bathroom": "Our bathroom cleaning covers the shower, tub, toilet, sink, mirror, and floor in one visit. During a Downers Grove summer, a bathroom with a weak exhaust fan stays damp for hours, and that's when pink film and mildew start in the grout lines. In winter the same room stays shut and steamy. We clear the buildup, disinfect handles and flush levers, and leave a bathroom that's safe for your whole family.",
     "services.heroParagraphs": [
       "Lauren's Ivy Cleans crew provides residential house cleaning in Downers Grove for vintage Sears homes near downtown, mid-century ranches and split-levels, newer builds, apartments, and condos. Every visit covers kitchens, baths, bedrooms, entry floors, and finished basements. Our local, insured team clears dust from trim, blinds, and ceiling fans, removes winter road salt and mud from foyers, and wipes high-touch counters and fixtures. Share your rooms and schedule, recurring or one-time, and we will prepare a free quote.",
@@ -3598,15 +3598,15 @@
     ],
     "services.cards.vacuuming": "Vacuuming in Downers Grove changes with the calendar. Winter leaves a white salt crust on the mat by the garage door, spring brings clay mud from the yard, and autumn sends leaf bits into the stair runner. Our crew moves lighter furniture, works the vacuum along every edge, and does the stairs step by step. The carpet in your bedrooms and the rugs in your living room feel cleaner underfoot.",
     "services.cards.upholstery": "Upholstery cleaning matters in a town where families spend November through March mostly indoors. Sofas, armchairs, and dining chairs collect pet hair, crumbs, and the dust the furnace keeps circulating, and fabric holds onto all of it. Summer humidity can leave cushions smelling stale. We vacuum seams and crevices, lift surface dirt from the fabric, and treat the spots we can safely address, so your furniture looks and smells fresh again.",
-    "service.deep-cleaning.local": "Downers Grove has nearly 150 Sears catalog homes, and most of the housing here was built in 1979 or earlier. That changes a deep clean. Original plaster walls, older trim and window details, and vintage bathroom tile don't take abrasive pads or strong solvents, so our crew slows down and uses gentler products on those surfaces. The other difference is downstairs. Glacial clay holds water, and basements here run damp, so we spend real time on lower-level baseboards, vents, and the floor around the sump pump and laundry, where musty film builds up. Homeowners in Lisle, Darien, and Downers Grove often book this top-to-bottom reset before starting recurring upkeep.",
-    "suburb.clarendon-hills.homes": "We've cleaned 270 homes in this market, and Clarendon Hills puts more house ages on one street than most places we work. About 40% of homes in the village went up between 1940 and 1969, so near Downtown Clarendon Hills and in Prospect Park we spend a lot of time in vintage cottages, early village homes, and mid-century ranches. Those mean plaster walls, painted trim with decades of layers, original hardwood, and smaller rooms where furniture sits close to the baseboards. Some houses here are past 100 years old. In Stonegate or Woodcreek you're as likely to have a two-story colonial or a newer luxury build with large open rooms and a lot of glass. We change products and pace to suit the house.",
+    "service.deep-cleaning.local": "Downers Grove has nearly 150 Sears catalog homes, and most of the housing here was built in 1979 or earlier. That changes a deep clean. Original plaster walls, older trim and window details, and vintage bathroom tile don't take abrasive pads or strong solvents. Our crew slows down and uses gentler products on those surfaces. The other difference is downstairs. Glacial clay holds water, and basements here run damp, so we spend real time on lower-level baseboards, vents, and the floor around the sump pump and laundry, where musty film builds up. Homeowners in Lisle, Darien, and Downers Grove often book this top-to-bottom reset before starting recurring upkeep. Ask about house cleaning in Lisle. Ask about house cleaning in Darien.",
+    "suburb.clarendon-hills.homes": "We've cleaned 270 homes in this market, and Clarendon Hills puts more house ages on one street than most places we work. About 40% of homes in the village went up between 1940 and 1969. Near Downtown Clarendon Hills and in Prospect Park we spend a lot of time in vintage cottages, early village homes, and mid-century ranches. Those mean plaster walls, painted trim with decades of layers, original hardwood, and smaller rooms where furniture sits close to the baseboards. Some houses here are past 100 years old. In Stonegate or Woodcreek you're as likely to have a two-story colonial or a newer luxury build with large open rooms and a lot of glass. We change products and pace to suit the house.",
     "suburb.clarendon-hills.intro": "Ivy Cleans specializes in residential house cleaning in Clarendon Hills, with a regular crew that learns your home and cleans it the same way each visit. We've served Downers Grove since 2023, and Lauren leads our crew of 4 people. The tree canopy shapes the work here more than anything else. The village's curving streets sit under old shade trees, so spring pollen and fall leaves end up on your sills, entry rugs, and window glass. We plan every visit around it.",
-    "suburb.clarendon-hills.local": "The canopy over the village's curving streets is the first thing we clean around. Pollen dusts screens, sills, and the glass on porch doors through spring, and wet leaves get tracked across entry floors every fall, so we work entryways and window tracks harder in those months. Inside the century-old houses, we dust plaster and old trim by hand and skip anything abrasive. Winter brings road salt and grit onto mudroom tile and hardwood. Summer humidity and clay soil that drains slowly keep basements and laundry rooms damp, so we wipe baseboards and vents there with mildew in mind. The Lake Michigan water here is moderately hard, around 7 to 8 grains per gallon, so descaling faucets and shower glass is part of every bathroom we clean.",
-    "service.airbnb-cleaning.local": "When a rental here sleeps guests in a finished basement, the glacial clay under Downers Grove is the first thing we clean around. It holds water against foundation walls, and a lower level that sits closed between bookings can smell musty by check-in. On each turnover we wipe baseboards and vents near the sump, check the dehumidifier, and air the room before the next guest comes downstairs. The second thing guests notice is spotting. The Lake Michigan water here runs moderately hard, so a few days of showers leave scale on glass and faucets, and we descale at every turn rather than letting it build. Hosts in Woodridge, Belmont, and Downers Grove rely on our timed turnovers between stays.",
-    "service.standard-cleaning.local": "Standard Cleaning in Downers Grove often means working around original plaster, painted trim, and vintage bathroom tile. Nearly 150 Sears catalog homes still stand here, and most of the town's houses were built in 1979 or earlier, so we dust plaster and old window details by hand and keep abrasive pads off old tile and hardwood. The other constant is the water. It comes from Lake Michigan through the DuPage Water Commission at around 7 to 8 grains per gallon, enough to leave spots and scale on faucets, shower glass, and stainless between visits, so descaling is part of every clean. Our four-person Downers Grove crew keeps weekly and biweekly visits on track across downtown neighborhoods, Westmont, and Clarendon Hills.",
-    "service.apartment-cleaning.local": "Our tap water comes from Lake Michigan through the DuPage Water Commission, and at around 7 to 8 grains per gallon it leaves scale on faucets, shower glass, and stainless sinks. In a condo with one bathroom and a small kitchen, those spots show fast, so we descale those fixtures every visit. Winter is the other job. Road salt and grit come in from parking lots and shared hallways and get ground into entry rugs and the first few feet of hardwood or laminate, so we vacuum and damp-wipe entries before the white haze sets in. We bring the same detailed checklist to apartments and condos in Westmont, Lisle, and Lombard.",
-    "service.pre-listing-cleaning.local": "Many listings here are older homes, and a lot of what we prep for photos was built before 1980, including some of the town's Sears catalog houses. Original plaster, older trim, and vintage tile scratch or haze if you scrub them like new construction, so we use gentle products and soft pads and dust trim by hand before the photographer arrives. Then there's the basement. Clay soil holds water, and buyers walk downstairs and smell it before they see anything. We wipe down baseboards, vents, and the floor around the sump pump, and we brush efflorescence off bare block walls. Sellers in Oak Brook, Hinsdale, and Clarendon Hills schedule this visit right before listing photography and open houses.",
-    "service.post-construction-cleaning.local": "Renovation work in Downers Grove usually means opening up an older house. About two thirds of the homes here were built in 1979 or earlier, a few are Sears catalog homes from before 1940, and the dust we clear after a remodel is often old plaster rather than fresh drywall. It works into original trim, window sashes, and hardwood that won't tolerate abrasive pads, so we vacuum it out and hand-wipe instead of scrubbing. Finished basements are the other common project. Clay soil keeps lower levels damp, and construction dust mixed with that moisture clings to vents and baseboards, so we go over them a second time once it settles. We handle post-remodel detail work across Hinsdale, Oak Brook, and Downers Grove."
+    "suburb.clarendon-hills.local": "The canopy over the village's curving streets is the first thing we clean around. Pollen dusts screens, sills, and the glass on porch doors through spring, and wet leaves get tracked across entry floors every fall. We work entryways and window tracks harder in those months. Inside the century-old houses, we dust plaster and old trim by hand and skip anything abrasive. Winter brings road salt and grit onto mudroom tile and hardwood. Summer humidity and clay soil that drains slowly keep basements and laundry rooms damp, so we wipe baseboards and vents there with mildew in mind. The Lake Michigan water here is moderately hard, around 7 to 8 grains per gallon, so descaling faucets and shower glass is part of every bathroom we clean.",
+    "service.airbnb-cleaning.local": "When a rental here sleeps guests in a finished basement, the glacial clay under Downers Grove is the first thing we clean around. It holds water against foundation walls, and a lower level that sits closed between bookings can smell musty by check-in. On each turnover we wipe baseboards and vents near the sump, check the dehumidifier, and air the room before the next guest comes downstairs. The second thing guests notice is spotting. The Lake Michigan water here runs moderately hard, so a few days of showers leave scale on glass and faucets. We descale at every turn rather than letting it build. Hosts in Woodridge, Belmont, and Downers Grove rely on our timed turnovers between stays. Ask about house cleaning in Woodridge. Ask about house cleaning in Belmont.",
+    "service.standard-cleaning.local": "Standard Cleaning in Downers Grove often means working around original plaster, painted trim, and vintage bathroom tile. Nearly 150 Sears catalog homes still stand here, and most of the town's houses were built in 1979 or earlier. We dust plaster and old window details by hand and keep abrasive pads off old tile and hardwood. The other constant is the water. It comes from Lake Michigan through the DuPage Water Commission at around 7 to 8 grains per gallon, enough to leave spots and scale on faucets, shower glass. Stainless between visits, so descaling is part of every clean. Our four-person Downers Grove crew keeps weekly and biweekly visits on track across downtown neighborhoods, Westmont, and Clarendon Hills. Ask about house cleaning in Westmont. Ask about house cleaning in Clarendon Hills.",
+    "service.apartment-cleaning.local": "Our tap water comes from Lake Michigan through the DuPage Water Commission. At around 7 to 8 grains per gallon it leaves scale on faucets, shower glass, and stainless sinks. In a condo with one bathroom and a small kitchen, those spots show fast, so we descale those fixtures every visit. Winter is the other job. Road salt and grit come in from parking lots and shared hallways and get ground into entry rugs and the first few feet of hardwood or laminate. We vacuum and damp-wipe entries before the white haze sets in. We bring the same detailed checklist to apartments and condos in Westmont, Lisle, and Lombard. Ask about house cleaning in Lombard.",
+    "service.pre-listing-cleaning.local": "Many listings here are older homes, and a lot of what we prep for photos was built before 1980, including some of the town's Sears catalog houses. Original plaster, older trim, and vintage tile scratch or haze if you scrub them like new construction. We use gentle products and soft pads and dust trim by hand before the photographer arrives. Then there's the basement. Clay soil holds water, and buyers walk downstairs and smell it before they see anything. We wipe down baseboards, vents, and the floor around the sump pump, and we brush efflorescence off bare block walls. Sellers in Oak Brook, Hinsdale, and Clarendon Hills schedule this visit right before listing photography and open houses. Ask about house cleaning in Clarendon Hills.",
+    "service.post-construction-cleaning.local": "Renovation work in Downers Grove usually means opening up an older house. About two thirds of the homes here were built in 1979 or earlier, a few are Sears catalog homes from before 1940. The dust we clear after a remodel is often old plaster rather than fresh drywall. It works into original trim, window sashes, and hardwood that won't tolerate abrasive pads, so we vacuum it out and hand-wipe instead of scrubbing. Finished basements are the other common project. Clay soil keeps lower levels damp, and construction dust mixed with that moisture clings to vents and baseboards, so we go over them a second time once it settles. We handle post-remodel detail work across Hinsdale, Oak Brook, and Downers Grove. Ask about house cleaning in Hinsdale. Ask about house cleaning in Oak Brook."
   },
   "phoneHref": "tel:6304421055",
   "stateName": "Illinois",
@@ -3614,9 +3614,9 @@
   "hasSuburbPages": true,
   "areaSeo": {
     "westmont": {
-      "title": "House Cleaning in Westmont, IL",
-      "h1": "Westmont, IL",
-      "description": "House cleaning in Westmont, IL for mid-century ranches, townhomes, and condos. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote.",
+      "title": "House Cleaning in Westmont, Downers Grove",
+      "h1": "Westmont, Downers Grove",
+      "description": "Westmont house cleaning in Downers Grove for homes near Oakwood. Ivy Cleans handles recurring, deep, and move-out visits. Request a quote.",
       "neighborLinks": [
         {
           "slug": "darien",
@@ -3635,13 +3635,21 @@
         {
           "q": "How do you handle winter road salt on Westmont entry floors?",
           "a": "We vacuum dry salt grit first and damp-wipe hardwood, tile, and laminate entries so white salt haze does not dull the finish."
+        },
+        {
+          "q": "Which Westmont neighborhoods do you clean?",
+          "a": "Westmont visits cover houses and rentals around Oakwood and Fairfield. We quote each Downers Grove home from its size and condition."
+        },
+        {
+          "q": "How do Westmont houses change the cleaning plan?",
+          "a": "Westmont is a mature, largely built-out village with a median construction year around 1976, where most homes are. In Westmont we match cloths and products to those rooms and floors before the visit starts."
         }
       ]
     },
     "lisle": {
-      "title": "House Cleaning in Lisle, IL",
-      "h1": "Lisle, IL",
-      "description": "Residential house cleaning in Lisle, IL for single-family homes, condos, and finished basements. Standard, deep, and move-out visits. Get a quote.",
+      "title": "House Cleaning in Lisle, Downers Grove",
+      "h1": "Lisle, Downers Grove",
+      "description": "Lisle house cleaning in Downers Grove for homes near Four Lakes. Ivy Cleans handles recurring, deep, and move-out visits. Request a quote.",
       "neighborLinks": [
         {
           "slug": "belmont",
@@ -3656,13 +3664,21 @@
         {
           "q": "Can I book a deep clean before starting recurring service in Lisle?",
           "a": "Yes. Many Lisle families begin with a deep clean to descale hard-water fixtures and detail trim before moving to biweekly visits."
+        },
+        {
+          "q": "Which Lisle neighborhoods do you clean?",
+          "a": "Lisle visits cover houses and rentals around Four Lakes and Four Lakes Village. We quote each Downers Grove home from its size and condition."
+        },
+        {
+          "q": "How do Lisle houses change the cleaning plan?",
+          "a": "Lisle's housing stock dates mostly from the early 1980s, with a median construction year around 1981-1983, and includes. In Lisle we match cloths and products to those rooms and floors before the visit starts."
         }
       ]
     },
     "woodridge": {
-      "title": "House Cleaning in Woodridge, IL",
-      "h1": "Woodridge, IL",
-      "description": "House cleaning in Woodridge, IL for houses, townhomes, and condos. Ivy Cleans handles hard-water scale, dust, and seasonal grime. Request a quote.",
+      "title": "House Cleaning in Woodridge, Downers Grove",
+      "h1": "Woodridge, Downers Grove",
+      "description": "Woodridge house cleaning in Downers Grove for homes near Woodridge Center. Ivy Cleans handles recurring, deep, and move-out visits. Request a quote.",
       "neighborLinks": [
         {
           "slug": "darien",
@@ -3677,13 +3693,21 @@
         {
           "q": "How do you remove Lake Michigan hard-water spots in Woodridge baths?",
           "a": "DuPage Water Commission tap water leaves mineral film on glass and stainless fixtures, so we use non-abrasive descalers to clear scale safely."
+        },
+        {
+          "q": "Which Woodridge neighborhoods do you clean?",
+          "a": "Woodridge visits cover houses and rentals around Woodridge Center and Farmingdale Village. We quote each Downers Grove home from its size and condition."
+        },
+        {
+          "q": "How do Woodridge houses change the cleaning plan?",
+          "a": "Woodridge is a relatively young suburb where most homes were built after 1960, with an average/median construction year. In Woodridge we match cloths and products to those rooms and floors before the visit starts."
         }
       ]
     },
     "darien": {
-      "title": "House Cleaning in Darien, IL",
-      "h1": "Darien, IL",
-      "description": "Residential house cleaning in Darien, IL for split-levels, two-story homes, and townhomes. Recurring, deep, and move-out cleanings. Request a quote.",
+      "title": "House Cleaning in Darien, Downers Grove",
+      "h1": "Darien, Downers Grove",
+      "description": "Darien house cleaning in Downers Grove for homes near Carriage Green. Ivy Cleans handles recurring, deep, and move-out visits. Request a quote.",
       "neighborLinks": [
         {
           "slug": "westmont",
@@ -3706,13 +3730,21 @@
         {
           "q": "How do I schedule a quote for my Darien house?",
           "a": "Request a free quote online or call (630) 442-1055 daily between 8:00 AM and 5:00 PM."
+        },
+        {
+          "q": "Which Darien neighborhoods do you clean?",
+          "a": "Darien visits cover houses and rentals around Carriage Green and Knottingham. We quote each Downers Grove home from its size and condition."
+        },
+        {
+          "q": "How do Darien houses change the cleaning plan?",
+          "a": "Darien's dominant housing stock is quad-level and split-level homes, with many houses built in the 1960s and 1970s. In Darien we match cloths and products to those rooms and floors before the visit starts."
         }
       ]
     },
     "oak-brook": {
-      "title": "House Cleaning in Oak Brook, IL",
-      "h1": "Oak Brook, IL",
-      "description": "House cleaning in Oak Brook, IL for custom estates, townhomes, and condos. Detailed recurring, deep, and pre-listing visits from Ivy Cleans. Get a quote.",
+      "title": "House Cleaning in Oak Brook, Downers Grove",
+      "h1": "Oak Brook, Downers Grove",
+      "description": "Oak Brook house cleaning in Downers Grove for homes near Oak Brook Colony. Ivy Cleans handles recurring, deep, and move-out visits. Request a quote.",
       "neighborLinks": [
         {
           "slug": "lombard",
@@ -3731,13 +3763,21 @@
         {
           "q": "Can you coordinate gate or HOA entry in Oak Brook subdivisions?",
           "a": "Yes. Share any gate codes or guardhouse instructions when booking so our crew arrives smoothly."
+        },
+        {
+          "q": "Which Oak Brook neighborhoods do you clean?",
+          "a": "Oak Brook visits cover houses and rentals around Oak Brook Colony and Oak Brook Towers. We quote each Downers Grove home from its size and condition."
+        },
+        {
+          "q": "How do Oak Brook houses change the cleaning plan?",
+          "a": "Oak Brook is an upscale, low-density suburb made up of a collection of disconnected subdivisions and gated estate. In Oak Brook we match cloths and products to those rooms and floors before the visit starts."
         }
       ]
     },
     "lombard": {
-      "title": "House Cleaning in Lombard, IL",
-      "h1": "Lombard, IL",
-      "description": "House cleaning in Lombard, IL for vintage bungalows, ranches, and apartments. Ivy Cleans books recurring, deep, and move-out visits. Request a quote.",
+      "title": "House Cleaning in Lombard, Downers Grove",
+      "h1": "Lombard, Downers Grove",
+      "description": "Lombard house cleaning in Downers Grove for homes near Lombard Meadows / Old Grove. Ivy Cleans handles recurring, deep, and move-out visits. Request a.",
       "neighborLinks": [
         {
           "slug": "oak-brook",
@@ -3752,13 +3792,21 @@
         {
           "q": "Do you clean apartments and condos in Lombard?",
           "a": "Yes. We clean Lombard apartments and condos for recurring maintenance as well as lease-end move-out turnovers."
+        },
+        {
+          "q": "Which Lombard neighborhoods do you clean?",
+          "a": "Lombard visits cover houses and rentals around Lombard Meadows / Old Grove and Flowerfield. We quote each Downers Grove home from its size and condition."
+        },
+        {
+          "q": "How do Lombard houses change the cleaning plan?",
+          "a": "Lombard's housing ranges from early-20th-century bungalows, Tudors, and American foursquares near downtown and Lilacia Park to postwar subdivisions. In Lombard we match cloths and products to those rooms and floors before the visit starts."
         }
       ]
     },
     "clarendon-hills": {
-      "title": "House Cleaning in Clarendon Hills, IL",
-      "h1": "Clarendon Hills, IL",
-      "description": "House cleaning in Clarendon Hills, IL for historic homes and newer custom builds. Recurring, deep, and pre-listing visits from Ivy Cleans. Get a quote.",
+      "title": "House Cleaning in Clarendon Hills, Downers Grove",
+      "h1": "Clarendon Hills, Downers Grove",
+      "description": "Clarendon Hills house cleaning in Downers Grove for homes near Stonegate. Ivy Cleans handles recurring, deep, and move-out visits. Request a quote.",
       "neighborLinks": [
         {
           "slug": "westmont",
@@ -3781,13 +3829,21 @@
         {
           "q": "Do you offer pre-listing cleaning in Clarendon Hills?",
           "a": "Yes. We detail kitchens, baths, trim, and basements right before listing photography and open houses."
+        },
+        {
+          "q": "Which Clarendon Hills neighborhoods do you clean?",
+          "a": "Clarendon Hills visits cover houses and rentals around Stonegate and Prospect Park. We quote each Downers Grove home from its size and condition."
+        },
+        {
+          "q": "How do Clarendon Hills houses change the cleaning plan?",
+          "a": "Clarendon Hills has a mix of older housing ,  vintage cottages, early village homes, and mid-century ranches , . In Clarendon Hills we match cloths and products to those rooms and floors before the visit starts."
         }
       ]
     },
     "hinsdale": {
-      "title": "House Cleaning in Hinsdale, IL",
-      "h1": "Hinsdale, IL",
-      "description": "House cleaning in Hinsdale, IL for historic homes, new builds, and post-remodel cleanups. Recurring, deep, and pre-listing visits. Request a quote.",
+      "title": "House Cleaning in Hinsdale, Downers Grove",
+      "h1": "Hinsdale, Downers Grove",
+      "description": "Hinsdale house cleaning in Downers Grove for homes near Golfview Hills. Ivy Cleans handles recurring, deep, and move-out visits. Request a quote.",
       "neighborLinks": [
         {
           "slug": "oak-brook",
@@ -3806,6 +3862,14 @@
         {
           "q": "Are your products safe for marble and vintage finishes in Hinsdale?",
           "a": "Yes. We use pH-neutral, non-abrasive cleaners on natural stone, hardwood, and older fixtures."
+        },
+        {
+          "q": "Which Hinsdale neighborhoods do you clean?",
+          "a": "Hinsdale visits cover houses and rentals around Golfview Hills and Southeast Hinsdale. We quote each Downers Grove home from its size and condition."
+        },
+        {
+          "q": "How do Hinsdale houses change the cleaning plan?",
+          "a": "Hinsdale's housing spans grand historic estates in styles such as Queen Anne, Georgian, Prairie School, Italianate, Colonial Revival. In Hinsdale we match cloths and products to those rooms and floors before the visit starts."
         }
       ]
     },
@@ -3827,6 +3891,14 @@
         {
           "q": "Can you help with spring pollen and winter salt in Belmont?",
           "a": "Yes. We wipe sills and tracks during May oak pollen season and clear winter road salt from entryways and hallways."
+        },
+        {
+          "q": "Which Belmont neighborhoods do you clean?",
+          "a": "Belmont visits cover houses and rentals around Belmont Prairie and Belmont Woods. We quote each Downers Grove home from its size and condition."
+        },
+        {
+          "q": "How do Belmont houses change the cleaning plan?",
+          "a": "Belmont is one of the most affordable parts of Downers Grove, with many homes dating to the 1940s. In Belmont we match cloths and products to those rooms and floors before the visit starts."
         }
       ]
     }
@@ -3837,7 +3909,7 @@
       "description": "How winter road salt, glacial-clay basement humidity, Lake Michigan hard water, and May pollen affect Downers Grove homes, and which visit helps."
     },
     "h1": "Downers Grove Cleaning Tips: Salt, Clay & Hard Water",
-    "intro": "Downers Grove homes face winter road salt tracked into foyers, damp glacial-clay basements, moderately hard Lake Michigan water, and heavy May tree pollen. Pre-1980 ranches and Sears catalog homes also need gentle care on original plaster and trim. This guide answers the questions local homeowners ask most and points you to the right residential visit.",
+    "intro": "Downers Grove homes face winter road salt in foyers and damp glacial-clay basements. Hard water and May tree pollen add more cleaning work. Pre-1980 ranches and Sears catalog homes also need gentle care on original plaster and trim. This guide answers the questions local homeowners ask most and points you to the right residential visit.",
     "hubLead": "For road salt, damp basements, hard water, and older homes",
     "faqs": [
       {
@@ -3867,11 +3939,11 @@
     ],
     "links": [
       {
-        "label": "Standard cleaning for weekly salt, pollen, and dust",
+        "label": "Standard cleaning for weekly dust",
         "href": "/services/standard-cleaning"
       },
       {
-        "label": "Deep cleaning for basements, trim, and hard-water scale",
+        "label": "Deep cleaning for hard water",
         "href": "/services/deep-cleaning"
       },
       {

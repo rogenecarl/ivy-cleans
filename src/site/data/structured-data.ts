@@ -3,6 +3,16 @@ import { realAddress } from '@/server/content/interpolate'
 import { absoluteHref, cityOrigin } from './seo'
 import type { ServiceEntry } from './services/registry'
 import type { BlogPostRecord } from '@/server/blog/types'
+import {
+  INTRO_VIDEO_DESCRIPTION,
+  INTRO_VIDEO_DURATION,
+  INTRO_VIDEO_EMBED_URL,
+  INTRO_VIDEO_THUMBNAIL,
+  INTRO_VIDEO_TITLE,
+  INTRO_VIDEO_UPLOAD_DATE,
+  INTRO_VIDEO_WATCH_URL,
+} from './intro-video'
+import { isMinneapolis } from './clone-city'
 
 export const BUSINESS_ID = '/#business'
 
@@ -140,6 +150,25 @@ export function serviceJsonLd(c: CityContent, entry: Pick<ServiceEntry, 'name'>)
     areaServed: { '@type': 'City', name: c.city },
     provider: { '@id': businessId(c) },
   }
+}
+
+/** Homepage VideoObject for the shared Ivy Cleans intro video. Minneapolis keeps the clone embed and no VideoObject. */
+export function introVideoJsonLd(c: CityContent): JsonLd | null {
+  if (isMinneapolis(c)) return null
+  const origin = cityOrigin(c)
+  const node: JsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: INTRO_VIDEO_TITLE,
+    description: INTRO_VIDEO_DESCRIPTION,
+    thumbnailUrl: INTRO_VIDEO_THUMBNAIL,
+    uploadDate: INTRO_VIDEO_UPLOAD_DATE,
+    duration: INTRO_VIDEO_DURATION,
+    embedUrl: INTRO_VIDEO_EMBED_URL,
+    contentUrl: INTRO_VIDEO_WATCH_URL,
+  }
+  if (origin) node.url = origin
+  return node
 }
 
 /** FAQPage markup for a rendered FAQ list. Answers stay the same strings the accordion shows. */
