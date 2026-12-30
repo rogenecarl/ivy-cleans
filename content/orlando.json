@@ -2,11 +2,13 @@
   "city": "Orlando",
   "state": "FL",
   "stateName": "Florida",
-  "phone": "346-644-6564",
-  "phoneDisplay": "(346) 644-6564",
-  "phoneHref": "tel:3466446564",
-  "address": "Orlando — address pending",
-  "status": "draft",
+  "phone": "786-460-0225",
+  "phoneDisplay": "(786) 460-0225",
+  "phoneHref": "tel:7864600225",
+  "address": "120 W Robinson St, Orlando, FL 32801",
+  "contactAddress": "120 W Robinson St, Orlando, FL 32801",
+  "domain": "www.ivycleansorlando.com",
+  "status": "live",
   "hasSuburbPages": true,
   "maps": {
     "front": null,
@@ -1181,7 +1183,8 @@
         "A crew of at least two cleaners"
       ],
       "partnerVolumePerWeek": 20
-    }
+    },
+    "servingSince": "2023"
   },
   "guide": {
     "meta": {

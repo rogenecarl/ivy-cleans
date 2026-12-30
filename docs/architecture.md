@@ -34,5 +34,5 @@ Cross-folder imports use `@/…` (and `@content/…` for the JSON indexes in `co
 | A UI piece several console screens share | `src/app/admin/_components/` |
 | A pipeline prompt | `src/server/pipeline/stages/prompts.ts`; update `docs/ai-prompts.md` and run the evals |
 | A database model | `prisma/schema.prisma`, then a `store.ts` in its `src/server/<domain>/` folder — the only file there that imports Prisma |
-| A script | `scripts/checks/` (CI-style, exits 1 on failure), `scripts/ops/` (operator tasks), or `scripts/dev/` (developer tooling) |
+| A script | `scripts/checks/` (CI-style, exits 1 on failure), `scripts/ops/` (operator tasks), or `scripts/dev/` (developer tooling). Content drift and Neon sync live in `scripts/ops/sync-content.mjs` |
 | A test | `tests/unit/<area>/` mirroring the source folder; `tests/integration/` if it touches a real service |
