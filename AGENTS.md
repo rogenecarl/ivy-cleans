@@ -110,7 +110,7 @@ Aliases: `@/*` → `./src/*`, `@content/*` → `./content/*` (both also mapped i
 - Slot reads (`src/server/content/slots.ts`): `s()` / `sl()` throw on a missing slot (the request fails, not the build); `sOpt()` returns undefined. Area and service-local slots are always read with `sOpt` — Minneapolis has no generated area copy and falls back to template.
 - Seven services in `src/site/data/services/registry.ts`; slugs are the client's, stored not derived. Six render through the shared template; move-out is bespoke.
 - Area pages: `src/site/data/suburb.ts` keeps the template skeleton; hero / houseCleaning / benefits read `suburb.<slug>.intro|homes|local`.
-- LocalBusiness JSON-LD and the map embed render only once a city has a real address.
+- LocalBusiness JSON-LD uses a street address only when the city has one. Service-area cities show a city-level map of the city and state.
 
 ---
 

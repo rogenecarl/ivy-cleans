@@ -68,7 +68,7 @@ export function ContactForm({
       </div>
       <p className="text-[0.75rem] text-muted-foreground">
         {serviceArea
-          ? 'This city is a service-area business. Leave the street blank; maps stay hidden.'
+          ? 'This city is a service-area business. Leave the street blank; the site shows a city-level map.'
           : 'Printed on every page and in the booking flow. A city needs a real address before it can be published.'}
       </p>
 
