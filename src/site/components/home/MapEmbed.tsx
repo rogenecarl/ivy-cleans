@@ -1,5 +1,11 @@
 // post-8.css 6455f48: the live iframe (widget 1ca6260), full width, 450px tall, ~0.4rem descender below
-export default function MapEmbed({ mapSrc }: { mapSrc: string | null }) {
+export default function MapEmbed({
+  mapSrc,
+  mapTitle,
+}: {
+  mapSrc: string | null;
+  mapTitle?: string;
+}) {
   return (
     <section className="bg-white">
       <div className="ec">
@@ -15,7 +21,7 @@ export default function MapEmbed({ mapSrc }: { mapSrc: string | null }) {
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Ivy Cleans location on Google Maps"
+              title={mapTitle ?? "Ivy Cleans location on Google Maps"}
               className="block h-[450px] w-full"
             />
           )}

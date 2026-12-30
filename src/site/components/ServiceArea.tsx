@@ -8,6 +8,7 @@ export default function ServiceArea({
   areas,
   bits,
   mapSrc,
+  mapTitle,
   hasSuburbPages,
   heading,
   id,
@@ -16,6 +17,8 @@ export default function ServiceArea({
   areas: Area[];
   bits: TokenSource;
   mapSrc: string | null;
+  /** iframe accessible name; defaults to the Minneapolis clone title. */
+  mapTitle?: string;
   /** False for a city whose suburb pages do not exist — names render unlinked. */
   hasSuburbPages: boolean;
   /** Service pages pass their own h2 and get no eyebrow. */
@@ -60,8 +63,8 @@ export default function ServiceArea({
               <iframe
                 loading="lazy"
                 src={mapSrc}
-                title="Ivy Cleans 5821"
-                aria-label="Ivy Cleans 5821"
+                title={mapTitle ?? "Ivy Cleans 5821"}
+                aria-label={mapTitle ?? "Ivy Cleans 5821"}
                 className="h-[35rem] w-full md:h-[59.5rem]"
               />
             )}

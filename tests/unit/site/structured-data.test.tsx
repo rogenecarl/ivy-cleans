@@ -11,7 +11,12 @@ import { getCity } from '@/server/content/store'
 const minneapolis = await getCity('minneapolis')
 const orlando = await getCity('orlando')
 const houston = await getCity('houston')
-const withAddress = { ...orlando, address: '123 Orange Ave, Orlando, FL 32801', contactAddress: undefined }
+const withAddress = {
+  ...orlando,
+  address: '123 Orange Ave, Orlando, FL 32801',
+  contactAddress: undefined,
+  ops: { ...orlando.ops, cityMap: undefined },
+}
 
 describe('mapSrc', () => {
   it('keeps a stored embed', () => {

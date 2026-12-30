@@ -45,11 +45,13 @@ export default function Locations({
   areas,
   zips,
   mapSrc,
+  mapTitle,
   hasSuburbPages,
 }: {
   areas: Area[];
   zips: string[];
   mapSrc: string | null;
+  mapTitle?: string;
   /** False for a city whose suburb pages do not exist — names render unlinked. */
   hasSuburbPages: boolean;
 }) {
@@ -64,7 +66,7 @@ export default function Locations({
           </h2>
         </div>
       </section>
-      <MapEmbed mapSrc={mapSrc} />
+      <MapEmbed mapSrc={mapSrc} mapTitle={mapTitle} />
       <section className="bg-white">
         <div className="ec flex flex-col">
           <div>

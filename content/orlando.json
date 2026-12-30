@@ -5,8 +5,7 @@
   "phone": "786-460-0225",
   "phoneDisplay": "(786) 460-0225",
   "phoneHref": "tel:7864600225",
-  "address": "120 W Robinson St, Orlando, FL 32801",
-  "contactAddress": "120 W Robinson St, Orlando, FL 32801",
+  "address": "Orlando, FL",
   "domain": "www.ivycleansorlando.com",
   "status": "live",
   "hasSuburbPages": true,
@@ -1184,7 +1183,9 @@
       ],
       "partnerVolumePerWeek": 20
     },
-    "servingSince": "2023"
+    "servingSince": "2023",
+    "serviceAreaBusiness": true,
+    "cityMap": true
   },
   "guide": {
     "meta": {

@@ -65,6 +65,8 @@ export type MarketOps = {
   recruiting?: RecruitingOps
   /** True when this branch has no street address and serves a radius instead. */
   serviceAreaBusiness?: boolean
+  /** True to show a city-level map (city + state, no street pin). Opt-in; other cities stay unchanged. */
+  cityMap?: boolean
 }
 
 export type CityContent = {
