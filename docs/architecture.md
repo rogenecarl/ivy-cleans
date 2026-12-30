@@ -28,6 +28,7 @@ Cross-folder imports use `@/…` (and `@content/…` for the JSON indexes in `co
 | You are adding | Put it in |
 |---|---|
 | A public page | `src/app/(sites)/[city]/(inner)/<page>/page.tsx`; its sections in `src/site/components/<page>/`; its copy in `src/site/data/<page>.ts`; link it from `src/site/data/link-graph.ts` |
+| Homepage video | `src/site/components/IntroVideo.tsx` and `ClickToPlayVideo.tsx`; shared fields in `src/site/data/intro-video.ts`; `VideoObject` from `introVideoJsonLd()` |
 | A console screen | `src/app/admin/(console)/<screen>/` with `page.tsx`, `actions.ts`, and the screen's own components; the section in `src/server/auth/access.ts` |
 | A console action | the screen's `actions.ts`: `'use server'`, then `requireAdmin()` or `requireSession()` as the first line, then one call into `src/server/pipeline/admin-logic/` |
 | Console logic | `src/server/pipeline/admin-logic/<screen>.ts`, exported through its `index.ts` |

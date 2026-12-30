@@ -88,3 +88,20 @@ describe('Orlando climate guide', () => {
     expect(text).not.toMatch(/commercial|office|janitorial/)
   })
 })
+
+describe('live non-Minneapolis cities carry area SEO and a guide', () => {
+  it('stores areaSeo for every researched area on Austin and Orlando', () => {
+    for (const city of [austin, orlando]) {
+      expect(city.guide).toBeTruthy()
+      for (const suburb of city.research.suburbs) {
+        const seo = city.areaSeo?.[suburb.slug]
+        expect(seo, suburb.slug).toBeTruthy()
+        expect(seo!.title.toLowerCase()).toContain(city.city.toLowerCase())
+        expect(seo!.h1.toLowerCase()).toContain(city.city.toLowerCase())
+        expect(seo!.description.length).toBeGreaterThanOrEqual(135)
+        expect(seo!.description.length).toBeLessThanOrEqual(155)
+        expect(seo!.faqs).toHaveLength(4)
+      }
+    }
+  })
+})

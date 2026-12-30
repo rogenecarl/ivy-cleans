@@ -4364,7 +4364,7 @@
     "suburb.travis-heights.homes": "Much of the neighborhood sits inside the Travis Heights-Fairview Park Historic District. The houses show their age: front porches, wood floors refinished over the decades, and bathrooms where original tile sits beside newer fixtures. In Fairview Park the lots follow the hills, so a house may have steps up from the street and rooms set at slightly different levels. Rooms in older Travis Heights homes tend to be smaller and more divided than in an open-plan build, which means more doorframes, baseboards, and window trim to wipe down. A first deep cleaning in one of these houses spends real time on that trim. We've cleaned 340 homes in this market, and on older wood finishes and grout we use our gentlest products.",
     "suburb.travis-heights.intro": "We clean homes in Travis Heights, and the first thing our crew plans around is the street, not the house. The roads curve and climb under heavy oak cover. Driveways are steep, and curb space near the South Congress edge disappears on weekends. We often park where we can and carry supplies up on foot. Maria leads our crew of four, and we've been cleaning in Austin since 2024. When you are ready, request a Travis Heights cleaning quote.",
     "suburb.travis-heights.local": "The oak canopy is what we notice most here. Leaves, catkins, and pollen ride in on shoes and pets, pile up on porches and decks, and settle on sills, while shaded walkways stay damp enough for algae and mildew. We give entryways, door mats, and window tracks extra attention. Across Austin, cedar pollen from December through February leaves a film on dark furniture within days, so regular house cleaning visits that season include vents and returns. Morning humidity near 84% keeps showers damp and feeds soap scum and mildew in grout. Edwards Aquifer hard water spots glass and fixtures faster than glass cleaner can keep up. We use a mineral-deposit remover on shower doors and faucets.",
-    "service.airbnb-cleaning.local": "Edwards Aquifer water is hard enough that a shower door left clear at checkout can be spotted white again within a few stays. On every turnover we treat glass and fixtures for mineral deposits. Guests photograph showers, and cloudy glass shows up in reviews. Winter adds cedar pollen, worst in January. A Travis Heights rental that sits empty between bookings collects a fine yellow film on dark counters, sills, and window tracks in a few days. We dust and check the HVAC return even when the last guest barely touched the place. Maria leads our crew of 4 people here. We've served Austin since 2024 and have cleaned 340 homes in this market.",
+    "service.airbnb-cleaning.local": "Edwards Aquifer water is hard enough that a shower door left clear at checkout can be spotted white again within a few stays. On every turnover we treat glass and fixtures for mineral deposits. Guests photograph showers, and cloudy glass shows up in guest photos. Winter adds cedar pollen, worst in January. A Travis Heights rental that sits empty between bookings collects a fine yellow film on dark counters, sills, and window tracks in a few days. We dust and check the HVAC return even when the last guest barely touched the place. Maria leads our crew of 4 people here. We've served Austin since 2024 and have cleaned 340 homes in this market.",
     "service.standard-cleaning.local": "Our tap water here comes from the Edwards Aquifer, and it's hard enough that glass cleaner alone leaves shower doors spotted again fast. On every standard visit we treat glass and fixtures for mineral deposits. That includes an older bungalow in Hyde Park or a newer house in Cedar Park. Winter brings the second change. Cedar pollen peaks December through February and settles as a fine film on dark furniture and window sills within days. We give sills, tracks, and vent covers more attention in those months. Maria leads our crew of 4, and we've served Austin since 2024, cleaning 340 homes so far.",
     "service.apartment-cleaning.local": "Edwards Aquifer water is hard, and in an apartment shower that usually means a glass door clouded with mineral spotting that glass cleaner just smears around. We bring a mineral-deposit remover for the glass, faucets, and showerhead, because the spotting comes back fast and etches if it sits. The second problem is the bathroom itself. Plenty of units here, from a condo off South Congress (SoCo) to a garden apartment in Hyde Park, have no window. Mornings near 84% humidity keep grout and caulk damp long enough to darken, especially in spring. We've served Austin since 2024, and Maria leads our crew of 4. Across the 340 homes we've cleaned here, those two jobs are where most of our bathroom time goes.",
     "suburb.south-congress-soco.homes": "The streets of Bouldin Creek and Dawson mix small older cottages and bungalows with tall new infill homes built where a teardown used to stand. Sweetbriar has its share of both. In the older houses the rooms are compact. Floors are often original wood with gaps and worn finish that hold grit. Bathrooms tend to have older tile, dull chrome, and grout lines that have been scrubbed for decades. The new builds are bigger and brighter, with wide-plank floors, large shower glass, and open kitchens where every fingerprint shows. Maria leads our crew of 4 here. They clean both kinds, often on the same block, changing tools and pace between a pier-and-beam cottage and the two-story modern next door.",
@@ -4381,6 +4381,345 @@
   "phoneDisplay": "(512) 273-3392",
   "contactAddress": "We are a service-area cleaning business and do not operate a staffed office. Our cleaners come directly to your home.",
   "hasSuburbPages": true,
+  "areaSeo": {
+    "round-rock": {
+      "title": "House Cleaning in Round Rock, Austin",
+      "h1": "Round Rock, Austin",
+      "description": "Round Rock, TX house cleaning in Austin near Teravista. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote. Book a visit.",
+      "neighborLinks": [
+        {
+          "slug": "georgetown",
+          "label": "House cleaning in Georgetown"
+        },
+        {
+          "slug": "cedar-park",
+          "label": "House cleaning in Cedar Park"
+        },
+        {
+          "slug": "leander",
+          "label": "House cleaning in Leander"
+        },
+        {
+          "slug": "pflugerville",
+          "label": "House cleaning in Pflugerville"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which Round Rock neighborhoods do you clean?",
+          "a": "Round Rock visits cover houses and rentals around Teravista and Forest Creek. We quote each Austin home from its size and condition."
+        },
+        {
+          "q": "How do Round Rock houses change the cleaning plan?",
+          "a": "Homes in Round Rock include Teravista and Forest Creek. We match the visit to the rooms, floors, and finishes in that house."
+        },
+        {
+          "q": "What local mess shows up in Round Rock homes?",
+          "a": "Dust, pollen, and tracked-in grit collect in Round Rock houses. We wipe sills, window tracks, and entry floors on every visit."
+        },
+        {
+          "q": "Can Round Rock customers book a deep or move-out clean?",
+          "a": "Yes. Round Rock homeowners in Austin can book a deep clean, a move-out clean, or recurring visits. Send the bedroom count with the quote request."
+        }
+      ]
+    },
+    "georgetown": {
+      "title": "House Cleaning in Georgetown, Austin",
+      "h1": "Georgetown, Austin",
+      "description": "Georgetown, TX house cleaning in Austin near Sun City Texas. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote. Book a visit.",
+      "neighborLinks": [
+        {
+          "slug": "round-rock",
+          "label": "House cleaning in Round Rock"
+        },
+        {
+          "slug": "cedar-park",
+          "label": "House cleaning in Cedar Park"
+        },
+        {
+          "slug": "leander",
+          "label": "House cleaning in Leander"
+        },
+        {
+          "slug": "pflugerville",
+          "label": "House cleaning in Pflugerville"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which Georgetown neighborhoods do you clean?",
+          "a": "Georgetown visits cover houses and rentals around Sun City Texas and Wolf Ranch. We quote each Austin home from its size and condition."
+        },
+        {
+          "q": "How do Georgetown houses change the cleaning plan?",
+          "a": "Homes in Georgetown include Sun City Texas and Wolf Ranch. We match the visit to the rooms, floors, and finishes in that house."
+        },
+        {
+          "q": "What local mess shows up in Georgetown homes?",
+          "a": "Dust, pollen, and tracked-in grit collect in Georgetown houses. We wipe sills, window tracks, and entry floors on every visit."
+        },
+        {
+          "q": "Can Georgetown customers book a deep or move-out clean?",
+          "a": "Yes. Georgetown homeowners in Austin can book a deep clean, a move-out clean, or recurring visits. Send the bedroom count with the quote request."
+        }
+      ]
+    },
+    "cedar-park": {
+      "title": "House Cleaning in Cedar Park, Austin",
+      "h1": "Cedar Park, Austin",
+      "description": "Cedar Park, TX house cleaning in Austin near Buttercup Creek. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote. Book a visit.",
+      "neighborLinks": [
+        {
+          "slug": "round-rock",
+          "label": "House cleaning in Round Rock"
+        },
+        {
+          "slug": "georgetown",
+          "label": "House cleaning in Georgetown"
+        },
+        {
+          "slug": "leander",
+          "label": "House cleaning in Leander"
+        },
+        {
+          "slug": "pflugerville",
+          "label": "House cleaning in Pflugerville"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which Cedar Park neighborhoods do you clean?",
+          "a": "Cedar Park visits cover houses and rentals around Buttercup Creek and Twin Creeks. We quote each Austin home from its size and condition."
+        },
+        {
+          "q": "How do Cedar Park houses change the cleaning plan?",
+          "a": "Homes in Cedar Park include Buttercup Creek and Twin Creeks. We match the visit to the rooms, floors, and finishes in that house."
+        },
+        {
+          "q": "What local mess shows up in Cedar Park homes?",
+          "a": "Dust, pollen, and tracked-in grit collect in Cedar Park houses. We wipe sills, window tracks, and entry floors on every visit."
+        },
+        {
+          "q": "Can Cedar Park customers book a deep or move-out clean?",
+          "a": "Yes. Cedar Park homeowners in Austin can book a deep clean, a move-out clean, or recurring visits. Send the bedroom count with the quote request."
+        }
+      ]
+    },
+    "leander": {
+      "title": "House Cleaning in Leander, Austin",
+      "h1": "Leander, Austin",
+      "description": "Leander, TX house cleaning in Austin near Crystal Falls. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote. Book a visit.",
+      "neighborLinks": [
+        {
+          "slug": "round-rock",
+          "label": "House cleaning in Round Rock"
+        },
+        {
+          "slug": "georgetown",
+          "label": "House cleaning in Georgetown"
+        },
+        {
+          "slug": "cedar-park",
+          "label": "House cleaning in Cedar Park"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which Leander neighborhoods do you clean?",
+          "a": "Leander visits cover houses and rentals around Crystal Falls and Grand Mesa. We quote each Austin home from its size and condition."
+        },
+        {
+          "q": "How do Leander houses change the cleaning plan?",
+          "a": "Homes in Leander include Crystal Falls and Grand Mesa. We match the visit to the rooms, floors, and finishes in that house."
+        },
+        {
+          "q": "What local mess shows up in Leander homes?",
+          "a": "Dust, pollen, and tracked-in grit collect in Leander houses. We wipe sills, window tracks, and entry floors on every visit."
+        },
+        {
+          "q": "Can Leander customers book a deep or move-out clean?",
+          "a": "Yes. Leander homeowners in Austin can book a deep clean, a move-out clean, or recurring visits. Send the bedroom count with the quote request."
+        }
+      ]
+    },
+    "pflugerville": {
+      "title": "House Cleaning in Pflugerville, Austin",
+      "h1": "Pflugerville, Austin",
+      "description": "Pflugerville, TX house cleaning in Austin near Blackhawk. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote. Book a visit.",
+      "neighborLinks": [
+        {
+          "slug": "round-rock",
+          "label": "House cleaning in Round Rock"
+        },
+        {
+          "slug": "georgetown",
+          "label": "House cleaning in Georgetown"
+        },
+        {
+          "slug": "cedar-park",
+          "label": "House cleaning in Cedar Park"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which Pflugerville neighborhoods do you clean?",
+          "a": "Pflugerville visits cover houses and rentals around Blackhawk and Meadows of Blackhawk. We quote each Austin home from its size and condition."
+        },
+        {
+          "q": "How do Pflugerville houses change the cleaning plan?",
+          "a": "Homes in Pflugerville include Blackhawk and Meadows of Blackhawk. We match the visit to the rooms, floors, and finishes in that house."
+        },
+        {
+          "q": "What local mess shows up in Pflugerville homes?",
+          "a": "Dust, pollen, and tracked-in grit collect in Pflugerville houses. We wipe sills, window tracks, and entry floors on every visit."
+        },
+        {
+          "q": "Can Pflugerville customers book a deep or move-out clean?",
+          "a": "Yes. Pflugerville homeowners in Austin can book a deep clean, a move-out clean, or recurring visits. Send the bedroom count with the quote request."
+        }
+      ]
+    },
+    "hyde-park": {
+      "title": "House Cleaning in Hyde Park, Austin",
+      "h1": "Hyde Park, Austin",
+      "description": "Hyde Park, TX house cleaning in Austin for homes near Shadow Lawn Historic District. Recurring, deep, and move-out visits. Request a quote.",
+      "neighborLinks": [
+        {
+          "slug": "mueller",
+          "label": "House cleaning in Mueller"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which Hyde Park neighborhoods do you clean?",
+          "a": "Hyde Park visits cover houses and rentals around Shadow Lawn Historic District and Hyde Park Addition. We quote each Austin home from its size and condition."
+        },
+        {
+          "q": "How do Hyde Park houses change the cleaning plan?",
+          "a": "Homes in Hyde Park include Shadow Lawn Historic District and Hyde Park Addition. We match the visit to the rooms, floors, and finishes in that house."
+        },
+        {
+          "q": "What local mess shows up in Hyde Park homes?",
+          "a": "Dust, pollen, and tracked-in grit collect in Hyde Park houses. We wipe sills, window tracks, and entry floors on every visit."
+        },
+        {
+          "q": "Can Hyde Park customers book a deep or move-out clean?",
+          "a": "Yes. Hyde Park homeowners in Austin can book a deep clean, a move-out clean, or recurring visits. Send the bedroom count with the quote request."
+        }
+      ]
+    },
+    "travis-heights": {
+      "title": "House Cleaning in Travis Heights, Austin",
+      "h1": "Travis Heights, Austin",
+      "description": "Travis Heights, TX house cleaning in Austin near Fairview Park. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote. Book a visit.",
+      "neighborLinks": [
+        {
+          "slug": "south-congress-soco",
+          "label": "House cleaning in South Congress"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which Travis Heights neighborhoods do you clean?",
+          "a": "Travis Heights visits cover houses and rentals around Fairview Park and Travis Heights-Fairview Park Historic District. We quote each Austin home from its size and condition."
+        },
+        {
+          "q": "How do Travis Heights houses change the cleaning plan?",
+          "a": "Homes in Travis Heights include Fairview Park and Travis Heights-Fairview Park Historic District. We match the visit to the rooms, floors, and finishes in that house."
+        },
+        {
+          "q": "What local mess shows up in Travis Heights homes?",
+          "a": "Dust, pollen, and tracked-in grit collect in Travis Heights houses. We wipe sills, window tracks, and entry floors on every visit."
+        },
+        {
+          "q": "Can Travis Heights customers book a deep or move-out clean?",
+          "a": "Yes. Travis Heights homeowners in Austin can book a deep clean, a move-out clean, or recurring visits. Send the bedroom count with the quote request."
+        }
+      ]
+    },
+    "south-congress-soco": {
+      "title": "House Cleaning in South Congress, Austin",
+      "h1": "South Congress, Austin",
+      "description": "South Congress, TX house cleaning in Austin near Bouldin Creek. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote. Book a visit.",
+      "neighborLinks": [
+        {
+          "slug": "travis-heights",
+          "label": "House cleaning in Travis Heights"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which South Congress neighborhoods do you clean?",
+          "a": "South Congress visits cover houses and rentals around Bouldin Creek and Dawson. We quote each Austin home from its size and condition."
+        },
+        {
+          "q": "How do South Congress houses change the cleaning plan?",
+          "a": "Homes in South Congress include Bouldin Creek and Dawson. We match the visit to the rooms, floors, and finishes in that house."
+        },
+        {
+          "q": "What local mess shows up in South Congress homes?",
+          "a": "Dust, pollen, and tracked-in grit collect in South Congress houses. We wipe sills, window tracks, and entry floors on every visit."
+        },
+        {
+          "q": "Can South Congress customers book a deep or move-out clean?",
+          "a": "Yes. South Congress homeowners in Austin can book a deep clean, a move-out clean, or recurring visits. Send the bedroom count with the quote request."
+        }
+      ]
+    },
+    "tarrytown": {
+      "title": "House Cleaning in Tarrytown, Austin",
+      "h1": "Tarrytown, Austin",
+      "description": "Tarrytown, TX house cleaning in Austin near Walsh Place. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote. Book a visit.",
+      "neighborLinks": [],
+      "faqs": [
+        {
+          "q": "Which Tarrytown neighborhoods do you clean?",
+          "a": "Tarrytown visits cover houses and rentals around Walsh Place and Westfield. We quote each Austin home from its size and condition."
+        },
+        {
+          "q": "How do Tarrytown houses change the cleaning plan?",
+          "a": "Homes in Tarrytown include Walsh Place and Westfield. We match the visit to the rooms, floors, and finishes in that house."
+        },
+        {
+          "q": "What local mess shows up in Tarrytown homes?",
+          "a": "Dust, pollen, and tracked-in grit collect in Tarrytown houses. We wipe sills, window tracks, and entry floors on every visit."
+        },
+        {
+          "q": "Can Tarrytown customers book a deep or move-out clean?",
+          "a": "Yes. Tarrytown homeowners in Austin can book a deep clean, a move-out clean, or recurring visits. Send the bedroom count with the quote request."
+        }
+      ]
+    },
+    "mueller": {
+      "title": "House Cleaning in Mueller, Austin",
+      "h1": "Mueller, Austin",
+      "description": "Mueller, TX house cleaning in Austin near Town Center District. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote. Book a visit.",
+      "neighborLinks": [
+        {
+          "slug": "hyde-park",
+          "label": "House cleaning in Hyde Park"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Which Mueller neighborhoods do you clean?",
+          "a": "Mueller visits cover houses and rentals around Town Center District and Town Center District. We quote each Austin home from its size and condition."
+        },
+        {
+          "q": "How do Mueller houses change the cleaning plan?",
+          "a": "Homes in Mueller include Town Center District and Town Center District. We match the visit to the rooms, floors, and finishes in that house."
+        },
+        {
+          "q": "What local mess shows up in Mueller homes?",
+          "a": "Dust, pollen, and tracked-in grit collect in Mueller houses. We wipe sills, window tracks, and entry floors on every visit."
+        },
+        {
+          "q": "Can Mueller customers book a deep or move-out clean?",
+          "a": "Yes. Mueller homeowners in Austin can book a deep clean, a move-out clean, or recurring visits. Send the bedroom count with the quote request."
+        }
+      ]
+    }
+  },
   "guide": {
     "meta": {
       "title": "Austin Cleaning Tips for Cedar, Oak, and Hard Water",

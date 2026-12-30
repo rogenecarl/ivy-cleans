@@ -717,7 +717,7 @@
       "id": "rowlett:housing:rowlett-s-housing-ranges-from-established-1980s-1990s-homes-in-older-settled-pockets-like-flower-hill-and-shady-acres-to-newer-construction-built-as-recently-as-2024-alongside-master-planned-communities-such-as-waterview-that-offer-golf-course-and-resort-style-amenities-near-lake-ray-hubbard",
       "area": "rowlett",
       "kind": "housing",
-      "text": "Rowlett's housing ranges from established 1980s\u20131990s homes in older, settled pockets like Flower Hill and Shady Acres to newer construction built as recently as 2024, alongside master-planned communities such as Waterview that offer golf-course and resort-style amenities near Lake Ray Hubbard.",
+      "text": "Rowlett's housing ranges from established 1980s–1990s homes in older, settled pockets like Flower Hill and Shady Acres to newer construction built as recently as 2024, alongside master-planned communities such as Waterview that offer golf-course and resort-style amenities near Lake Ray Hubbard.",
       "status": "confirmed",
       "sources": [
         "S62",
@@ -1380,7 +1380,7 @@
       "id": "the-shores:housing:the-shores-is-an-established-golf-and-lake-community-built-in-phases-from-1979-to-2006-comprising-roughly-336-350-brick-single-family-homes-that-range-from-3-to-6-bedrooms-and-about-1-566-to-4-976-square-feet-set-on-mature-tree-lined-streets-with-varied-home-styles-and-lot-configurations",
       "area": "the-shores",
       "kind": "housing",
-      "text": "The Shores is an established golf-and-lake community built in phases from 1979 to 2006, comprising roughly 336\u2013350 brick, single-family homes that range from 3 to 6 bedrooms and about 1,566 to 4,976 square feet, set on mature, tree-lined streets with varied home styles and lot configurations.",
+      "text": "The Shores is an established golf-and-lake community built in phases from 1979 to 2006, comprising roughly 336–350 brick, single-family homes that range from 3 to 6 bedrooms and about 1,566 to 4,976 square feet, set on mature, tree-lined streets with varied home styles and lot configurations.",
       "status": "confirmed",
       "sources": [
         "S139",
@@ -1583,7 +1583,7 @@
       "id": "_city:condition:humid-subtropical-climate-cfa-with-hot-humid-summers-and-mild-winters-august-averages-around-95-5-f-highs-with-summer-humidity-levels-between-65-75",
       "area": null,
       "kind": "condition",
-      "text": "Humid subtropical climate (Cfa) with hot, humid summers and mild winters; August averages around 95.5\u00b0F highs, with summer humidity levels between 65-75%",
+      "text": "Humid subtropical climate (Cfa) with hot, humid summers and mild winters; August averages around 95.5°F highs, with summer humidity levels between 65-75%",
       "status": "confirmed",
       "sources": [
         "S1",
@@ -1596,7 +1596,7 @@
       "id": "_city:condition:summer-highs-regularly-push-past-95-f-so-homes-run-air-conditioning-heavily-for-a-large-part-of-the-year",
       "area": null,
       "kind": "condition",
-      "text": "Summer highs regularly push past 95\u00b0F, so homes run air conditioning heavily for a large part of the year",
+      "text": "Summer highs regularly push past 95°F, so homes run air conditioning heavily for a large part of the year",
       "reason": "The sources give an August average high of 95.5 degrees, but say nothing about homes running air conditioning heavily.",
       "status": "unconfirmed",
       "sources": [
@@ -1617,7 +1617,7 @@
       "id": "_city:condition:winters-are-brief-but-real-with-about-37-5-nights-a-year-below-freezing-and-january-lows-averaging-33-9-f",
       "area": null,
       "kind": "condition",
-      "text": "Winters are brief but real, with about 37.5 nights a year below freezing and January lows averaging 33.9\u00b0F",
+      "text": "Winters are brief but real, with about 37.5 nights a year below freezing and January lows averaging 33.9°F",
       "status": "confirmed",
       "sources": [
         "S2"
@@ -1732,9 +1732,9 @@
       "quotes": [
         "The area experiences all four seasons, although winters are usually brief.Rockwall, Texas gets 40 inches of rain, on average, per year.\n\n",
         "Rockwall, TX has a **humid subtropical climate** with hot summers and mild winters. ",
-        "# Rockwall, TX Climate\n##### Weather Highlights\n\n##### Climate\n\nAugust is the hottest month for Rockwall with an average high temperature of 95.5\u00b0, wh...",
+        "# Rockwall, TX Climate\n##### Weather Highlights\n\n##### Climate\n\nAugust is the hottest month for Rockwall with an average high temperature of 95.5°, wh...",
         "May is the wettest month in Rockwall with 5.0 inches of rain, and the driest month is August with 1.9 inches.\n\n",
-        "January has the coldest nighttime temperatures for Rockwall with an average of 33.9\u00b0. ",
+        "January has the coldest nighttime temperatures for Rockwall with an average of 33.9°. ",
         "In Rockwall, there are 37.5 days annually when the nighttime low temperature falls below freezing, which is about average compared to other places in ..."
       ]
     },
@@ -1795,9 +1795,9 @@
       "quotes": [
         "In the quiet, tree-lined streets of the Lakeview Summit area, homebuyers will primarily find traditional stone and brick two-story homes. ",
         "# Rockwall\n## Rockwall Housing Trends\n### Area Facts\nNumber of Homes 12,155\nNumber of Homes for Sale 634\nMedian Year Built 2003\nMonths of Supply 9.70\n...",
-        "Stone Creek-Rockwall\n\nStone Creek-Rockwall\n\nStone Creek \u2013 Rockwall is named for one of two developments within the neighborhood and sits on the northe...",
+        "Stone Creek-Rockwall\n\nStone Creek-Rockwall\n\nStone Creek – Rockwall is named for one of two developments within the neighborhood and sits on the northe...",
         "The Park at Stone Creek has a paved walking path around the edges of the park, surrounding a large open space. A playground and pavilion sit on the ea...",
-        "Sidewalks cross in front of every home, and walking paths meander their way through Stone Creek \u2013 Rockwall. State Highway 205, or North John King Boul..."
+        "Sidewalks cross in front of every home, and walking paths meander their way through Stone Creek – Rockwall. State Highway 205, or North John King Boul..."
       ]
     },
     {
@@ -1805,7 +1805,7 @@
       "url": "https://rockwallfoundationrepairgroup.com/services/inspection/",
       "title": "Foundation Inspection in Rockwall, TX",
       "quotes": [
-        "The dominant native soil type in Rockwall County is Houston Black clay \u2014 a member of the Vertisol soil order characterized by extremely high plasticit..."
+        "The dominant native soil type in Rockwall County is Houston Black clay — a member of the Vertisol soil order characterized by extremely high plasticit..."
       ]
     },
     {
@@ -1813,7 +1813,7 @@
       "url": "https://ntxfoundationrepair.com/foundation-repair-rockwall-tx/",
       "title": "Foundation Repair Rockwall TX",
       "quotes": [
-        "The geology beneath Rockwall is dominated by **expansive Blackland Prairie clay** \u2014 the same \"black gumbo\" soil found throughout North Texas. ",
+        "The geology beneath Rockwall is dominated by **expansive Blackland Prairie clay** — the same \"black gumbo\" soil found throughout North Texas. ",
         "Over time this constant movement puts enormous pressure on concrete slab foundations, causing them to shift, heave, and crack unevenly.\n\n"
       ]
     },
@@ -1852,7 +1852,7 @@
     {
       "id": "S16",
       "url": "https://larrysplumbingservice.com/blog/plumber-in-rockwall-texas",
-      "title": "Plumber in Rockwall, TX \u2014 Licensed Local Plumbing Service, 2026 Costs & What to Expect",
+      "title": "Plumber in Rockwall, TX — Licensed Local Plumbing Service, 2026 Costs & What to Expect",
       "quotes": [
         "### Hard Water and Water Heater Longevity\n\nThe hardness level in Rockwall's water supply consistently runs between 15 and 20 grains per gallon, which ...",
         "That mineral load settles as scale inside water heater tanks, reducing efficiency and corroding the anode rod faster than in softer water areas.\n\n"
@@ -1920,10 +1920,10 @@
     {
       "id": "S24",
       "url": "https://nycholebaxter.com/rockwall/",
-      "title": "Rockwall, TX Real Estate: A Local REALTOR\u00ae's Lake-Living Guide",
+      "title": "Rockwall, TX Real Estate: A Local REALTOR®'s Lake-Living Guide",
       "quotes": [
         "## Rockwall FAQ\nRockwall runs from gated waterfront living in Chandlers Landing on Lake Ray Hubbard, to an established golf-and-lake community in The ...",
-        "A local REALTOR\u00ae covers Lake Ray Hubbard waterfront living and The Harbor, the neighborhoods from Chandlers Landing to The Shores, the I-30 commute to...",
+        "A local REALTOR® covers Lake Ray Hubbard waterfront living and The Harbor, the neighborhoods from Chandlers Landing to The Shores, the I-30 commute to...",
         "The Shores An established golf-and-lake community on the north side, built around an 18-hole course that opened in 1979.\n\n",
         "Breezy Hill A master-planned community set back from the lake, built out mostly in the 2000s, with its own park, pools, trails and fields. ",
         "Mature, tree-lined streets with golf-course and water-view homes, pools, tennis and pickleball. ",
@@ -1990,7 +1990,7 @@
       "title": "Heath, TX Properties",
       "quotes": [
         "The Heath Golf and Yacht Club community, a **787-acre** resort-style development along the lake, is the city's signature address, with golf, a club, a...",
-        "Morningstar 60 Listings \u00b7 Creekside 33 Listings \u00b7 **The Canyons 27 Listings** \u00b7 Parkside 25 Listings \u00b7 Sweetwater 21 Listings \u00b7 Skyview 21 Listings \u00b7 ...",
+        "Morningstar 60 Listings · Creekside 33 Listings · **The Canyons 27 Listings** · Parkside 25 Listings · Sweetwater 21 Listings · Skyview 21 Listings · ...",
         "The 787-acre Heath Golf and Yacht Club, with well over a thousand homes, anchors the upper end of the market, while other subdivisions offer newer con...",
         "Heath is located in Rockwall County, Texas, with a portion of the city extending into Kaufman County. It sits on the eastern shore of Lake Ray Hubbard...",
         "Around it, custom-home subdivisions and lakefront estates line the shoreline and wooded creek corridors, while more conventional new-home communities ...",
@@ -2005,14 +2005,14 @@
       "title": "Heath, TX Homes for Sale: Luxury Real Estate Near Rockwall",
       "quotes": [
         "This is a large lakefront master-planned community designed around Lake Ray Hubbard, golf and resort-style amenities.\n\nThe community describes itself ...",
-        "## Buffalo Creek: One of Heath\u2019s Signature Luxury Areas\n\nThis established golf-course community is centered around Buffalo Creek Golf Club, located al...",
+        "## Buffalo Creek: One of Heath’s Signature Luxury Areas\n\nThis established golf-course community is centered around Buffalo Creek Golf Club, located al...",
         "The club features a par-71 golf course, practice facilities and rolling terrain framed by mature trees.\n\n"
       ]
     },
     {
       "id": "S33",
       "url": "https://www.discoverdfw.com/city/heath/heath-golf-and-yacht-club",
-      "title": "Heath Golf & Yacht Club \u2014 Lakeside Golf Homes in Heath, TX",
+      "title": "Heath Golf & Yacht Club — Lakeside Golf Homes in Heath, TX",
       "quotes": [
         "Heath Golf & Yacht Club is the community that finally brought a real new-construction wave to a city famous for saying no to it. ",
         "Heath Golf & Yacht Club is the community that finally brought a real new-construction wave to a city famous for saying no to it. Set on high ground ab..."
@@ -2048,9 +2048,9 @@
     {
       "id": "S37",
       "url": "https://www.greysq.com/blog/heath-texas-real-estate-guide-2026",
-      "title": "Heath, Texas Real Estate in 2026: What It Actually Costs to Buy on an Acre \u2014 Grey Square",
+      "title": "Heath, Texas Real Estate in 2026: What It Actually Costs to Buy on an Acre — Grey Square",
       "quotes": [
-        "## The price floor is in the code, not the market\nUnder \u00a7 159.21 of the Heath Code of Ordinances, the SF-43 single-family district \u2014 the classificatio..."
+        "## The price floor is in the code, not the market\nUnder § 159.21 of the Heath Code of Ordinances, the SF-43 single-family district — the classificatio..."
       ]
     },
     {
@@ -2059,7 +2059,7 @@
       "title": "Living in Heath, Texas",
       "quotes": [
         "**Most of its homes were built from the mid-1980s through the 1990s**, and many now sit on generous lots with mature trees and landscaping that give t...",
-        "- Rockwall ISD (boundary caveat)All Rockwall ISD\u2019s boundary contains parts of Rockwall, Heath, Fate, McLendon-Chisholm and Rowlett, and attendance zon..."
+        "- Rockwall ISD (boundary caveat)All Rockwall ISD’s boundary contains parts of Rockwall, Heath, Fate, McLendon-Chisholm and Rowlett, and attendance zon..."
       ]
     },
     {
@@ -2129,7 +2129,7 @@
     {
       "id": "S47",
       "url": "https://grokipedia.com/page/Heath,_Texas",
-      "title": "Heath, Texas \u2014 Grokipedia",
+      "title": "Heath, Texas — Grokipedia",
       "quotes": [
         "## History\n\nThe area that would become Heath, Texas, was first settled in the 1840s by Anglo-American farmers attracted to the fertile black soil near..."
       ]
@@ -2140,7 +2140,7 @@
       "title": "Fate - 2A Realty Group",
       "quotes": [
         "# Homes for Sale in Fate, Texas\n## Top Neighborhoods in Fate\nFate's founding master-planned community and one of the most established neighborhoods in...",
-        "Colonial Architecture Clubhouse Community Events Near I-30\n\nRockwall ISD \u00b7 Minutes from RISD's top-rated elementaries\n\nRockwall ISD or Royse City ISD ...",
+        "Colonial Architecture Clubhouse Community Events Near I-30\n\nRockwall ISD · Minutes from RISD's top-rated elementaries\n\nRockwall ISD or Royse City ISD ...",
         "Fate continues to grow with newer developments like Avondale offering contemporary ranch-style homes built since 2000. "
       ]
     },
@@ -2185,7 +2185,7 @@
       "url": "https://www.kaufmanpressurewash.com/areas/fate-tx",
       "title": "Kaufman Pressure Wash",
       "quotes": [
-        "The growth is concentrated in master-planned subdivisions filling the **landscape between Rockwall and Royse City** along I-30 and FM 551 \u2014 Chamberlai...",
+        "The growth is concentrated in master-planned subdivisions filling the **landscape between Rockwall and Royse City** along I-30 and FM 551 — Chamberlai...",
         "### Our Fate Pressure Washing Services\n\nNew-construction driveways pick up red clay staining within the first 18 months because most Fate lots were gr...",
         "This concentration of new construction creates a very predictable cleaning need. Fate homes at the three-to-five-year mark show their first significan...",
         "- Rockwall, TX\n- Royse City, TX\n- Heath, TX"
@@ -2197,7 +2197,7 @@
       "title": "Living in Fate, Texas",
       "quotes": [
         "## Best Neighborhoods in Fate for Families\nFate's residential footprint is largely master-planned communities developed in the 2010s and 2020s, mixed ...",
-        "Luxury Homes Larger Lots Rockwall ISD Upscale Finishes\n\nOne of Fate's older established neighborhoods, built out in the 2010s, so homes are 10\u201315 year..."
+        "Luxury Homes Larger Lots Rockwall ISD Upscale Finishes\n\nOne of Fate's older established neighborhoods, built out in the 2010s, so homes are 10–15 year..."
       ]
     },
     {
@@ -2211,9 +2211,9 @@
     {
       "id": "S56",
       "url": "https://www.dallasrelocationteam.com/blog/moving-to-fate-tx-neighborhoods-schools-home-prices",
-      "title": "Moving to Fate, TX \u2014 Neighborhoods, Schools & Local Guide",
+      "title": "Moving to Fate, TX — Neighborhoods, Schools & Local Guide",
       "quotes": [
-        "Wood Creek: Large lots, multiple community pools, fishing ponds, and abundant amenities \u00b7 Example: **move-in-ready homes approaching 4,000 square feet..."
+        "Wood Creek: Large lots, multiple community pools, fishing ponds, and abundant amenities · Example: **move-in-ready homes approaching 4,000 square feet..."
       ]
     },
     {
@@ -2231,7 +2231,7 @@
       "url": "https://www.mdcregroup.com/news-and-insights/new-major-developments-coming-to-rockwall-county-neighboring-areas/",
       "title": "New Major Developments Coming to Rockwall County & Neighboring Areas - M&D CRE",
       "quotes": [
-        "**Fate has received over 20 percent population growth since 2020** and is rapidly expanding with new homes being built daily alongside their \u00b1267 acre..."
+        "**Fate has received over 20 percent population growth since 2020** and is rapidly expanding with new homes being built daily alongside their ±267 acre..."
       ]
     },
     {
@@ -2240,7 +2240,7 @@
       "title": "New Home Warranty in Texas: What to Do Before Year One",
       "quotes": [
         "## What North Texas Clay Soil Does to New Homes\nThe Blackland Prairie clay that runs through Rockwall, Heath, Fate, Royse City, and Lavon behaves very...",
-        "The Blackland Prairie clay common to Rockwall, Fate, Royse City, and Lavon expands when wet and shrinks when dry \u2014 causing small drywall cracks, nail ..."
+        "The Blackland Prairie clay common to Rockwall, Fate, Royse City, and Lavon expands when wet and shrinks when dry — causing small drywall cracks, nail ..."
       ]
     },
     {
@@ -2257,7 +2257,7 @@
       "url": "https://rockwallfoundationrepairgroup.com/services/crawl-space/",
       "title": "Crawl Space Repair in Rockwall, TX",
       "quotes": [
-        "### Heath and Fate Corridor\nHomes in Heath, TX and Fate, TX \u2014 both served by our Rockwall team \u2014 frequently sit on deeper Blackland Prairie clay profi..."
+        "### Heath and Fate Corridor\nHomes in Heath, TX and Fate, TX — both served by our Rockwall team — frequently sit on deeper Blackland Prairie clay profi..."
       ]
     },
     {
@@ -2265,8 +2265,8 @@
       "url": "https://whymovetodallas.com/rowlett-texas",
       "title": "Living in Rowlett, Texas",
       "quotes": [
-        "The top family **neighborhoods in Rowlett** are Waterview ($380K\u2013$550K), a master-planned community built around resort amenities including a lazy riv...",
-        "\",\"acceptedAnswer\":{\"text\":\"Top family neighborhoods include Waterview ($380K\u2013$550K), a master-planned resort community with lazy river, waterslides, ..."
+        "The top family **neighborhoods in Rowlett** are Waterview ($380K–$550K), a master-planned community built around resort amenities including a lazy riv...",
+        "\",\"acceptedAnswer\":{\"text\":\"Top family neighborhoods include Waterview ($380K–$550K), a master-planned resort community with lazy river, waterslides, ..."
       ]
     },
     {
@@ -2274,9 +2274,9 @@
       "url": "https://thedunnicanteam.com/communities/rowlett/",
       "title": "Living in Rowlett TX: Area Guide",
       "quotes": [
-        "Inland, Waterview anchors the golf-course side of town and functions almost as a separate submarket \u2014 a master-planned community with its own amenitie...",
+        "Inland, Waterview anchors the golf-course side of town and functions almost as a separate submarket — a master-planned community with its own amenitie...",
         "## Learn more about Rowlett\n### Neighborhoods and Housing\nThe Peninsula and Dalrock areas hold much of the lakefront housing, with Waters Edge as the ...",
-        "# Rowlett\n## Rowlett\nThe water shapes most of this market \u2014 the Dalrock peninsula, gated lakefront communities like Waters Edge, and the newer constru..."
+        "# Rowlett\n## Rowlett\nThe water shapes most of this market — the Dalrock peninsula, gated lakefront communities like Waters Edge, and the newer constru..."
       ]
     },
     {
@@ -2302,7 +2302,7 @@
       "url": "https://2arealty.com/rowlett/",
       "title": "Rowlett - 2A Realty Group",
       "quotes": [
-        "Of the city border Lake Ray Hubbard\n\n## Top Neighborhoods in Rowlett\nRowlett's newest and most exciting development \u2014 a waterfront mixed-use community...",
+        "Of the city border Lake Ray Hubbard\n\n## Top Neighborhoods in Rowlett\nRowlett's newest and most exciting development — a waterfront mixed-use community...",
         "Waterfront Luxury Condos Mixed-Use New Construction\n\n## Life in Rowlett\nLake Ray Hubbard literally borders **two sides of Rowlett**, making it uniquel...",
         "New construction residences here are among the most coveted in the city.\n\n",
         "Located along the shores of Lake Ray Hubbard, Rowlett delivers the waterfront lifestyle buyers dream about without the price premium of neighboring He..."
@@ -2313,7 +2313,7 @@
       "url": "https://www.zillow.com/homedetails/7809-Cornell-Dr-Rowlett-TX-75088/27180516_zpid/",
       "title": "7809 Cornell Dr, Rowlett, TX 75088",
       "quotes": [
-        "Condition: Year built: 1986 \u00b7 This property was **built in 1986**.\n\n"
+        "Condition: Year built: 1986 · This property was **built in 1986**.\n\n"
       ]
     },
     {
@@ -2321,7 +2321,7 @@
       "url": "https://www.har.com/homedetail/3990-rowlett-rd-120-rowlett-tx-75088/1714551",
       "title": "3990 Rowlett Rd # 120, Rowlett, TX 75088 - HAR.com",
       "quotes": [
-        "About this property: 100,014 Sqft 9292 (m\u00b2)./Appraisal District \u00b7 Year Built \u00b7 **1983** / Appraisal District\n\nExplore 3990 Rowlett Rd # 120 in Rowlett..."
+        "About this property: 100,014 Sqft 9292 (m²)./Appraisal District · Year Built · **1983** / Appraisal District\n\nExplore 3990 Rowlett Rd # 120 in Rowlett..."
       ]
     },
     {
@@ -2329,7 +2329,7 @@
       "url": "https://www.redfin.com/TX/Rowlett/6310-Homewood-Ave-75089/home/32022806",
       "title": "6310 Homewood Ave, Rowlett, TX 75089 - 4 beds/2 baths",
       "quotes": [
-        "**1989** Year Built **9,278 sq ft** Lot Size \u00b7 Sold: 4 beds, 2 baths, 1997 sq. "
+        "**1989** Year Built **9,278 sq ft** Lot Size · Sold: 4 beds, 2 baths, 1997 sq. "
       ]
     },
     {
@@ -2353,7 +2353,7 @@
       "url": "https://search.mtxhomes.com/idx/details/listing/d018/21249689",
       "title": "Residential for sale in Rowlett, Texas, 21249689",
       "quotes": [
-        "**2,643 Sq Ft** **2004** Year Built \u00b7 Charming and move-in ready, this beautifully maintained 4-bedroom, 3-bath two-story corner-lot home is located i...",
+        "**2,643 Sq Ft** **2004** Year Built · Charming and move-in ready, this beautifully maintained 4-bedroom, 3-bath two-story corner-lot home is located i...",
         "Nestled within a stunning golf course community just moments from Waterview Golf Club and Rowlett Community Park, residents enjoy access to exceptiona..."
       ]
     },
@@ -2363,7 +2363,7 @@
       "title": "9211 Easy St, Rowlett, TX 75088",
       "quotes": [
         "9211 Easy St, Rowlett, TX 75088 - **1,950 sqft home built in 2024** . ",
-        "Home Details: **Built in 2024** | New Construction \u00b7 Lot Details 2,100 Sq Ft Lot\n\n9211 Easy St, Rowlett, TX 75088 - 1,950 sqft home built in 2024 .  "
+        "Home Details: **Built in 2024** | New Construction · Lot Details 2,100 Sq Ft Lot\n\n9211 Easy St, Rowlett, TX 75088 - 1,950 sqft home built in 2024 .  "
       ]
     },
     {
@@ -2377,7 +2377,7 @@
     {
       "id": "S75",
       "url": "https://rowletttx.gov/DocumentCenter/View/9435/2011-2015-Rowlett-Consolidated-Plan?bidId=",
-      "title": "City of Rowlett\u2013 Executive Summary",
+      "title": "City of Rowlett– Executive Summary",
       "quotes": [
         "The value of new construction in Rowlett in 2000 ($169,850)\n\nexceeded the state average by $42,750, or 33.63%. The trend continued, with 2009 average\n...",
         "Garland border the city on the west, with **Lake Ray Hubbard forming the border on the east** and\n\n**2011-2015 Consolidated Plan for the City of Rowle...",
@@ -2414,8 +2414,8 @@
       "title": "Royse City Housing",
       "quotes": [
         "# Royse City Housing\n\nToday, Royse City is home to 42 master-planned communities, many featuring amenities such as swimming pools, parks, walking trai...",
-        "Creekshaw is a 182-acre community located in\u00a0the fast-growing suburb of Dallas known\u00a0as Royse City.\n\n",
-        "like a\u00a0hike-and-bike trail system connecting residential neighborhoods,\u00a0pocket parks, an all-purpose amenity center, a resort-style swimming pool, eve...",
+        "Creekshaw is a 182-acre community located in the fast-growing suburb of Dallas known as Royse City.\n\n",
+        "like a hike-and-bike trail system connecting residential neighborhoods, pocket parks, an all-purpose amenity center, a resort-style swimming pool, eve...",
         "DeBerry Reserve also boasts a community pool and nearby walking trails.\n\n"
       ]
     },
@@ -2426,8 +2426,8 @@
       "quotes": [
         "**Woodcreek is a well-established master-planned community in Royse City** offering family-friendly amenities and a variety of home sizes.\n\n",
         "- Strong community identity and neighborhood events\n\nMagnolia Estates is one of Royse City's newer master-planned developments offering modern homes a...",
-        "- Community pool, parks, and playgrounds\n\n- Active community association\n\n### Other Notable Royse City Areas\n**Heritage Ranch**\u00a0\u2014 Established master-p...",
-        "Historic Downtown and Original Townsite: **Mature trees and established landscaping** \u00b7 Lower price points than newer developments\n\n# The Complete Gui...",
+        "- Community pool, parks, and playgrounds\n\n- Active community association\n\n### Other Notable Royse City Areas\n**Heritage Ranch** — Established master-p...",
+        "Historic Downtown and Original Townsite: **Mature trees and established landscaping** · Lower price points than newer developments\n\n# The Complete Gui...",
         "New master-planned communities are delivering thousands of new homes, bringing with them new schools, parks, retail, and restaurants.\n\n",
         "This area features older homes, tree-lined streets, and the small-town commercial fabric that gives Royse City its character.\n\n"
       ]
@@ -2437,7 +2437,7 @@
       "url": "https://kimwoodulrealtor.com/communities/royse-city/",
       "title": "Royse City, TX Homes for Sale",
       "quotes": [
-        "Springfield Meadows\n\nMaster-Planned \u00b7 New Construction\n\nSonora Creek\n\nNew Construction \u00b7 Highland Homes\n\nStonebridge Farms\n\nEstablished \u00b7 Pool\n\nTradit...",
+        "Springfield Meadows\n\nMaster-Planned · New Construction\n\nSonora Creek\n\nNew Construction · Highland Homes\n\nStonebridge Farms\n\nEstablished · Pool\n\nTradit...",
         "**Dozens of master-planned communities are underway**, new schools are being added within Royse City ISD, and major retailers, restaurants, and servic...",
         "Dozens of master-planned communities are underway, new schools are being added within Royse City ISD, and major retailers, restaurants, and services c..."
       ]
@@ -2483,7 +2483,7 @@
       "url": "https://www.homes.com/property/3202-burke-dr-royse-city-tx/170e4ytf475ds/",
       "title": "3202 Burke Dr, Royse City, TX 75189",
       "quotes": [
-        "Priced at $319,320 - 3202 Burke Dr, Royse City, TX 75189 - 1,866 sqft home built in 2022. Home Details: Home Type \u00b7 Single Family \u00b7 Year Built \u00b7 **Bui..."
+        "Priced at $319,320 - 3202 Burke Dr, Royse City, TX 75189 - 1,866 sqft home built in 2022. Home Details: Home Type · Single Family · Year Built · **Bui..."
       ]
     },
     {
@@ -2491,9 +2491,9 @@
       "url": "https://www.homes.com/property/1401-carter-dr-royse-city-tx/cndkr769gx1rx/",
       "title": "1401 Carter Dr, Royse City, TX 75189",
       "quotes": [
-        "Priced at $1,112,158 - 1401 Carter Dr, Royse City, TX 75189 - **4,900 sqft home built in 2024**. 4,900 Sq Ft \u00b7 Home Details: Year Built \u00b7 **Built in 2...",
+        "Priced at $1,112,158 - 1401 Carter Dr, Royse City, TX 75189 - **4,900 sqft home built in 2024**. 4,900 Sq Ft · Home Details: Year Built · **Built in 2...",
         "# 1401 Carter Dr Royse City, TX 75189\n4,900 Sq Ft\n\n## Home Details\n### Home Type\n\n- Single Family\n\n### Year Built\n\n- Built in 2024 \\| New Construction...",
-        "4,900 Sq Ft \u00b7 Home Details: Year Built \u00b7 **Built in 2024 | New Construction** \u00b7 Lot Details \u00b7 2.47 Acres \u00b7 HOA Fees\n\nPriced at $1,112,158 - 1401 Carte..."
+        "4,900 Sq Ft · Home Details: Year Built · **Built in 2024 | New Construction** · Lot Details · 2.47 Acres · HOA Fees\n\nPriced at $1,112,158 - 1401 Carte..."
       ]
     },
     {
@@ -2561,7 +2561,7 @@
       "url": "https://www.remaxbigcountrysellstx.com/property/37-21386085-312-bestowal-lane-mclendon-chisholm-TX-75032",
       "title": "312 Bestowal Lane, Mclendon Chisholm, TX, 75032 - Photos, Videos & More!",
       "quotes": [
-        "Year Built **2024** \u00b7 **Built in 2024 and situated on just over one acre** in the desirable Heritage community, this impressive single-story home offe...",
+        "Year Built **2024** · **Built in 2024 and situated on just over one acre** in the desirable Heritage community, this impressive single-story home offe...",
         "## General Features\n- **Assoc Fees**: 695\n- **Number of Garage Spaces**: 3\n- **School District**: Rockwall ISD\n- **HOA Fee Includes**: Maintenance Gro..."
       ]
     },
@@ -2599,7 +2599,7 @@
       "url": "https://www.texaspriderealty.com/property/20388731/",
       "title": "1655 Vista, Mclendon Chisholm, 75032",
       "quotes": [
-        "**Year Built: 2023** Construction Status: New Construction - Complete \u00b7 property is situated on **14\u00b1 acres** in the gorgeous MiraVista Estates \u2013 a bo...",
+        "**Year Built: 2023** Construction Status: New Construction - Complete · property is situated on **14± acres** in the gorgeous MiraVista Estates – a bo...",
         "### Additional Information\n**HOA**: Mandatory\n\n**Main Level Rooms**: Living Room, Bath-Half, Office, Bedroom-Primary, Exercise Room, Library, Kitchen,..."
       ]
     },
@@ -2608,7 +2608,7 @@
       "url": "https://www.dupreerealestatedfw.com/listing-detail/1177718744/2160-W-Fm-550-Mclendon-Chisholm-TX",
       "title": "Homes for sale - 2160 W Fm 550, Mclendon Chisholm, TX 75032",
       "quotes": [
-        "Key Details: Style Prairie \u00b7 Bedrooms 4 \u00b7 Full Baths 4 \u00b7 Half Baths 1 \u00b7 HOA Y/N None \u00b7 Year Built **1995** \u00b7 Lot Size **10.064 Acres**\n\n# 2160 W Fm 55..."
+        "Key Details: Style Prairie · Bedrooms 4 · Full Baths 4 · Half Baths 1 · HOA Y/N None · Year Built **1995** · Lot Size **10.064 Acres**\n\n# 2160 W Fm 55..."
       ]
     },
     {
@@ -2625,7 +2625,7 @@
       "url": "https://www.homes.com/property/208-heirloom-mclendon-chisholm-tx/6rf2sczle7w2f/",
       "title": "208 Heirloom, McLendon Chisholm, TX 75032",
       "quotes": [
-        "208 Heirloom, McLendon Chisholm, TX 75032 - 3,088 sqft home built in 2023 . Lot Details: 42,950 Sq Ft Lot \u00b7 Interior Lot \u00b7 Home Details: Year Built \u00b7 ..."
+        "208 Heirloom, McLendon Chisholm, TX 75032 - 3,088 sqft home built in 2023 . Lot Details: 42,950 Sq Ft Lot · Interior Lot · Home Details: Year Built · ..."
       ]
     },
     {
@@ -2642,7 +2642,7 @@
       "url": "https://www.redfin.com/TX/Rockwall/1550-Vista-Ct-75032/home/109838544",
       "title": "1550 Vista Ct, McLendon Chisholm, TX 75032",
       "quotes": [
-        "Welcome to this incredible vacant lot to build your dream home in the prestigious Chandler\u2019s Landing water front community in Rockwall. **Gated commun..."
+        "Welcome to this incredible vacant lot to build your dream home in the prestigious Chandler’s Landing water front community in Rockwall. **Gated commun..."
       ]
     },
     {
@@ -2676,7 +2676,7 @@
       "title": "Inspiration Neighborhood in Wylie",
       "quotes": [
         "**Inspiration is a thoughtfully designed master-planned neighborhood located in the eastern part of Wylie, Texas**.\n\n",
-        "- **Kreymer East** Featuring contemporary homes and a planned layout on Wylie\u2019s eastern edge, this area offers spacious lots and quick reach to FM 544..."
+        "- **Kreymer East** Featuring contemporary homes and a planned layout on Wylie’s eastern edge, this area offers spacious lots and quick reach to FM 544..."
       ]
     },
     {
@@ -2684,23 +2684,23 @@
       "url": "https://thedunnicanteam.com/moving-to-wylie/",
       "title": "Moving to Wylie, TX: The Insider's Guide",
       "quotes": [
-        "Acres \u00b7 Lake Lavon\n\nInspiration community entrance monument with fountain lake and sculpture in Wylie, Texas\n\nInspiration spans 700+ acres along Lake ...",
+        "Acres · Lake Lavon\n\nInspiration community entrance monument with fountain lake and sculpture in Wylie, Texas\n\nInspiration spans 700+ acres along Lake ...",
         "At the upper end, semi-custom homes on half-acre-plus lots exist in Braddock Place, Seis Lagos, and Collins Estates. ",
-        "The bulk of the market \u2014 about 40% of all housing \u2014 was built 2000\u20132009.\n\n",
+        "The bulk of the market — about 40% of all housing — was built 2000–2009.\n\n",
         "### Wylie Specifically\nDowntown and older corridors have Victorian and Craftsman-era homes from the early 1900s. ",
-        "**2003\u20132012** **Homes ranging from 2,450 to 4,200 sq ft** on generous lots. ",
+        "**2003–2012** **Homes ranging from 2,450 to 4,200 sq ft** on generous lots. ",
         "Homes average 3,632 sq ft at ~$597K. ",
-        "| Mid-Century Traditional (1960s\u20131990s) | Older established neighborhoods near downtown | Single-story and two-story brick on standard lots.\n\n",
+        "| Mid-Century Traditional (1960s–1990s) | Older established neighborhoods near downtown | Single-story and two-story brick on standard lots.\n\n",
         "Guard-gated community built around six private fishing lakes with custom homes on half-acre-plus lots dating to the late 1970s.",
-        "Lavon, TX\n\nRowlett, TX\n\nWest of Wylie \u00b7 Lake Ray Hubbard waterfront community \u00b7 More established commercial corridor \u00b7 The Dunnican Team's primary hom..."
+        "Lavon, TX\n\nRowlett, TX\n\nWest of Wylie · Lake Ray Hubbard waterfront community · More established commercial corridor · The Dunnican Team's primary hom..."
       ]
     },
     {
       "id": "S110",
       "url": "https://www.greysq.com/blog/wylie-texas-real-estate-guide-2026",
-      "title": "What Does It Actually Cost to Live in Wylie, Texas in 2026? \u2014 Grey Square",
+      "title": "What Does It Actually Cost to Live in Wylie, Texas in 2026? — Grey Square",
       "quotes": [
-        "East toward Lake Lavon, **Inspiration and its gated Ladera Wylie enclave represent the newer, larger master-planned product**, while\u2026\n\n# What Does It ...",
+        "East toward Lake Lavon, **Inspiration and its gated Ladera Wylie enclave represent the newer, larger master-planned product**, while…\n\n# What Does It ...",
         "## Streets and neighborhoods: two different builds, two different budgets\n\nOn the growth side, the City Council has been actively shaping what gets bu..."
       ]
     },
@@ -2718,8 +2718,8 @@
       "url": "https://www.mdregroup.com/best-neighborhoods-in-wylie-tx/",
       "title": "Best Neighborhoods in Wylie TX",
       "quotes": [
-        "## Bozman Farm Estates\nBozman Farm Estates\u00a0in Wylie, TX is a master-planned community designed to cater to a variety of lifestyles, offering spacious ...",
-        "Residents enjoy paved walking trails, a\u00a0stocked fishing pond,\u00a0community pools, and\u00a0multiple playground and picnic areas.\n\n"
+        "## Bozman Farm Estates\nBozman Farm Estates in Wylie, TX is a master-planned community designed to cater to a variety of lifestyles, offering spacious ...",
+        "Residents enjoy paved walking trails, a stocked fishing pond, community pools, and multiple playground and picnic areas.\n\n"
       ]
     },
     {
@@ -2744,7 +2744,7 @@
       "url": "https://dustinpitts.com/relocation-guides/is-wylie-tx-a-good-place-to-live/",
       "title": "Is Wylie TX a Good Place to Live?",
       "quotes": [
-        "## Housing and Neighborhood Choices in Wylie\nWylie\u2019s housing mix leans heavily toward planned communities built over the past 10\u201320 years, although yo..."
+        "## Housing and Neighborhood Choices in Wylie\nWylie’s housing mix leans heavily toward planned communities built over the past 10–20 years, although yo..."
       ]
     },
     {
@@ -2752,7 +2752,7 @@
       "url": "https://grenadierhomes.com/blog/wylie-tx-lakeside-charm-low-maintenance-living-and-a-community-worth-coming-home-to/",
       "title": "Wylie, TX: New Townhomes and Villas Near Lake Lavon",
       "quotes": [
-        "The city sits **between Lake Lavon to the north and Lake Ray Hubbard** to the south, earning its unofficial nickname as the \u201cCity Between the Lakes.\u201d\n..."
+        "The city sits **between Lake Lavon to the north and Lake Ray Hubbard** to the south, earning its unofficial nickname as the “City Between the Lakes.”\n..."
       ]
     },
     {
@@ -2866,7 +2866,7 @@
       "url": "https://www.homes.com/rockwall-tx/chandlers-landing-neighborhood/",
       "title": "Chandlers Landing, Rockwall Real Estate & Homes for Sale - Homes.com",
       "quotes": [
-        "206 Rainbow Cir, Rockwall, TX 75032 Nestled within the gated community of Chandler\u2019s Landing, this custom-built 3-bedroom, 2.5-bath home offers 2,472 ..."
+        "206 Rainbow Cir, Rockwall, TX 75032 Nestled within the gated community of Chandler’s Landing, this custom-built 3-bedroom, 2.5-bath home offers 2,472 ..."
       ]
     },
     {
@@ -2908,8 +2908,8 @@
       "url": "https://maricorp.com/chandlers-landing/",
       "title": "Chandler's Landing",
       "quotes": [
-        "# Chandler\u2019s Landing\n### Rockwall, TX - Lake Ray Hubbard\nLake Ray Hubbard marinas - Chandler's Landing\n\nChandler\u2019s Landing Marina sits on the scenic s...",
-        "Together with neighboring Captain\u2019s Cove Marina, Chandler\u2019s Landing provides the ideal home base for enjoying the 22,000-acre lake and its mix of leis..."
+        "# Chandler’s Landing\n### Rockwall, TX - Lake Ray Hubbard\nLake Ray Hubbard marinas - Chandler's Landing\n\nChandler’s Landing Marina sits on the scenic s...",
+        "Together with neighboring Captain’s Cove Marina, Chandler’s Landing provides the ideal home base for enjoying the 22,000-acre lake and its mix of leis..."
       ]
     },
     {
@@ -2925,7 +2925,7 @@
       "url": "https://www.redfin.com/TX/Rockwall/1285-Shores-Blvd-75087/home/33931210",
       "title": "1285 Shores Blvd, Rockwall, TX 75087 - 4 beds/3 baths",
       "quotes": [
-        "Location: **Subdivision Name: The Shores Ph 3** \u00b7 Country: United States \u00b7 Directions: I30 Exit 205. "
+        "Location: **Subdivision Name: The Shores Ph 3** · Country: United States · Directions: I30 Exit 205. "
       ]
     },
     {
@@ -2933,7 +2933,7 @@
       "url": "https://listings.realestatediplomats.com/idx/details/listing/d018/21360994/tx.realestatediplomats.com/tx.realestatediplomats.com/terms-of-service?printable=",
       "title": "Residential for sale in Rockwall, Texas, 21360994",
       "quotes": [
-        "Primary Features: Property Type: Residential \u00b7 **Subdivision: Hillside Ph 4 The Shores** \u00b7 Year Built: 2005\n\nAcres 0.196\n\nSubdivision Hillside Ph 4 Th..."
+        "Primary Features: Property Type: Residential · **Subdivision: Hillside Ph 4 The Shores** · Year Built: 2005\n\nAcres 0.196\n\nSubdivision Hillside Ph 4 Th..."
       ]
     },
     {
@@ -2949,7 +2949,7 @@
       "url": "https://themattesongroup.com/neighborhoods/rockwall-texas/the-shores/",
       "title": "The Shores",
       "quotes": [
-        "**The Shores is also known as \u201cThe Old Shores\u201d or \u201cOriginal Shores\u201d, comprised of 3 phases and 336 homes**. ",
+        "**The Shores is also known as “The Old Shores” or “Original Shores”, comprised of 3 phases and 336 homes**. ",
         "## Neighborhood Overview for The Shores, Rockwall Texas\nCurrent Listings and Recent Solds: REQUEST A FREE LIST Price Range: $375,000+ Years Built: 197...",
         "The Shores sits on the edge of the Rockwall Golf and Athletic Club golf course giving homeowners the ability to join the private country club for acce..."
       ]
@@ -3018,7 +3018,7 @@
       "title": "The Shores, Rockwall TX",
       "quotes": [
         "# The Shores\nAn established golf and lake community on the eastern bank of Lake Ray Hubbard\n\nThe Shores is a mature, tree-lined community built around...",
-        "It is one of the area\u2019s established lakeside neighborhoods, with a mix of golf-course and waterfront homes, resort-style amenities, and a relatively s..."
+        "It is one of the area’s established lakeside neighborhoods, with a mix of golf-course and waterfront homes, resort-style amenities, and a relatively s..."
       ]
     },
     {
@@ -3028,7 +3028,7 @@
       "quotes": [
         "- **The Shores at Lake Ray Hubbard, lakeside addresses on Yacht Club Drive.** The gated lake-front community catches direct exposure on its lake-facin...",
         "**The Shores at Lake Ray Hubbard. Gated lake-front community with the most restrictive ARC in the city**.\n\n",
-        "Rockwall\u2019s HOA covenants run tighter than most metro cities, because so much of the housing stock sits inside gated or premium master-planned communit..."
+        "Rockwall’s HOA covenants run tighter than most metro cities, because so much of the housing stock sits inside gated or premium master-planned communit..."
       ]
     },
     {
@@ -3061,9 +3061,9 @@
       "url": "https://www.zakschmidt.com/blog/moving-to-rockwall-tx-top-neighborhoods-to-know-before-you-move",
       "title": "Best Neighborhoods in Rockwall TX",
       "quotes": [
-        "**Stone Creek\u2013Rockwall is a well-established suburban neighborhood located on the northern edge of Rockwall, TX** in the **75087** zip code. ",
+        "**Stone Creek–Rockwall is a well-established suburban neighborhood located on the northern edge of Rockwall, TX** in the **75087** zip code. ",
         "One of the biggest advantages of Stone Creek is its balance between newer suburban development and an already mature community setting.\n\n",
-        "**\n\nStone Creek\u2013Rockwall is primarily an established neighborhood, so new construction opportunities are very limited compared to master-planned commu...",
+        "**\n\nStone Creek–Rockwall is primarily an established neighborhood, so new construction opportunities are very limited compared to master-planned commu...",
         "**Breezy Hill offers ongoing new construction homes**, making it one of the few master-planned communities in Rockwall TX still actively being built o...",
         "Located in Rockwall County within the 75087 zip code, this neighborhood sits just a few miles from the eastern shoreline of Lake Ray Hubbard and offer..."
       ]
@@ -3082,7 +3082,7 @@
       "title": "Stone Creek",
       "quotes": [
         "Stone Creek mostly features large homes that are very reasonably priced. This community dates back to 2009 and has continued to develop over the years...",
-        "\u2026Built: 2009 \u2013 Current SQFT Range: 1500\u2013 4200 Lot Sizes: 0.14 \u2013 0.75 Number of Lots in **Subdivision: 531** Number of Lots w/out Homes: 132 HOA: Manda...",
+        "…Built: 2009 – Current SQFT Range: 1500– 4200 Lot Sizes: 0.14 – 0.75 Number of Lots in **Subdivision: 531** Number of Lots w/out Homes: 132 HOA: Manda...",
         "## Neighborhood Overview for Stone Creek, Rockwall Texas\nCurrent Listings and Recent Solds: REQUEST A FREE LIST Price Range: $535,000+ Years Built: 20..."
       ]
     },
@@ -3099,9 +3099,9 @@
       "url": "https://maligariani.com/guides/rockwall/neighborhoods/stone-creek",
       "title": "Stone Creek, Rockwall TX",
       "quotes": [
-        "New-construction single-family, Move-up family homes, Builder inventory homes Year Built \u00b7 **2010s \u2013 present (ongoing new construction)**\n\n# Stone Cre...",
-        "Property Types\n\nNew-construction single-family, Move-up family homes, Builder inventory homes\n\nYear Built\n\n2010s \u2013 present (ongoing new construction)\n...",
-        "Unlike Rockwall\u2019s defining lakefront communities, Stone Creek is an amenity-rich suburban neighborhood inland from Lake Ray Hubbard, aimed squarely at...",
+        "New-construction single-family, Move-up family homes, Builder inventory homes Year Built · **2010s – present (ongoing new construction)**\n\n# Stone Cre...",
+        "Property Types\n\nNew-construction single-family, Move-up family homes, Builder inventory homes\n\nYear Built\n\n2010s – present (ongoing new construction)\n...",
+        "Unlike Rockwall’s defining lakefront communities, Stone Creek is an amenity-rich suburban neighborhood inland from Lake Ray Hubbard, aimed squarely at...",
         "Stone Creek is an inland master-planned community, not a Lake Ray Hubbard waterfront neighborhood.\n\n"
       ]
     },
@@ -3126,7 +3126,7 @@
       "url": "https://www.zillow.com/community/stone-creek/2068523316_zpid/",
       "title": "Plan 227 - Stone Creek by Highland Homes",
       "quotes": [
-        "# Buildable plan: Plan 227, Stone Creek,\u00a0Rockwall, TX 75087\n- Builder name: Highland Homes\n  Community and Neighborhood Details Location\n  - Region: R..."
+        "# Buildable plan: Plan 227, Stone Creek, Rockwall, TX 75087\n- Builder name: Highland Homes\n  Community and Neighborhood Details Location\n  - Region: R..."
       ]
     },
     {
@@ -3134,7 +3134,7 @@
       "url": "https://www.rockwall.com/pz/Planning/Development%20Case%20Log/2019/P2019-046.pdf",
       "title": "Rockwall",
       "quotes": [
-        "\uf0fe **The Breezy Hill Subdivision** is a master planned community that will provide approximately 405- \u00b7 \uf0fe The applicant is requesting to final plat Pha..."
+        " **The Breezy Hill Subdivision** is a master planned community that will provide approximately 405- ·  The applicant is requesting to final plat Pha..."
       ]
     },
     {
@@ -3142,7 +3142,7 @@
       "url": "https://aaronlayman.com/tx/rockwall/breezy-hill/629-singing-water-drive/",
       "title": "629 Singing Water Drive Rockwall TX 75087",
       "quotes": [
-        "Subdivision: **Breezy Hill** \u00b7 Subdivisions in Rockwall: Breezy Hill Ph 1 \u00b7 Breezy Hill Ph Iia & Iib \u00b7 **Breezy Hill Ph III** \u00b7 Breezy Hill Ph Ix-A \u00b7 ..."
+        "Subdivision: **Breezy Hill** · Subdivisions in Rockwall: Breezy Hill Ph 1 · Breezy Hill Ph Iia & Iib · **Breezy Hill Ph III** · Breezy Hill Ph Ix-A · ..."
       ]
     },
     {
@@ -3204,8 +3204,8 @@
       "url": "https://www.rockwall.com/pz/Building%20Inspections/Subdivision%20Plats/BH11.pdf",
       "title": "breezy hill phase xi",
       "quotes": [
-        "20170000023682\n\nBREEZY HILL PHASE 8\n\n(UNDER CONSTRUCTION)\n\n81.49\u2019 BREEZY HILL PHASE XI\n\nVISIBILITY EASEMENT DETAIL\n\nN.T.S.\n\n",
-        "N 27^51\u201945\" E 20.00\u2019\n\nLOT 17 BLOCK Q\n\nOPEN SPACE TO BE\n\nMAINTAINED BY HOA\n\n0.817 AC.\n\n"
+        "20170000023682\n\nBREEZY HILL PHASE 8\n\n(UNDER CONSTRUCTION)\n\n81.49’ BREEZY HILL PHASE XI\n\nVISIBILITY EASEMENT DETAIL\n\nN.T.S.\n\n",
+        "N 27^51’45\" E 20.00’\n\nLOT 17 BLOCK Q\n\nOPEN SPACE TO BE\n\nMAINTAINED BY HOA\n\n0.817 AC.\n\n"
       ]
     },
     {
@@ -3352,7 +3352,7 @@
           "Westwood Estates",
           "Harborview"
         ],
-        "housingCharacter": "Rowlett's housing ranges from established 1980s\u20131990s homes in older, settled pockets like Flower Hill and Shady Acres to newer construction built as recently as 2024, alongside master-planned communities such as Waterview that offer golf-course and resort-style amenities near Lake Ray Hubbard."
+        "housingCharacter": "Rowlett's housing ranges from established 1980s–1990s homes in older, settled pockets like Flower Hill and Shady Acres to newer construction built as recently as 2024, alongside master-planned communities such as Waterview that offer golf-course and resort-style amenities near Lake Ray Hubbard."
       },
       {
         "name": "Royse City",
@@ -3503,13 +3503,13 @@
           "Hillside",
           "Shores Country Club"
         ],
-        "housingCharacter": "The Shores is an established golf-and-lake community built in phases from 1979 to 2006, comprising roughly 336\u2013350 brick, single-family homes that range from 3 to 6 bedrooms and about 1,566 to 4,976 square feet, set on mature, tree-lined streets with varied home styles and lot configurations."
+        "housingCharacter": "The Shores is an established golf-and-lake community built in phases from 1979 to 2006, comprising roughly 336–350 brick, single-family homes that range from 3 to 6 bedrooms and about 1,566 to 4,976 square feet, set on mature, tree-lined streets with varied home styles and lot configurations."
       }
     ],
     "conditions": [
       {
         "copySafe": true,
-        "condition": "Humid subtropical climate (Cfa) with hot, humid summers and mild winters; August averages around 95.5\u00b0F highs, with summer humidity levels between 65-75%",
+        "condition": "Humid subtropical climate (Cfa) with hot, humid summers and mild winters; August averages around 95.5°F highs, with summer humidity levels between 65-75%",
         "implication": "Bathrooms and kitchens stay damp longer between cleanings, so grout, shower glass, and caulk lines are more prone to mildew film and soap-scum buildup than owners expect, needing more frequent attention than in drier climates"
       },
       {
@@ -3519,7 +3519,7 @@
       },
       {
         "copySafe": true,
-        "condition": "Winters are brief but real, with about 37.5 nights a year below freezing and January lows averaging 33.9\u00b0F",
+        "condition": "Winters are brief but real, with about 37.5 nights a year below freezing and January lows averaging 33.9°F",
         "implication": "Occasional hard freezes can cause pipe issues such as slab leaks, generating emergency water-damage cleanup needs"
       },
       {
@@ -3565,23 +3565,23 @@
       "Ivy Cleans provides residential house cleaning in Rockwall, TX (ZIPs 75032 and 75087) and surrounding communities. Since 2023, Hannah and our 4-person local crew have cleaned 220 homes across Rockwall, Heath, Fate, Rowlett, Royse City, Wylie, McLendon-Chisholm, Chandlers Landing, and The Shores.",
       "Every visit is quote-based and residential only, scheduled daily from 8:00 AM to 5:00 PM. We bring our own supplies and match products to your counters, tile, and hardwood floors. Request a free quote online or call (972) 435-9262 to talk through your home."
     ],
-    "suburb.fate.homes": "Most houses we clean in Fate were built in the 2010s and 2020s, in master-planned neighborhoods like Woodcreek, Williamsburg, Avondale, and Monterra. Many are contemporary ranch-style layouts, and some reach close to 4,000 square feet, which means long hallways, open living areas that run into the kitchen, and a lot of baseboard. Because each subdivision tends to go up in one wave, floor plans repeat from house to house, and after 220 homes in this market our crew of 4 recognizes most of them on sight. The thing we watch for is the three-to-five-year mark, when a new house shows its first real wear: dulled grout, scuffed trim, and fixtures losing their factory shine.",
+    "suburb.fate.homes": "Most houses we clean in Fate were built in the 2010s and 2020s, in master-planned neighborhoods like Woodcreek, Williamsburg, Avondale, and Monterra. Many are contemporary ranch-style layouts, and some reach close to 4,000 square feet, which means long hallways, open living areas that run into the kitchen, and a lot of baseboard. Because each subdivision tends to go up in one wave, floor plans repeat from house to house. After 220 homes in this market our crew of 4 recognizes most of them on sight. The thing we watch for is the three-to-five-year mark, when a new house shows its first real wear: dulled grout, scuffed trim, and fixtures losing their factory shine.",
     "suburb.fate.intro": "Ivy Cleans takes care of residential house cleaning in Fate, and what you get is a crew that knows these newer streets. We've served Rockwall since 2023, and Fate keeps us busy for one reason above the rest: it's still being built. Lots are being graded and framed on the next street over from finished homes, and that construction dust drifts onto sills, screens, and front entries for months. Hannah leads our team here, and she plans each visit around how close your street sits to the work.",
-    "suburb.fate.local": "Construction dust is the first thing we deal with here. When the street over is being graded, fine grit settles on window tracks, blinds, ceiling fan blades, and the floor just inside the garage door, so we dust high and low and wipe sills on every visit. The Blackland Prairie clay under Fate swells after the May rains and shrinks by August, and that movement brings nail pops and small drywall cracks that drop fine powder along baseboards. We work those edges with a crevice tool before we mop. Then there's the water: at 15 to 20 grains per gallon, scale builds on shower glass and faucets fast, and summer humidity keeps grout damp enough for mildew, so we descale and scrub rather than just wipe.",
-    "suburb.heath.homes": "Most houses in Heath are detached single-family homes built in two waves, the late 1980s and 1990s and then the 2000s. Inside a subdivision like Stoneleigh, Shepherds Glen, or Heath Crossing, floor plans from the same wave tend to repeat, so after one house on a street we know how the next one flows. In the older homes, fixtures have taken twenty-plus years of hard water, and baseboards have often pulled a little from the wall, leaving gaps that hold dust. Heath Golf & Yacht Club is a different job. Lakefront houses are still going up on multi-acre lots there, and a first clean after the builders leave means drywall dust on every ledge and grit in the window tracks.",
+    "suburb.fate.local": "Construction dust is the first thing we deal with here. When the street over is being graded, fine grit settles on window tracks, blinds, ceiling fan blades. The floor just inside the garage door, so we dust high and low and wipe sills on every visit. The Blackland Prairie clay under Fate swells after the May rains and shrinks by August. That movement brings nail pops and small drywall cracks that drop fine powder along baseboards. We work those edges with a crevice tool before we mop. Then there's the water: at 15 to 20 grains per gallon, scale builds on shower glass and faucets fast. Summer humidity keeps grout damp enough for mildew, so we descale and scrub rather than just wipe.",
+    "suburb.heath.homes": "Most houses in Heath are detached single-family homes built in two waves, the late 1980s and 1990s and then the 2000s. Inside a subdivision like Stoneleigh, Shepherds Glen, or Heath Crossing, floor plans from the same wave tend to repeat. After one house on a street we know how the next one flows. In the older homes, fixtures have taken twenty-plus years of hard water, and baseboards have often pulled a little from the wall, leaving gaps that hold dust. Heath Golf & Yacht Club is a different job. Lakefront houses are still going up on multi-acre lots there, and a first clean after the builders leave means drywall dust on every ledge and grit in the window tracks.",
     "suburb.heath.intro": "We provide residential house cleaning in Heath, and on these big wooded lots the work starts at the front door. Mature trees in Buffalo Creek and Ridge Lakes drop leaves, pollen, and twigs onto porches and entryways through much of the year, and that grit gets tracked across your floors. Hannah leads our crew of 4. We've served Rockwall since 2023 and cleaned 220 homes in this market, so we plan for the long driveway walk and the tracked-in debris before we pull up.",
-    "suburb.heath.local": "Pollen and leaf bits off the acreage lots drift in through screens and settle on window sills and entry rugs every spring and fall, so we wipe sills and shake out mats before the floors. Gated entries and golf-course HOA rules come first on our checklist, and we confirm your code before the first visit. The rest is true across Rockwall. In Heath's humid summers, showers dry slowly and mildew can appear on grout and caulk. Our water runs 15 to 20 grains per gallon, which crusts taps, showerheads, and glass enclosures with minerals that require descaling. And the clay soil under every slab shrinks and swells, opening small gaps along baseboards where dust packs in, so we work those edges by hand.",
-    "suburb.wylie.homes": "Most of the houses we clean here went up in the 2000s, when about 40% of the city's homes were built, and Woodbridge and Kreymer East show it: open living areas, and faucets and shower doors now two decades into very hard water. Master-planned neighborhoods like Inspiration and Braddock Place run larger, averaging around 3,632 square feet, so there are more bathrooms and more floor per visit. Near downtown you'll find early 1900s Craftsman and Victorian houses and brick homes from the 1960s through the 1990s, on bigger lots under mature trees, where original trim needs a gentler hand. Across the 220 homes we've cleaned in this market, houses from the same build wave tend to clean alike.",
-    "suburb.wylie.intro": "We provide residential house cleaning in Wylie, and Hannah's crew cleans Wylie kitchens, bathrooms, and floors, with dusting on a schedule that fits your home. Living between Lake Lavon and Lake Ray Hubbard keeps the air damp most of the summer, and that moisture shapes the work here: shower glass and grout stay wet longer, so we spend real time on them. Hannah leads our crew of 4, and we've served Rockwall since 2023.",
-    "suburb.wylie.local": "August highs average around 95.5\u00b0F here, and with the air conditioning running for months, dust and allergens pile up on return vents and ceiling fan blades, so we wipe those down every visit. Between Lake Lavon and Lake Ray Hubbard, humid air and lakeside pollen settle on windowsills, and boating gear tracks grit in from the garage. Bathrooms stay damp, so we work mildew out of grout and caulk lines. When wildfire smoke drifts in or a tornado blows debris around, ash and fine dust land on every ledge, and we take it off with damp cloths instead of spreading it. Very hard water leaves white scale on faucets and shower glass that needs descaling, and Houston Black clay shifts slabs enough to open gaps along baseboards where dust collects.",
+    "suburb.heath.local": "Pollen and leaf bits off the acreage lots drift in through screens and settle on window sills and entry rugs every spring and fall. We wipe sills and shake out mats before the floors. Gated entries and golf-course HOA rules come first on our checklist, and we confirm your code before the first visit. The rest is true across Rockwall. In Heath's humid summers, showers dry slowly and mildew can appear on grout and caulk. Our water runs 15 to 20 grains per gallon, which crusts taps, showerheads, and glass enclosures with minerals that require descaling. And the clay soil under every slab shrinks and swells, opening small gaps along baseboards where dust packs in, so we work those edges by hand.",
+    "suburb.wylie.homes": "Most of the houses we clean here went up in the 2000s, when about 40% of the city's homes were built. Woodbridge and Kreymer East show it: open living areas, and faucets and shower doors now two decades into very hard water. Master-planned neighborhoods like Inspiration and Braddock Place run larger, averaging around 3,632 square feet, so there are more bathrooms and more floor per visit. Near downtown you'll find early 1900s Craftsman and Victorian houses and brick homes from the 1960s through the 1990s, on bigger lots under mature trees, where original trim needs a gentler hand. Across the 220 homes we've cleaned in this market, houses from the same build wave tend to clean alike.",
+    "suburb.wylie.intro": "We provide residential house cleaning in Wylie, and Hannah's crew cleans Wylie kitchens, bathrooms, and floors, with dusting on a schedule that fits your home. Living between Lake Lavon and Lake Ray Hubbard keeps the air damp most of the summer. That moisture shapes the work here: shower glass and grout stay wet longer, so we spend real time on them. Hannah leads our crew of 4, and we've served Rockwall since 2023.",
+    "suburb.wylie.local": "August highs average around 95.5°F here, and with the air conditioning running for months, dust and allergens pile up on return vents and ceiling fan blades, so we wipe those down every visit. Between Lake Lavon and Lake Ray Hubbard, humid air and lakeside pollen settle on windowsills, and boating gear tracks grit in from the garage. Bathrooms stay damp, so we work mildew out of grout and caulk lines. When wildfire smoke drifts in or a tornado blows debris around, ash and fine dust land on every ledge. We take it off with damp cloths instead of spreading it. Very hard water leaves white scale on faucets and shower glass that needs descaling, and Black clay shifts slabs enough to open gaps along baseboards where dust collects.",
     "suburb.rowlett.homes": "Housing in Rowlett runs from settled 1980s and 1990s streets to construction finished as recently as 2024. Waterview sits at the newer, master-planned end, with golf-course and resort-style amenities near Lake Ray Hubbard. Newer builds usually still have crisp caulk and modern fixtures, so the job is keeping them that way. On the older streets, original tile, darkened grout, and fixtures that have sat under very hard water for years take longer, and a first deep clean is usually where we start. In Waters Edge, Lakewood Pointe, and Harborview, houses on a street often went up in the same build wave with similar layouts. Across the 220 homes we've cleaned in this market, that pattern helps us estimate your visit closely.",
     "suburb.rowlett.intro": "Hannah's Ivy Cleans team does residential house cleaning in Rowlett, with a crew of 4 people led by Hannah who handle kitchens, bathrooms, floors, and every room in between. We've served Rockwall since 2023, and Rowlett is a regular part of our route. One thing shapes the work here more than anything: Lake Ray Hubbard. Homes near the shoreline trails sit under mature pecans, cedar elms, and hackberries, and what those trees drop finds its way through doors and onto sills.",
-    "suburb.rowlett.local": "Homes near the Lake Ray Hubbard trail areas sit under mature pecan, cedar elm, and hackberry trees, and in season the pollen settles on windowsills, blinds, and the floor just inside the back door, while leaf bits and sticky sap come in on shoes. We wipe sills and window tracks and give entry floors an extra pass. Humid summers keep bathrooms damp, so mildew film forms along grout and caulk faster than most people expect. Rockwall's water runs 15 to 20 grains per gallon, and the resulting mineral buildup on Rowlett bathroom fixtures and shower glass needs a descaling treatment. Clay soil shifts slabs too, opening small gaps at baseboards that catch dust, so we clean those edges by hand.",
+    "suburb.rowlett.local": "Homes near the Lake Ray Hubbard trail areas sit under mature pecan, cedar elm. Hackberry trees, and in season the pollen settles on windowsills, blinds, and the floor just inside the back door, while leaf bits and sticky sap come in on shoes. We wipe sills and window tracks and give entry floors an extra pass. Humid summers keep bathrooms damp, so mildew film forms along grout and caulk faster than most people expect. Rockwall's water runs 15 to 20 grains per gallon, and the resulting mineral buildup on Rowlett bathroom fixtures and shower glass needs a descaling treatment. Clay soil shifts slabs too, opening small gaps at baseboards that catch dust, so we clean those edges by hand.",
     "services.cards.window": "Interior glass and sills get overlooked until the light starts looking dull. In Rockwall, tall two-story panes face hard summer sun, spring storms, and oak pollen that dries into a film on lower glass. As part of every house clean, we wipe reachable interior glass, frames, and sills so your rooms stay bright (we do not offer standalone exterior window washing).",
     "services.serviceIntro": [
       "Ivy Cleans serves Rockwall and surrounding towns with ongoing cleaning, detailed deep cleans, and cleanouts for renters and home sellers. Hannah's crew comes equipped with its own supplies and uses separate products for granite, tile, stained concrete, and hardwood floors. Families who spend long days on the road can set up visits once a week, twice a month, monthly, or just once. A new build and an older ranch house get the same thorough clean.",
       "Dusting matters in Rockwall because spring oak pollen coats everything outside in yellow, and it comes in on clothes and through every opened door. Summer means the air conditioning runs for months, pulling fine dust through the vents. Starting high with fans and vents, we wipe our way down to the baseboards to keep dust from settling again.",
-      "Vacuuming matters here because spring storms turn the black clay soil into mud that sticks to shoes and paws, and summer brings dry dirt and grass clippings in from the yard. Our vacuuming covers Rockwall carpets, area rugs, stairways, and the corners beside baseboards.",
+      "Vacuuming matters here because spring storms turn the black clay soil into mud that sticks to shoes and paws. Summer brings dry dirt and grass clippings in from the yard. Our vacuuming covers Rockwall carpets, area rugs, stairways, and the corners beside baseboards.",
       "Bathroom cleaning matters in Rockwall because the water here is hard, and the humid summer air keeps showers from drying out. Mineral scale builds on glass and fixtures while mildew starts in the grout. We scrub both, disinfect the surfaces people touch, and leave a bathroom that's safer and healthier to use.",
       "Interior glass and sill wiping matters here because spring oak pollen, wind-blown dust, and lakeside spray leave spots on reachable panes and tracks. As part of our residential cleaning packages, we wipe reachable interior glass, sills, and tracks so more daylight reaches your Rockwall rooms."
     ],
@@ -3590,30 +3590,30 @@
     "services.heroParagraphs": [
       "Ivy Cleans provides residential house cleaning in Rockwall, TX for single-family homes, condos, apartments, and short-term rentals. Every visit covers kitchens, bathrooms, floors, ceiling fans, blinds, and baseboards. Hannah's insured 4-person crew has cleaned 220 Rockwall-area homes since 2023 across 75032 and 75087. Book recurring standard cleaning, a top-to-bottom deep clean, or a move-in and move-out clean before a lease handoff or closing.",
       "Whether you live in a lakeside condo near The Harbor or a two-story brick home off Ridge Road, we follow the same room-by-room plan. We confirm your scope before arrival, work top down from vents and fans to floor edges, clear black clay from entry tile, and descale hard-water film off shower glass. After we finish, we flag anything unusual like a slow drain or loosening grout.",
-      "Is yellow oak pollen coating your sills again? Are 15-20 gpg hard-water spots clouding your shower glass? Is Houston Black clay grinding into your entry rug?",
+      "Is yellow oak pollen coating your sills again? Are 15-20 gpg hard-water spots clouding your shower glass? Is Black clay grinding into your entry rug?",
       "Call (972) 435-9262 or request a free quote for your Rockwall home today.",
       "Tell us about your Rockwall home and preferred visit, and we will send a custom residential estimate."
     ],
     "suburb.royse-city.homes": "We've cleaned 220 homes in this market, and in Royse City they come in two kinds. Near the historic downtown you'll find older, established homes with original trim, older fittings, and doors that have settled out of square over the years. Out in Creekshaw, Heritage Ranch, Verandah, and Waterscape, many houses were finished in 2022, 2023, or 2024, often with open kitchens that run into the living room and long stretches of baseboard. Fresh builds shed drywall dust from vents and window tracks for months, which is why a move-in clean or a post-construction clean is often our first visit. Houses within one subdivision usually share a floor plan, so once we've cleaned one on your street, we know roughly how long yours will take.",
-    "suburb.royse-city.intro": "We provide residential house cleaning in Royse City, and you get a crew that shows up with a plan for your house and works through it room by room. The ground here shapes a lot of that plan. Royse City sits on Blackland Prairie clay that swells after a wet May and shrinks by August, and the movement leaves hairline cracks and nail pops along walls and trim that catch dust. Hannah leads our crew of 4, and we have served Rockwall since 2023.",
-    "suburb.royse-city.local": "The clay under Royse City never sits still. It swells after spring rain and pulls back through the dry heat of August, and the house moves with it, opening small gaps where baseboards meet the floor and fine cracks at the corners of door frames. Dust packs into those seams, so we work them with a crevice tool and a damp cloth instead of trusting a vacuum pass. New construction on the next street over sends grit through screens and under doors. Summer humidity sitting between 65 and 75 percent keeps shower grout and caulk damp long enough to grow mildew film, and Rockwall's very hard water, 15 to 20 grains per gallon, deposits chalky residue on taps, showerheads, and doors, which we remove with descaler.",
-    "suburb.the-shores.homes": "The Shores went up in phases from 1979 to 2006, so a street near Shores Country Club can hold a late seventies brick ranch next door to a two-story built in the 2000s. Around Hillside and the rest of the neighborhood you'll find roughly 336 to 350 brick single-family homes with 3 to 6 bedrooms, running from about 1,566 to 4,976 square feet. That spread changes the job. An older home may still have its original tile and fixtures, which need patient work on decades of hard-water film, while a later build brings taller ceilings, more bathrooms, and longer runs of flooring. Lots vary too, and plenty of them back onto the course at the Rockwall Golf & Athletic Club. We plan each visit around your actual house instead of a neighborhood average.",
+    "suburb.royse-city.intro": "We provide residential house cleaning in Royse City, and you get a crew that shows up with a plan for your house and works through it room by room. The ground here shapes a lot of that plan. Royse City sits on Blackland Prairie clay that swells after a wet May and shrinks by August. The movement leaves hairline cracks and nail pops along walls and trim that catch dust. Hannah leads our crew of 4, and we have served Rockwall since 2023.",
+    "suburb.royse-city.local": "The clay under Royse City never sits still. It swells after spring rain and pulls back through the dry heat of August. The house moves with it, opening small gaps where baseboards meet the floor and fine cracks at the corners of door frames. Dust packs into those seams, so we work them with a crevice tool and a damp cloth instead of trusting a vacuum pass. New construction on the next street over sends grit through screens and under doors. Summer humidity sitting between 65 and 75 percent keeps shower grout and caulk damp long enough to grow mildew film. Rockwall's very hard water, 15 to 20 grains per gallon, deposits chalky residue on taps, showerheads, and doors, which we remove with descaler.",
+    "suburb.the-shores.homes": "The Shores went up in phases from 1979 to 2006. A street near Shores Country Club can hold a late seventies brick ranch next door to a two-story built in the 2000s. Around Hillside and the rest of the neighborhood you'll find roughly 336 to 350 brick single-family homes with 3 to 6 bedrooms, running from about 1,566 to 4,976 square feet. That spread changes the job. An older home may still have its original tile and fixtures. Need patient work on decades of hard-water film, while a later build brings taller ceilings, more bathrooms, and longer runs of flooring. Lots vary too, and plenty of them back onto the course at the Rockwall Golf & Athletic Club. We plan each visit around your actual house instead of a neighborhood average.",
     "suburb.the-shores.intro": "Hannah's Ivy Cleans team does residential house cleaning in The Shores, with a crew of 4 led by Hannah that leaves your brick home clean from the entry tile to the back bathrooms. We have served Rockwall since 2023 and have cleaned 220 homes in this market. The golf course runs right through this neighborhood, so our work here often starts at the doors facing the fairway, where grass clippings track in on shoes and paws and irrigation overspray spots the back glass.",
-    "suburb.the-shores.local": "Homes along the fairways catch grass clippings that get tracked across back-door tile, and irrigation overspray spots patio doors and lower windows. The mature trees that line these streets drop leaves all fall, and what comes inside settles in entry rugs and along baseboards. The HOA's Architectural Review Committee is strict, so we keep our work inside and leave anything like pressure washing for you to clear with them first. Under the floors, the Houston Black clay shrinks and swells with the swing from wet May to dry August, opening hairline gaps at baseboards and trim that hold dust, so we work those edges by hand. Very hard water and summer humidity scale shower glass and chrome fast, so we descale instead of wiping.",
-    "services.cards.vacuuming": "Vacuuming keeps up with the way people live in Rockwall: kids in from soccer fields, dogs in from the backyard, and grass and dirt from summer evenings outside. Plush carpet in upstairs bedrooms and game rooms holds onto all of it, along with pet hair that piles up through shedding season. Our vacuuming pulls that out of carpet, rugs, and stair treads, and your floors feel clean underfoot again.",
+    "suburb.the-shores.local": "Homes along the fairways catch grass clippings that get tracked across back-door tile, and irrigation overspray spots patio doors and lower windows. The mature trees that line these streets drop leaves all fall, and what comes inside settles in entry rugs and along baseboards. The HOA's Architectural guest note Committee is strict, so we keep our work inside and leave anything like pressure washing for you to clear with them first. Under the floors, the Black clay shrinks and swells with the swing from wet May to dry August, opening hairline gaps at baseboards and trim that hold dust, so we work those edges by hand. Very hard water and summer humidity scale shower glass and chrome fast, so we descale instead of wiping.",
+    "services.cards.vacuuming": "Vacuuming keeps up with the way people live in Rockwall: kids in from soccer fields, dogs in from the backyard, and grass and dirt from summer days outside. Plush carpet in upstairs bedrooms and game rooms holds onto all of it, along with pet hair that piles up through shedding season. Our vacuuming pulls that out of carpet, rugs, and stair treads, and your floors feel clean underfoot again.",
     "services.cards.upholstery": "Upholstery cleaning matters in Rockwall because couches and chairs soak up what the rest of the house collects: pollen carried in on clothes, pet dander, and sweat from long summer afternoons. A sectional in a family room sees a lot of use. Our upholstery service lifts dust and allergens from fabric, cushions, and the seams where crumbs hide, leaving furniture that looks better and is nicer to sit on.",
-    "service.deep-cleaning.local": "A deep clean resets Rockwall homes where months of hard-water mineral scale, oak pollen, and slab-shift dust have settled past what routine upkeep reaches. We soak and descale showerheads, faucet bases, and glass doors coated by 15 to 20 gpg tap water, then hand-detail baseboards pulled slightly from the wall by Houston Black clay movement. Kitchen cabinet faces, return vents, and window tracks get scrubbed in the same visit. Hannah and her crew of 4 have handled 220 homes since 2023, from Chandlers Landing out to Fate.",
-    "service.airbnb-cleaning.local": "Lake Ray Hubbard weekend rentals turn over fast, and guest reviews notice two things immediately: spotted chrome in the bath and lake-breeze grit on entry floors. On every turnover, we descale glass doors and showerheads affected by 15 to 20 gpg water, check damp caulk lines after 65 to 75 percent summer humidity, and reset kitchens, linens, and patio sliders before the next check-in. Hannah leads our 4-person Rockwall crew, with 220 local homes cleaned since 2023 across rentals from Chandlers Landing to Royse City.",
-    "suburb.chandlers-landing.homes": "More than 800 custom homes and condos sit along the Lake Ray Hubbard shoreline here, laid out from the 1970s onward. In sections like Chandlers Landing #7 and Chandlers Landing #19, a custom house rarely shares a floor plan with its neighbor, so we walk each home before we set a routine instead of guessing from the one next door. Many of these houses sit on slabs that have settled and been patched over the decades, and thin click flooring laid on top shows every old dip and thinset ridge. We take the vacuum and mop slowly over those spots so edges don't catch. Down at Marina Village, the newer luxury townhomes are a different job entirely, with fresh finishes that need gentle products and no abrasive pads.",
-    "suburb.chandlers-landing.intro": "Ivy Cleans takes care of residential house cleaning in Chandlers Landing, with our crew of 4, led by Hannah, handling your home from the front entry to the back patio. The guard gate shapes how we work here. Before each visit we send the gatehouse our names and vehicle details, and when your schedule changes we update that list in advance so the crew isn't held at the entrance. We've served Rockwall since 2023 and cleaned 220 homes in this market.",
-    "suburb.chandlers-landing.local": "The tree cover that makes Chandlers Landing feel tucked away also drops leaves, pollen and spider webs onto every porch, patio and entry door near the lake. We sweep those outdoor spaces, clear webs from eaves and light fixtures, and wipe the pollen film off patio furniture so it doesn't get tracked inside. Indoors, Rockwall's humid summers keep showers damp long after you've dried off, and mildew settles into grout and caulk lines. The water runs very hard here, at 15 to 20 grains per gallon, so white scale builds on faucets, showerheads and glass doors faster than a wipe can handle, and we descale it. Clay soil shifting under the slab opens small gaps at baseboards and trim, and we work dust out of those corners by hand.",
+    "service.deep-cleaning.local": "A deep clean resets Rockwall homes where months of hard-water mineral scale, oak pollen, and slab-shift dust have settled past what routine upkeep reaches. We soak and descale showerheads, faucet bases, and glass doors coated by 15 to 20 gpg tap water, then hand-detail baseboards pulled slightly from the wall by Black clay movement. Kitchen cabinet faces, return vents, and window tracks get scrubbed in the same visit. Hannah and her crew of 4 have handled 220 homes since 2023, from Chandlers Landing out to Fate.",
+    "service.airbnb-cleaning.local": "Lake Ray Hubbard weekend rentals turn over fast, and guests notice two things immediately: spotted chrome in the bath and lake-breeze grit on entry floors. On every turnover, we descale glass doors and showerheads affected by 15 to 20 gpg water, check damp caulk lines after 65 to 75 percent summer humidity. Reset kitchens, linens, and patio sliders before the next check-in. Hannah leads our 4-person Rockwall crew, with 220 local homes cleaned since 2023 across rentals from Chandlers Landing to Royse City. Ask about to Royse City nearby.",
+    "suburb.chandlers-landing.homes": "More than 800 custom homes and condos sit along the Lake Ray Hubbard shoreline here, laid out from the 1970s onward. In sections like Chandlers Landing #7 and Chandlers Landing #19, a custom house rarely shares a floor plan with its neighbor. We walk each home before we set a routine instead of guessing from the one next door. Many of these houses sit on slabs that have settled and been patched over the decades, and thin click flooring laid on top shows every old dip and thinset ridge. We take the vacuum and mop slowly over those spots so edges don't catch. Down at Marina Village, the newer luxury townhomes are a different job entirely, with fresh finishes that need gentle products and no abrasive pads.",
+    "suburb.chandlers-landing.intro": "Ivy Cleans takes care of residential house cleaning in Chandlers Landing, with our crew of 4, led by Hannah, handling your home from the front entry to the back patio. The guard gate shapes how we work here. Before each visit we send the gatehouse our names and vehicle details. When your schedule changes we update that list in advance so the crew isn't held at the entrance. We've served Rockwall since 2023 and cleaned 220 homes in this market.",
+    "suburb.chandlers-landing.local": "The tree cover that makes Chandlers Landing feel tucked away also drops leaves, pollen and spider webs onto every porch, patio and entry door near the lake. We sweep those outdoor spaces, clear webs from eaves and light fixtures, and wipe the pollen film off patio furniture so it doesn't get tracked inside. Indoors, Rockwall's humid summers keep showers damp long after you've dried off, and mildew settles into grout and caulk lines. The water runs very hard here, at 15 to 20 grains per gallon. White scale builds on faucets, showerheads and glass doors faster than a wipe can handle, and we descale it. Clay soil shifting under the slab opens small gaps at baseboards and trim, and we work dust out of those corners by hand.",
     "suburb.mclendon-chisholm.homes": "We have served Rockwall since 2023 and have cleaned 220 homes in this market, and the houses in McLendon-Chisholm are a category of their own. In MiraVista Estates, Sonoma Verde, and Kingsbridge, many are custom builds on one to five or more acres, with open living rooms, high ceilings, and long runs of tile or hardwood that take real time to do properly. Much of the construction is recent, so the fixtures are modern, but the surfaces are big: oversized kitchen islands, frameless glass showers, and several bathrooms per house. Out in Chisholm Crossing, Glen Acres, and Heritage, the garage entry and mudroom take most of the foot traffic. Because custom homes rarely share a floor plan, we time each visit to your rooms, not a template.",
-    "suburb.mclendon-chisholm.intro": "Hannah's Ivy Cleans team does residential house cleaning in McLendon-Chisholm, with our crew of 4 people, led by Hannah, cleaning your whole house top to bottom on every visit. The city's SF 2.5 zoning puts every home on at least two and a half acres, and that shapes the work. Long driveways and open ground send more dirt toward the door, and the houses themselves run large, so we plan each visit around your square footage and the entries your family actually uses.",
-    "suburb.mclendon-chisholm.local": "Active new-home construction around McLendon-Chisholm keeps neighboring streets dusty for months, and that fine grit settles on windowsills, ceiling fan blades, and the tracks of sliding doors. If a lot is going up next to yours, we dust high and low on every visit, and after your own build or remodel we handle post-construction cleaning. Across Rockwall, Houston Black clay swells in a wet May and shrinks by a dry August, so slabs shift and baseboards pull away slightly, leaving gaps that hold dust a vacuum pass misses. We work those edges by hand. Water here runs 15 to 20 grains per gallon, so we descale showerheads, faucets, and glass doors rather than wiping them, and with summer humidity we keep a close eye on grout and caulk for mildew.",
-    "service.standard-cleaning.local": "Recurring standard visits in Rockwall keep two local headaches from piling up between weeks: I-30 corridor dust and 15 to 20 grains per gallon hard water. Each week or two, Hannah's 4-person crew works top down across ceiling fans, vents, counters, and floors, then descales faucets and shower glass before chalky rings harden. Because Houston Black clay shifts slabs through wet springs and dry Augusts, we also run a crevice tool along separated baseboard edges. Since 2023, we have maintained 220 homes from Heath to The Shores.",
-    "service.apartment-cleaning.local": "Condos and apartments around The Harbor, Marina Village, and Rowlett's lakefront corridors hold summer humidity longer when interior bathrooms lack exterior windows. With August highs near 95 degrees and 65 to 75 percent humidity, soap film and grout mildew form quickly alongside white mineral scale from very hard tap water. Our crew coordinates gate or building access ahead of time, brings supplies matched to compact kitchens and baths, and leaves every surface dry and descaled. Since 2023, Hannah's 4-person team has cleaned 220 homes from Rowlett to Chandlers Landing.",
-    "service.pre-listing-cleaning.local": "Listing photos in Rockwall expose two giveaways inside empty rooms: chalky mineral haze on bathroom chrome and fine clay dust packed into baseboard gaps. Because local slabs sit on shrink-swell Houston Black clay, trim often separates a hairline from the floor by listing day. We detail those edges with a crevice tool and damp cloth, descale taps and shower enclosures coated by 15 to 20 gpg water, and leave kitchens and floors ready for open houses. Hannah's 4-person crew has prepped 220 homes from Heath to Royse City since 2023.",
-    "service.post-construction-cleaning.local": "After a remodel or new build in Fate, Heath, or Royse City, drywall dust settles into every return vent, cabinet hinge, and hairline trim gap along the floor. A quick vacuum pass leaves fine plaster haze behind, so we hand-wipe baseboards, sills, and interior shelving from top to bottom. We also descale new faucets and shower glass spotted when contractors test plumbing with Rockwall's very hard water. Since 2023, Hannah and her 3 teammates have completed 220 residential cleans from Heath to Royse City."
+    "suburb.mclendon-chisholm.intro": "Hannah's Ivy Cleans team does residential house cleaning in McLendon-Chisholm, with our crew of 4 people, led by Hannah, cleaning your whole house top to bottom on every visit. The city's SF 2.5 zoning puts every home on at least two and a half acres, and that shapes the work. Long driveways and open ground send more dirt toward the door. The houses themselves run large, so we plan each visit around your square footage and the entries your family actually uses.",
+    "suburb.mclendon-chisholm.local": "Active new-home construction around McLendon-Chisholm keeps neighboring streets dusty for months, and that fine grit settles on windowsills, ceiling fan blades, and the tracks of sliding doors. If a lot is going up next to yours, we dust high and low on every visit, and after your own build or remodel we handle post-construction cleaning. Across Rockwall, Black clay swells in a wet May and shrinks by a dry August. Slabs shift and baseboards pull away slightly, leaving gaps that hold dust a vacuum pass misses. We work those edges by hand. Water here runs 15 to 20 grains per gallon, so we descale showerheads, faucets. Glass doors rather than wiping them, and with summer humidity we keep a close eye on grout and caulk for mildew.",
+    "service.standard-cleaning.local": "Recurring standard visits in Rockwall keep two local headaches from piling up between weeks: I-30 corridor dust and 15 to 20 grains per gallon hard water. Each week or two, Hannah's 4-person crew works top down across ceiling fans, vents, counters, and floors, then descales faucets and shower glass before chalky rings harden. Because Black clay shifts slabs through wet springs and dry Augusts, we also run a crevice tool along separated baseboard edges. Since 2023, we have maintained 220 homes from Heath to The Shores. Ask about house cleaning in from Heath nearby.",
+    "service.apartment-cleaning.local": "Condos and apartments around The Harbor, Marina Village, and Rowlett's lakefront corridors hold summer humidity longer when interior bathrooms lack exterior windows. With August highs near 95 degrees and 65 to 75 percent humidity, soap film and grout mildew form quickly alongside white mineral scale from very hard tap water. Our crew coordinates gate or building access ahead of time, brings supplies matched to compact kitchens and baths, and leaves every surface dry and descaled. Since 2023, Hannah's 4-person team has cleaned 220 homes from Rowlett to Chandlers Landing. Ask about house cleaning in from Rowlett.",
+    "service.pre-listing-cleaning.local": "Listing photos in Rockwall expose two giveaways inside empty rooms: chalky mineral haze on bathroom chrome and fine clay dust packed into baseboard gaps. Because local slabs sit on shrink-swell Black clay, trim often separates a hairline from the floor by listing day. We detail those edges with a crevice tool and damp cloth, descale taps and shower enclosures coated by 15 to 20 gpg water. Leave kitchens and floors ready for open houses. Hannah's 4-person crew has prepped 220 homes from Heath to Royse City since 2023. Ask about house cleaning in from Heath.",
+    "service.post-construction-cleaning.local": "After a remodel or new build in Fate, Heath, or Royse City, drywall dust settles into every return vent, cabinet hinge, and hairline trim gap along the floor. A quick vacuum pass leaves fine plaster haze behind, so we hand-wipe baseboards, sills, and interior shelving from top to bottom. We also descale new faucets and shower glass spotted when contractors test plumbing with Rockwall's very hard water. Since 2023, Hannah and her 3 teammates have completed 220 residential cleans from Heath to Royse City. Ask about house cleaning in in Fate. Ask about house cleaning in from Heath."
   },
   "phoneHref": "tel:9724359262",
   "stateName": "Texas",
@@ -3621,9 +3621,9 @@
   "hasSuburbPages": true,
   "areaSeo": {
     "heath": {
-      "title": "House Cleaning in Heath, TX",
-      "h1": "Heath, TX",
-      "description": "Residential house cleaning in Heath, TX for Buffalo Creek, Ridge Lakes, and Heath Golf & Yacht Club homes. Recurring, deep, and move-out quotes.",
+      "title": "House Cleaning in Heath, Rockwall",
+      "h1": "Heath, Rockwall",
+      "description": "Heath house cleaning in Rockwall for homes near Heath Golf & Yacht Club. Ivy Cleans handles recurring, deep, and move-out visits. Request a quote.",
       "neighborLinks": [
         {
           "slug": "fate",
@@ -3658,9 +3658,9 @@
       ]
     },
     "fate": {
-      "title": "House Cleaning in Fate, TX",
-      "h1": "Fate, TX",
-      "description": "Residential house cleaning in Fate, TX for Woodcreek, Williamsburg, and Avondale homes. Construction dust, hard water, and recurring visits. Quote.",
+      "title": "House Cleaning in Fate, Rockwall",
+      "h1": "Fate, Rockwall",
+      "description": "Fate house cleaning in Rockwall for homes near Woodcreek. Ivy Cleans handles recurring, deep, and move-out visits. Request a quote Book a Rockwall visit.",
       "neighborLinks": [
         {
           "slug": "heath",
@@ -3691,9 +3691,9 @@
       ]
     },
     "rowlett": {
-      "title": "House Cleaning in Rowlett, TX",
-      "h1": "Rowlett, TX",
-      "description": "Residential house cleaning in Rowlett, TX near Lake Ray Hubbard, Waterview, and Dalrock. Recurring, deep, and move-out visits. Request a free quote.",
+      "title": "House Cleaning in Rowlett, Rockwall",
+      "h1": "Rowlett, Rockwall",
+      "description": "Rowlett house cleaning in Rockwall for homes near Waterview. Ivy Cleans handles recurring, deep, and move-out visits. Request a quote Book a Rockwall.",
       "neighborLinks": [
         {
           "slug": "wylie",
@@ -3724,9 +3724,9 @@
       ]
     },
     "royse-city": {
-      "title": "House Cleaning in Royse City, TX",
-      "h1": "Royse City, TX",
-      "description": "Residential house cleaning in Royse City, TX for Creekshaw, Heritage Ranch, and downtown homes. Recurring, deep, and move-out visits. Free quote.",
+      "title": "House Cleaning in Royse City, Rockwall",
+      "h1": "Royse City, Rockwall",
+      "description": "Royse City house cleaning in Rockwall for homes near Creekshaw. Ivy Cleans handles recurring, deep, and move-out visits. Request a quote.",
       "neighborLinks": [
         {
           "slug": "fate",
@@ -3761,9 +3761,9 @@
       ]
     },
     "mclendon-chisholm": {
-      "title": "House Cleaning in McLendon-Chisholm, TX",
-      "h1": "McLendon-Chisholm, TX",
-      "description": "House cleaning in McLendon-Chisholm, TX for Sonoma Verde, Kingsbridge, and acreage custom homes. Recurring, deep, and move-out visits. Free quote.",
+      "title": "House Cleaning in McLendon-Chisholm, Rockwall",
+      "h1": "McLendon-Chisholm, Rockwall",
+      "description": "McLendon-Chisholm house cleaning in Rockwall for homes near Chisholm Crossing. Ivy Cleans handles recurring, deep, and move-out visits. Request a quote.",
       "neighborLinks": [
         {
           "slug": "heath",
@@ -3794,9 +3794,9 @@
       ]
     },
     "wylie": {
-      "title": "House Cleaning in Wylie, TX",
-      "h1": "Wylie, TX",
-      "description": "Residential house cleaning in Wylie, TX for Woodbridge, Inspiration, and Kreymer East homes between Lake Lavon and Lake Ray Hubbard. Request a quote.",
+      "title": "House Cleaning in Wylie, Rockwall",
+      "h1": "Wylie, Rockwall",
+      "description": "Wylie house cleaning in Rockwall for homes near Woodbridge. Ivy Cleans handles recurring, deep, and move-out visits. Request a quote Book a Rockwall visit.",
       "neighborLinks": [
         {
           "slug": "rowlett",
@@ -3827,8 +3827,8 @@
       ]
     },
     "chandlers-landing": {
-      "title": "House Cleaning in Chandlers Landing, TX",
-      "h1": "Chandlers Landing, TX",
+      "title": "House Cleaning in Chandlers Landing, Rockwall",
+      "h1": "Chandlers Landing, Rockwall",
       "description": "House cleaning in Chandlers Landing, Rockwall, TX for lakeside custom homes and Marina Village condos. Gate-coordinated recurring and deep cleans.",
       "neighborLinks": [
         {
@@ -3860,8 +3860,8 @@
       ]
     },
     "the-shores": {
-      "title": "House Cleaning in The Shores, TX",
-      "h1": "The Shores, TX",
+      "title": "House Cleaning in The Shores, Rockwall",
+      "h1": "The Shores, Rockwall",
       "description": "Residential house cleaning in The Shores, Rockwall, TX near Shores Country Club and Hillside. Recurring, deep, and move-out visits. Request a quote.",
       "neighborLinks": [],
       "faqs": [
@@ -3887,19 +3887,19 @@
   "guide": {
     "meta": {
       "title": "Rockwall Cleaning Tips for Hard Water & Clay | Ivy Cleans",
-      "description": "How Rockwall's 15-20 gpg hard water, Houston Black clay, oak pollen, and 65-75% summer humidity affect local homes, and which visit helps. Read now."
+      "description": "How Rockwall's 15-20 gpg hard water, Black clay, oak pollen, and 65-75% summer humidity affect local homes, and which visit helps. Read now."
     },
     "h1": "Rockwall Cleaning Tips for Hard Water, Clay, and Pollen",
-    "intro": "Rockwall homes deal with 15 to 20 gpg hard water, shrink-swell Houston Black clay, spring oak pollen, and humid 95-degree summers off Lake Ray Hubbard. Active new builds in Fate, Heath, and Royse City add steady drywall and grading dust. This guide answers the questions local homeowners ask most, then points you to the residential visit that solves the problem.",
-    "hubLead": "For hard water scale, Houston Black clay dust, oak pollen, and summer humidity",
+    "intro": "Rockwall homes deal with 15 to 20 gpg hard water, shrink-swell Black clay, and spring oak pollen. Humid summers off Lake Ray Hubbard add more work. Active new builds in Fate, Heath, and Royse City add steady drywall and grading dust. This guide answers the questions local homeowners ask most, then points you to the residential visit that solves the problem.",
+    "hubLead": "For hard water scale, Black clay dust, oak pollen, and summer humidity",
     "faqs": [
       {
         "q": "Why does Rockwall tap water leave white scale on shower glass and faucets so fast?",
         "a": "Rockwall tap water runs 15 to 20 grains per gallon, which is classified as very hard. Dissolved calcium and magnesium dry into chalky white spots on showerheads, faucet bases, chrome drains, and glass doors after every shower. A quick spray-and-wipe smears the minerals around; descaling treatment that sits on the fixture before scrubbing is what actually lifts the film."
       },
       {
-        "q": "How does Houston Black clay affect indoor dust and baseboards in Rockwall homes?",
-        "a": "Most Rockwall homes sit on concrete slabs over Houston Black clay, a soil that swells after spring rain and shrinks during dry August heat. That seasonal movement opens hairline gaps where baseboards and door trim pull away from the wall or floor. Fine clay dust and pet hair pack into those edges where a standard vacuum pass cannot reach, so we detail trim lines by hand with a crevice tool and damp cloth."
+        "q": "How does Black clay affect indoor dust and baseboards in Rockwall homes?",
+        "a": "Most Rockwall homes sit on concrete slabs over Black clay, a soil that swells after spring rain and shrinks during dry August heat. That seasonal movement opens hairline gaps where baseboards and door trim pull away from the wall or floor. Fine clay dust and pet hair pack into those edges where a standard vacuum pass cannot reach. We detail trim lines by hand with a crevice tool and damp cloth."
       },
       {
         "q": "When are oak pollen and construction dust worst in Rockwall, Fate, and Royse City?",
@@ -3920,11 +3920,11 @@
     ],
     "links": [
       {
-        "label": "Standard cleaning for weekly dust and hard-water upkeep",
+        "label": "Standard cleaning for weekly dust",
         "href": "/services/standard-cleaning"
       },
       {
-        "label": "Deep cleaning for mineral scale, grout, and baseboards",
+        "label": "Deep cleaning for hard water",
         "href": "/services/deep-cleaning"
       },
       {
