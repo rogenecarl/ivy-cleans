@@ -53,7 +53,7 @@ export default async function SiteSettingsPage({
           )}
           {market.ops?.serviceAreaBusiness && (
             <p className="mb-3 text-[0.8rem] text-muted-foreground">
-              Service-area business: no street address. Maps stay hidden and LocalBusiness markup uses the city and state only.
+              Service-area business: no street address. The site shows a city-level map, and LocalBusiness markup uses the city and state only.
             </p>
           )}
           <ContactForm cityKey={key} phone={market.phone} address={market.address} serviceArea={Boolean(market.ops?.serviceAreaBusiness)} />

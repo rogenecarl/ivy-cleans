@@ -207,7 +207,7 @@ export async function finalizeDraft(key: string): Promise<void> {
     phone: facts.phone,
     phoneDisplay: facts.phoneDisplay,
     phoneHref: facts.phoneHref,
-    // SAB cities store a locality line (no street number) so maps stay hidden; a blank non-SAB address stays the placeholder
+    // SAB cities store a locality line (no street number); the site shows a city-level map. A blank non-SAB address stays the placeholder
     address: facts.address ?? (isServiceAreaBusiness(facts.ops) || facts.serviceAreaBusiness ? localityAddress(facts.city, facts.state) : pendingAddress(facts.city)),
     // carried from the previous document: a finalize never publishes or un-publishes
     status: published?.status ?? 'draft',
