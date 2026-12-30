@@ -15,7 +15,7 @@ const withAddress = {
   ...orlando,
   address: '123 Orange Ave, Orlando, FL 32801',
   contactAddress: undefined,
-  ops: { ...orlando.ops, cityMap: undefined },
+  ops: { ...orlando.ops, serviceAreaBusiness: undefined, cityMap: undefined },
 }
 
 describe('mapSrc', () => {

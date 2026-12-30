@@ -89,7 +89,7 @@ describe('validateCityContent', () => {
   })
 
   test('accepts ops.cityMap when it is a boolean', () => {
-    const doc = { ...validDoc(), ops: { cityMap: true } }
+    const doc = { ...validDoc(), ops: { cityMap: false } }
     expect(validateCityContent(doc)).toEqual(doc)
   })
 

@@ -47,13 +47,13 @@ export async function updateOpsLogic(key: string, fields: OpsFields): Promise<Ac
       const recruiting = previous?.recruiting
       const serviceAreaBusiness = previous?.serviceAreaBusiness
       const cityMap = previous?.cityMap
-      if (!photos?.length && !recruiting && !serviceAreaBusiness && !cityMap) return built.ops
+      if (!photos?.length && !recruiting && !serviceAreaBusiness && cityMap === undefined) return built.ops
       return {
         ...(built.ops ?? {}),
         ...(photos?.length ? { photos } : {}),
         ...(recruiting ? { recruiting } : {}),
         ...(serviceAreaBusiness ? { serviceAreaBusiness: true } : {}),
-        ...(cityMap ? { cityMap: true } : {}),
+        ...(cityMap !== undefined ? { cityMap } : {}),
       }
     }
 

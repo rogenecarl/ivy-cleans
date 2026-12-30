@@ -1184,8 +1184,7 @@
       "partnerVolumePerWeek": 20
     },
     "servingSince": "2023",
-    "serviceAreaBusiness": true,
-    "cityMap": true
+    "serviceAreaBusiness": true
   },
   "guide": {
     "meta": {

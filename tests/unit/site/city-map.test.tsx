@@ -7,76 +7,85 @@ import { areasData } from '@/site/data/areas'
 import ServiceArea from '@/site/components/ServiceArea'
 import ContactMap from '@/site/components/contact/ContactMap'
 import ContactInfo from '@/site/components/contact/ContactInfo'
+import type { CityContent } from '@/server/content/types'
 
 const orlando = await getCity('orlando')
 const frisco = await getCity('frisco')
+const austin = await getCity('austin')
+const minneapolis = await getCity('minneapolis')
 
-const CITY_EMBED = 'https://www.google.com/maps?q=Orlando%2C%20FL&z=11&output=embed'
-const CITY_EMBED_HTML = CITY_EMBED.replaceAll('&', '&amp;')
+function cityEmbed(c: Pick<CityContent, 'city' | 'state'>): string {
+  return `https://www.google.com/maps?q=${encodeURIComponent(`${c.city}, ${c.state}`)}&z=11&output=embed`
+}
 
-describe('Orlando city-level map', () => {
-  it('opts in with ops.cityMap and embeds Orlando, FL at city zoom', () => {
-    expect(orlando.ops?.cityMap).toBe(true)
-    expect(orlando.ops?.serviceAreaBusiness).toBe(true)
-    expect(orlando.address).toBe('Orlando, FL')
-    expect(orlando.contactAddress).toBeUndefined()
-    expect(mapSrc(orlando, 'front')).toBe(CITY_EMBED)
-    expect(mapSrc(orlando, 'home')).toBe(CITY_EMBED)
-    expect(mapSrc(orlando, 'contact')).toBe(CITY_EMBED)
-    expect(mapTitle(orlando, 'Ivy Cleans 5821')).toBe('Map of Orlando, FL')
-  })
+function htmlEmbed(src: string): string {
+  return src.replaceAll('&', '&amp;')
+}
 
-  it('renders the city map on the homepage areas block and the contact page, with no street address', () => {
-    const home = renderToStaticMarkup(
-      <ServiceArea
-        areas={areasData(orlando).areas}
-        bits={cityBits(orlando)}
-        mapSrc={mapSrc(orlando, 'front')}
-        mapTitle={mapTitle(orlando, 'Ivy Cleans 5821')}
-        hasSuburbPages={orlando.hasSuburbPages}
-      />,
-    )
+function renderHome(c: CityContent): string {
+  return renderToStaticMarkup(
+    <ServiceArea
+      areas={areasData(c).areas}
+      bits={cityBits(c)}
+      mapSrc={mapSrc(c, 'front')}
+      mapTitle={mapTitle(c, 'Ivy Cleans 5821')}
+      hasSuburbPages={c.hasSuburbPages}
+    />,
+  )
+}
+
+function renderContact(c: CityContent): string {
+  const contact = contactData(c)
+  return renderToStaticMarkup(
+    <>
+      <ContactMap contactMap={contact.contactMap} />
+      <ContactInfo contactInfo={contact.contactInfo} />
+    </>,
+  )
+}
+
+describe('service-area city maps', () => {
+  it.each([
+    ['orlando', orlando, ['Robinson', '32801']],
+    ['frisco', frisco, []],
+    ['austin', austin, ['staffed office', 'We are a service-area']],
+  ] as const)('embeds %s from city and state on the homepage and contact page', (_key, city, leaks) => {
+    const src = cityEmbed(city)
+    expect(mapSrc(city, 'front')).toBe(src)
+    expect(mapSrc(city, 'home')).toBe(src)
+    expect(mapSrc(city, 'contact')).toBe(src)
+    expect(mapTitle(city, 'Ivy Cleans 5821')).toBe(`Map of ${city.city}, ${city.state}`)
+    expect(src).not.toContain(city.address)
+
+    const home = renderHome(city)
     expect(home).toContain('<iframe')
-    expect(home).toContain(CITY_EMBED_HTML)
-    expect(home).toContain('title="Map of Orlando, FL"')
+    expect(home).toContain(htmlEmbed(src))
+    expect(home).toContain(`title="Map of ${city.city}, ${city.state}"`)
     expect(home).toContain('loading="lazy"')
-    expect(home).not.toContain('Robinson')
-    expect(home).not.toContain('32801')
+    for (const leak of leaks) expect(home).not.toContain(leak)
 
-    const contact = contactData(orlando)
-    const contactHtml = renderToStaticMarkup(
-      <>
-        <ContactMap contactMap={contact.contactMap} />
-        <ContactInfo contactInfo={contact.contactInfo} />
-      </>,
-    )
-    expect(contact.contactMap.src).toBe(CITY_EMBED)
-    expect(contact.contactMap.title).toBe('Map of Orlando, FL')
+    const contact = contactData(city)
+    const contactHtml = renderContact(city)
+    expect(contact.contactMap.src).toBe(src)
+    expect(contact.contactMap.title).toBe(`Map of ${city.city}, ${city.state}`)
     expect(contact.contactInfo.address).toBeUndefined()
     expect(contactHtml).toContain('<iframe')
-    expect(contactHtml).toContain(CITY_EMBED_HTML)
-    expect(contactHtml).toContain('title="Map of Orlando, FL"')
+    expect(contactHtml).toContain(htmlEmbed(src))
+    expect(contactHtml).toContain(`title="Map of ${city.city}, ${city.state}"`)
     expect(contactHtml).toContain('loading="lazy"')
-    expect(contactHtml).not.toContain('Robinson')
-    expect(contactHtml).not.toContain('32801')
+    for (const leak of leaks) expect(contactHtml).not.toContain(leak)
   })
 
-  it('leaves other service-area cities without a map', () => {
-    expect(frisco.ops?.serviceAreaBusiness).toBe(true)
-    expect(frisco.ops?.cityMap).toBeUndefined()
-    expect(mapSrc(frisco, 'front')).toBeNull()
-    expect(mapSrc(frisco, 'home')).toBeNull()
-    expect(mapSrc(frisco, 'contact')).toBeNull()
+  it('lets ops.cityMap false hide the default city map', () => {
+    const hidden = { ...frisco, ops: { ...frisco.ops, cityMap: false } }
+    expect(mapSrc(hidden, 'front')).toBeNull()
+    expect(mapSrc(hidden, 'contact')).toBeNull()
+  })
 
-    const html = renderToStaticMarkup(
-      <ServiceArea
-        areas={areasData(frisco).areas}
-        bits={cityBits(frisco)}
-        mapSrc={mapSrc(frisco, 'front')}
-        hasSuburbPages={frisco.hasSuburbPages}
-      />,
-    )
-    expect(html).not.toContain('<iframe')
-    expect(contactData(frisco).contactMap.src).toBe('')
+  it('keeps Minneapolis on its stored address embeds', () => {
+    expect(mapSrc(minneapolis, 'front')).toBe(minneapolis.maps.front)
+    expect(mapSrc(minneapolis, 'home')).toBe(minneapolis.maps.home)
+    expect(mapSrc(minneapolis, 'contact')).toBe(minneapolis.maps.contact)
+    expect(mapTitle(minneapolis, 'Ivy Cleans 5821')).toBe('Ivy Cleans 5821')
   })
 })

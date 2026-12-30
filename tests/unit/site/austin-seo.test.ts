@@ -56,9 +56,11 @@ describe('Austin SEO roast fixes', () => {
     expect(home).not.toMatch(/commercial|janitorial|offices|office cleaning|office upkeep/)
   })
 
-  it('keeps maps hidden and emits service-area LocalBusiness without a street', () => {
-    expect(mapSrc(austin, 'front')).toBeNull()
-    expect(mapSrc(austin, 'contact')).toBeNull()
+  it('shows a city-level map from city and state, and emits service-area LocalBusiness without a street', () => {
+    const cityEmbed = 'https://www.google.com/maps?q=Austin%2C%20TX&z=11&output=embed'
+    expect(mapSrc(austin, 'front')).toBe(cityEmbed)
+    expect(mapSrc(austin, 'contact')).toBe(cityEmbed)
+    expect(mapSrc(austin, 'front')).not.toContain('staffed')
     const node = localBusinessJsonLd(austin)
     expect(node['@type']).toBe('LocalBusiness')
     expect(node.telephone).toBe('5122733392')

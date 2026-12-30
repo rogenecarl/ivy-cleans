@@ -44,7 +44,7 @@ export const MarketOpsSchema = z
     recruiting: RecruitingOpsSchema.optional(),
     /** True when this branch has no street address and serves a radius instead. */
     serviceAreaBusiness: z.boolean().optional(),
-    /** True to show a city-level map (city + state, no street pin). Opt-in. */
+    /** False hides the default city-level map on a service-area city. */
     cityMap: z.boolean().optional(),
   })
   .strict()
