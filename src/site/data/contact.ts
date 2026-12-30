@@ -2,7 +2,7 @@
 
 import type { CityContent } from '@/server/content/types'
 import { realAddress, t } from '@/server/content/interpolate'
-import { mapSrc } from "./maps";
+import { mapSrc, mapTitle } from "./maps";
 import { CONTACT_FIELDS, browserLimits, type BrowserLimits } from "@/server/leads/schema";
 import { isMinneapolis } from "./clone-city";
 
@@ -126,7 +126,7 @@ export function contactData(c: CityContent): ContactData {
     // contact.html map widget 8472915; src from CityContent.maps.contact
     contactMap: {
       src: mapSrc(c, "contact") ?? "",
-      title: "ivy cleans",
+      title: mapTitle(c, "ivy cleans"),
     },
 
     contactInfo: {

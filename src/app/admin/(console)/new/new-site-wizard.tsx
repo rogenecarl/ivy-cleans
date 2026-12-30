@@ -166,7 +166,7 @@ export function NewSiteWizard() {
               <span>
                 Service-area business (no street address)
                 <span className="mt-0.5 block text-[0.8rem] font-normal text-muted-foreground">
-                  Cleaners go to the home. Maps stay hidden, and LocalBusiness markup uses the city and state only.
+                  Cleaners go to the home. The site shows a city-level map, and LocalBusiness markup uses the city and state only.
                 </span>
               </span>
             </label>

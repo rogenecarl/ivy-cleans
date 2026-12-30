@@ -65,6 +65,8 @@ export type MarketOps = {
   recruiting?: RecruitingOps
   /** True when this branch has no street address and serves a radius instead. */
   serviceAreaBusiness?: boolean
+  /** False hides the default city-level map on a service-area city. Absent means show it. */
+  cityMap?: boolean
 }
 
 export type CityContent = {

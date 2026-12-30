@@ -18,6 +18,8 @@ describe('llmsTxt', () => {
     expect(text).toContain('- Book a free quote: https://www.ivycleansorlando.com/book-now')
     expect(text).toContain('- Phone: (786) 460-0225')
     expect(text).toContain('- Address: Orlando, FL')
+    expect(text).not.toContain('Robinson')
+    expect(text).not.toContain('32801')
     expect(text).toContain('Winter Garden')
     expect(text).toContain('Oviedo')
     expect(text).toContain('[Winter Garden](https://www.ivycleansorlando.com/winter-garden)')

@@ -71,7 +71,7 @@ export function publishChecklist(input: {
   const items: CheckItem[] = [
     { id: 'phone', state: input.doc.phone ? 'ok' : 'fail', required: true, label: 'Phone', detail: input.doc.phoneDisplay, action: input.doc.phone ? undefined : { label: 'Add', href: settings } },
     sab
-      ? { id: 'address', state: 'ok', required: true, label: 'Service-area business', detail: 'no street address; maps stay hidden' }
+      ? { id: 'address', state: 'ok', required: true, label: 'Service-area business', detail: 'no street address; city-level map' }
       : address
         ? { id: 'address', state: 'ok', required: true, label: 'Street address', detail: address }
         : { id: 'address', state: 'fail', required: true, label: 'Street address', detail: 'printed on the contact page', action: { label: 'Add', href: settings } },

@@ -14,7 +14,7 @@ import Faq from "@/site/components/Faq";
 import JsonLd from "@/site/components/JsonLd";
 import { faqPageJsonLd, introVideoJsonLd, localBusinessJsonLd } from "@/site/data/structured-data";
 import { faqsFor } from "@/site/data/faqs";
-import { mapSrc } from "@/site/data/maps";
+import { mapSrc, mapTitle } from "@/site/data/maps";
 import BlogPreview from "@/site/components/BlogPreview";
 import { cityBits } from "@/server/content/store";
 import { listPosts } from "@/server/blog/store";
@@ -88,6 +88,7 @@ export default async function Home({ params }: { params: CityParams }) {
         areas={areas}
         bits={bits}
         mapSrc={mapSrc(c, "front")}
+        mapTitle={mapTitle(c, "Ivy Cleans 5821")}
         hasSuburbPages={c.hasSuburbPages}
         areaHeading={clone ? undefined : `Where does Ivy Cleans clean in ${c.city}?`}
       />
