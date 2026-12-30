@@ -12,7 +12,7 @@ import { localBusinessJsonLd } from "@/site/data/structured-data";
 import { cityFromParams, type CityParams } from "@/site/city-param";
 import type { CityContent } from "@/server/content/types";
 import { cityHref } from "@/server/content/interpolate";
-import { isBowie } from "@/site/data/clone-city";
+import { isMinneapolis } from "@/site/data/clone-city";
 
 // Who Ivy Cleans is in this city. Rendered from the operator's facts; 404 until the gate facts exist (see aboutReady).
 export const dynamicParams = true;
@@ -72,19 +72,19 @@ export default async function AboutPage({ params }: { params: CityParams }) {
                     {paragraph}
                   </p>
                 ))}
-                {isBowie(c) && (
+                {!isMinneapolis(c) && (
                   <p className="mt-[2rem] text-center text-[1.8rem] leading-[1.7em] text-[#374151]">
                     See the{" "}
                     <Link href={cityHref(c, "/areas-we-serve")} className="text-link">
-                      Bowie neighborhoods we serve
+                      {c.city} neighborhoods we serve
                     </Link>
                     , read the{" "}
                     <Link href={cityHref(c, "/faq")} className="text-link">
-                      Bowie house cleaning FAQ
+                      {c.city} house cleaning FAQ
                     </Link>
                     , or browse the{" "}
                     <Link href={cityHref(c, "/blog")} className="text-link">
-                      Bowie cleaning blog
+                      {c.city} cleaning blog
                     </Link>
                     .
                   </p>

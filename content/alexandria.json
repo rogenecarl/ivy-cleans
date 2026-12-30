@@ -663,7 +663,7 @@
       "id": "del-ray:housing:del-ray-is-a-walkable-neighborhood-of-1910s-1940s-craftsman-bungalows-foursquares-duplexes-colonial-revivals-and-early-ranch-homes-with-some-newer-townhomes-built-to-mimic-the-historic-style-most-homes-are-100-years-old-and-condition-ranges-from-excellent-renovations-to-homes-needing-work",
       "area": "del-ray",
       "kind": "housing",
-      "text": "Del Ray is a walkable neighborhood of 1910s–1940s Craftsman bungalows, foursquares, duplexes, Colonial Revivals and early ranch homes, with some newer townhomes built to mimic the historic style; most homes are 100+ years old and condition ranges from excellent renovations to homes needing work.",
+      "text": "Del Ray is a walkable neighborhood of 1910s\u20131940s Craftsman bungalows, foursquares, duplexes, Colonial Revivals and early ranch homes, with some newer townhomes built to mimic the historic style; most homes are 100+ years old and condition ranges from excellent renovations to homes needing work.",
       "status": "confirmed",
       "sources": [
         "S6",
@@ -1363,7 +1363,7 @@
       "id": "franconia:housing:franconia-is-a-postwar-suburb-of-mostly-detached-single-family-homes-ramblers-splits-and-colonials-built-mainly-in-the-1950s-and-1960s-with-the-typical-house-dating-to-around-1962-and-rose-hill-1954-standing-as-its-largest-subdivision-homes-sit-on-bigger-lots-with-older-trees-usually-have-no-mandatory-hoa-and-are-served-by-fairfax-county-public-water-and-sewer-rather-than-well-or-septic",
       "area": "franconia",
       "kind": "housing",
-      "text": "Franconia is a postwar suburb of mostly detached single-family homes—ramblers, splits, and colonials—built mainly in the 1950s and 1960s, with the typical house dating to around 1962 and Rose Hill (1954) standing as its largest subdivision. Homes sit on bigger lots with older trees, usually have no mandatory HOA, and are served by Fairfax County public water and sewer rather than well or septic.",
+      "text": "Franconia is a postwar suburb of mostly detached single-family homes\u2014ramblers, splits, and colonials\u2014built mainly in the 1950s and 1960s, with the typical house dating to around 1962 and Rose Hill (1954) standing as its largest subdivision. Homes sit on bigger lots with older trees, usually have no mandatory HOA, and are served by Fairfax County public water and sewer rather than well or septic.",
       "status": "confirmed",
       "sources": [
         "S113",
@@ -1886,7 +1886,7 @@
       "id": "_city:condition:alexandria-has-a-humid-subtropical-climate-with-no-dry-season-and-hot-muggy-summers-from-late-may-to-mid-september-with-july-highs-averaging-88-f-and-days-reaching-up-to-90-f",
       "area": null,
       "kind": "condition",
-      "text": "Alexandria has a humid subtropical climate with no dry season and hot, muggy summers from late May to mid-September, with July highs averaging 88°F and days reaching up to 90°F",
+      "text": "Alexandria has a humid subtropical climate with no dry season and hot, muggy summers from late May to mid-September, with July highs averaging 88\u00b0F and days reaching up to 90\u00b0F",
       "status": "confirmed",
       "sources": [
         "S1",
@@ -1898,8 +1898,8 @@
       "id": "_city:condition:winters-are-mild-with-occasional-snow-and-ice-cold-season-spanning-late-november-to-early-march-with-january-highs-often-struggling-to-surpass-52-f",
       "area": null,
       "kind": "condition",
-      "text": "Winters are mild with occasional snow and ice, cold season spanning late November to early March with January highs often struggling to surpass 52°F",
-      "reason": "The quoted lines give the late November to early March cold season and occasional snow, but the 52°F January high figure is not visible in the excerpts.",
+      "text": "Winters are mild with occasional snow and ice, cold season spanning late November to early March with January highs often struggling to surpass 52\u00b0F",
+      "reason": "The quoted lines give the late November to early March cold season and occasional snow, but the 52\u00b0F January high figure is not visible in the excerpts.",
       "status": "unconfirmed",
       "sources": [
         "S3",
@@ -1992,7 +1992,7 @@
       "url": "https://www.chaseday.com/alexandria-virginia-climate-and-average-weather-year-round/",
       "title": "Alexandria, Virginia",
       "quotes": [
-        "# Alexandria, Virginia – Climate and Average Weather Year Round: An In-Depth Guide\n**The hot season lasts from late May to mid-September, with July be...",
+        "# Alexandria, Virginia \u2013 Climate and Average Weather Year Round: An In-Depth Guide\n**The hot season lasts from late May to mid-September, with July be...",
         "**\n\n```\nBuy Emergency Weather Gear On Amazon \n```\n\nConversely, the cold season spans from late November to early March, with January often bringing th..."
       ]
     },
@@ -2018,10 +2018,10 @@
       "url": "https://goldentreeroofing.com/blog/alexandria-va-roofing-guide/",
       "title": "Alexandria, VA Roofing Guide",
       "quotes": [
-        "Alexandria is unique among Northern Virginia communities in that it contains both some of the region’s oldest buildings — the Old Town historic distri...",
-        "Housing types include **Federal-style rowhouses (1780s–1820s), Greek Revival townhouses (1830s–1860s), Victorian vernacular (1870s–1900s)**, and early...",
-        "The Del Ray neighborhood and Rosemont are characterized by Craftsman bungalows, Colonial Revivals, and early ranch homes from the 1920s–1950s.\n\n",
-        "The majority of Alexandria’s housing stock by volume is in the West End and the Shirlington/Huntington areas: brick colonials, garden apartments, and ..."
+        "Alexandria is unique among Northern Virginia communities in that it contains both some of the region\u2019s oldest buildings \u2014 the Old Town historic distri...",
+        "Housing types include **Federal-style rowhouses (1780s\u20131820s), Greek Revival townhouses (1830s\u20131860s), Victorian vernacular (1870s\u20131900s)**, and early...",
+        "The Del Ray neighborhood and Rosemont are characterized by Craftsman bungalows, Colonial Revivals, and early ranch homes from the 1920s\u20131950s.\n\n",
+        "The majority of Alexandria\u2019s housing stock by volume is in the West End and the Shirlington/Huntington areas: brick colonials, garden apartments, and ..."
       ]
     },
     {
@@ -2078,7 +2078,7 @@
       "url": "https://www.seamlesshome.com/homeowners/water-purification/alexandria-va",
       "title": "Alexandria Water Quality: What's In Your Tap Water",
       "quotes": [
-        "### Hardness — up to 191 ppm (~11 grains)\nTotal hardness is listed with a highest result of 191 ppm and a range of 78–191 ppm for 2025 — roughly 4.6 t...",
+        "### Hardness \u2014 up to 191 ppm (~11 grains)\nTotal hardness is listed with a highest result of 191 ppm and a range of 78\u2013191 ppm for 2025 \u2014 roughly 4.6 t...",
         "That is an aesthetic and scale measure, not a health MCL, and it is the everyday reason Alexandria households notice their water.\n\n"
       ]
     },
@@ -2119,8 +2119,8 @@
       "url": "https://www.yourathometeam.com/blog/best-neighborhoods-alexandria/",
       "title": "Best Places to Live in Alexandria: 10 Neighborhoods to Consider",
       "quotes": [
-        "**Rosemont: Perfect middle ground between Old Town and Del Ray** with walkable access to two Metro stations ($700s–$2.25 million) · Carlyle and Eisenh...",
-        "**\n\nNestled adjacent to Old Town and Del Ray, **Rosemont offers a perfect middle ground**—historic charm with a bit more space and slightly lower pric..."
+        "**Rosemont: Perfect middle ground between Old Town and Del Ray** with walkable access to two Metro stations ($700s\u2013$2.25 million) \u00b7 Carlyle and Eisenh...",
+        "**\n\nNestled adjacent to Old Town and Del Ray, **Rosemont offers a perfect middle ground**\u2014historic charm with a bit more space and slightly lower pric..."
       ]
     },
     {
@@ -2137,12 +2137,12 @@
     {
       "id": "S20",
       "url": "https://northernvirginiamove.com/neighborhoods/alexandria/",
-      "title": "Alexandria, VA Neighborhood Guide — Mike Andrew Homes",
+      "title": "Alexandria, VA Neighborhood Guide \u2014 Mike Andrew Homes",
       "quotes": [
-        "# Alexandria, Virginia\n\nNorth of Old Town, **Del Ray** has become one of the region’s best-known walkable neighborhoods: 1920s and 30s bungalows and s...",
+        "# Alexandria, Virginia\n\nNorth of Old Town, **Del Ray** has become one of the region\u2019s best-known walkable neighborhoods: 1920s and 30s bungalows and s...",
         "**Rosemont** and **Braddock Heights**, between Del Ray and Old Town, are streetcar-era neighborhoods of detached homes on quiet streets, an easy walk ...",
-        "Guides to individual neighborhoods: **Rosemont and North Ridge — the established single-family streets**. ",
-        "# Alexandria, Virginia\n## Inside the city\nThe city’s higher ground, **Seminary Hill** and **North Ridge**, is where its larger detached homes sit, on ..."
+        "Guides to individual neighborhoods: **Rosemont and North Ridge \u2014 the established single-family streets**. ",
+        "# Alexandria, Virginia\n## Inside the city\nThe city\u2019s higher ground, **Seminary Hill** and **North Ridge**, is where its larger detached homes sit, on ..."
       ]
     },
     {
@@ -2185,7 +2185,7 @@
     {
       "id": "S25",
       "url": "https://northernvirginiamove.com/neighborhoods/",
-      "title": "Neighborhood guides — Mike Andrew Homes",
+      "title": "Neighborhood guides \u2014 Mike Andrew Homes",
       "quotes": [
         "- Mount Vernon Fairfax County The Route 1 corridor and the riverfront south of Alexandria: a large Fairfax County market carrying an Alexandria addres..."
       ]
@@ -2216,7 +2216,7 @@
       "url": "https://www.areavibes.com/mount+vernon-va/best-places-to-live/",
       "title": "Best Places To Live In Mount Vernon, VA",
       "quotes": [
-        "The town has great education systems in place and housing is abundant, with…[read more]\n\n# Best Places To Live In Mount Vernon, VA\n**Springfield, VA**...",
+        "The town has great education systems in place and housing is abundant, with\u2026[read more]\n\n# Best Places To Live In Mount Vernon, VA\n**Springfield, VA**...",
         "It's consistently ranked as one of the fittest cities in the US along with its neighbor, Alexandria.\n\n"
       ]
     },
@@ -2225,7 +2225,7 @@
       "url": "https://brigittescott.realestate-hq.com/base-guide/virginia-neighborhood-guides-copy/",
       "title": "Virginia Neighborhood Guides - Brigitte A. Scott",
       "quotes": [
-        "Located just across the Potomac River from Washington, D.C., this urban county is home to many distinct neighborhoods and one of the nation’s most vib..."
+        "Located just across the Potomac River from Washington, D.C., this urban county is home to many distinct neighborhoods and one of the nation\u2019s most vib..."
       ]
     },
     {
@@ -2233,7 +2233,7 @@
       "url": "https://www.dccondoboutique.com/old-town/",
       "title": "Old Town- Alexandria Real Estate - Old Town Homes For Sale",
       "quotes": [
-        "Old Town Alexandria is **divided into four quadrants – NE, NW, SE, and SW – with neighborhoods such as St. Asaph Square, Old Town Greens, and Potowmac..."
+        "Old Town Alexandria is **divided into four quadrants \u2013 NE, NW, SE, and SW \u2013 with neighborhoods such as St. Asaph Square, Old Town Greens, and Potowmac..."
       ]
     },
     {
@@ -2259,7 +2259,7 @@
       "title": "Explore Alexandria Neighborhoods",
       "quotes": [
         "**Del Ray:** Between Rosemont and the northern edges of Old Town, Del Ray is one of the most popular Alexandria neighborhoods along with Old Town. ",
-        "There is lots of new development happening here, but it’s a long narrow strip of land sandwiched between the geographic…\n\n## Location\n**Del Ray:** Bet..."
+        "There is lots of new development happening here, but it\u2019s a long narrow strip of land sandwiched between the geographic\u2026\n\n## Location\n**Del Ray:** Bet..."
       ]
     },
     {
@@ -2301,7 +2301,7 @@
       "url": "https://northernvirginiamag.com/home/real-estate/2026/02/24/home-tour-a-classic-old-town-alexandria-rowhouse/",
       "title": "Home Tour: A Classic Old Town Alexandria Rowhouse",
       "quotes": [
-        "At 720 Gibbon St., Alexandria, this circa-1979 home boats a timeless style and easy walkability to the conveniences of Old Town.\n\nThe home has three b..."
+        "At 720 Gibbon St., Alexandria, this circa-1979 home\u00a0boats a timeless style\u00a0and easy walkability to the conveniences of Old Town.\n\nThe home has three b..."
       ]
     },
     {
@@ -2309,7 +2309,7 @@
       "url": "https://bestrestonagent.com/areas-served/old-town-alexandria-va/",
       "title": "Living in Old Town Alexandria: Neighborhood Guide 2026",
       "quotes": [
-        "**Quick answer:** Old Town is Alexandria’s original 1749 port town on the Potomac River. Its grid holds 18th- and 19th-century rowhouses and townhouse...",
+        "**Quick answer:** Old Town is Alexandria\u2019s original 1749 port town on the Potomac River. Its grid holds 18th- and 19th-century rowhouses and townhouse...",
         "| 18th- and 19th-century rowhouses and townhouses | Brick and frame houses built to the sidewalk on the original grid | Windows, doors, roofs and addi..."
       ]
     },
@@ -2337,7 +2337,7 @@
       "url": "https://kerishull.com/blog/living-in-old-town-alexandria-in-2026-the-real-pros-cons-and-costs-dmv-real-estate-guide",
       "title": "Living in Old Town Alexandria in 2026: The Real Pros, Cons, and Costs (DMV Real Estate Guide)",
       "quotes": [
-        "Some homes and buildings **have parking; many don’t**.\n\n"
+        "Some homes and buildings **have parking; many don\u2019t**.\n\n"
       ]
     },
     {
@@ -2379,7 +2379,7 @@
     {
       "id": "S47",
       "url": "https://www.kellybalmerrealestate.com/del-ray",
-      "title": "Buying & Selling a Home in Del Ray, Virginia — Kelly Balmer",
+      "title": "Buying & Selling a Home in Del Ray, Virginia \u2014 Kelly Balmer",
       "quotes": [
         "## Del Ray at a glance\nThe name covers a cluster of subdivisions laid out on their own street grid: Del Ray and St.\n\nNorthwest of Old Town in the City..."
       ]
@@ -2389,9 +2389,9 @@
       "url": "https://www.dcrealestate.channel/p/del-ray-neighborhood",
       "title": "Del Ray Neighborhood - by Susan Isaacs",
       "quotes": [
-        "### Del Ray History\nDel Ray grew from several subdivision tracts; Hume, Mount Ida, Saint Elmo’s and its namesake Del Ray. ",
+        "### Del Ray History\nDel Ray grew from several subdivision tracts; Hume, Mount Ida, Saint Elmo\u2019s and its namesake Del Ray. ",
         "Architectural styles range from Craftsman Bungalow, Folk Victorian and American Foursquare to Tudor Revival, Colonial Revival, Art Deco, Queen Anne an...",
-        "# Del Ray Neighborhood\n## Del Ray, Alexandria Virginia Neighborhood\n### The Neighborhood Made Of Adorable\nDel Ray’s residential streets look much as t..."
+        "# Del Ray Neighborhood\n## Del Ray, Alexandria Virginia Neighborhood\n### The Neighborhood Made Of Adorable\nDel Ray\u2019s residential streets look much as t..."
       ]
     },
     {
@@ -2426,7 +2426,7 @@
       "url": "https://wardman.ai/neighborhoods/va/del-ray/",
       "title": "Del Ray VA Real Estate & Neighborhood Guide",
       "quotes": [
-        "The snapshot covers every closed sale inside the neighborhood boundary over the trailing twelve months through September 2026 — 62 townhouses and semi...",
+        "The snapshot covers every closed sale inside the neighborhood boundary over the trailing twelve months through September 2026 \u2014 62 townhouses and semi...",
         "Most homes are 100+ years old and require thoughtful maintenance.\n\n",
         "Condition varies from excellent renovations to homes requiring work. "
       ]
@@ -2436,7 +2436,7 @@
       "url": "https://arturguney.com/del-ray",
       "title": "Del Ray, VA Homes for Sale & Real Estate",
       "quotes": [
-        "As of August 2026, Alexandria's binding architectural review covered two locally designated districts — the Old & Historic Alexandria District and the..."
+        "As of August 2026, Alexandria's binding architectural review covered two locally designated districts \u2014 the Old & Historic Alexandria District and the..."
       ]
     },
     {
@@ -2445,8 +2445,8 @@
       "title": "Weather and Climate in Alexandria, Virginia",
       "quotes": [
         "# Weather and Climate in Alexandria Virginia\n## Alexandria Neighborhood Weather Considerations\n**Older neighborhoods** with greater tree canopies over...",
-        "That said, the neighborhood lies within Flood Zone X. It’s categorized as low-to-moderate risk and **extends beyond Del Ray to parts of Rosemont and N...",
-        "It’s categorized as low-to-moderate risk and **extends beyond Del Ray to parts of Rosemont and North Ridge as well**.\n\n"
+        "That said, the neighborhood lies within Flood Zone X. It\u2019s categorized as low-to-moderate risk and **extends beyond Del Ray to parts of Rosemont and N...",
+        "It\u2019s categorized as low-to-moderate risk and **extends beyond Del Ray to parts of Rosemont and North Ridge as well**.\n\n"
       ]
     },
     {
@@ -2470,7 +2470,7 @@
       "url": "https://alexandriava.gov/sites/default/files/2024-04/flood_action_april_newsletter-compressed.pdf",
       "title": "APRIL 2024 ISSUE 16 ABOUT US ADVISORY GROUP ENEWS",
       "quotes": [
-        "Glebe addresses the **flooding in the Del Ray** and Lynnhaven neighborhoods. The Hooff’s Run\n\n**Del Ray East Sanitary Sewer Rehabilitation Project Mov...",
+        "Glebe addresses the **flooding in the Del Ray** and Lynnhaven neighborhoods. The Hooff\u2019s Run\n\n**Del Ray East Sanitary Sewer Rehabilitation Project Mov...",
         "The program will also help to reduce the amount of infiltration and inflow\n\n(I&I) into sanitary sewer system. Excessive amounts of I&I can result in s..."
       ]
     },
@@ -2505,7 +2505,7 @@
       "title": "Rosemont Historical Marker",
       "quotes": [
         "Initial development in Section 1 occurred along Rosemont Avenue and Cedar Street, with later sections opening in 1911 through the 1930s.\n\n",
-        "The **Rucker-Johnson 30-home subdivision** (1919-1920) offered more modest homes to hollow-clay tiles — although still with a separate servant's room ..."
+        "The **Rucker-Johnson 30-home subdivision** (1919-1920) offered more modest homes to hollow-clay tiles \u2014 although still with a separate servant's room ..."
       ]
     },
     {
@@ -2529,7 +2529,7 @@
       "url": "https://www.thejamilbrothers.com/VA/Rosemont-Park,Alexandria",
       "title": "Homes for sale in Rosemont Park,Alexandria, VA - Saad Jamil - Samso...",
       "quotes": [
-        "**Subdivision: Rosemont Park, Alexandria, VA** · Find all homes for sale in Rosemont Park,Alexandria, VA. Saad Jamil will help you find your perfect h..."
+        "**Subdivision: Rosemont Park, Alexandria, VA** \u00b7 Find all homes for sale in Rosemont Park,Alexandria, VA. Saad Jamil will help you find your perfect h..."
       ]
     },
     {
@@ -2546,14 +2546,14 @@
       "url": "https://christinegarner.com/blog/living-in-rosemont-alexandria-a-quiet-connected-community",
       "title": "Rosemont Alexandria Neighborhood Guide",
       "quotes": [
-        "The City of Alexandria says **most of Rosemont’s more than 450 homes were built between 1908 and 1930, with styles including Craftsman bungalows**, Ar...",
-        "At the same time, Rosemont is not one of Alexandria’s two locally regulated historic districts.\n\n"
+        "The City of Alexandria says **most of Rosemont\u2019s more than 450 homes were built between 1908 and 1930, with styles including Craftsman bungalows**, Ar...",
+        "At the same time, Rosemont is not one of Alexandria\u2019s two locally regulated historic districts.\n\n"
       ]
     },
     {
       "id": "S67",
       "url": "https://nationalhistoricalregister.com/districts/virginia/rosemont-historic-district-92001275/",
-      "title": "Rosemont Historic District: boundary map and listed…",
+      "title": "Rosemont Historic District: boundary map and listed\u2026",
       "quotes": [
         "**Rosemont is an 84-acre early-twentieth-century residential subdivision northwest of Old Town in Alexandria, Virginia**, built mostly between 1908 an...",
         "It contains 456 contributing buildings, plus one contributing structure and one object.\n\n"
@@ -2572,7 +2572,7 @@
       "url": "https://www.redfin.com/VA/Alexandria/21-Cedar-St-22301/home/11843106",
       "title": "21 Cedar St, Alexandria, VA 22301",
       "quotes": [
-        "Exterior: Property Information · **Subdivision Name: ROSEMONT** · Living Sq. Ft: 3,610 · Building Sq. "
+        "Exterior: Property Information \u00b7 **Subdivision Name: ROSEMONT** \u00b7 Living Sq. Ft: 3,610 \u00b7 Building Sq. "
       ]
     },
     {
@@ -2700,7 +2700,7 @@
       "url": "https://www.city-data.com/neighborhood/North-Ridge-Alexandria-VA.html",
       "title": "North Ridge (Rosemont) neighborhood in Alexandria, Virginia (VA), 22301, 22302, 22305 subdivision profile - real estate, apartments, condos, homes, community, population, jobs, income, streets",
       "quotes": [
-        "Housing prices: Year house built in North Ridge <> · **230 2020 or later** · 72 2010 to 2019 · 131 2000 to 2009 · 252 1990 to 1999\n\n# North Ridge (Ros..."
+        "Housing prices: Year house built in North Ridge <> \u00b7 **230 2020 or later** \u00b7 72 2010 to 2019 \u00b7 131 2000 to 2009 \u00b7 252 1990 to 1999\n\n# North Ridge (Ros..."
       ]
     },
     {
@@ -2724,7 +2724,7 @@
       "url": "https://www.realtyhop.com/building/2025-scroggins-road-alexandria-va-22302/house/16104364",
       "title": "2025 Scroggins Road: Sales, Floorplans, Property Records",
       "quotes": [
-        "6,090Ft²\n\nHouse\n\n-\n\nYear Built\n\n1969\n\n## Past Sales\n| Date | Unit | Beds | Baths | Sqft | Price | Closed | Owner | Listed By |\n| --- | --- | --- | ---..."
+        "6,090Ft\u00b2\n\nHouse\n\n-\n\nYear Built\n\n1969\n\n## Past Sales\n| Date | Unit | Beds | Baths | Sqft | Price | Closed | Owner | Listed By |\n| --- | --- | --- | ---..."
       ]
     },
     {
@@ -2732,7 +2732,7 @@
       "url": "https://www.northridgecitizens.org/index.php/docman-hidden/2022-letters/726-nrca-letter-planning-3316circlehillrd-sup-jan22/file",
       "title": "NRCA, P.O. Box 3242, Alexandria, VA 22302 January 28, 2022 Planning Commission",
       "quotes": [
-        "These concerns are the tree canopy, stormwater runoff, and the\n\nThe tree canopy is essential to the North Ridge community’s appearance, livability, an...",
+        "These concerns are the tree canopy, stormwater runoff, and the\n\nThe tree canopy is essential to the North Ridge community\u2019s appearance, livability, an...",
         "Invasive Plants of the City of Alexandria\" (March, 2019) that have a significant\n\nFirst, stormwater runoff is a major concern in North Ridge, and the ..."
       ]
     },
@@ -2810,8 +2810,8 @@
       "title": "Belle Haven - Alexandria Virginia Lifestyle",
       "quotes": [
         "In this quaint community are a mix of large luxury homes, manors, cottages, and townhouses all situated on tree-lined streets. ",
-        "Located just south of Old Town Alexandria and north of Mount Vernon, Belle Haven overlooks the Potomac River and is home to Belle Haven Country Club, ...",
-        "Hunt and George Washington’s home of Mt. Vernon are to the south, while the Huntington Metro neighborhood is to the west. "
+        "Located just south of Old Town Alexandria and north of Mount Vernon,\u00a0Belle Haven\u00a0overlooks the Potomac River and is home to\u00a0Belle Haven\u00a0Country Club, ...",
+        "Hunt and George Washington\u2019s home of Mt. Vernon are to the south, while the Huntington Metro neighborhood is to the west. "
       ]
     },
     {
@@ -2869,7 +2869,7 @@
       "url": "https://www.fairfaxcounty.gov/planning-development/sites/planning-development/files/Assets/documents/ComprehensivePlan/planhistoric/2011/area4/mountvernon/6-19-2012%20Part%201.pdf",
       "title": "FAIRFAX COUNTY COMPREHENSIVE PLAN, 2011 Edition AREA IV",
       "quotes": [
-        "Hollin Hills Near Fort Hunt Road and MV5 93-3; 93-4; 102-1 1949-1971 · **Sherwood Hall Lane**\n\n**Mount Vernon Planning District,** Amended through 6-1...",
+        "Hollin Hills Near Fort Hunt Road and MV5 93-3; 93-4; 102-1 1949-1971 \u00b7 **Sherwood Hall Lane**\n\n**Mount Vernon Planning District,** Amended through 6-1...",
         "It is bordered by the Capital Beltway (I-95/I-495) and the City of Alexandria on the north, Rose Hill\n\ntownhouses, duplexes, garden apartments, high-r..."
       ]
     },
@@ -2940,13 +2940,13 @@
       "title": "9412 Old Mount Vernon Rd, Alexandria, VA 22309",
       "quotes": [
         "# 9412 Old Mount Vernon Rd Alexandria, VA 22309\n## Description\nWakefield Homes, a quality builder, built this stunning 5000+ Sqft model home is a trad...",
-        "Year Built Year **Built: 2006** · Lot Area: 14810.4 Square Feet · 9412 Old Mount Vernon Rd, Alexandria, VA 22309 is a 5 bedroom, 5 bathroom single-fam..."
+        "Year Built Year **Built: 2006** \u00b7 Lot Area: 14810.4 Square Feet \u00b7 9412 Old Mount Vernon Rd, Alexandria, VA 22309 is a 5 bedroom, 5 bathroom single-fam..."
       ]
     },
     {
       "id": "S112",
       "url": "https://www.arlingtonrealestateadvisors.com/listing/vafx2333622-9344-mount-vernon-cir-alexandria-homes-for-sale-1074000/",
-      "title": "9344 Mount Vernon Cir, ALEXANDRIA Property Listing: MLS® #VAFX2333622",
+      "title": "9344 Mount Vernon Cir, ALEXANDRIA Property Listing: MLS\u00ae #VAFX2333622",
       "quotes": [
         "**Set under a mature tree canopy**, this brick home features a spacious primary suite, three additional main-level bedrooms, formal living and dining ...",
         "Complete with an attached 2-car garage and situated at the end of a quiet cul-de-sac.\n\n"
@@ -2974,9 +2974,9 @@
     {
       "id": "S115",
       "url": "https://franconianeighborhood.org/franconia-s-living-legacy-exploring-the-rich-history-and-enduring-charm-of-a-virginia-neighborhood/",
-      "title": "Franconia’s Living Legacy: Exploring the Rich History and Enduring Charm of a Virginia Neighborhood",
+      "title": "Franconia\u2019s Living Legacy: Exploring the Rich History and Enduring Charm of a Virginia Neighborhood",
       "quotes": [
-        "- **Wilton Woods**: This tranquil residential community, set between Franconia Road and Telegraph Road, preserves the feel of “old Franconia” with woo..."
+        "- **Wilton Woods**: This tranquil residential community, set between Franconia Road and Telegraph Road, preserves the feel of \u201cold Franconia\u201d with woo..."
       ]
     },
     {
@@ -2994,18 +2994,18 @@
     {
       "id": "S117",
       "url": "https://jay.typepad.com/william_jay/2022/08/neighborhood-visit-franconia.html",
-      "title": "Jaybird's Jottings: Neighborhood Visit:  Franconia",
+      "title": "Jaybird's Jottings: Neighborhood Visit: \u00a0Franconia",
       "quotes": [
-        "It’s a collection of smaller **neighborhoods such as Franconia Forest, Runnymeade, and Van Dorn Village**. ",
-        "Our latest look see took place in Franconia, a roughly 450-acre section bounded by I-95, Van Dorn Street, Franconia Road, and the rail tracks.  "
+        "It\u2019s a collection of smaller **neighborhoods such as Franconia Forest, Runnymeade, and Van Dorn Village**. ",
+        "Our latest look see took place in Franconia, a roughly 450-acre section bounded by I-95, Van Dorn Street, Franconia Road, and the rail tracks. \u00a0"
       ]
     },
     {
       "id": "S118",
       "url": "https://www.cornerstonedmv.com/cities-we-serve/franconia",
-      "title": "Franconia Homes for Sale & Real Estate Guide — VA",
+      "title": "Franconia Homes for Sale & Real Estate Guide \u2014 VA",
       "quotes": [
-        "Fairfax County public water and sewer standard inside Franconia — no well or septic typical. Detached often has no HOA or optional civic association; ..."
+        "Fairfax County public water and sewer standard inside Franconia \u2014 no well or septic typical. Detached often has no HOA or optional civic association; ..."
       ]
     },
     {
@@ -3022,7 +3022,7 @@
       "url": "https://www.fairfaxcounty.gov/planningcommission/sites/planningcommission/files/Assets/Documents/PDF/2026%20action%20items/PCAction020426RZFDP2025FR00005FranconiaDevelopmentPartnersLLC.pdf",
       "title": "County of Fairfax, Virginia Planning Commission Meeting February 4, 2026",
       "quotes": [
-        "If the Applicant selects the Leadership in Energy and · Environmental Design-New Construction (\"LEED-NC\") rating system, then the\n\nsheets and the Tree..."
+        "If the Applicant selects the Leadership in Energy and \u00b7 Environmental Design-New Construction (\"LEED-NC\") rating system, then the\n\nsheets and the Tree..."
       ]
     },
     {
@@ -3055,13 +3055,13 @@
       "url": "https://23homes.com/kingstowne-residential-owners-corporation/",
       "title": "Kingstowne Residential Owners Corporation",
       "quotes": [
-        "…association (HOA), overseeing a diverse array of housing types—apartments, condominiums, townhomes, and single-family homes—across nearly 50 distinct..."
+        "\u2026association (HOA), overseeing a diverse array of housing types\u2014apartments, condominiums, townhomes, and single-family homes\u2014across nearly 50 distinct..."
       ]
     },
     {
       "id": "S125",
       "url": "https://northernvirginiamove.com/neighborhoods/kingstowne/",
-      "title": "Kingstowne, VA Neighborhood Guide — Mike Andrew Homes",
+      "title": "Kingstowne, VA Neighborhood Guide \u2014 Mike Andrew Homes",
       "quotes": [
         "**Landsdowne and Windsor Park** sit closest to the Parkway and the Metro.\n\n",
         "**Manchester Lakes and Island Creek edge**: Adjoining communities usually shopped alongside Kingstowne."
@@ -3073,14 +3073,14 @@
       "title": "Kingstowne VA Townhome Communities Guide",
       "quotes": [
         "## Quick profiles: popular clusters and product styles\n- Tartan Village. Early 1980s townhomes with two and three levels, roughly 1,350 to 2,250 squar...",
-        "- Turnberry Mews. Mid 1990s townhomes that commonly run around 2,000 plus square feet, often near the Towne Center and convenient to Franconia–Springf...",
+        "- Turnberry Mews. Mid 1990s townhomes that commonly run around 2,000 plus square feet, often near the Towne Center and convenient to Franconia\u2013Springf...",
         "Built mainly in the 1980s and 1990s, these homes are often 2 to 3 levels with 1,350 to 2,400 plus square feet, 2 to 4 bedrooms, and either a front- or..."
       ]
     },
     {
       "id": "S127",
       "url": "https://www.cornerstonedmv.com/cities-we-serve/kingstowne",
-      "title": "Kingstowne Homes for Sale & Real Estate Guide — VA",
+      "title": "Kingstowne Homes for Sale & Real Estate Guide \u2014 VA",
       "quotes": [
         "Everything is HOA-covered, so get the KROC and sub-association resale packets early and confirm garage and parking for townhomes.\n\n",
         "KROC is mandatory community-wide, plus a second association for many townhomes and condos. ",
@@ -3101,7 +3101,7 @@
       "url": "https://cp-mgt.com/how-to-manage-rental-property-hoa-community-kingstowne/",
       "title": "How To Manage A Rental Property In An HOA Community In Kingstowne: What Landlords Don't Expect - Central Properties Management",
       "quotes": [
-        "# How to Manage a Rental Property in an HOA Community in Kingstowne: What Landlords Don’t Expect\n## What HOA Communities in Kingstowne Actually Requir...",
+        "# How to Manage a Rental Property in an HOA Community in Kingstowne: What Landlords Don\u2019t Expect\n## What HOA Communities in Kingstowne Actually Requir...",
         "- **Move-in and move-out procedures are often tightly regulated.** Many communities in the Kingstowne and Springfield corridor require elevator reserv..."
       ]
     },
@@ -3134,19 +3134,19 @@
       "url": "https://www.homes.com/property/6356-regal-oak-dr-springfield-va/t4tee5v4nf2zd/",
       "title": "6356 Regal Oak Dr, Springfield, VA 22152",
       "quotes": [
-        "While West Springfield isn’t entirely wooded, most homes come with a backdrop of trees so there’s always a sense of nature wherever you go. The commun...",
-        "You’ll find several subdivisions with homes from the mid-1900s with a solid mix of ranch-style, split-level and Dutch Colonial houses ranging from $70...",
-        "While West Springfield isn’t entirely wooded, most homes come with a backdrop of trees so there’s always a sense of nature wherever you go. "
+        "While West Springfield isn\u2019t entirely wooded, most homes come with a backdrop of trees so there\u2019s always a sense of nature wherever you go. The commun...",
+        "You\u2019ll find several subdivisions with homes from the mid-1900s with a solid mix of ranch-style, split-level and Dutch Colonial houses ranging from $70...",
+        "While West Springfield isn\u2019t entirely wooded, most homes come with a backdrop of trees so there\u2019s always a sense of nature wherever you go. "
       ]
     },
     {
       "id": "S134",
       "url": "https://www.silverlinehouses.com/communities/springfield-real-estate",
-      "title": "Springfield — Silver Line Group",
+      "title": "Springfield \u2014 Silver Line Group",
       "quotes": [
-        "**Daventry** — Daventry is one of West Springfield’s most loved planned communities.\n\n",
-        "**Newington Forest** — Newington Forest is one of Springfield’s best-loved planned communities.\n\n",
-        "**Pohick Hills** — Pohick Hills is a quiet, wooded neighborhood in Springfield, Virginia, near Newington Forest and South Run.",
+        "**Daventry** \u2014 Daventry is one of West Springfield\u2019s most loved planned communities.\n\n",
+        "**Newington Forest** \u2014 Newington Forest is one of Springfield\u2019s best-loved planned communities.\n\n",
+        "**Pohick Hills** \u2014 Pohick Hills is a quiet, wooded neighborhood in Springfield, Virginia, near Newington Forest and South Run.",
         "Interstate 95 (I-95) and Interstate 495 (the Capital Beltway) intersect within Springfield at one of the region's most significant interchanges, **com...",
         "Franconia Road (Route 644), Old Keene Mill Road, Rolling Road, and Backlick Road serve as major internal arterials.\n\n",
         "Springfield borders Franconia to the east, Burke to the west, Lorton to the south, and Annandale to the north."
@@ -3157,7 +3157,7 @@
       "url": "https://www.vstarrealestate.com/blog/the-best-neighborhoods-in-springfield-va/",
       "title": "The Best Neighborhoods in Springfield VA",
       "quotes": [
-        "## Newington Forest\nNewington Forest is tucked away on the southwestern edge of Springfield. While it isn’t as close to shopping or public transportat...",
+        "## Newington Forest\nNewington Forest is tucked away on the southwestern edge of Springfield. While it isn\u2019t as close to shopping or public transportat...",
         "## North Springfield\nNorth Springfield is another quiet residential neighborhood in the Springfield area. It is very similar to West Springfield in th...",
         "**Island Creek is a subdivision** on the southern end of Springfield. ",
         "The neighborhood has a mix of single-family homes and modern condo communities. "
@@ -3197,7 +3197,7 @@
       "quotes": [
         "West Springfield Village is a Springfield neighborhood of single-family homes **built from 1966 to 1969** along Rolling Road. ",
         "| Feature | Typical in West Springfield Village |\n\n| Year built | 1966 to 1969 |\n\n| Finished space | About 1,600 to 2,800 square feet |\n\n| HOA | No; v...",
-        "Most homes have four bedrooms, there's no mandatory HOA, and the assigned schools are Rolling Valley or West Springfield…\n\n# West Springfield Village ..."
+        "Most homes have four bedrooms, there's no mandatory HOA, and the assigned schools are Rolling Valley or West Springfield\u2026\n\n# West Springfield Village ..."
       ]
     },
     {
@@ -3270,7 +3270,7 @@
       "url": "https://www.thegoodhartgroup.com/arlington/",
       "title": "Arlington, VA Neighborhoods: Best Neighborhoods",
       "quotes": [
-        "**North Arlington** · **South Arlington**\n\n# Explore Arlington\nSouth Arlington North Arlington Arlington\n\n## About South Arlington\n### Explore Neighbo..."
+        "**North Arlington** \u00b7 **South Arlington**\n\n# Explore Arlington\nSouth Arlington North Arlington Arlington\n\n## About South Arlington\n### Explore Neighbo..."
       ]
     },
     {
@@ -3286,8 +3286,8 @@
       "url": "https://www.thecashoffercompany.com/we-buy-houses-arlington-va/",
       "title": "Sell My House Fast in Arlington, Virginia",
       "quotes": [
-        "About 36.5% of homes were built between 1940 and 1969 — the post-WWII boom when returning GIs used VA/GI Bill loans to build out neighborhoods like Fa...",
-        "So the **“typical” Arlington home is roughly 55-85 years old**, though the county has a genuine mix of postwar single-family houses and much newer hig..."
+        "About 36.5% of homes were built between 1940 and 1969 \u2014 the post-WWII boom when returning GIs used VA/GI Bill loans to build out neighborhoods like Fa...",
+        "So the **\u201ctypical\u201d Arlington home is roughly 55-85 years old**, though the county has a genuine mix of postwar single-family houses and much newer hig..."
       ]
     },
     {
@@ -3295,10 +3295,10 @@
       "url": "https://www.arlingtonmagazine.com/missing-middle-housing-eho-affordability-arlington-virginia/",
       "title": "Will 'Missing Middle' Housing Solve Arlington's Affordability Problem?",
       "quotes": [
-        "## Arlington’s Housing Mix\nPresently, about 70% of Arlington’s housing stock is mid- and high-rise multifamily condos and apartments—most of which are...",
-        "**Single-family homes account for about a quarter of Arlington’s housing stock** but occupy 79% of the county’s residential land. Single-family detach...",
-        "Arlington’s big-home takeover has been underway for some time. The decade from 2009 to 2019 saw 1,245 older single-family homes torn down (about 125 p...",
-        "The decade from 2009 to 2019 saw 1,245 older single-family homes torn down (about 125 per year), according to the county’s 2020 Housing Market Pressur..."
+        "## Arlington\u2019s Housing Mix\nPresently, about 70% of Arlington\u2019s housing stock is mid- and high-rise multifamily condos and apartments\u2014most of which are...",
+        "**Single-family homes account for about a quarter of Arlington\u2019s housing stock** but occupy 79% of the county\u2019s residential land. Single-family detach...",
+        "Arlington\u2019s big-home takeover has been underway for some time. The decade from 2009 to 2019 saw 1,245 older single-family homes torn down (about 125 p...",
+        "The decade from 2009 to 2019 saw 1,245 older single-family homes torn down (about 125 per year), according to the county\u2019s 2020 Housing Market Pressur..."
       ]
     },
     {
@@ -3325,7 +3325,7 @@
       "url": "https://www.civfed.org/newContent/2023-06/2023-06%20Arlington%20Tree%20Canopy%20Assessment.pdf",
       "title": "Urban Tree Canopy Assessment of Arlington County, Virginia An Analysis of",
       "quotes": [
-        "Donaldson Run Bike Trail | 93% · **Potomac Overlook Regional Park** | 93%\n\nNewly planted trees are necessary to ensure canopy for the future.\n\n"
+        "Donaldson Run Bike Trail | 93% \u00b7 **Potomac Overlook Regional Park** | 93%\n\nNewly planted trees are necessary to ensure canopy for the future.\n\n"
       ]
     },
     {
@@ -3341,7 +3341,7 @@
       "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/commissions/documents/fnrc/fnrc-december-2021-action-items-and-reports.pdf",
       "title": "Urban Forestry Commission",
       "quotes": [
-        "• Potomac Yards Landbay C: the project is under review\n\n• South Park, the park near the bridge to Alexandria, along Four Mile Run, is getting started ..."
+        "\u2022 Potomac Yards Landbay C: the project is under review\n\n\u2022 South Park, the park near the bridge to Alexandria, along Four Mile Run, is getting started ..."
       ]
     }
   ],
@@ -3430,7 +3430,7 @@
           "Saint Elmo's",
           "St. Elmo"
         ],
-        "housingCharacter": "Del Ray is a walkable neighborhood of 1910s–1940s Craftsman bungalows, foursquares, duplexes, Colonial Revivals and early ranch homes, with some newer townhomes built to mimic the historic style; most homes are 100+ years old and condition ranges from excellent renovations to homes needing work."
+        "housingCharacter": "Del Ray is a walkable neighborhood of 1910s\u20131940s Craftsman bungalows, foursquares, duplexes, Colonial Revivals and early ranch homes, with some newer townhomes built to mimic the historic style; most homes are 100+ years old and condition ranges from excellent renovations to homes needing work."
       },
       {
         "name": "Rosemont",
@@ -3532,7 +3532,7 @@
           "Franconia Forest",
           "Van Dorn Village"
         ],
-        "housingCharacter": "Franconia is a postwar suburb of mostly detached single-family homes—ramblers, splits, and colonials—built mainly in the 1950s and 1960s, with the typical house dating to around 1962 and Rose Hill (1954) standing as its largest subdivision. Homes sit on bigger lots with older trees, usually have no mandatory HOA, and are served by Fairfax County public water and sewer rather than well or septic."
+        "housingCharacter": "Franconia is a postwar suburb of mostly detached single-family homes\u2014ramblers, splits, and colonials\u2014built mainly in the 1950s and 1960s, with the typical house dating to around 1962 and Rose Hill (1954) standing as its largest subdivision. Homes sit on bigger lots with older trees, usually have no mandatory HOA, and are served by Fairfax County public water and sewer rather than well or septic."
       },
       {
         "name": "Kingstowne",
@@ -3625,7 +3625,7 @@
     "conditions": [
       {
         "copySafe": true,
-        "condition": "Alexandria has a humid subtropical climate with no dry season and hot, muggy summers from late May to mid-September, with July highs averaging 88°F and days reaching up to 90°F",
+        "condition": "Alexandria has a humid subtropical climate with no dry season and hot, muggy summers from late May to mid-September, with July highs averaging 88\u00b0F and days reaching up to 90\u00b0F",
         "implication": "Sustained summer humidity keeps bathrooms and kitchens damp longer after use, so grout, shower glass, and window sills are prone to mildew film and soap-scum buildup, and AC condensation lines/vents collect dust faster"
       },
       {
@@ -3705,5 +3705,340 @@
   "phoneHref": "tel:7038312654",
   "stateName": "Virginia",
   "phoneDisplay": "(703) 831-2654",
-  "hasSuburbPages": true
+  "hasSuburbPages": true,
+  "areaSeo": {
+    "old-town": {
+      "title": "House Cleaning in Old Town Alexandria",
+      "h1": "Old Town Alexandria",
+      "description": "House cleaning in Old Town Alexandria for historic row houses and townhouses. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote.",
+      "neighborLinks": [
+        {
+          "slug": "del-ray",
+          "label": "House cleaning in Del Ray"
+        },
+        {
+          "slug": "rosemont",
+          "label": "House cleaning in Rosemont"
+        },
+        {
+          "slug": "belle-haven",
+          "label": "House cleaning in Belle Haven"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do you clean an Old Town row house without harming original wood?",
+          "a": "Many Old Town homes have wide-plank floors, plaster walls, and painted trim that cannot be replaced from a store. We use gentle products, soft cloths, and a slower pace on those surfaces, and we carry supplies up the narrow stairs by hand."
+        },
+        {
+          "q": "Where does the crew park for an Old Town cleaning?",
+          "a": "Parking in the historic core is tight, and many homes have no off-street space. We plan where the van goes before we arrive and bring everything in on foot."
+        },
+        {
+          "q": "Do Old Town homes need extra work after rain or river weather?",
+          "a": "Rain tracks mud across old floorboards, and waterfront blocks can stay damp after storms. We give entry floors, sills, and the first stretch of hallway extra time on those visits."
+        },
+        {
+          "q": "Can I book a move-out clean for an Old Town rental or sale?",
+          "a": "Yes. A move-in or move-out visit covers cabinets, appliances, baths, and floors after the furniture is out, which helps with a lease walkthrough or listing photos. Request a quote with the home size and your date."
+        }
+      ]
+    },
+    "del-ray": {
+      "title": "House Cleaning in Del Ray Alexandria",
+      "h1": "Del Ray Alexandria",
+      "description": "House cleaning in Del Ray Alexandria for bungalows, foursquares, and townhomes. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote.",
+      "neighborLinks": [
+        {
+          "slug": "old-town",
+          "label": "House cleaning in Old Town"
+        },
+        {
+          "slug": "rosemont",
+          "label": "House cleaning in Rosemont"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What makes cleaning a Del Ray bungalow different?",
+          "a": "Most original houses here date from the 1910s to the 1940s. Deep window casings, grooved trim, and older hardwood collect dust in places a new build does not have, so a first deep clean often takes longer while we learn the house."
+        },
+        {
+          "q": "Do you clean the newer townhomes mixed in with Del Ray bungalows?",
+          "a": "Yes. Del Ray II, Hume, Mount Ida, and St. Elmo include both older houses and newer townhomes. We match products to old wood and plaster in the historic homes and to newer tile and fixtures in the later builds."
+        },
+        {
+          "q": "How does wet weather show up inside a Del Ray home?",
+          "a": "Del Ray sits in the Hooffs Run watershed, and heavy rain can leave ground-level rooms damp. We watch entry floors, basement baths, and window sills for tracked-in mud and moisture."
+        },
+        {
+          "q": "Which Del Ray visit should I book first?",
+          "a": "If the house has not had a thorough clean in months, start with a deep cleaning so trim, grout, and glass are reset. After that, recurring standard visits keep kitchens, baths, and floors in shape."
+        }
+      ]
+    },
+    "rosemont": {
+      "title": "House Cleaning in Rosemont Alexandria",
+      "h1": "Rosemont Alexandria",
+      "description": "House cleaning in Rosemont Alexandria for bungalows, foursquares, and enlarged older homes. Recurring, deep, and move-out visits. Request a quote.",
+      "neighborLinks": [
+        {
+          "slug": "old-town",
+          "label": "House cleaning in Old Town"
+        },
+        {
+          "slug": "del-ray",
+          "label": "House cleaning in Del Ray"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do you clean a Rosemont house that has an older front and a newer addition?",
+          "a": "Front rooms often keep older wood floors and painted trim, while added kitchens and baths have modern tile and fixtures. We clean each part for what it is, with gentler products on the original rooms."
+        },
+        {
+          "q": "Why do Rosemont entries need extra time?",
+          "a": "Rosemont is a planted historic district. Leaves, mulch, and garden soil ride in on shoes and settle along front hall floors and porch thresholds, especially after rain."
+        },
+        {
+          "q": "Do you clean the original details in Rosemont bungalows?",
+          "a": "Yes. Deep window sills, built-in cabinets, and staircase spindles hold dust in places newer houses lack. Those details take the longest on a first deep clean."
+        },
+        {
+          "q": "Which Rosemont neighborhoods do you cover?",
+          "a": "We clean homes around Rosemont Park, the Rosemont Historic District, and Rucker-Johnson. Tell us the street and home type when you request a quote."
+        }
+      ]
+    },
+    "belle-haven": {
+      "title": "House Cleaning in Belle Haven Alexandria",
+      "h1": "Belle Haven Alexandria",
+      "description": "House cleaning in Belle Haven Alexandria for country-club homes, Belle View condos, and newer builds. Recurring and deep visits. Request a quote.",
+      "neighborLinks": [
+        {
+          "slug": "old-town",
+          "label": "House cleaning in Old Town"
+        },
+        {
+          "slug": "mount-vernon",
+          "label": "House cleaning in Mount Vernon"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How does the oak canopy change a Belle Haven cleaning?",
+          "a": "The oaks along these winding streets drop pollen in spring, leaf litter in fall, and sap that rides in on shoes. We wipe sills and tracks, clear entry mats, and give front hall floors extra time."
+        },
+        {
+          "q": "Do you clean Belle View garden condos as well as detached houses?",
+          "a": "Yes. Belle View\u2019s early-1950s brick garden condos have smaller kitchens and tiled baths where every spot shows. Detached homes in Belle Haven proper often have older hardwood and painted trim that need a gentler hand."
+        },
+        {
+          "q": "When is a post-construction clean useful in Belle Haven?",
+          "a": "New infill homes on established streets can leave fine dust in tracks, vents, and cabinet corners after the builders finish. A post-construction visit clears that grit before anyone moves in."
+        },
+        {
+          "q": "Can you clean larger homes in Belle Haven Mews or Belle Haven Estates?",
+          "a": "Yes. We plan those visits room by room. Share the bedroom and bathroom count when you request a quote so the time matches the house."
+        }
+      ]
+    },
+    "mount-vernon": {
+      "title": "House Cleaning in Mount Vernon Alexandria",
+      "h1": "Mount Vernon Alexandria",
+      "description": "House cleaning in Mount Vernon Alexandria for Hollin Hills, Sequoyah, and larger Potomac-area homes. Recurring, deep, and move-out visits. Request a quote.",
+      "neighborLinks": [
+        {
+          "slug": "belle-haven",
+          "label": "House cleaning in Belle Haven"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do you plan a clean for a Hollin Hills house?",
+          "a": "Hollin Hills homes pair long runs of glass with compact kitchens and original fittings. We use a gentle hand on those surfaces and never abrasive pads on the older finishes."
+        },
+        {
+          "q": "Do larger Mount Vernon on the Potomac houses take longer?",
+          "a": "Yes. Many of those homes have five bedrooms, several full baths, and large rooms. Guest baths that sit unused still need grout and glass cleaned, so we give them the same attention as the primary bath."
+        },
+        {
+          "q": "What do wooded lots in Tauxemont and Hollin Hills bring indoors?",
+          "a": "Wet leaves and mud reach entry floors in most months. We spend extra time on mats, thresholds, and the first stretch of floor inside the door."
+        },
+        {
+          "q": "Do you clean the townhome communities near Route 1?",
+          "a": "Yes. Those 1980s townhomes stack rooms over several floors. We clean every level, including stairs, rails, and the baths on each floor."
+        }
+      ]
+    },
+    "franconia": {
+      "title": "House Cleaning in Franconia Alexandria",
+      "h1": "Franconia Alexandria",
+      "description": "House cleaning in Franconia Alexandria for ramblers, split-levels, and shaded postwar streets. Recurring, deep, and move-out visits. Request a quote.",
+      "neighborLinks": [
+        {
+          "slug": "kingstowne",
+          "label": "House cleaning in Kingstowne"
+        },
+        {
+          "slug": "springfield",
+          "label": "House cleaning in Springfield"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What housing is most common on Franconia cleaning visits?",
+          "a": "Most homes we clean here are ramblers, split-levels, and colonials from the 1950s and 1960s. Rose Hill, Wilton Woods, Bush Hill Woods, and Franconia Forest share that postwar look, with older trees over roomy lots."
+        },
+        {
+          "q": "Why do Franconia split-levels take extra stair work?",
+          "a": "A short flight of stairs sits between floors, and those treads collect grit. We vacuum each step by hand and wipe the rail on the way through."
+        },
+        {
+          "q": "How do nearby building and road projects affect Franconia homes?",
+          "a": "Fine dust from new construction and road work can drift in through screens and settle on sills and ceiling fan blades. We wipe those surfaces on the visit."
+        },
+        {
+          "q": "Are Franconia bathrooms from that era harder to clean?",
+          "a": "Many still have small tile, lots of grout, and original fixtures. Those rooms need more time and gentler products than a new chrome bath."
+        }
+      ]
+    },
+    "kingstowne": {
+      "title": "House Cleaning in Kingstowne Alexandria",
+      "h1": "Kingstowne Alexandria",
+      "description": "House cleaning in Kingstowne Alexandria for townhouses, condos, and single-family homes. Recurring, deep, and move-out visits. Request a quote today.",
+      "neighborLinks": [
+        {
+          "slug": "franconia",
+          "label": "House cleaning in Franconia"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do Kingstowne HOA rules affect a cleaning visit?",
+          "a": "Most housing here falls under KROC, and many townhomes and condos add a sub-association. Parking, building access, and elevator reservations can be strict, so we confirm those details with you before a first visit or a move-out clean."
+        },
+        {
+          "q": "Why do Kingstowne townhouses take time on the stairs?",
+          "a": "About seven in ten homes here are townhouses, often two or three floors joined by carpeted stairs. We vacuum each tread edge to edge and hand-wipe railings and balusters."
+        },
+        {
+          "q": "How do the woods and trails around Kingstowne show up indoors?",
+          "a": "Many homes back onto trees and green space. Leaf litter, pollen, and yard debris collect in patio slider tracks and on the floor just inside, so we clean those tracks and mop the rear entry."
+        },
+        {
+          "q": "Can I book a move-out clean for a Kingstowne townhouse or condo?",
+          "a": "Yes. Tell us about elevator reservations, parking, and the walkthrough date when you request a quote so the visit can be scheduled around the association rules."
+        }
+      ]
+    },
+    "springfield": {
+      "title": "House Cleaning in Springfield Alexandria",
+      "h1": "Springfield Alexandria",
+      "description": "House cleaning in Springfield Alexandria for split-levels, ranches, and townhomes. Recurring, deep, and move-out visits from Ivy Cleans. Request a quote.",
+      "neighborLinks": [
+        {
+          "slug": "franconia",
+          "label": "House cleaning in Franconia"
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Why does Springfield house cleaning start on the stairs?",
+          "a": "Split-levels on these streets put a short flight of steps between nearly every floor, and those treads collect more grit than any hallway. We bring a handheld vacuum for the stairs on every visit."
+        },
+        {
+          "q": "How do you clean a Dutch Colonial in North Springfield or Springfield Estates?",
+          "a": "Bedrooms sit upstairs under sloped ceilings, where dust settles along the knee walls. We dust those low walls and the trim around them instead of stopping at eye level."
+        },
+        {
+          "q": "Do Springfield townhomes need a different plan than the older ranches?",
+          "a": "Yes. Townhomes around Cardinal Forest and West Springfield run two or three narrow floors, with a stair rail to wipe on every trip and a lower level that often opens onto the back patio. We work from the top floor down."
+        },
+        {
+          "q": "Why do Springfield lower levels stay damp?",
+          "a": "Partly below-grade rooms hold summer humidity longer. We check grout and shower glass in those downstairs baths and wipe AC vents that gather dust while the system runs."
+        }
+      ]
+    },
+    "arlington": {
+      "title": "House Cleaning in Arlington Alexandria",
+      "h1": "Arlington Alexandria",
+      "description": "House cleaning in Arlington for condos, apartments, and single-family homes near Alexandria. Recurring, deep, and move-out visits. Request a quote.",
+      "neighborLinks": [],
+      "faqs": [
+        {
+          "q": "Do you clean Arlington condos and high-rise apartments?",
+          "a": "Yes. Many Arlington visits begin at a concierge desk or a garage elevator in Crystal City, Pentagon City, or National Landing. We plan the visit around building check-in and clean the rooms inside the unit."
+        },
+        {
+          "q": "How do older Arlington houses differ from the new builds beside them?",
+          "a": "Streets in Bluemont, Brandon Village, and Lacey Forest still hold brick and frame houses from the 1930s to the 1950s, with original hardwood and older chrome. Nearby teardowns replaced by larger new builds have quartz, wide-plank floors, and more glass."
+        },
+        {
+          "q": "Why do wooded Arlington lots need more dusting than a riverside high-rise?",
+          "a": "Tree cover swings from sparse near the Potomac to dense around the parks. Houses on wooded lots in Bluemont or Virginia Heights get leaf bits and pollen on sills and entry floors, so we spend longer on mats, tracks, and blinds there."
+        },
+        {
+          "q": "Can I book a move-out clean for an Arlington rental?",
+          "a": "Yes. A move-out visit covers kitchens, baths, floors, and interiors after the furniture is out. Share building access notes and the lease date when you request a quote."
+        }
+      ]
+    }
+  },
+  "guide": {
+    "meta": {
+      "title": "Alexandria Cleaning Tips for Pollen, Humidity, Hard Water",
+      "description": "How spring pollen, summer humidity, hard water, and frequent rain affect Alexandria homes, and which house cleaning visit helps. Read the guide."
+    },
+    "h1": "Alexandria Cleaning Tips for Pollen, Humidity, Hard Water",
+    "intro": "Alexandria houses deal with April pollen, muggy summers, mineral-heavy tap water, and rain that tracks mud indoors most of the year. Older row houses and bungalows add original wood and plaster that need a gentler hand. This guide answers the questions we hear from local households, then points you to the residential visit that matches the problem.",
+    "hubLead": "For pollen, humidity, hard water, and older-home care",
+    "faqs": [
+      {
+        "q": "When does spring pollen coat Alexandria homes?",
+        "a": "Tree pollen usually builds through April and into May. It settles on porch rails, sidewalk-level sills, and window tracks, then rides indoors on shoes. Older houses with original sashes let more of it in than a tightly sealed new condo."
+      },
+      {
+        "q": "Why do Alexandria bathrooms stay damp in summer?",
+        "a": "From late May into mid-September the air stays muggy, so a shower that would dry quickly in cooler months can leave grout and glass wet for hours. Compact row-house baths and basement bathrooms hold that damp longest. Running the fan and wiping standing water helps between visits."
+      },
+      {
+        "q": "Why does Alexandria tap water leave spots on glass and fixtures?",
+        "a": "The municipal supply is moderately hard to hard. Minerals dry as a white film on shower glass, faucets, and stainless sinks. Ordinary glass cleaner often smears that film. A remover made for mineral deposits is what lifts it."
+      },
+      {
+        "q": "How does frequent rain affect floors in Alexandria?",
+        "a": "Alexandria sees rain on more days than most of Virginia, so mud and grit come in on shoes in most months, not only in spring. Entry floors, runners, and the first few feet of hallway take the wear. A regular clean that actually mops those paths keeps grit from grinding into older wood."
+      },
+      {
+        "q": "What should I know before cleaning an older Alexandria house?",
+        "a": "Many Old Town, Del Ray, and Rosemont homes have original hardwood, plaster, and painted trim. Those surfaces want gentle products and a damp cloth rather than a harsh scrub. Newer condos and townhomes can take a firmer hand on tile and quartz."
+      },
+      {
+        "q": "Which Ivy Cleans visit helps with pollen, humidity, and hard water?",
+        "a": "A standard cleaning keeps pollen, grit, and bathroom film from building week to week. A deep cleaning is the better first visit when grout, tracks, vents, and mineral scale have sat for months. Move-in or move-out cleaning covers the same local conditions in an empty house. We clean homes only, and every visit is quoted."
+      }
+    ],
+    "links": [
+      {
+        "label": "Standard cleaning for weekly pollen and dust",
+        "href": "/services/standard-cleaning"
+      },
+      {
+        "label": "Deep cleaning for grout, tracks, and mineral film",
+        "href": "/services/deep-cleaning"
+      },
+      {
+        "label": "Compare Alexandria house cleaning packages",
+        "href": "/cleaning-services"
+      },
+      {
+        "label": "Request an Alexandria cleaning quote",
+        "href": "/book-now"
+      }
+    ]
+  }
 }

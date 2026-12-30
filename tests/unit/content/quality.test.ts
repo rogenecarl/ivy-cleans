@@ -273,3 +273,64 @@ describe('unknown place names', () => {
     expect(checkQuality(d).filter((f) => f.rule === 'unknown-place')).toEqual([])
   })
 })
+
+describe('post-build SEO checks', () => {
+  it('warns when copy names another Ivy Cleans city', () => {
+    const c = doc({ sections: { 'services.serviceIntro': 'We also clean homes in Orlando every week.' } })
+    expect(checkQuality(c).some((f) => f.rule === 'other-city')).toBe(true)
+  })
+
+  it('warns on review claims when the city has no reviews', () => {
+    const c = doc({ sections: { 'services.serviceIntro': 'Read our five-star reviews from local customers.' } })
+    expect(checkQuality(c).some((f) => f.rule === 'review-claim')).toBe(true)
+  })
+
+  it('warns on hours that are not the 8 AM-5 PM daily default', () => {
+    const c = doc({ sections: { 'services.serviceIntro': 'Call us Monday-Friday for a quote.' } })
+    expect(checkQuality(c).some((f) => f.rule === 'hours')).toBe(true)
+  })
+
+  it('warns on a sentence over 30 words', () => {
+    const long =
+      'We clean kitchens baths floors windows sills blinds fans vents baseboards stairs halls bedrooms closets porches garages entries rugs carpets tile wood laminate and every other reachable surface in the home today.'
+    const c = doc({ sections: { 'deep.whatIs': long } })
+    expect(checkQuality(c).some((f) => f.rule === 'long-sentence')).toBe(true)
+  })
+
+  it('warns on short anchors and reused anchor text', () => {
+    const c = doc({
+      sections: { 'suburb.katy.intro': 'Book a deep clean and a standard visit in Katy this week.' },
+    })
+    c.links = {
+      'suburb.katy.intro': [
+        { anchor: 'deep clean', href: '/services/deep-cleaning' },
+        { anchor: 'standard visit in Katy this week', href: '/services/standard-cleaning' },
+      ],
+    }
+    const findings = checkQuality(c).filter((f) => f.rule === 'anchor')
+    expect(findings.length).toBeGreaterThan(0)
+  })
+
+  it('warns when an area title or H1 omits the city, or the meta is the wrong length', () => {
+    const c = doc({ suburbs: [suburb()] })
+    c.areaSeo = {
+      katy: {
+        title: 'House Cleaning in Katy',
+        h1: 'Katy, TX',
+        description: 'Too short.',
+        neighborLinks: [],
+        faqs: [],
+      },
+    }
+    const findings = checkQuality(c).filter((f) => f.rule === 'area-seo')
+    expect(findings.length).toBeGreaterThanOrEqual(3)
+  })
+
+  it('leaves Minneapolis clone copy alone', () => {
+    const c = doc({ sections: { 'services.serviceIntro': 'We also clean homes in Orlando. Call Monday-Friday.' } })
+    c.city = 'Minneapolis'
+    expect(checkQuality(c).filter((f) => ['other-city', 'hours', 'review-claim', 'long-sentence'].includes(f.rule))).toEqual(
+      [],
+    )
+  })
+})

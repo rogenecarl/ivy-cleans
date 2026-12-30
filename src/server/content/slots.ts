@@ -55,6 +55,7 @@ export const STAGES = [
   { id: 'front', label: 'Writing the front page — hero and services' },
   { id: 'suburb', label: 'Writing the area pages' },
   { id: 'service', label: 'Writing the local section of each service page' },
+  { id: 'guide', label: 'Writing the local cleaning-tips guide' },
 ] as const
 
 export type StageId = (typeof STAGES)[number]['id']
@@ -85,5 +86,7 @@ export function stageSlots(research: ResearchOutput | undefined): Record<StageId
     // Not a function of research, unlike suburb: the services are the same
     // seven in every city, so all six are owed from the moment a draft exists.
     service: SERVICE_LOCAL_SLUGS.flatMap((slug) => serviceSlots(slug)),
+    // guide writes a structured field, not a sections slot
+    guide: [],
   }
 }

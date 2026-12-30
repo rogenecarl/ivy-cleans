@@ -29,6 +29,27 @@ export type SlotLink = { anchor: string; href: string }
 // a public profile for THIS branch: Google Business Profile, Yelp, a Facebook page
 export type MarketProfile = { label: string; url: string }
 
+export type AreaFaq = { q: string; a: string }
+
+/** Per-area SEO written by the suburb stage. Absent on documents that predate it. */
+export type AreaSeo = {
+  title: string
+  h1: string
+  description: string
+  neighborLinks: { slug: string; label: string }[]
+  faqs: AreaFaq[]
+}
+
+/** City-specific /cleaning-tips guide. Path, nav label and eyebrow stay in code. */
+export type CityGuideContent = {
+  meta: { title: string; description: string }
+  h1: string
+  intro: string
+  hubLead: string
+  faqs: AreaFaq[]
+  links: { label: string; href: string }[]
+}
+
 export type MarketOps = {
   zips?: string[]
   servingSince?: string
@@ -89,4 +110,8 @@ export type CityContent = {
   provisioning?: { since: string; domain: string }
   // operator-entered facts, kept on the document so they survive publish. Nothing renders this directly.
   ops?: MarketOps
+  /** Per-area titles, H1s, metas, neighbor labels and FAQs. Absent on older documents. */
+  areaSeo?: Record<string, AreaSeo>
+  /** City-specific /cleaning-tips guide. Absent on older documents and on Minneapolis. */
+  guide?: CityGuideContent
 }

@@ -49,7 +49,7 @@ function duration(ms: number): string {
 type ItemStage = 'research' | 'verify' | 'suburb' | 'service'
 
 function isItemStage(stage: string): stage is ItemStage {
-  return stage !== 'front'
+  return stage === 'research' || stage === 'verify' || stage === 'suburb' || stage === 'service'
 }
 
 // rough per-stage durations behind the "about N min left" line; the two per-item stages scale with their counts
@@ -65,6 +65,8 @@ function expectedMs(stageId: string, areaCount: number): number {
       return 20_000 * areaCount
     case 'service':
       return 10_000 * SERVICE_LOCAL_SLUGS.length
+    case 'guide':
+      return 30_000
     default:
       return 30_000
   }

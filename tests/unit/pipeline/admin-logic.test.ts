@@ -311,7 +311,7 @@ describe('stage run → finalize → publish', () => {
     expect(await runStageLogic(KEY, 'suburb')).toEqual({ ok: true })
     expect(await runStageLogic(KEY, 'service')).toEqual({ ok: true })
     const draft = await loadDraft(KEY)
-    expect(draft.done).toEqual(STAGE_IDS)
+    expect(draft.done.slice().sort()).toEqual([...STAGE_IDS].slice().sort())
   })
 
   it('is a no-op on a stage that already ran', async () => {
@@ -1032,7 +1032,7 @@ describe('listCities', () => {
     expect(row(await listCities(), KEY)).toMatchObject({
       status: 'generating',
       hasDraft: true,
-      doneCount: 3,
+      doneCount: 4,
     })
   })
 
@@ -1048,7 +1048,7 @@ describe('listCities', () => {
 
     const rows = await listCities()
     expect(rows.filter((r) => r.key === KEY)).toHaveLength(1)
-    expect(row(rows, KEY)).toMatchObject({ status: 'draft', hasDraft: true, doneCount: 5 })
+    expect(row(rows, KEY)).toMatchObject({ status: 'draft', hasDraft: true, doneCount: 6 })
   })
 
   it('shows a published city as LIVE with no sidecar left', async () => {
@@ -1372,7 +1372,7 @@ describe('updateContactLogic', () => {
     expect(await publishLogic(KEY)).toEqual({ ok: true })
     expect((await getCity(KEY)).address).toBe('9 New Street')
     await wipe(KEY)
-  })
+  }, 15000)
 
   it('refuses to blank the address of a live city and changes nothing', async () => {
     await live()

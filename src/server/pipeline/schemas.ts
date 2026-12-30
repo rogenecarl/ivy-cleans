@@ -173,9 +173,39 @@ export const SuburbCopySchema = z
         })
         .strict(),
     ),
+    /** Page title lead, including the city name. The brand suffix is added in code. */
+    title: z.string(),
+    /** H1 place line, including the city name, e.g. "Old Town Alexandria". */
+    h1: z.string(),
+    /** Unique meta description. The prompt asks for 135 to 155 characters. */
+    description: z.string(),
+    /** Labels for researched neighbour areas. Code drops unknown slugs. */
+    neighborLinks: z.array(z.object({ slug: z.string(), label: z.string() }).strict()),
+    /** Local FAQs. The prompt asks for four. */
+    faqs: z.array(z.object({ q: z.string(), a: z.string() }).strict()),
   })
   .strict()
 export type SuburbCopyOutput = z.infer<typeof SuburbCopySchema>
+
+export const GuideCopySchema = z
+  .object({
+    title: z.string(),
+    description: z.string(),
+    h1: z.string(),
+    intro: z.string(),
+    hubLead: z.string(),
+    faqs: z.array(z.object({ q: z.string(), a: z.string() }).strict()),
+    links: z.array(
+      z
+        .object({
+          label: z.string(),
+          target: z.enum(['standard-cleaning', 'deep-cleaning', 'cleaning-services', 'book-now']),
+        })
+        .strict(),
+    ),
+  })
+  .strict()
+export type GuideCopyOutput = z.infer<typeof GuideCopySchema>
 
 // one service page's local section; the word range lives in the prompt
 export const ServiceCopySchema = z

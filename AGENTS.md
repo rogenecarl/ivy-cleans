@@ -139,8 +139,9 @@ Flow: `/admin/new` (city, facts, ops, About Us inputs) → `createDraftFromField
 |---|---|---|
 | `research` | Sonnet (`MODELS.research`), 3 web-search passes (metro, area list, one per area) + a structuring pass | `ResearchOutput`: areas with subdivisions, housing, conditions (`copySafe`), neighbours; ZIPs; keywords |
 | `front` | Opus (`MODELS.writing`) | `services.heroParagraphs`, `serviceIntro`, five cards |
-| `suburb` | Opus, **one call per area** | `suburb.<slug>.intro|homes|local` |
+| `suburb` | Opus, **one call per area** | `suburb.<slug>.intro|homes|local` plus `areaSeo.<slug>` (title, H1, meta, neighbor links, 4 FAQs) |
 | `service` | Opus | `service.<slug>.local` for `SERVICE_LOCAL_SLUGS` |
+| `guide` | Opus | `guide` on the city document: `/cleaning-tips` title, H1, intro, FAQs, links |
 
 - Stages and their slots live in `src/server/content/slots.ts` (not `stages.ts`, to avoid an import cycle); prompts in `src/server/pipeline/stages/prompts.ts`, stage execution in `stages/run.ts`. The union of `stageSlots(research)` must equal the required slots — pinned by a test.
 - Drafts are sidecars (`draft` + `progress` entries, see Content storage). Every stage is resumable; `regenerateStage` deletes exactly that stage's slots and clears downstream stages.
